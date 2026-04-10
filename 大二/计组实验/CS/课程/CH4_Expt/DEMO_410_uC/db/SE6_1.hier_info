@@ -1,0 +1,33 @@
+|se6_1
+q[1] <= 1.DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= 4.DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= 5.DB_MAX_OUTPUT_PORT_TYPE
+q[4] <= 6.DB_MAX_OUTPUT_PORT_TYPE
+q[5] <= 7.DB_MAX_OUTPUT_PORT_TYPE
+q[6] <= 8.DB_MAX_OUTPUT_PORT_TYPE
+S[1] => 1.PRESET
+S[2] => 4.PRESET
+S[3] => 5.PRESET
+S[4] => 6.PRESET
+S[5] => 7.PRESET
+S[6] => 8.PRESET
+CLR => 4.ACLR
+CLR => 5.ACLR
+CLR => 7.ACLR
+CLR => 8.ACLR
+CLR => 1.ACLR
+CLR => 6.ACLR
+d[1] => 1.DATAIN
+d[2] => 4.DATAIN
+d[3] => 5.DATAIN
+d[4] => 6.DATAIN
+d[5] => 7.DATAIN
+d[6] => 8.DATAIN
+clk => 4.CLK
+clk => 5.CLK
+clk => 7.CLK
+clk => 8.CLK
+clk => 1.CLK
+clk => 6.CLK
+
+

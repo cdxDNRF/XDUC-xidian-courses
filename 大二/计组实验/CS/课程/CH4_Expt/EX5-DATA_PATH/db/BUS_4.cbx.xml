@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="BUS_4">
+		<CBX_INST_ENTRY INSTANCE_NAME="|BUS_4|LPM_MUX:3" CBX_FILE_NAME="mux_8qc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|BUS_4|SRAM:inst4|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_h6d1.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

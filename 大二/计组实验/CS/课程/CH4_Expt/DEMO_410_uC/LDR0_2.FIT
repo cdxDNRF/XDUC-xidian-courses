@@ -1,0 +1,85 @@
+-- MAX+plus II Compiler Fit File      
+-- Version 10.2 07/10/2002            
+-- Compiled: 08/13/2004 09:15:34      
+
+-- Copyright (C) 1988-2002 Altera Corporation
+-- Any megafunction design, and related net list (encrypted or decrypted),
+-- support information, device programming or simulation file, and any other
+-- associated documentation or information provided by Altera or a partner
+-- under Altera's Megafunction Partnership Program may be used only to
+-- program PLD devices (but not masked PLD devices) from Altera.  Any other
+-- use of such megafunction design, net list, support information, device
+-- programming or simulation file, or any other related documentation or
+-- information is prohibited for any other purpose, including, but not
+-- limited to modification, reverse engineering, de-compiling, or use with
+-- any other silicon devices, unless such use is explicitly licensed under
+-- a separate agreement with Altera or a megafunction partner.  Title to
+-- the intellectual property, including patents, copyrights, trademarks,
+-- trade secrets, or maskworks, embodied in any such megafunction design,
+-- net list, support information, device programming or simulation file, or
+-- any other related documentation or information provided by Altera or a
+-- megafunction partner, remains with Altera, the megafunction partner, or
+-- their respective licensors.  No other licenses, including any licenses
+-- needed under any third party's intellectual property, are provided herein.
+
+CHIP "ldr0_2"
+BEGIN
+
+    DEVICE = "EP1K100QC208-1";
+
+    "I0"                           : INPUT_PIN  = 7      ;
+    "I1"                           : INPUT_PIN  = 8      ;
+    "I2"                           : INPUT_PIN  = 9      ;
+    "I3"                           : INPUT_PIN  = 11     ;
+    "LDRI"                         : INPUT_PIN  = 12     ;
+    "RD_B"                         : INPUT_PIN  = 13     ;
+    "RJ_B"                         : INPUT_PIN  = 15     ;
+    "RS_B"                         : INPUT_PIN  = 14     ;
+    "LDR0"                         : OUTPUT_PIN = 17     ;
+    "LDR1"                         : OUTPUT_PIN = 18     ;
+    "LDR2"                         : OUTPUT_PIN = 24     ;
+    "R0_B"                         : OUTPUT_PIN = 27     ;
+    "R1_B"                         : OUTPUT_PIN = 28     ;
+    "R2_B"                         : OUTPUT_PIN = 29     ;
+    ":19"                          : LOCATION   = LC7_F33;
+    ":20"                          : LOCATION   = LC3_G34;
+    ":22"                          : LOCATION   = LC5_G36;
+    "~22~1"                        : LOCATION   = LC1_C29;
+    "|74139:5|:33"                 : LOCATION   = LC3_D30;  -- |74139:5|Y10N
+    "|74139:5|:34"                 : LOCATION   = LC5_D30;  -- |74139:5|Y11N
+    "|74139:5|:35"                 : LOCATION   = LC2_E32;  -- |74139:5|Y12N
+    "|74139:5|:37"                 : LOCATION   = LC1_A28;  -- |74139:5|Y20N
+    "|74139:5|:38"                 : LOCATION   = LC2_A28;  -- |74139:5|Y21N
+
+END;
+
+INTERNAL_INFO "ldr0_2"
+BEGIN
+	DEVICE = EP1K100QC208-1;
+    OH0R0P7 : LORAX = "1:G90R0|2:PA19R0C27->LC1_A28,->LC2_A28|,2:V3C51|3:HHR24R3,PA4R3C29->LC3_D30,->LC5_D30|,3:HHR24R4,PA7R4C31->LC2_E32|,3:HHR24R6,PA7R6C35->LC5_G36|||";
+    OH1R0P8 : LORAX = "1:G87R0|2:V9C51|3:HHR16R3,PA15R3C29->LC3_D30,->LC5_D30|,3:HHR16R4,PA15R4C31->LC2_E32|,3:HHR16R6,PA15R6C35->LC5_G36||,2:PA22R0C27->LC1_A28,->LC2_A28||";
+    OH3R0P9 : LORAX = "1:G89R0,V3C49|2:HHR22R2,PA9R2C28->LC1_C29|,2:HHR22R5,PA2R5C32->LC7_F33|,2:HHR22R6,PA9R6C33->LC3_G34||";
+    OH0R1P11 : LORAX = "1:G90R1,V5C51|2:HHR24R2,PA7R2C28->LC1_C29|,2:HHR24R5,PA7R5C32->LC7_F33|,2:G16R6,PA23R6C33->LC3_G34||";
+    OH3R1P12 : LORAX = "1:G89R1,V5C49|2:HHR22R3,PA9R3C29->LC3_D30,->LC5_D30|,2:HHR22R4,PA9R4C31->LC2_E32||";
+    OH7R1P13 : LORAX = "1:G83R1,V5C46|2:HHR18R0,PA13R0C27->LC1_A28,->LC2_A28|,2:HHR18R6,PA13R6C35->LC5_G36||";
+    OH6R2P15 : LORAX = "1:G88R2,PA21R2C28->LC1_C29|";
+    OH2R2P14 : LORAX = "1:G78R2|2:PA6R2C28->LC1_C29|,2:V10C50|3:HHR30R5,PA15R5C32->LC7_F33|,3:HHR30R6,PA15R6C33->LC3_G34|||";
+    LC7_F33 : LORAX = "1:MSW6R5C32,HHR89R5->OH6R5P27|";
+    LC3_G34 : LORAX = "1:MSW3R6C32,HHR25R6->OH3R6P28|";
+    LC1_C29 : LORAX = "1:MSW0R2C28,V1C28,HHR44R6,PA0R6C35->LC5_G36|";
+    LC5_G36 : LORAX = "1:MSW5R6C34,HHR98R6->OH5R6P29|";
+    LC3_D30 : LORAX = "1:MSW3R3C28,HHR13R3->OH3R3P17|";
+    LC5_D30 : LORAX = "1:MSW5R3C28,HHR99R3->OH5R3P18|";
+    LC2_E32 : LORAX = "1:MSW2R4C30,HHR37R4->OH2R4P24|";
+    LC1_A28 : LORAX = "1:MSW0R0C27,V0C27,HHR42R5,PA17R5C32->LC7_F33|";
+    LC2_A28 : LORAX = "1:MSW2R0C26,V6C26,HHR31R6,PA14R6C33->LC3_G34|";
+	LC7_F33 : LORAX2 = "OH0R1P11, OH2R2P14, OH3R0P9, LC1_A28";
+	LC3_G34 : LORAX2 = "OH0R1P11, OH2R2P14, OH3R0P9, LC2_A28";
+	LC1_C29 : LORAX2 = "OH6R2P15, OH2R2P14, OH0R1P11, OH3R0P9";
+	LC5_G36 : LORAX2 = "OH7R1P13, LC1_C29, OH1R0P8, OH0R0P7";
+	LC3_D30 : LORAX2 = "X, OH3R1P12, OH1R0P8, OH0R0P7";
+	LC5_D30 : LORAX2 = "X, OH3R1P12, OH1R0P8, OH0R0P7";
+	LC2_E32 : LORAX2 = "X, OH3R1P12, OH1R0P8, OH0R0P7";
+	LC1_A28 : LORAX2 = "X, OH7R1P13, OH1R0P8, OH0R0P7";
+	LC2_A28 : LORAX2 = "X, OH7R1P13, OH1R0P8, OH0R0P7";
+END;

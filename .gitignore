@@ -1,0 +1,26 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+# 临时文件
+*.tmp
+*.swp
+# 办公软件临时文件
+~$*.doc
+~$*.docx
+~$*.xls
+~$*.xlsx
+# 压缩包
+*.zip
+*.rar
+*.7z
+# 日志文件
+*.log
+# VSCode 配置
+.vscode/
+# IDE 配置
+.idea/
+*.iml
+# 大数据文件
+*.rds
+# 敏感文件（如果有个人信息，把文件名加在这里）
+# 个人信息.xlsx

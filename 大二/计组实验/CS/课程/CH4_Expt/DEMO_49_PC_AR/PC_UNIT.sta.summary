@@ -1,0 +1,53 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'T4'
+Slack : -2.668
+TNS   : -28.693
+
+Type  : Slow 1200mV 85C Model Hold 'T4'
+Slack : 0.150
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'T4'
+Slack : -0.329
+TNS   : -2.624
+
+Type  : Slow 1200mV 85C Model Removal 'T4'
+Slack : 0.242
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'T4'
+Slack : -2.404
+TNS   : -25.519
+
+Type  : Slow 1200mV 0C Model Hold 'T4'
+Slack : 0.151
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'T4'
+Slack : -0.138
+TNS   : -1.088
+
+Type  : Slow 1200mV 0C Model Removal 'T4'
+Slack : 0.297
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'T4'
+Slack : -1.290
+TNS   : -13.551
+
+Type  : Fast 1200mV 0C Model Hold 'T4'
+Slack : -0.066
+TNS   : -0.335
+
+Type  : Fast 1200mV 0C Model Recovery 'T4'
+Slack : -0.308
+TNS   : -2.460
+
+Type  : Fast 1200mV 0C Model Removal 'T4'
+Slack : -0.019
+TNS   : -0.140
+
+------------------------------------------------------------

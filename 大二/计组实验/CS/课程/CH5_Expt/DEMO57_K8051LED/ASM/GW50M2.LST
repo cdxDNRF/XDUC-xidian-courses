@@ -1,0 +1,1947 @@
+                                                                                        页     1
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+            
+             ; 等精度频率/脉宽/占空比计单片机程序;2005-8-27
+            
+                      ORG 0000H
+0000 020030           LJMP    MAIN
+                      ORG     0030H
+0030 758160 MAIN :    MOV   SP,#60H
+            
+0033 120839           LCALL  NL0            ;关闭数码显示
+0036 751001           MOV  10H,#01H
+0039 751102           MOV  11H,#02H
+003C 751203           MOV  12H,#03H
+003F 751304           MOV  13H,#04H
+0042 751405           MOV  14H,#05H
+0045 751506           MOV  15H,#06H
+0048 751607           MOV  16H,#07H
+004B 75170F           MOV  17H,#0FH
+004E 750A55           MOV  0AH,#55H
+0051 12077B           LCALL DIRR0
+            
+0054 753001           MOV	DAT,#01H	;CLEAR
+            
+0057 75100A           MOV   10H,#0AH
+005A 753F0F           MOV   3FH,#0FH
+005D 753E00           MOV   3EH,#00H
+0060 753D00           MOV   3DH,#00H
+0063 753C00           MOV   3CH,#00H
+0066 750A00           MOV   0AH,#00H
+0069 750B00           MOV   0BH,#00H
+006C 740F             MOV   A,#0FH
+            
+006E 1207BB KKE1:     LCALL KKEYI       ;键盘信号搜索
+0071 120095  KCACOM:  LCALL KCOM1    ;  A > 9 执行键盘命令
+0074 02006E           LJMP  KKE1
+            
+0077 7904    DELAY:   MOV   R1,#04H
+0079 78FF     WWW:    MOV   R0,#0FFH
+007B D8FE     NMN:    DJNZ  R0,NMN
+007D D9FA             DJNZ  R1,WWW
+007F 22     	  RET
+            
+0080 796F    DELAY1:  MOV   R1,#6FH
+0082 78FF     WWW1:   MOV   R0,#0FFH
+0084 D8FE     NMN1:   DJNZ  R0,NMN1
+0086 D9FA             DJNZ  R1,WWW1
+0088 22     	  RET
+            
+0089 79FF   DELAY2:   MOV   R1,#0fFH
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页     2
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+008B 78FF     WWW2:   MOV   R0,#0FFH
+008D D8FE     NMN2:   DJNZ  R0,NMN2
+008F D9FA             DJNZ  R1,WWW2
+0091 22     	  RET
+                ; 66666666666666666666666666666666666666666666666
+            
+0092 0200AA   KN888:  LJMP   KN88
+0095 B400FA   KCOM1:  CJNE   A,#00H,KN888 ; 键1控制
+0098 751825           MOV    18H,#25H
+009B 75170E           MOV    17H,#0EH
+009E 750B00           MOV    0BH,#00H
+00A1 750A00           MOV    0AH,#00H
+00A4 0200E3           LJMP   TESTF          ; 测频率
+            
+00A7 0200BC KNJ99:    LJMP   KN99
+00AA B401FA KN88:     CJNE  A,#01H,KNJ99 ; 键2控制
+00AD 75170C           MOV    17H,#0CH
+            
+00B0 750B00           MOV    0BH,#00H
+00B3 750A00           MOV    0AH,#00H
+00B6 02057C           LJMP   RATO           ;  测占空比
+            
+            
+00B9 0200CE KAAN7:    LJMP   KAAN   ;  测脉宽
+00BC B402FA KN99:     CJNE  A,#02H,KAAN7       ; 键3控制
+00BF 75170A           MOV   17H,#0AH
+00C2 751827           MOV   18H,#27H
+00C5 750B00           MOV    0BH,#00H
+00C8 750A00           MOV    0AH,#00H
+00CB 020417           LJMP   WITH
+            
+             ;PPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+            
+00CE B40301  KAAN:    CJNE  A,#03H,KBBN     ;  测相差   ; 键4控制
+00D1 22               RET
+            
+00D2 B40401  KBBN:    CJNE  A,#04H,KDDN        ; 键5控制
+            
+00D5 22               RET
+            
+00D6 B40501 KDDN:     CJNE  A,#05H,KEEN        ; 键6控制
+            
+00D9 22               RET
+            
+00DA B40601 KEEN:     CJNE  A,#06H,KFFN         ; 键7控制
+            
+00DD 22               RET
+            
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页     3
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+00DE B40701  KFFN:     CJNE  A,#07H,KZZN          ; 键8控制
+00E1 22               RET
+            
+            
+00E2 22     KZZN:     RET
+            ; LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+            
+            ; 测频率
+            ;   F = {(TCLK X 50MHz ) X 1000000} / BCLK
+00E3 12077B  TESTF:   LCALL DIRR0
+00E6 120089           LCALL  DELAY2
+00E9 D287             SETB   P0.7        ; START 口预备
+00EB C281             CLR    P0.1        ; CL
+00ED D283             SETB   P0.3        ; EEND：
+00EF D282             SETB   P0.2        ; SPUL：选择CL为预置门控信号
+00F1 C280             CLR    P0.0
+00F3 D280             SETB   P0.0
+00F5 C280             CLR    P0.0        ; 清零
+00F7 D281             SETB   P0.1        ; CL  : 预置门打开
+00F9 3087FD  WWTT:    JNB    P0.7,WWTT   ;  测START口，为1，表明已经开始计数，否则继续等待
+            
+00FC 120080           LCALL  DELAY1      ;  已经开始计数，设置计数时间
+00FF C281             CLR    P0.1        ;  设置CL为0，关闭预置门
+            
+0101 2087FD  WWTT1:   JB     P0.7,WWTT1  ;  测START口，若为1，表明仍在计数，继续等待
+0104 C281             CLR    P0.1        ;  计数结束，可以读出计数结果
+            
+0106 C286             CLR    P0.6        ; SEL0 ： 读标准频率数
+            
+0108 C285             CLR    P0.5        ; SEL1
+010A C284             CLR    P0.4        ; SEL2
+010C E5A0             MOV    A,P2
+010E F520             MOV    20H,A       ; 读标准频率最底8位数
+            
+0110 D284             SETB   P0.4   ; SEL0
+0112 C285             CLR    P0.5   ; SEL1
+0114 E5A0             MOV    A,P2
+0116 F521             MOV    21H,A
+            
+0118 C284             CLR    P0.4   ; SEL0
+011A D285             SETB   P0.5   ; SEL1
+011C E5A0             MOV    A,P2
+011E F522             MOV    22H,A
+            
+0120 D284             SETB   P0.4   ; SEL0    23H,22H,21H,20H  标准频率计数
+0122 D285             SETB   P0.5   ; SEL1
+0124 E5A0             MOV    A,P2
+0126 F523             MOV    23H,A       ; 读标准频率最高8位数
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页     4
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+                      ; IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII
+0128 C284             CLR    P0.4   ; SEL0
+012A C285             CLR    P0.5   ; SEL1
+            
+012C D286             SETB   P0.6   ; SEL2  读待测频率数
+            
+012E E5A0             MOV    A,P2
+0130 F524             MOV    24H,A
+            
+0132 D284             SETB   P0.4   ; SEL0
+0134 C285             CLR    P0.5   ; SEL1
+0136 E5A0             MOV    A,P2
+0138 F525             MOV    25H,A
+            
+013A C284             CLR    P0.4   ; SEL0
+013C D285             SETB   P0.5   ; SEL1
+013E E5A0             MOV    A,P2
+0140 F526             MOV    26H,A
+            
+0142 D284             SETB   P0.4   ; SEL0    27H,26H,25H,24H  待测频率计数
+0144 D285             SETB   P0.5   ; SEL1
+0146 E5A0             MOV    A,P2
+0148 F527             MOV    27H,A
+                ; KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK计算
+014A 754A5A           MOV    4AH,#5AH  ;      ;  50MHZ X 1000000 =  2D79883D2000H (对于50MHz晶振)
+014D 754BF3           MOV    4BH,#0F3H ;      ; 100MHz X 1000000 =  5AF3107A4000H (对于100MHz晶振)
+0150 754C10           MOV    4CH,#10H
+0153 754D7A           MOV    4DH,#7AH
+0156 754E40           MOV    4EH,#40H
+0159 754F00           MOV    4FH,#00H
+            
+015C 755A00           MOV    5AH,#00H
+015F 755B00           MOV    5BH,#00H
+0162 85275C           MOV    5CH,27H
+0165 85265D           MOV    5DH,26H
+0168 85255E           MOV    5EH,25H
+016B 85245F           MOV    5FH,24H
+            
+016E 12072F           LCALL  MULNM                ;   50MHZ X 1000000 = 2D79883D2000H
+0171 855444           MOV    44H,54H
+0174 855545           MOV    45H,55H
+0177 855646           MOV    46H,56H
+017A 855747           MOV    47H,57H
+017D 855848           MOV    48H,58H
+0180 855949           MOV    49H,59H
+0183 855A4A           MOV    4AH,5AH
+0186 855B4B           MOV    4BH,5BH
+0189 855C4C           MOV    4CH,5CH
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页     5
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+018C 855D4D           MOV    4DH,5DH
+018F 855E4E           MOV    4EH,5EH
+0192 855F4F           MOV    4FH,5FH
+            
+0195 755A00           MOV    5AH,#00H
+0198 755B00           MOV    5BH,#00H
+019B 85235C           MOV    5CH,23H
+019E 85225D           MOV    5DH,22H
+01A1 85215E           MOV    5EH,21H
+01A4 85205F           MOV    5FH,20H
+01A7 1206A2           LCALL  DIVD1
+            
+01AA 854F30           MOV    30H,4FH
+01AD 854E31           MOV    31H,4EH
+01B0 854D32           MOV    32H,4DH
+01B3 854C33           MOV    33H,4CH
+01B6 854B34           MOV    34H,4BH
+01B9 854A35           MOV    35H,4AH
+01BC 753600           MOV    36H,#00H
+01BF 1208B8           LCALL  HEXBCD
+            
+01C2 75160F           MOV    16H,#0FH
+01C5 E546             MOV    A,46H
+01C7 54F0             ANL    A,#0F0H
+01C9 B40034           CJNE   A,#00H,H46
+01CC E546             MOV    A,46H
+01CE 540F             ANL    A,#0FH
+01D0 B40030           CJNE   A,#00H,L46
+01D3 E545             MOV    A,45H
+01D5 54F0             ANL    A,#0F0H
+01D7 B4002C           CJNE   A,#00H,H45
+01DA E545             MOV    A,45H
+01DC 540F             ANL    A,#0FH
+01DE B40028           CJNE   A,#00H,L45
+01E1 E544             MOV    A,44H
+01E3 54F0             ANL    A,#0F0H
+01E5 B40024           CJNE   A,#00H,H44
+01E8 E544             MOV    A,44H
+01EA 540F             ANL    A,#0FH
+01EC B40020           CJNE   A,#00H,L44
+01EF E543             MOV    A,43H
+01F1 54F0             ANL    A,#0F0H
+01F3 B4001C           CJNE   A,#00H,H43
+01F6 E543             MOV    A,43H
+01F8 540F             ANL    A,#0FH
+01FA B40018           CJNE   A,#00H,L43
+01FD 020218           LJMP   L43Y
+            
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页     6
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+0200 0203B0   H46:    LJMP   H46N
+0203 02037D   L46:    LJMP   L46N
+0206 020349   H45:    LJMP   H45N
+0209 020316   L45:    LJMP   L45N
+020C 0202E2   H44:    LJMP   H44N
+020F 0202AF   L44:    LJMP   L44N
+0212 02027B   H43:    LJMP   H43N
+0215 020248   L43:    LJMP   L43N
+            
+              ; 00000000000000000000000000000
+0218 E540     L43Y:   MOV    A,40H                             ; 显示
+021A 540F             ANL    A,#0FH
+021C F510             MOV    10H,A
+021E E540             MOV    A,40H
+0220 54F0             ANL    A,#0F0H
+0222 C4               SWAP   A
+0223 F511             MOV    11H,A
+0225 E541             MOV    A,41H
+0227 540F             ANL    A,#0FH
+0229 F512             MOV    12H,A
+022B E541             MOV    A,41H
+022D 54F0             ANL    A,#0F0H
+022F C4               SWAP   A
+0230 F513             MOV    13H,A
+0232 E542             MOV    A,42H
+0234 540F             ANL    A,#0FH
+0236 F514             MOV    14H,A
+0238 E542             MOV    A,42H
+023A 54F0             ANL    A,#0F0H
+023C C4               SWAP   A
+023D F515             MOV    15H,A
+023F 751600           MOV    16H,#00H
+0242 750A40           MOV    0AH,#40H
+0245 0200E3           LJMP   TESTF ; RET
+               ; PPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+            
+0248 E540     L43N:   MOV    A,40H
+024A 540F             ANL    A,#0FH
+024C F510             MOV    10H,A
+024E E540             MOV    A,40H                             ; 显示
+0250 54F0             ANL    A,#0F0H
+0252 C4               SWAP   A
+0253 F511             MOV    11H,A
+0255 E541             MOV    A,41H
+0257 540F             ANL    A,#0FH
+0259 F512             MOV    12H,A
+025B E541             MOV    A,41H
+025D 54F0             ANL    A,#0F0H
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页     7
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+025F C4               SWAP   A
+0260 F513             MOV    13H,A
+0262 E542             MOV    A,42H
+0264 540F             ANL    A,#0FH
+0266 F514             MOV    14H,A
+0268 E542             MOV    A,42H
+026A 54F0             ANL    A,#0F0H
+026C C4               SWAP   A
+026D F515             MOV    15H,A
+026F E543             MOV    A,43H
+0271 540F             ANL    A,#0FH
+0273 F516             MOV    16H,A
+0275 750A40           MOV    0AH,#40H
+0278 0200E3           LJMP   TESTF ;RET
+              ; UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU
+027B E540     H43N:   MOV    A,40H
+027D 54F0             ANL    A,#0F0H
+027F C4               SWAP   A
+0280 F510             MOV    10H,A
+0282 E541             MOV    A,41H                             ; 显示
+0284 540F             ANL    A,#0FH
+0286 F511             MOV    11H,A
+0288 E541             MOV    A,41H
+028A 54F0             ANL    A,#0F0H
+028C C4               SWAP   A
+028D F512             MOV    12H,A
+028F E542             MOV    A,42H
+0291 540F             ANL    A,#0FH
+0293 F513             MOV    13H,A
+0295 E542             MOV    A,42H
+0297 54F0             ANL    A,#0F0H
+0299 C4               SWAP   A
+029A F514             MOV    14H,A
+029C E543             MOV    A,43H
+029E 540F             ANL    A,#0FH
+02A0 F515             MOV    15H,A
+02A2 E543             MOV    A,43H
+02A4 54F0             ANL    A,#0F0H
+02A6 C4               SWAP   A
+02A7 F516             MOV    16H,A
+02A9 750A20           MOV    0AH,#20H
+02AC 0200E3           LJMP   TESTF ;RET
+              ; PPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+02AF E541     L44N:   MOV    A,41H
+02B1 540F             ANL    A,#0FH
+02B3 F510             MOV    10H,A
+02B5 E541             MOV    A,41H                             ; 显示
+02B7 54F0             ANL    A,#0F0H
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页     8
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+02B9 C4               SWAP   A
+02BA F511             MOV    11H,A
+02BC E542             MOV    A,42H
+02BE 540F             ANL    A,#0FH
+02C0 F512             MOV    12H,A
+02C2 E542             MOV    A,42H
+02C4 54F0             ANL    A,#0F0H
+02C6 C4               SWAP   A
+02C7 F513             MOV    13H,A
+02C9 E543             MOV    A,43H
+02CB 540F             ANL    A,#0FH
+02CD F514             MOV    14H,A
+02CF E543             MOV    A,43H
+02D1 54F0             ANL    A,#0F0H
+02D3 C4               SWAP   A
+02D4 F515             MOV    15H,A
+02D6 E544             MOV    A,44H
+02D8 540F             ANL    A,#0FH
+02DA F516             MOV    16H,A
+02DC 750A10           MOV    0AH,#10H
+02DF 0200E3           LJMP   TESTF ;RET
+              ; UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU
+02E2 E541     H44N:   MOV    A,41H
+02E4 54F0             ANL    A,#0F0H
+02E6 C4               SWAP   A
+02E7 F510             MOV    10H,A
+02E9 E542             MOV    A,42H                             ; 显示
+02EB 540F             ANL    A,#0FH
+02ED F511             MOV    11H,A
+02EF E542             MOV    A,42H
+02F1 54F0             ANL    A,#0F0H
+02F3 C4               SWAP   A
+02F4 F512             MOV    12H,A
+02F6 E543             MOV    A,43H
+02F8 540F             ANL    A,#0FH
+02FA F513             MOV    13H,A
+02FC E543             MOV    A,43H
+02FE 54F0             ANL    A,#0F0H
+0300 C4               SWAP   A
+0301 F514             MOV    14H,A
+0303 E544             MOV    A,44H
+0305 540F             ANL    A,#0FH
+0307 F515             MOV    15H,A
+0309 E544             MOV    A,44H
+030B 54F0             ANL    A,#0F0H
+030D C4               SWAP   A
+030E F516             MOV    16H,A
+0310 750A08           MOV    0AH,#08H
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页     9
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+0313 0200E3           LJMP   TESTF ;RET
+            ; LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+0316 E542     L45N:   MOV    A,42H
+0318 540F             ANL    A,#0FH
+031A F510             MOV    10H,A
+031C E542             MOV    A,42H                             ; 显示
+031E 54F0             ANL    A,#0F0H
+0320 C4               SWAP   A
+0321 F511             MOV    11H,A
+0323 E543             MOV    A,43H
+0325 540F             ANL    A,#0FH
+0327 F512             MOV    12H,A
+0329 E543             MOV    A,43H
+032B 54F0             ANL    A,#0F0H
+032D C4               SWAP   A
+032E F513             MOV    13H,A
+0330 E544             MOV    A,44H
+0332 540F             ANL    A,#0FH
+0334 F514             MOV    14H,A
+0336 E544             MOV    A,44H
+0338 54F0             ANL    A,#0F0H
+033A C4               SWAP   A
+033B F515             MOV    15H,A
+033D E545             MOV    A,45H
+033F 540F             ANL    A,#0FH
+0341 F516             MOV    16H,A
+0343 750A04           MOV    0AH,#04H
+0346 0200E3           LJMP   TESTF ;RET
+              ; UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU
+0349 E542     H45N:   MOV    A,42H
+034B 54F0             ANL    A,#0F0H
+034D C4               SWAP   A
+034E F510             MOV    10H,A
+0350 E543             MOV    A,43H                             ; 显示
+0352 540F             ANL    A,#0FH
+0354 F511             MOV    11H,A
+0356 E543             MOV    A,43H
+0358 54F0             ANL    A,#0F0H
+035A C4               SWAP   A
+035B F512             MOV    12H,A
+035D E544             MOV    A,44H
+035F 540F             ANL    A,#0FH
+0361 F513             MOV    13H,A
+0363 E544             MOV    A,44H
+0365 54F0             ANL    A,#0F0H
+0367 C4               SWAP   A
+0368 F514             MOV    14H,A
+036A E545             MOV    A,45H
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    10
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+036C 540F             ANL    A,#0FH
+036E F515             MOV    15H,A
+0370 E545             MOV    A,45H
+0372 54F0             ANL    A,#0F0H
+0374 C4               SWAP   A
+0375 F516             MOV    16H,A
+0377 750A02           MOV    0AH,#02H
+037A 0200E3           LJMP   TESTF ;RET ;
+              ; LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+037D E543     L46N:   MOV    A,43H
+037F 540F             ANL    A,#0FH
+0381 F510             MOV    10H,A
+0383 E543             MOV    A,43H                             ; 显示
+0385 54F0             ANL    A,#0F0H
+0387 C4               SWAP   A
+0388 F511             MOV    11H,A
+038A E544             MOV    A,44H
+038C 540F             ANL    A,#0FH
+038E F512             MOV    12H,A
+0390 E544             MOV    A,44H
+0392 54F0             ANL    A,#0F0H
+0394 C4               SWAP   A
+0395 F513             MOV    13H,A
+0397 E545             MOV    A,45H
+0399 540F             ANL    A,#0FH
+039B F514             MOV    14H,A
+039D E545             MOV    A,45H
+039F 54F0             ANL    A,#0F0H
+03A1 C4               SWAP   A
+03A2 F515             MOV    15H,A
+03A4 E546             MOV    A,46H
+03A6 540F             ANL    A,#0FH
+03A8 F516             MOV    16H,A
+03AA 750A01           MOV    0AH,#01H
+03AD 0200E3           LJMP   TESTF ;RET
+                      ; UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU
+03B0 E543     H46N:   MOV    A,43H
+03B2 54F0             ANL    A,#0F0H
+03B4 C4               SWAP   A
+03B5 F510             MOV    10H,A
+03B7 E544             MOV    A,44H                             ; 显示
+03B9 540F             ANL    A,#0FH
+03BB F511             MOV    11H,A
+03BD E544             MOV    A,44H
+03BF 54F0             ANL    A,#0F0H
+03C1 C4               SWAP   A
+03C2 F512             MOV    12H,A
+03C4 E545             MOV    A,45H
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    11
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+03C6 540F             ANL    A,#0FH
+03C8 F513             MOV    13H,A
+03CA E545             MOV    A,45H
+03CC 54F0             ANL    A,#0F0H
+03CE C4               SWAP   A
+03CF F514             MOV    14H,A
+03D1 E546             MOV    A,46H
+03D3 540F             ANL    A,#0FH
+03D5 F515             MOV    15H,A
+03D7 E546             MOV    A,46H
+03D9 54F0             ANL    A,#0F0H
+03DB C4               SWAP   A
+03DC F516             MOV    16H,A
+03DE 750A60           MOV    0AH,#60H
+03E1 0200E3           LJMP   TESTF ;RET ;
+            ; JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ
+            JM47:
+03E4 E547             MOV    A,47H
+03E6 540F             ANL    A,#0FH
+03E8 F516             MOV    16H,A
+            
+03EA E546             MOV    A,46H
+03EC 54F0             ANL    A,#0F0H
+03EE C4               SWAP   A
+03EF F515             MOV    15H,A
+03F1 E546             MOV    A,46H
+03F3 540F             ANL    A,#0FH
+03F5 F514             MOV    14H,A
+            
+03F7 E545             MOV    A,45H
+03F9 54F0             ANL    A,#0F0H
+03FB C4               SWAP   A
+03FC F513             MOV    13H,A
+03FE E545             MOV    A,45H
+0400 540F             ANL    A,#0FH
+0402 F512             MOV    12H,A
+            
+0404 E544             MOV    A,44H
+0406 54F0             ANL    A,#0F0H
+0408 C4               SWAP   A
+0409 F511             MOV    11H,A
+040B E544             MOV    A,44H
+040D 540F             ANL    A,#0FH
+040F F510             MOV    10H,A
+            
+0411 750A70           MOV    0AH,#70H
+            
+0414 0200E3           LJMP   TESTF ;
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    12
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+                     
+            ; JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ
+            ; YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY;   测脉宽
+            ;   测脉宽
+0417 12077B WITH:     LCALL DIRR0
+041A 120089           LCALL  DELAY2
+041D D283             SETB   P0.3        ; EEND 口预备
+041F C282             CLR    P0.2        ; SPUL：选择测脉宽，CL设为测脉宽控制信号
+0421 D281             SETB   P0.1        ; CL  : 设CL为1，则测高电平脉宽
+0423 00               NOP
+0424 C280             CLR    P0.0
+0426 D280             SETB   P0.0
+0428 C280             CLR    P0.0        ; 清零，同时启动脉宽计数
+042A 00               NOP
+042B 00               NOP
+042C 00               NOP
+042D 3083FD  WWTT2:   JNB    P0.3,WWTT2  ;  测EEND口，为1，表明脉宽计数结束
+0430 00               NOP
+            
+0431 C286             CLR    P0.6        ; SEL0 ： 读标准频率数
+            
+0433 C285             CLR    P0.5        ; SEL1
+0435 C284             CLR    P0.4        ; SEL2
+0437 E5A0             MOV    A,P2
+0439 F520             MOV    20H,A       ; 读标准频率最底8位数
+043B D284             SETB   P0.4   ; SEL0
+043D C285             CLR    P0.5   ; SEL1
+043F E5A0             MOV    A,P2
+0441 F521             MOV    21H,A
+0443 C284             CLR    P0.4   ; SEL0
+0445 D285             SETB   P0.5   ; SEL1
+0447 E5A0             MOV    A,P2
+0449 F522             MOV    22H,A
+044B D284             SETB   P0.4   ; SEL0    23H,22H,21H,20H  标准频率计数
+044D D285             SETB   P0.5   ; SEL1
+044F E5A0             MOV    A,P2
+0451 F523             MOV    23H,A       ; 读标准频率最高8位数
+                      ; LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+0453 754A00           MOV    4AH,#00H
+0456 754B00           MOV    4BH,#00H
+0459 754C00           MOV    4CH,#00H
+045C 754D00           MOV    4DH,#00H
+045F 754E00           MOV    4EH,#00H
+0462 754F64           MOV    4FH,#64H    ;    X 100  =  64H
+            
+0465 755A00           MOV    5AH,#00H
+0468 755B00           MOV    5BH,#00H
+046B 85235C           MOV    5CH,23H
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    13
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+046E 85225D           MOV    5DH,22H
+0471 85215E           MOV    5EH,21H
+0474 85205F           MOV    5FH,20H
+0477 12072F           LCALL  MULNM
+047A 855444           MOV    44H,54H
+047D 855545           MOV    45H,55H
+0480 855646           MOV    46H,56H
+0483 855747           MOV    47H,57H
+0486 855848           MOV    48H,58H
+0489 855949           MOV    49H,59H
+048C 855A4A           MOV    4AH,5AH
+048F 855B4B           MOV    4BH,5BH
+0492 855C4C           MOV    4CH,5CH
+0495 855D4D           MOV    4DH,5DH
+0498 855E4E           MOV    4EH,5EH
+049B 855F4F           MOV    4FH,5FH
+            
+049E 755A00           MOV    5AH,#00H
+04A1 755B00           MOV    5BH,#00H
+04A4 755C00           MOV    5CH,#00H
+04A7 755D00           MOV    5DH,#00H
+04AA 755E00           MOV    5EH,#00H
+04AD 755F64           MOV    5FH,#64H
+04B0 1206A2           LCALL  DIVD1
+04B3 854F30           MOV    30H,4FH
+04B6 854E31           MOV    31H,4EH
+04B9 854D32           MOV    32H,4DH
+04BC 854C33           MOV    33H,4CH
+04BF 854B34           MOV    34H,4BH
+04C2 854A35           MOV    35H,4AH
+04C5 753600           MOV    36H,#00H
+04C8 1208B8           LCALL  HEXBCD
+            
+04CB E544             MOV    A,44H
+04CD 540F             ANL    A,#0FH
+04CF B4000A           CJNE   A,#00H,LL44
+04D2 E543             MOV    A,43H
+04D4 54F0             ANL    A,#0F0H
+04D6 B40006           CJNE   A,#00H,HH43
+04D9 0204E2           LJMP   LL43Y
+04DC 020549 LL44:     LJMP   LL44N
+04DF 020515 HH43:     LJMP   HH43N
+            
+            
+            ; PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+04E2 E540   LL43Y:    MOV    A,40H
+04E4 540F             ANL    A,#0FH
+04E6 F510             MOV    10H,A
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    14
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+04E8 E540             MOV    A,40H
+04EA 54F0             ANL    A,#0F0H
+04EC C4               SWAP   A
+04ED F511             MOV    11H,A
+            
+04EF E541             MOV    A,41H
+04F1 540F             ANL    A,#0FH
+04F3 F512             MOV    12H,A
+04F5 E541             MOV    A,41H
+04F7 54F0             ANL    A,#0F0H
+04F9 C4               SWAP   A
+04FA F513             MOV    13H,A
+            
+04FC E542             MOV    A,42H
+04FE 540F             ANL    A,#0FH
+0500 F514             MOV    14H,A
+0502 E542             MOV    A,42H
+0504 54F0             ANL    A,#0F0H
+0506 C4               SWAP   A
+0507 F515             MOV    15H,A
+            
+0509 E543             MOV    A,43H
+050B 540F             ANL    A,#0FH
+050D F516             MOV    16H,A
+050F 750A04           MOV    0AH,#04H
+0512 020417           LJMP   WITH ; RET
+            ; PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+0515 E540   HH43N:    MOV    A,40H
+0517 54F0             ANL    A,#0F0H
+0519 C4               SWAP   A
+051A F510             MOV    10H,A
+            
+051C E541             MOV    A,41H
+051E 540F             ANL    A,#0FH
+0520 F511             MOV    11H,A
+0522 E541             MOV    A,41H
+0524 54F0             ANL    A,#0F0H
+0526 C4               SWAP   A
+0527 F512             MOV    12H,A
+            
+0529 E542             MOV    A,42H
+052B 540F             ANL    A,#0FH
+052D F513             MOV    13H,A
+052F E542             MOV    A,42H
+0531 54F0             ANL    A,#0F0H
+0533 C4               SWAP   A
+0534 F514             MOV    14H,A
+            
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    15
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+0536 E543             MOV    A,43H
+0538 540F             ANL    A,#0FH
+053A F515             MOV    15H,A
+053C E543             MOV    A,43H
+053E 54F0             ANL    A,#0F0H
+0540 C4               SWAP   A
+0541 F516             MOV    16H,A
+0543 750A02           MOV    0AH,#02H
+0546 020417           LJMP   WITH ; RET
+            ; PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+0549 E541   LL44N:    MOV    A,41H
+054B 540F             ANL    A,#0FH
+054D F510             MOV    10H,A
+054F E541             MOV    A,41H
+0551 54F0             ANL    A,#0F0H
+0553 C4               SWAP   A
+0554 F511             MOV    11H,A
+            
+0556 E542             MOV    A,42H
+0558 540F             ANL    A,#0FH
+055A F512             MOV    12H,A
+055C E542             MOV    A,42H
+055E 54F0             ANL    A,#0F0H
+0560 C4               SWAP   A
+0561 F513             MOV    13H,A
+            
+0563 E543             MOV    A,43H
+0565 540F             ANL    A,#0FH
+0567 F514             MOV    14H,A
+0569 E543             MOV    A,43H
+056B 54F0             ANL    A,#0F0H
+056D C4               SWAP   A
+056E F515             MOV    15H,A
+            
+0570 E544             MOV    A,44H
+0572 540F             ANL    A,#0FH
+0574 F516             MOV    16H,A
+0576 750A80           MOV    0AH,#80H
+0579 020417           LJMP   WITH ; RET
+            ; LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+            
+            ; 测占空比
+057C 12077B RATO:     LCALL DIRR0
+057F 120089           LCALL  DELAY2
+0582 D283             SETB   P0.3        ; EEND 口预备
+0584 C282             CLR    P0.2        ; SPUL：选择测脉宽，CL设为测脉宽控制信号
+0586 D281             SETB   P0.1        ; CL  : 设CL为1，则测高电平脉宽
+0588 00               NOP
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    16
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+0589 C280             CLR    P0.0
+058B D280             SETB   P0.0
+058D C280             CLR    P0.0        ; 清零，同时启动脉宽计数
+058F 00               NOP
+0590 00               NOP
+0591 00               NOP
+0592 3083FD  WWTT5:   JNB    P0.3,WWTT5  ;  测EEND口，为1，表明脉宽计数结束
+0595 00               NOP
+            
+0596 C286             CLR    P0.6        ; SEL0 ： 读标准频率数
+            
+0598 C285             CLR    P0.5        ; SEL1
+059A C284             CLR    P0.4        ; SEL2
+059C E5A0             MOV    A,P2
+059E F520             MOV    20H,A       ; 读标准频率最底8位数
+05A0 D284             SETB   P0.4   ; SEL0
+05A2 C285             CLR    P0.5   ; SEL1
+05A4 E5A0             MOV    A,P2
+05A6 F521             MOV    21H,A
+05A8 C284             CLR    P0.4   ; SEL0
+05AA D285             SETB   P0.5   ; SEL1
+05AC E5A0             MOV    A,P2
+05AE F522             MOV    22H,A
+05B0 D284             SETB   P0.4   ; SEL0    23H,22H,21H,20H  标准频率计数
+05B2 D285             SETB   P0.5   ; SEL1
+05B4 E5A0             MOV    A,P2
+05B6 F523             MOV    23H,A       ; 读标准频率最高8位数
+                      ; HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH
+05B8 D283             SETB   P0.3        ; EEND 口预备
+05BA C282             CLR    P0.2        ; SPUL：选择测脉宽，CL设为测脉宽控制信号
+05BC C281             CLR    P0.1        ; CL  : 设CL为1，则测低高电平脉宽
+05BE 00               NOP
+05BF C280             CLR    P0.0
+05C1 D280             SETB   P0.0
+05C3 C280             CLR    P0.0        ; 清零，同时启动脉宽计数
+05C5 00               NOP
+05C6 00               NOP
+05C7 00               NOP
+05C8 3083FD  WWTT4:   JNB    P0.3,WWTT4  ;  测EEND口，为1，表明脉宽计数结束
+05CB 00               NOP
+            
+05CC C286             CLR    P0.6        ; SEL0 ： 读标准频率数
+            
+05CE C285             CLR    P0.5        ; SEL1
+05D0 C284             CLR    P0.4        ; SEL2
+05D2 E5A0             MOV    A,P2
+05D4 F524             MOV    24H,A       ; 读标准频率最底8位数
+05D6 D284             SETB   P0.4   ; SEL0
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    17
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+05D8 C285             CLR    P0.5   ; SEL1
+05DA E5A0             MOV    A,P2
+05DC F525             MOV    25H,A
+05DE C284             CLR    P0.4   ; SEL0
+05E0 D285             SETB   P0.5   ; SEL1
+05E2 E5A0             MOV    A,P2
+05E4 F526             MOV    26H,A
+05E6 D284             SETB   P0.4   ; SEL0    27H,26H,25H,24H  标准频率计数
+05E8 D285             SETB   P0.5   ; SEL1
+05EA E5A0             MOV    A,P2
+05EC F527             MOV    27H,A       ; 读标准频率最高8位数
+                      ; LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+                      ; 高电平脉宽加低电平脉宽   27H/26H/25H/24H + 23H/22H/21H/20H = 27H/26H/25H/24H
+05EE C3               CLR    C
+05EF E524             MOV    A,24H
+05F1 3520             ADDC   A,20H
+05F3 F524             MOV    24H,A
+05F5 E525             MOV    A,25H
+05F7 3521             ADDC   A,21H
+05F9 F525             MOV    25H,A
+05FB E526             MOV    A,26H
+05FD 3522             ADDC   A,22H
+05FF F526             MOV    26H,A
+0601 E527             MOV    A,27H
+0603 3523             ADDC   A,23H
+0605 F527             MOV    27H,A
+            
+0607 754A00           MOV    4AH,#00H  ;
+060A 754B00           MOV    4BH,#00H
+060D 754C00           MOV    4CH,#00H
+0610 754D00           MOV    4DH,#00H
+0613 754E03           MOV    4EH,#03H
+0616 754FE8           MOV    4FH,#0E8H   ;    X 1000  =  3E8H
+            
+0619 755A00           MOV    5AH,#00H
+061C 755B00           MOV    5BH,#00H
+061F 85235C           MOV    5CH,23H
+0622 85225D           MOV    5DH,22H
+0625 85215E           MOV    5EH,21H
+0628 85205F           MOV    5FH,20H
+062B 12072F           LCALL  MULNM
+062E 855444           MOV    44H,54H
+0631 855545           MOV    45H,55H
+0634 855646           MOV    46H,56H
+0637 855747           MOV    47H,57H
+063A 855848           MOV    48H,58H
+063D 855949           MOV    49H,59H
+0640 855A4A           MOV    4AH,5AH
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    18
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+0643 855B4B           MOV    4BH,5BH
+0646 855C4C           MOV    4CH,5CH
+0649 855D4D           MOV    4DH,5DH
+064C 855E4E           MOV    4EH,5EH
+064F 855F4F           MOV    4FH,5FH
+            
+0652 755A00           MOV    5AH,#00H
+0655 755B00           MOV    5BH,#00H
+0658 85275C           MOV    5CH,27H
+065B 85265D           MOV    5DH,26H
+065E 85255E           MOV    5EH,25H
+0661 85245F           MOV    5FH,24H
+0664 1206A2           LCALL  DIVD1
+0667 854F30           MOV    30H,4FH
+066A 854E31           MOV    31H,4EH
+066D 854D32           MOV    32H,4DH
+0670 854C33           MOV    33H,4CH
+0673 854B34           MOV    34H,4BH
+0676 854A35           MOV    35H,4AH
+0679 753600           MOV    36H,#00H
+067C 1208B8           LCALL  HEXBCD
+            
+            ; PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+067F E540             MOV    A,40H
+0681 540F             ANL    A,#0FH
+0683 F511             MOV    11H,A
+0685 E540             MOV    A,40H
+0687 54F0             ANL    A,#0F0H
+0689 C4               SWAP   A
+068A F512             MOV    12H,A
+            
+068C E541             MOV    A,41H
+068E 540F             ANL    A,#0FH
+0690 F513             MOV    13H,A
+0692 E541             MOV    A,41H
+0694 54F0             ANL    A,#0F0H
+0696 C4               SWAP   A
+0697 F514             MOV    14H,A
+            
+0699 750A04           MOV    0AH,#04H
+            
+069C 75150A           MOV    15H,#0AH
+069F 02057C           LJMP   RATO ; RET
+              ; JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ; 测相位差
+            
+            
+            ;  kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+06A2 00       DIVD1:  NOP             ; 2N BYTE / N BYTE = N BYTE ,HERE N=3 IN 31H
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    19
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+06A3 75300C 	  MOV	30H,#0CH  ; (4A,4B,4C,4D,4E,4FH)/(5D,5E,5FH)=(4D,4E,4FH)
+06A6 753106 	  MOV	31H,#06H
+06A9 E531     DIVPP:  MOV	A,AD1
+06AB FA     	  MOV	R2,A
+06AC 23     	  RL	A
+06AD 23     	  RL	A
+06AE 23     	  RL	A
+06AF FB     	  MOV	R3,A
+06B0 C2F0   	  CLR	0F0H
+06B2 C3     	  CLR	C
+06B3 744F   	  MOV	A,#ADA
+06B5 9A     	  SUBB	A,R2
+06B6 F533   	  MOV	AD3,A
+06B8 795F   	  MOV	R1,#ADB
+06BA E7      DIVMB2B: MOV	A,@R1
+06BB 7006   	  JNZ	DIVM2B
+06BD 19     	  DEC	R1
+06BE DAFA   	  DJNZ	R2,DIVMB2B
+06C0 D2F0   	  SETB	0F0H
+06C2 22     	  RET
+06C3 AA31    DIVM2B:  MOV	R2,AD1
+06C5 795F   	  MOV	R1,#ADB
+06C7 A833   	  MOV	R0,AD3
+06C9 E6      DIVM2L:  MOV	A,@R0
+06CA 97     	  SUBB	A,@R1
+06CB 18     	  DEC	R0
+06CC 19     	  DEC	R1
+06CD DAFA   	  DJNZ	R2,DIVM2L
+06CF 5021   	  JNC	DIVM20
+06D1 1206F7  DIVM2D:  LCALL SHIL1
+06D4 400E   	  JC	DIVM2S
+06D6 A833    DIVM2C:  MOV	R0,AD3
+06D8 795F   	  MOV	R1,#ADB
+06DA AA31   	  MOV	R2,AD1
+06DC E6      DIVM2CL: MOV	A,@R0
+06DD 97     	  SUBB	A,@R1
+06DE 18     	  DEC	R0
+06DF 19     	  DEC	R1
+06E0 DAFA   	  DJNZ	R2,DIVM2CL
+06E2 400B   	  JC	DIVM2E
+06E4 054F    DIVM2S:  INC	ADA
+06E6 AA31   	  MOV	R2,AD1
+06E8 A833   	  MOV	R0,AD3
+06EA 795F   	  MOV	R1,#ADB
+06EC 120726 	  LCALL SUBMBB
+06EF DBE0    DIVM2E:  DJNZ	R3,DIVM2D
+06F1 22     	  RET
+06F2 D2F0    DIVM20:  SETB	0F0H
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    20
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+06F4 22     	  RET
+06F5 0212   	  DB	  02H,12H
+            
+06F7 AA30     SHIL1:  MOV	R2,AD0
+06F9 784F   	  MOV	R0,#ADA
+06FB C3      SHIL1B:  CLR	C
+06FC E6      SHILL:   MOV	A,@R0
+06FD 33     	  RLC	A
+06FE F6     	  MOV	@R0,A
+06FF 18     	  DEC	R0
+0700 DAFA   	  DJNZ	R2,SHILL
+0702 22     	  RET
+            
+0703 794F    COMP2:   MOV	R1,#ADA   ; TAKING CPL BYTE NUM. N IS IN 30H
+0705 AA30   	  MOV	R2,AD0
+0707 D3      COMP2B:  SETB	C
+0708 E7      COMP2L:  MOV	A,@R1
+0709 F4     	  CPL	A
+070A 3400   	  ADDC	A,#00H
+070C F7     	  MOV	@R1,A
+070D 19     	  DEC	R1
+070E DAF8   	  DJNZ	R2,COMP2L
+0710 22     	  RET
+            
+0711 AA30    ADDMB:   MOV   R2,AD0      ; NO SIGN N BYTES ADDS N BYTES
+0713 784F   	  MOV	R0,#ADA     ; (......4FH)+(......5FH)=(......4FH)
+0715 795F   	  MOV	R1,#ADB
+0717 C3      ADDMBB:  CLR	C
+0718 E6      ADDL:	  MOV	A,@R0
+0719 37     	  ADDC	A,@R1
+071A F6     	  MOV	@R0,A
+071B 18     	  DEC	R0
+071C 19     	  DEC	R1
+071D DAF9   	  DJNZ	R2,ADDL
+071F 22     	  RET
+            
+0720 AA30    SUBMB:   MOV	R2,AD0	  ; NO SIGN N BYTES MINUSE N BYTES
+0722 784F   	  MOV	R0,#ADA   ; (......4FH)-(......5FH)=(......4FH)
+0724 795F   	  MOV	R1,#ADB
+0726 C3      SUBMBB:  CLR	C
+0727 E6      SUBMB1:  MOV	A,@R0
+0728 97     	  SUBB	A,@R1
+0729 F6     	  MOV	@R0,A
+072A 18     	  DEC	R0
+072B 19     	  DEC	R1
+072C DAF9   	  DJNZ	R2,SUBMB1
+072E 22     	  RET
+            
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    21
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+               AD0	  EQU	30H
+               AD1	  EQU	31H
+               AD2	  EQU	32H
+               AD3	  EQU	33H
+               AD4	  EQU	34H
+               AD5	  EQU	35H
+               AD6	  EQU	36H
+               ADA	  EQU	4FH
+               ADB	  EQU	5FH
+               ADC	  EQU	4DH
+               ADDV	  EQU	5DH
+            
+            
+072F 00       MULNM:  NOP             ; N BYTES X M BYTES = N+M BYTES HERE N=3;M=3
+0730 753006 	  MOV	30H,#06H  ; (4D,4E,4FH)*(5D,5E,5FH)=(5A--5FH)
+0733 753106 	  MOV	31H,#06H
+0736 E530   MULTT:	  MOV	A,AD0
+0738 AB31   	  MOV	R3,AD1
+073A FA     	  MOV	R2,A
+073B 2B     	  ADD	A,R3
+073C 04     	  INC	A
+073D F532   	  MOV	AD2,A
+073F 745F   	  MOV	A,#ADB
+0741 C3     	  CLR	C
+0742 9B     	  SUBB	A,R3
+0743 F536   	  MOV	AD6,A
+0745 F9     	  MOV	R1,A
+0746 9A     	  SUBB	A,R2
+0747 F535   	  MOV	AD5,A
+0749 0A     	  INC	R2
+074A 7700    MULNMZ:  MOV	@R1,#00H
+074C 19     	  DEC	R1
+074D DAFB   	  DJNZ	R2,MULNMZ
+074F AA30    MULNMB:  MOV	R2,AD0
+0751 A936   	  MOV	R1,AD6
+0753 784F   	  MOV	R0,#ADA
+0755 C200   	  CLR	00H
+0757 E55F    MULNML:  MOV	A,ADB
+0759 6014   	  JZ	MULNMD
+075B 86F0   	  MOV	B,@R0
+075D A4     	  MUL	AB
+075E 27     	  ADD	A,@R1
+075F F7     	  MOV	@R1,A
+0760 300002 	  JNB	00H,MULNM1
+0763 05F0   	  INC	B
+0765 E5F0    MULNM1:  MOV	A,B
+0767 19     	  DEC	R1
+0768 37     	  ADDC	A,@R1
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    22
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+0769 F7     	  MOV	@R1,A
+076A 9200   	  MOV	00H,C
+076C 18     	  DEC	R0
+076D DAE8   	  DJNZ	R2,MULNML
+076F A835    MULNMD:  MOV	R0,AD5
+0771 E4     	  CLR	A
+0772 AA32   	  MOV	R2,AD2
+0774 C6      MULNMS:  XCH	A,@R0
+0775 08     	  INC	R0
+0776 DAFC   	  DJNZ	R2,MULNMS
+0778 DBD5   	  DJNZ	R3,MULNMB
+077A 22     	  RET
+            
+            
+            ;  PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+            
+077B E511     DIRR0:  MOV   A,11H
+077D C4               SWAP  A
+077E 2510             ADD   A,10H
+0780 F590             MOV   P1,A
+0782 D2A0             SETB  P2.0
+0784 C2A0             CLR   P2.0
+0786 D2A0             SETB  P2.0
+            
+0788 E513             MOV   A,13H
+078A C4               SWAP  A
+078B 2512             ADD   A,12H
+078D F590             MOV   P1,A
+078F D2A1             SETB  P2.1
+0791 C2A1             CLR   P2.1
+0793 D2A1             SETB  P2.1
+            
+0795 E515             MOV   A,15H
+0797 C4               SWAP  A
+0798 2514             ADD   A,14H
+079A F590             MOV   P1,A
+079C D2A2             SETB  P2.2
+079E C2A2             CLR   P2.2
+07A0 D2A2             SETB  P2.2
+            
+07A2 E517             MOV   A,17H
+07A4 C4               SWAP  A
+07A5 2516             ADD   A,16H
+07A7 F590             MOV   P1,A
+07A9 D2A3             SETB  P2.3
+07AB C2A3             CLR   P2.3
+07AD D2A3             SETB  P2.3
+            
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    23
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+07AF E50A             MOV   A,0AH
+07B1 C3               CLR   C
+07B2 F590             MOV   P1,A
+07B4 D2A4             SETB  P2.4
+07B6 C2A4             CLR   P2.4
+07B8 D2A4             SETB  P2.4
+            
+07BA 22               RET
+            ;  LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+            
+07BB 120835 KKEYI:	  LCALL KKS1	   ; KEY SCANNING PROG
+07BE 700B             JNZ   KLK1       ;  有键盘, 转跳 KLK1
+07C0 120077   KN1:	  LCALL DELAY
+07C3 120077           LCALL DELAY
+07C6 12077B           LCALL DIRR0
+07C9 80F0             SJMP  KKEYI      ;  无键,转跳 KKEYI 继续测键
+            
+07CB 120077 KLK1:	  LCALL DELAY
+07CE 120077           LCALL DELAY
+07D1 120835           LCALL KKS1
+07D4 7005             JNZ   KLK2       ;  确实有键,转跳至 KLK2
+07D6 120077           LCALL DELAY
+07D9 80E0             SJMP  KKEYI
+            
+07DB 00     KLK2:	  NOP		      ; THERE IS KEYI
+07DC 209005           JB    P1.0,NOK1
+07DF 7400             MOV   A,#00H
+07E1 020820           LJMP  GOHM
+07E4 00     NOK1:     NOP
+07E5 209105           JB    P1.1,NOK2
+07E8 7401             MOV   A,#01H
+07EA 020820           LJMP  GOHM
+07ED 00     NOK2:     NOP
+07EE 209205           JB    P1.2,NOK3
+07F1 7402             MOV   A,#02H
+07F3 020820           LJMP  GOHM
+07F6 00     NOK3:     NOP
+07F7 209305           JB    P1.3,NOK4
+07FA 7403             MOV   A,#03H
+07FC 020820           LJMP  GOHM
+07FF 00     NOK4:     NOP
+0800 209405           JB    P1.4,NOK5
+0803 7404             MOV   A,#04H
+0805 020820           LJMP  GOHM
+0808 00     NOK5:     NOP
+0809 209505           JB    P1.5,NOK6
+080C 7405             MOV   A,#05H
+080E 020820           LJMP  GOHM
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    24
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+0811 00     NOK6:     NOP
+0812 209605           JB    P1.6,NOK7
+0815 7406             MOV   A,#06H
+0817 020820           LJMP  GOHM
+081A 00     NOK7:     NOP
+081B 2097AD           JB    P1.7,KLK1
+081E 7407             MOV   A,#07H
+            
+            
+0820 C0E0   GOHM:     PUSH   ACC
+0822 120077 KLK3:	  LCALL DELAY
+0825 120835           LCALL KKS1
+0828 70F8             JNZ   KLK3
+082A 120077           LCALL DELAY
+082D 120835           LCALL KKS1
+0830 70F0             JNZ   KLK3
+0832 D0E0             POP   ACC
+0834 22               RET
+            
+             KKS1:
+0835 E590             MOV   A,P1
+0837 F4               CPL   A
+0838 22               RET       ;  IF THERE IS KEYING THEN A =/= 0
+             ; TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+0839 7810    NL0:   MOV   R0,#10H
+083B 790E           MOV   R1,#0EH
+083D 7612   CLRRT:  MOV   @R0,#12H
+083F 08             INC   R0
+0840 D9FB           DJNZ  R1,CLRRT
+0842 22             RET
+            
+            
+            
+            
+            
+0843 E523     SOFT1:  MOV	A,23H
+0845 540F   	  ANL	A,#0FH
+0847 F510         MOV   10H,A
+0849 E523   	  MOV	A,23H
+084B 54F0   	  ANL	A,#0F0H
+084D C4     	  SWAP	A
+084E F511         MOV   11H,A
+0850 E524   	  MOV	A,24H
+0852 540F   	  ANL	A,#0FH
+0854 F512         MOV   12H,A
+0856 E524   	  MOV	A,24H
+0858 54F0   	  ANL	A,#0F0H
+085A C4     	  SWAP	A
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    25
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+085B F513         MOV   13H,A
+085D E525   	  MOV	A,25H
+085F 540F   	  ANL	A,#0FH
+0861 F514         MOV   14H,A
+0863 E525   	  MOV	A,25H
+0865 54F0   	  ANL	A,#0F0H
+0867 C4     	  SWAP	A
+0868 F515         MOV   15H,A
+086A 22     	  RET
+            
+            
+            
+            
+            ; EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE
+            
+            
+086B 00      BCDHEX : NOP		       ; N BYTES COMPRESSED BCD CODES TO M BYTES HEX CODES
+086C 753007 	  MOV	     30H,#07H  ; HERE N=M=7	   BCD(49,4A,4B,4C,4D,4E,4FH)--HEX(49,4A,4B,4C,5D,5E,5FH)
+086F 753107 	  MOV	     31H,#07H
+0872 795F   	  MOV	     R1,#ADB
+0874 AA31   	  MOV	     R2,AD1
+0876 AB30   	  MOV	     R3,AD0
+0878 744F   	  MOV	     A,#ADA
+087A C3     	  CLR	     C
+087B 9B     	  SUBB	      A,R3
+087C 04     	  INC	     A
+087D F8     	  MOV	     R0,A
+087E 7700     DBNZ:   MOV	     @R1,#00H
+0880 19     	  DEC	     R1
+0881 DAFB   	  DJNZ	      R2,DBNZ
+0883 8017   	  SJMP	      DBNB
+0885 795F     DBNJ:   MOV	     R1,#ADB
+0887 AA31   	  MOV	     R2,AD1
+0889 C200   	  CLR	     00H
+088B E4     	  CLR	     A
+088C C7       DBNM:   XCH	     A,@R1
+088D 75F064 	  MOV	     B,#64H
+0890 A4     	  MUL	     AB
+0891 A200   	  MOV	     C,00H
+0893 37     	  ADDC	      A,@R1
+0894 F7     	  MOV	     @R1,A
+0895 9200   	  MOV	     00H,C
+0897 E5F0   	  MOV	     A,B
+0899 19     	  DEC	     R1
+089A DAF0   	  DJNZ	      R2,DBNM
+089C E4      DBNB:		CLR	   A
+089D D6     	  XCHD	      A,@R0
+089E C6     	  XCH	     A,@R0
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    26
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+089F C4     	  SWAP	      A
+08A0 75F00A 	  MOV	     B,#0AH
+08A3 A4     	  MUL	     AB
+08A4 26     	  ADD	     A,@R0
+08A5 08     	  INC	     R0
+08A6 AA31    DBNA:		MOV	   R2,AD1
+08A8 1A     	  DEC	     R2
+08A9 795F   	  MOV	     R1,#ADB
+08AB 27     	  ADD	     A,@R1
+08AC F7     	  MOV	     @R1,A
+08AD 19      DBNL:		DEC	   R1
+08AE E4     	  CLR	     A
+08AF 37     	  ADDC	      A,@R1
+08B0 F7     	  MOV	     @R1,A
+08B1 DAFA   	  DJNZ	      R2,DBNL
+08B3 DBD0   	  DJNZ	      R3,DBNJ
+08B5 22     	  RET
+08B6 0212   	  DB	      02H,12H
+            
+            ; llllllllllllllllllllllllllllllllllllllllllll
+08B8 00     HEXBCD :  NOP			 ; 7 BYTE HEX TO 8 BYTE BCD : HEX(3XH-30H)-->BCD(4XH-40H)
+08B9 7840     MUBTD:  MOV	     R0,#40H
+08BB 7F08   	  MOV	     R7,#08H
+08BD E4     	  CLR	     A
+08BE F6       LOPP1:  MOV	     @R0,A
+08BF 08     	  INC	     R0
+08C0 DFFC   	  DJNZ	     R7,LOPP1
+            
+08C2 7F38   	  MOV	     R7,#38H
+08C4 7930    LOOP4:   MOV	     R1,#30H
+08C6 7E07   	  MOV	     R6,#07H
+08C8 C3     	  CLR	     C
+            
+08C9 E7       LOPP2:  MOV	     A,@R1
+08CA 33     	  RLC	     A
+08CB F7     	  MOV	     @R1,A
+08CC 09     	  INC	     R1
+08CD DEFA   	  DJNZ	     R6,LOPP2
+            
+08CF 7D08   	  MOV	     R5,#08H
+08D1 7840   	  MOV	     R0,#40H
+            
+08D3 E6       LOOP3:  MOV	     A,@R0
+08D4 36     	  ADDC	     A,@R0
+08D5 D4     	  DA	     A
+08D6 F6     	  MOV	     @R0,A
+08D7 08     	  INC	     R0
+08D8 DDF9   	  DJNZ	     R5,LOOP3
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    27
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+08DA DFE8   	  DJNZ	     R7,LOOP4
+08DC 22     	  RET
+            
+            ;LCD LCD LCD LCD LCD LCD
+            
+            RS	EQU	P3.2
+            RW	EQU	P3.3
+            E	EQU	P3.4
+            DAT	EQU	30H
+            DAT1	EQU	31H
+            
+            
+            START2:
+08DD 753001 	MOV	DAT,#01H	;CLEAR
+08E0 311E   	ACALL	ENABLE
+08E2 753038 	MOV	DAT,#38H ;8bit 2 Rol 5*7
+08E5 311E   	ACALL	ENABLE
+08E7 75300F 	MOV	DAT,#0FH	;OPEN LCD
+08EA 311E   	ACALL	ENABLE
+08EC 753006 	MOV	DAT,#06H	;LEFT TO RIGHT
+08EF 311E   	ACALL	ENABLE
+08F1 7B02   	MOV	R3,#2
+08F3 753080 	MOV	DAT,#080H ;First Addr
+08F6 311E   	ACALL	ENABLE
+08F8 753130 	MOV	DAT1,#30H
+08FB 3108   	ACALL	DSP0
+08FD 7530C0 	MOV	DAT,#0C0H
+0900 311E   	ACALL	ENABLE
+0902 753161 	MOV	DAT1,#61H
+0905 3108   	ACALL	DSP0
+0907 22     HERE: 	RET      ;  SJMP	HERE
+            DSP0:
+0908 7A10   	MOV	R2,#16
+090A 3130   DSP1:	ACALL	RDY
+090C 853190 	MOV	P1,DAT1
+090F D2B2   	SETB	RS
+0911 C2B3   	CLR	RW
+0913 00             nop
+0914 C2B4   	CLR	E
+0916 00             nop
+0917 D2B4   	SETB	E
+0919 0531   	INC	DAT1
+091B DAED   	DJNZ	R2,DSP1
+091D 22     	RET
+091E 3130   ENABLE:	ACALL	RDY
+0920 7590FF 	MOV	P1,#0FFH
+0923 C2B2   	CLR	RS
+0925 C2B3   	CLR	RW
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    28
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+0927 853090 	MOV	P1,DAT
+092A C2B4   	CLR	E
+092C 00             nop
+092D D2B4   	SETB	E
+092F 22     	RET
+            
+0930 7590FF RDY:	MOV	P1,#0FFH
+0933 C2B2   	CLR	RS
+0935 D2B3   	SETB	RW
+0937 C2B4   	CLR	E
+0939 00             nop
+093A D2B4   	SETB	E
+            
+093C 790F           MOV   R1,#0FH
+093E 78FF   DDT8:   MOV   R0,#0FFH
+0940 D8FE   DDT7:   DJNZ  R0,DDT7
+0942 D9FA           DJNZ  R1,DDT8
+0944 22     	  RET
+            
+            
+            
+                      END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    29
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+
+
+            符号                       值     类型
+
+            AC                       = 00D6H CONST 常量 
+            ACC                      = 00E0H CONST 常量 
+            AD0                      = 0030H CONST 常量 
+            AD1                      = 0031H CONST 常量 
+            AD2                      = 0032H CONST 常量 
+            AD3                      = 0033H CONST 常量 
+            AD4                      = 0034H CONST 常量 
+            AD5                      = 0035H CONST 常量 
+            AD6                      = 0036H CONST 常量 
+            ADA                      = 004FH CONST 常量 
+            ADB                      = 005FH CONST 常量 
+            ADC                      = 004DH CONST 常量 
+            ADDL                     = 0718H CODE  标号 
+            ADDMB                    = 0711H CODE  标号 
+            ADDMBB                   = 0717H CODE  标号 
+            ADDV                     = 005DH CONST 常量 
+            B                        = 00F0H CONST 常量 
+            BCDHEX                   = 086BH CODE  标号 
+            CLRRT                    = 083DH CODE  标号 
+            COMP2                    = 0703H CODE  标号 
+            COMP2B                   = 0707H CODE  标号 
+            COMP2L                   = 0708H CODE  标号 
+            CY                       = 00D7H CONST 常量 
+            DAT                      = 0030H CONST 常量 
+            DAT1                     = 0031H CONST 常量 
+            DBNA                     = 08A6H CODE  标号 
+            DBNB                     = 089CH CODE  标号 
+            DBNJ                     = 0885H CODE  标号 
+            DBNL                     = 08ADH CODE  标号 
+            DBNM                     = 088CH CODE  标号 
+            DBNZ                     = 087EH CODE  标号 
+            DDT7                     = 0940H CODE  标号 
+            DDT8                     = 093EH CODE  标号 
+            DELAY                    = 0077H CODE  标号 
+            DELAY1                   = 0080H CODE  标号 
+            DELAY2                   = 0089H CODE  标号 
+            DIRR0                    = 077BH CODE  标号 
+            DIVD1                    = 06A2H CODE  标号 
+            DIVM20                   = 06F2H CODE  标号 
+            DIVM2B                   = 06C3H CODE  标号 
+            DIVM2C                   = 06D6H CODE  标号 
+            DIVM2CL                  = 06DCH CODE  标号 
+            DIVM2D                   = 06D1H CODE  标号 
+            DIVM2E                   = 06EFH CODE  标号 
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    30
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+            DIVM2L                   = 06C9H CODE  标号 
+            DIVM2S                   = 06E4H CODE  标号 
+            DIVMB2B                  = 06BAH CODE  标号 
+            DIVPP                    = 06A9H CODE  标号 
+            DPH                      = 0083H CONST 常量 
+            DPL                      = 0082H CONST 常量 
+            DSP0                     = 0908H CODE  标号 
+            DSP1                     = 090AH CODE  标号 
+            E                        = 00B4H CONST 常量 
+            EA                       = 00AFH CONST 常量 
+            ENABLE                   = 091EH CODE  标号 
+            ES                       = 00ACH CONST 常量 
+            ET0                      = 00A9H CONST 常量 
+            ET1                      = 00ABH CONST 常量 
+            EX0                      = 00A8H CONST 常量 
+            EX1                      = 00AAH CONST 常量 
+            F0                       = 00D5H CONST 常量 
+            GOHM                     = 0820H CODE  标号 
+            H43                      = 0212H CODE  标号 
+            H43N                     = 027BH CODE  标号 
+            H44                      = 020CH CODE  标号 
+            H44N                     = 02E2H CODE  标号 
+            H45                      = 0206H CODE  标号 
+            H45N                     = 0349H CODE  标号 
+            H46                      = 0200H CODE  标号 
+            H46N                     = 03B0H CODE  标号 
+            HERE                     = 0907H CODE  标号 
+            HEXBCD                   = 08B8H CODE  标号 
+            HH43                     = 04DFH CODE  标号 
+            HH43N                    = 0515H CODE  标号 
+            IE                       = 00A8H CONST 常量 
+            IE0                      = 0089H CONST 常量 
+            IE1                      = 008BH CONST 常量 
+            INT0                     = 00B2H CONST 常量 
+            INT1                     = 00B3H CONST 常量 
+            IP                       = 00B8H CONST 常量 
+            IT0                      = 0088H CONST 常量 
+            IT1                      = 008AH CONST 常量 
+            JM47                     = 03E4H CODE  标号 
+            KAAN                     = 00CEH CODE  标号 
+            KAAN7                    = 00B9H CODE  标号 
+            KBBN                     = 00D2H CODE  标号 
+            KCACOM                   = 0071H CODE  标号 
+            KCOM1                    = 0095H CODE  标号 
+            KDDN                     = 00D6H CODE  标号 
+            KEEN                     = 00DAH CODE  标号 
+            KFFN                     = 00DEH CODE  标号 
+            KKE1                     = 006EH CODE  标号 
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    31
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+            KKEYI                    = 07BBH CODE  标号 
+            KKS1                     = 0835H CODE  标号 
+            KLK1                     = 07CBH CODE  标号 
+            KLK2                     = 07DBH CODE  标号 
+            KLK3                     = 0822H CODE  标号 
+            KN1                      = 07C0H CODE  标号 
+            KN88                     = 00AAH CODE  标号 
+            KN888                    = 0092H CODE  标号 
+            KN99                     = 00BCH CODE  标号 
+            KNJ99                    = 00A7H CODE  标号 
+            KZZN                     = 00E2H CODE  标号 
+            L43                      = 0215H CODE  标号 
+            L43N                     = 0248H CODE  标号 
+            L43Y                     = 0218H CODE  标号 
+            L44                      = 020FH CODE  标号 
+            L44N                     = 02AFH CODE  标号 
+            L45                      = 0209H CODE  标号 
+            L45N                     = 0316H CODE  标号 
+            L46                      = 0203H CODE  标号 
+            L46N                     = 037DH CODE  标号 
+            LL43Y                    = 04E2H CODE  标号 
+            LL44                     = 04DCH CODE  标号 
+            LL44N                    = 0549H CODE  标号 
+            LOOP3                    = 08D3H CODE  标号 
+            LOOP4                    = 08C4H CODE  标号 
+            LOPP1                    = 08BEH CODE  标号 
+            LOPP2                    = 08C9H CODE  标号 
+            MAIN                     = 0030H CODE  标号 
+            MUBTD                    = 08B9H CODE  标号 
+            MULNM                    = 072FH CODE  标号 
+            MULNM1                   = 0765H CODE  标号 
+            MULNMB                   = 074FH CODE  标号 
+            MULNMD                   = 076FH CODE  标号 
+            MULNML                   = 0757H CODE  标号 
+            MULNMS                   = 0774H CODE  标号 
+            MULNMZ                   = 074AH CODE  标号 
+            MULTT                    = 0736H CODE  标号 
+            NL0                      = 0839H CODE  标号 
+            NMN                      = 007BH CODE  标号 
+            NMN1                     = 0084H CODE  标号 
+            NMN2                     = 008DH CODE  标号 
+            NOK1                     = 07E4H CODE  标号 
+            NOK2                     = 07EDH CODE  标号 
+            NOK3                     = 07F6H CODE  标号 
+            NOK4                     = 07FFH CODE  标号 
+            NOK5                     = 0808H CODE  标号 
+            NOK6                     = 0811H CODE  标号 
+            NOK7                     = 081AH CODE  标号 
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    32
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+            OV                       = 00D2H CONST 常量 
+            P                        = 00D0H CONST 常量 
+            P0                       = 0080H CONST 常量 
+            P1                       = 0090H CONST 常量 
+            P2                       = 00A0H CONST 常量 
+            P3                       = 00B0H CONST 常量 
+            PCON                     = 0087H CONST 常量 
+            PS                       = 00BCH CONST 常量 
+            PSW                      = 00D0H CONST 常量 
+            PT0                      = 00B9H CONST 常量 
+            PT1                      = 00BBH CONST 常量 
+            PX0                      = 00B8H CONST 常量 
+            PX1                      = 00BAH CONST 常量 
+            RATO                     = 057CH CODE  标号 
+            RB8                      = 009AH CONST 常量 
+            RD                       = 00B7H CONST 常量 
+            RDY                      = 0930H CODE  标号 
+            REN                      = 009CH CONST 常量 
+            RI                       = 0098H CONST 常量 
+            RS                       = 00B2H CONST 常量 
+            RS0                      = 00D3H CONST 常量 
+            RS1                      = 00D4H CONST 常量 
+            RW                       = 00B3H CONST 常量 
+            RXD                      = 00B0H CONST 常量 
+            SBUF                     = 0099H CONST 常量 
+            SCON                     = 0098H CONST 常量 
+            SHIL1                    = 06F7H CODE  标号 
+            SHIL1B                   = 06FBH CODE  标号 
+            SHILL                    = 06FCH CODE  标号 
+            SM0                      = 009FH CONST 常量 
+            SM1                      = 009EH CONST 常量 
+            SM2                      = 009DH CONST 常量 
+            SOFT1                    = 0843H CODE  标号 
+            SP                       = 0081H CONST 常量 
+            START2                   = 08DDH CODE  标号 
+            SUBMB                    = 0720H CODE  标号 
+            SUBMB1                   = 0727H CODE  标号 
+            SUBMBB                   = 0726H CODE  标号 
+            T0                       = 00B4H CONST 常量 
+            T1                       = 00B5H CONST 常量 
+            TB8                      = 009BH CONST 常量 
+            TCON                     = 0088H CONST 常量 
+            TESTF                    = 00E3H CODE  标号 
+            TF0                      = 008DH CONST 常量 
+            TF1                      = 008FH CONST 常量 
+            TH0                      = 008CH CONST 常量 
+            TH1                      = 008DH CONST 常量 
+            TI                       = 0099H CONST 常量 
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 
+                                                                                        页    33
+                                                                                        10-22-05
+                                                                                        17:03:09
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+            TL0                      = 008AH CONST 常量 
+            TL1                      = 008BH CONST 常量 
+            TMOD                     = 0089H CONST 常量 
+            TR0                      = 008CH CONST 常量 
+            TR1                      = 008EH CONST 常量 
+            TXD                      = 00B1H CONST 常量 
+            WITH                     = 0417H CODE  标号 
+            WR                       = 00B6H CONST 常量 
+            WWTT                     = 00F9H CODE  标号 
+            WWTT1                    = 0101H CODE  标号 
+            WWTT2                    = 042DH CODE  标号 
+            WWTT4                    = 05C8H CODE  标号 
+            WWTT5                    = 0592H CODE  标号 
+            WWW                      = 0079H CODE  标号 
+            WWW1                     = 0082H CODE  标号 
+            WWW2                     = 008BH CODE  标号 
+
+
+            公有符号:  204
+            私有符号:    0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+D:\D8051_COPY\GWCP_PK2\ASM\GW50M2.ASM                                               
+ 

@@ -1,0 +1,53 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'LDPC'
+Slack : -1.360
+TNS   : -8.910
+
+Type  : Slow 1200mV 85C Model Setup 'LDAR'
+Slack : -1.232
+TNS   : -8.900
+
+Type  : Slow 1200mV 85C Model Hold 'LDAR'
+Slack : 0.341
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'LDPC'
+Slack : 0.513
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'LDAR'
+Slack : -1.256
+TNS   : -9.136
+
+Type  : Slow 1200mV 0C Model Setup 'LDPC'
+Slack : -1.126
+TNS   : -7.281
+
+Type  : Slow 1200mV 0C Model Hold 'LDAR'
+Slack : 0.457
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'LDPC'
+Slack : 0.474
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'LDPC'
+Slack : -0.010
+TNS   : -0.016
+
+Type  : Fast 1200mV 0C Model Setup 'LDAR'
+Slack : 0.383
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'LDAR'
+Slack : -0.249
+TNS   : -1.283
+
+Type  : Fast 1200mV 0C Model Hold 'LDPC'
+Slack : 0.206
+TNS   : 0.000
+
+------------------------------------------------------------

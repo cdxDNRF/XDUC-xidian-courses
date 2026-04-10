@@ -1,0 +1,16 @@
+Fitter Status : Successful - Tue Jan 01 02:27:00 2013
+Quartus II Version : 9.0 Build 132 02/25/2009 SJ Full Version
+Revision Name : ROM
+Top-level Entity Name : ROM
+Family : Cyclone III
+Device : EP3C40Q240C8
+Timing Models : Final
+Total logic elements : 166 / 39,600 ( < 1 % )
+    Total combinational functions : 154 / 39,600 ( < 1 % )
+    Dedicated logic registers : 97 / 39,600 ( < 1 % )
+Total registers : 97
+Total pins : 15 / 129 ( 12 % )
+Total virtual pins : 0
+Total memory bits : 512 / 1,161,216 ( < 1 % )
+Embedded Multiplier 9-bit elements : 0 / 252 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )

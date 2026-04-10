@@ -1,0 +1,250 @@
+|pc_unit
+LED[0] <= 21[0].DB_MAX_OUTPUT_PORT_TYPE
+LED[1] <= 21[1].DB_MAX_OUTPUT_PORT_TYPE
+LED[2] <= 21[2].DB_MAX_OUTPUT_PORT_TYPE
+LED[3] <= 21[3].DB_MAX_OUTPUT_PORT_TYPE
+LED[4] <= 21[4].DB_MAX_OUTPUT_PORT_TYPE
+LED[5] <= 21[5].DB_MAX_OUTPUT_PORT_TYPE
+LED[6] <= 21[6].DB_MAX_OUTPUT_PORT_TYPE
+LED[7] <= 21[7].DB_MAX_OUTPUT_PORT_TYPE
+B[0] => 21[0].DATAIN
+B[0] => LPM_COUNTER:14.data[0]
+B[0] => BUSMUX:18.datab[0]
+B[1] => 21[1].DATAIN
+B[1] => LPM_COUNTER:14.data[1]
+B[1] => BUSMUX:18.datab[1]
+B[2] => 21[2].DATAIN
+B[2] => LPM_COUNTER:14.data[2]
+B[2] => BUSMUX:18.datab[2]
+B[3] => 21[3].DATAIN
+B[3] => LPM_COUNTER:14.data[3]
+B[3] => BUSMUX:18.datab[3]
+B[4] => 21[4].DATAIN
+B[4] => LPM_COUNTER:14.data[4]
+B[4] => BUSMUX:18.datab[4]
+B[5] => 21[5].DATAIN
+B[5] => LPM_COUNTER:14.data[5]
+B[5] => BUSMUX:18.datab[5]
+B[6] => 21[6].DATAIN
+B[6] => LPM_COUNTER:14.data[6]
+B[6] => BUSMUX:18.datab[6]
+B[7] => 21[7].DATAIN
+B[7] => LPM_COUNTER:14.data[7]
+B[7] => BUSMUX:18.datab[7]
+Q[0] <= 273:16.Q[0]
+Q[1] <= 273:16.Q[1]
+Q[2] <= 273:16.Q[2]
+Q[3] <= 273:16.Q[3]
+Q[4] <= 273:16.Q[4]
+Q[5] <= 273:16.Q[5]
+Q[6] <= 273:16.Q[6]
+Q[7] <= 273:16.Q[7]
+T4 => 273:16.CLK
+T4 => LPM_COUNTER:14.clock
+LDAR => BUSMUX:18.sel
+LDPC => LPM_COUNTER:14.aload
+CLR => LPM_COUNTER:14.aclr
+
+
+|pc_unit|273:16
+Q[0] <= 74273:2.Q1
+Q[1] <= 74273:2.Q2
+Q[2] <= 74273:2.Q3
+Q[3] <= 74273:2.Q4
+Q[4] <= 74273:2.Q5
+Q[5] <= 74273:2.Q6
+Q[6] <= 74273:2.Q7
+Q[7] <= 74273:2.Q8
+D[0] => 74273:2.D1
+D[1] => 74273:2.D2
+D[2] => 74273:2.D3
+D[3] => 74273:2.D4
+D[4] => 74273:2.D5
+D[5] => 74273:2.D6
+D[6] => 74273:2.D7
+D[7] => 74273:2.D8
+CLK => 74273:2.CLK
+
+
+|pc_unit|273:16|74273:2
+Q1 <= 19.DB_MAX_OUTPUT_PORT_TYPE
+CLRN => 19.ACLR
+CLRN => 18.ACLR
+CLRN => 17.ACLR
+CLRN => 16.ACLR
+CLRN => 15.ACLR
+CLRN => 14.ACLR
+CLRN => 13.ACLR
+CLRN => 12.ACLR
+CLK => 19.CLK
+CLK => 18.CLK
+CLK => 17.CLK
+CLK => 16.CLK
+CLK => 15.CLK
+CLK => 14.CLK
+CLK => 13.CLK
+CLK => 12.CLK
+D1 => 19.DATAIN
+Q2 <= 18.DB_MAX_OUTPUT_PORT_TYPE
+D2 => 18.DATAIN
+Q3 <= 17.DB_MAX_OUTPUT_PORT_TYPE
+D3 => 17.DATAIN
+Q4 <= 16.DB_MAX_OUTPUT_PORT_TYPE
+D4 => 16.DATAIN
+Q5 <= 15.DB_MAX_OUTPUT_PORT_TYPE
+D5 => 15.DATAIN
+Q6 <= 14.DB_MAX_OUTPUT_PORT_TYPE
+D6 => 14.DATAIN
+Q7 <= 13.DB_MAX_OUTPUT_PORT_TYPE
+D7 => 13.DATAIN
+Q8 <= 12.DB_MAX_OUTPUT_PORT_TYPE
+D8 => 12.DATAIN
+
+
+|pc_unit|BUSMUX:18
+dataa[0] => lpm_mux:$00000.data[0][0]
+dataa[1] => lpm_mux:$00000.data[0][1]
+dataa[2] => lpm_mux:$00000.data[0][2]
+dataa[3] => lpm_mux:$00000.data[0][3]
+dataa[4] => lpm_mux:$00000.data[0][4]
+dataa[5] => lpm_mux:$00000.data[0][5]
+dataa[6] => lpm_mux:$00000.data[0][6]
+dataa[7] => lpm_mux:$00000.data[0][7]
+datab[0] => lpm_mux:$00000.data[1][0]
+datab[1] => lpm_mux:$00000.data[1][1]
+datab[2] => lpm_mux:$00000.data[1][2]
+datab[3] => lpm_mux:$00000.data[1][3]
+datab[4] => lpm_mux:$00000.data[1][4]
+datab[5] => lpm_mux:$00000.data[1][5]
+datab[6] => lpm_mux:$00000.data[1][6]
+datab[7] => lpm_mux:$00000.data[1][7]
+sel => lpm_mux:$00000.sel[0]
+result[0] <= lpm_mux:$00000.result[0]
+result[1] <= lpm_mux:$00000.result[1]
+result[2] <= lpm_mux:$00000.result[2]
+result[3] <= lpm_mux:$00000.result[3]
+result[4] <= lpm_mux:$00000.result[4]
+result[5] <= lpm_mux:$00000.result[5]
+result[6] <= lpm_mux:$00000.result[6]
+result[7] <= lpm_mux:$00000.result[7]
+
+
+|pc_unit|BUSMUX:18|lpm_mux:$00000
+data[0][0] => mux_5qc:auto_generated.data[0]
+data[0][1] => mux_5qc:auto_generated.data[1]
+data[0][2] => mux_5qc:auto_generated.data[2]
+data[0][3] => mux_5qc:auto_generated.data[3]
+data[0][4] => mux_5qc:auto_generated.data[4]
+data[0][5] => mux_5qc:auto_generated.data[5]
+data[0][6] => mux_5qc:auto_generated.data[6]
+data[0][7] => mux_5qc:auto_generated.data[7]
+data[1][0] => mux_5qc:auto_generated.data[8]
+data[1][1] => mux_5qc:auto_generated.data[9]
+data[1][2] => mux_5qc:auto_generated.data[10]
+data[1][3] => mux_5qc:auto_generated.data[11]
+data[1][4] => mux_5qc:auto_generated.data[12]
+data[1][5] => mux_5qc:auto_generated.data[13]
+data[1][6] => mux_5qc:auto_generated.data[14]
+data[1][7] => mux_5qc:auto_generated.data[15]
+sel[0] => mux_5qc:auto_generated.sel[0]
+clock => ~NO_FANOUT~
+aclr => ~NO_FANOUT~
+clken => ~NO_FANOUT~
+result[0] <= mux_5qc:auto_generated.result[0]
+result[1] <= mux_5qc:auto_generated.result[1]
+result[2] <= mux_5qc:auto_generated.result[2]
+result[3] <= mux_5qc:auto_generated.result[3]
+result[4] <= mux_5qc:auto_generated.result[4]
+result[5] <= mux_5qc:auto_generated.result[5]
+result[6] <= mux_5qc:auto_generated.result[6]
+result[7] <= mux_5qc:auto_generated.result[7]
+
+
+|pc_unit|BUSMUX:18|lpm_mux:$00000|mux_5qc:auto_generated
+result[0] <= result_node[0].DB_MAX_OUTPUT_PORT_TYPE
+result[1] <= result_node[1].DB_MAX_OUTPUT_PORT_TYPE
+result[2] <= result_node[2].DB_MAX_OUTPUT_PORT_TYPE
+result[3] <= result_node[3].DB_MAX_OUTPUT_PORT_TYPE
+result[4] <= result_node[4].DB_MAX_OUTPUT_PORT_TYPE
+result[5] <= result_node[5].DB_MAX_OUTPUT_PORT_TYPE
+result[6] <= result_node[6].DB_MAX_OUTPUT_PORT_TYPE
+result[7] <= result_node[7].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|pc_unit|LPM_COUNTER:14
+clock => cntr_25j:auto_generated.clock
+clk_en => ~NO_FANOUT~
+cnt_en => ~NO_FANOUT~
+updown => ~NO_FANOUT~
+aclr => cntr_25j:auto_generated.aclr
+aset => ~NO_FANOUT~
+aconst => ~NO_FANOUT~
+aload => cntr_25j:auto_generated.aload
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sconst => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+data[0] => cntr_25j:auto_generated.data[0]
+data[1] => cntr_25j:auto_generated.data[1]
+data[2] => cntr_25j:auto_generated.data[2]
+data[3] => cntr_25j:auto_generated.data[3]
+data[4] => cntr_25j:auto_generated.data[4]
+data[5] => cntr_25j:auto_generated.data[5]
+data[6] => cntr_25j:auto_generated.data[6]
+data[7] => cntr_25j:auto_generated.data[7]
+cin => ~NO_FANOUT~
+q[0] <= cntr_25j:auto_generated.q[0]
+q[1] <= cntr_25j:auto_generated.q[1]
+q[2] <= cntr_25j:auto_generated.q[2]
+q[3] <= cntr_25j:auto_generated.q[3]
+q[4] <= cntr_25j:auto_generated.q[4]
+q[5] <= cntr_25j:auto_generated.q[5]
+q[6] <= cntr_25j:auto_generated.q[6]
+q[7] <= cntr_25j:auto_generated.q[7]
+cout <= <GND>
+eq[0] <= <GND>
+eq[1] <= <GND>
+eq[2] <= <GND>
+eq[3] <= <GND>
+eq[4] <= <GND>
+eq[5] <= <GND>
+eq[6] <= <GND>
+eq[7] <= <GND>
+eq[8] <= <GND>
+eq[9] <= <GND>
+eq[10] <= <GND>
+eq[11] <= <GND>
+eq[12] <= <GND>
+eq[13] <= <GND>
+eq[14] <= <GND>
+eq[15] <= <GND>
+
+
+|pc_unit|LPM_COUNTER:14|cntr_25j:auto_generated
+aclr => latch_signal[7].IN0
+aclr => latch_signal[6].IN0
+aclr => latch_signal[5].IN0
+aclr => latch_signal[4].IN0
+aclr => latch_signal[3].IN0
+aclr => latch_signal[2].IN0
+aclr => latch_signal[1].IN0
+aclr => latch_signal[0].IN0
+aload => aclr_actual.IN1
+clock => counter_reg_bit[7].CLK
+clock => counter_reg_bit[6].CLK
+clock => counter_reg_bit[5].CLK
+clock => counter_reg_bit[4].CLK
+clock => counter_reg_bit[3].CLK
+clock => counter_reg_bit[2].CLK
+clock => counter_reg_bit[1].CLK
+clock => counter_reg_bit[0].CLK
+q[0] <= safe_q[0].DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= safe_q[1].DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= safe_q[2].DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= safe_q[3].DB_MAX_OUTPUT_PORT_TYPE
+q[4] <= safe_q[4].DB_MAX_OUTPUT_PORT_TYPE
+q[5] <= safe_q[5].DB_MAX_OUTPUT_PORT_TYPE
+q[6] <= safe_q[6].DB_MAX_OUTPUT_PORT_TYPE
+q[7] <= safe_q[7].DB_MAX_OUTPUT_PORT_TYPE
+
+

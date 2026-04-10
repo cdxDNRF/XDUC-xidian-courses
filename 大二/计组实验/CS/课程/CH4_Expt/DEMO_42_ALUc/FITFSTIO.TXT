@@ -1,0 +1,1475 @@
+Debug for fit_fastio_pin_reassign program (iteration 1):
+
+I/O delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk 	N/A	19	N/A	44	N/A	N/A
+Clr 	N/A	10	N/A	35	N/A	N/A
+Pre 	N/A	13	N/A	38	N/A	N/A
+Ena 	N/A	N/A	8	N/A	N/A	N/A
+Ald 	N/A	13	N/A	38	N/A	N/A
+OE  	N/A	N/A	N/A	35	N/A	N/A
+Cin 	N/A	N/A	N/A	N/A	N/A	N/A
+Casc	N/A	N/A	N/A	N/A	N/A	N/A
+Pin 	5	N/A	33	N/A	N/A	N/A
+A   	N/A	N/A	8	35	N/A	N/A
+B   	N/A	N/A	N/A	N/A	N/A	N/A
+C   	N/A	N/A	N/A	N/A	N/A	N/A
+D   	N/A	N/A	N/A	N/A	N/A	N/A
+
+Global clock delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk :	N/A	14	18	N/A	18	N/A
+Clr :	N/A	16	N/A	N/A	20	N/A
+Pre :	N/A	16	N/A	N/A	20	N/A
+Ena :	N/A	N/A	N/A	N/A	N/A	N/A
+Ald :	N/A	16	N/A	N/A	20	N/A
+OE  :	N/A	N/A	N/A	N/A	N/A	N/A
+Cin :	9	N/A	1	N/A	1	11
+Casc:	4	N/A	N/A	N/A	N/A	6
+Pin :	N/A	N/A	N/A	N/A	N/A	N/A
+A   :	11	N/A	3	N/A	4	13
+B   :	10	N/A	2	N/A	4	12
+C   :	9	N/A	1	N/A	N/A	11
+D   :	8	N/A	0	N/A	N/A	10
+
+I/O delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk 	N/A	19	N/A	44	N/A	N/A
+Clr 	N/A	10	N/A	35	N/A	N/A
+Pre 	N/A	13	N/A	38	N/A	N/A
+Ena 	N/A	N/A	8	N/A	N/A	N/A
+Ald 	N/A	13	N/A	38	N/A	N/A
+OE  	N/A	N/A	N/A	35	N/A	N/A
+Cin 	N/A	N/A	N/A	N/A	N/A	N/A
+Casc	N/A	N/A	N/A	N/A	N/A	N/A
+Pin 	5	N/A	33	N/A	N/A	N/A
+A   	N/A	N/A	8	35	N/A	N/A
+B   	N/A	N/A	N/A	N/A	N/A	N/A
+C   	N/A	N/A	N/A	N/A	N/A	N/A
+D   	N/A	N/A	N/A	N/A	N/A	N/A
+
+Global clock delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk :	N/A	14	18	N/A	18	N/A
+Clr :	N/A	16	N/A	N/A	20	N/A
+Pre :	N/A	16	N/A	N/A	20	N/A
+Ena :	N/A	N/A	N/A	N/A	N/A	N/A
+Ald :	N/A	16	N/A	N/A	20	N/A
+OE  :	N/A	N/A	N/A	N/A	N/A	N/A
+Cin :	9	N/A	1	N/A	1	11
+Casc:	4	N/A	N/A	N/A	N/A	6
+Pin :	N/A	N/A	N/A	N/A	N/A	N/A
+A   :	11	N/A	3	N/A	4	13
+B   :	10	N/A	2	N/A	4	12
+C   :	9	N/A	1	N/A	N/A	11
+D   :	8	N/A	0	N/A	N/A	10
+
+Threshold are: for Tsu - 6.700000ns and for Tco - 15.900000ns
+Global Tsu=-1(-1.000000), Tco=-1(-1.000000)
+
+
+Input/output cells:
+	A0_B1 -> 9 : IN
+	A0 -> 30 : OUT
+	A1 -> 31 : OUT
+	A2 -> 36 : OUT
+	A3 -> 37 : OUT
+	A4 -> 38 : OUT
+	A5 -> 39 : OUT
+	A6 -> 40 : OUT
+	A7 -> 41 : OUT
+	B0 -> 44 : OUT
+	B1 -> 45 : OUT
+	B2 -> 113 : OUT
+	B3 -> 114 : OUT
+	B4 -> 115 : OUT
+	B5 -> 116 : OUT
+	B6 -> 119 : OUT
+	B7 -> 120 : OUT
+	CN -> 14 : IN
+	CN4 -> 133 : OUT
+	F0 -> 121 : OUT
+	F1 -> 122 : OUT
+	F2 -> 125 : OUT
+	F3 -> 126 : OUT
+	F4 -> 127 : OUT
+	F5 -> 128 : OUT
+	F6 -> 131 : OUT
+	F7 -> 132 : OUT
+	IN0 -> 17 : IN
+	IN1 -> 18 : IN
+	IN2 -> 24 : IN
+	IN3 -> 25 : IN
+	IN4 -> 26 : IN
+	IN5 -> 27 : IN
+	IN6 -> 28 : IN
+	IN7 -> 29 : IN
+	M -> 15 : IN
+	Sclk -> 13 : IN
+	S0 -> 139 : OUT
+	S1 -> 140 : OUT
+	S2 -> 141 : OUT
+	S3 -> 142 : OUT
+
+Set clique dont_touch:
+
+Cell: |ALU181:16|LPM_ADD_SUB:388|addcore:adder|:75, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:388|addcore:adder|:83, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:388|addcore:adder|:91, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:599|addcore:adder|:68, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:599|addcore:adder|:75, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:599|addcore:adder|:79, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:599|addcore:adder|:83, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:599|addcore:adder|:87, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:599|addcore:adder|:91, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:599|addcore:adder|:95, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:864|addcore:adder|:68, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:864|addcore:adder|:75, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:864|addcore:adder|:79, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:864|addcore:adder|:83, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:864|addcore:adder|:87, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:864|addcore:adder|:91, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:864|addcore:adder|:95, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|pcarry1, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|pcarry2, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|pcarry3, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|pcarry4, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|pcarry5, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|pcarry6~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|pcarry7~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|:124, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|:126, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|:127, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|:128, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1277|addcore:adder|:130, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:75, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:79, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:83, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:87, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:91, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:95, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:107, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:108, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:112, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:114, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|pcarry1, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|pcarry2, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|pcarry3, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|pcarry4, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|pcarry5, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|pcarry6, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|:124, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|:125, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|:126, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|:127, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|:128, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|:129, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1607|addcore:adder|:130, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:68, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:75, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:79, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:83, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:87, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:91, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:95, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:114, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1811|addcore:adder|pcarry1, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1811|addcore:adder|pcarry2, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1811|addcore:adder|pcarry3, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1811|addcore:adder|pcarry4, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1811|addcore:adder|pcarry5, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1811|addcore:adder|pcarry6, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1811|addcore:adder|:113, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1813|addcore:adder|pcarry1, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1813|addcore:adder|pcarry2, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1813|addcore:adder|pcarry3, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1813|addcore:adder|pcarry4, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1813|addcore:adder|pcarry5, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1813|addcore:adder|pcarry6, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1813|addcore:adder|:107, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1813|addcore:adder|:113, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:1813|addcore:adder|:114, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry0, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry1, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry2, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry3, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry4, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry5, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry6, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry7, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2334|addcore:adder|pcarry1, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2334|addcore:adder|pcarry2, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2334|addcore:adder|pcarry3, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2334|addcore:adder|pcarry4~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2334|addcore:adder|pcarry5, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2334|addcore:adder|pcarry6, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2334|addcore:adder|:124, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2334|addcore:adder|:126, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2334|addcore:adder|:127, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2334|addcore:adder|:128, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:68, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:75, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:79, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:91, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:95, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:108, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:111, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:112, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:113, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:114, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2574|addcore:adder|pcarry1, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2574|addcore:adder|pcarry2, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2574|addcore:adder|pcarry3, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2574|addcore:adder|pcarry4, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2574|addcore:adder|pcarry5, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2574|addcore:adder|pcarry6, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2574|addcore:adder|:124, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:75, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:79, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:83, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:87, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:91, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:95, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:107, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:114, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2904|addcore:adder|pcarry1, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2904|addcore:adder|pcarry2, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2904|addcore:adder|pcarry3, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2904|addcore:adder|pcarry4, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2904|addcore:adder|pcarry5, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2904|addcore:adder|pcarry6, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2904|addcore:adder|:124, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2904|addcore:adder|:126, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2904|addcore:adder|:128, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:68, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:75, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:79, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:83, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:87, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:91, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:95, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:108, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:110, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:112, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:113, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:114, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3099|addcore:adder|pcarry0, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3099|addcore:adder|pcarry1, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3099|addcore:adder|pcarry2, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3099|addcore:adder|pcarry3, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3099|addcore:adder|pcarry4, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3099|addcore:adder|pcarry5, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3099|addcore:adder|pcarry6, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|pcarry1, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|pcarry2, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|pcarry3, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|pcarry4, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|pcarry5, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|pcarry6, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|:124, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|:126, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|:128, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|:129, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3523|addcore:adder|:130, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:68, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:75, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:79, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:83, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:87, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:91, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:95, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:108, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:110, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:114, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3817|addcore:adder|pcarry1, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3817|addcore:adder|pcarry2, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3817|addcore:adder|pcarry3, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3817|addcore:adder|pcarry4, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3817|addcore:adder|pcarry5, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3817|addcore:adder|pcarry6, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3817|addcore:adder|:124, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3817|addcore:adder|:126, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:68, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:75, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:79, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:83, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:87, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:91, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:95, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:108, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:110, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:111, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:112, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:113, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:114, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:4012|addcore:adder|pcarry1, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:4012|addcore:adder|pcarry2, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:4012|addcore:adder|pcarry4, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:4012|addcore:adder|pcarry5, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|LPM_ADD_SUB:4012|addcore:adder|pcarry6, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:471, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:476, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:482, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:488, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:494, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:500, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:506, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:512, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:518, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:590, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:591, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:592, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:594, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:595, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:596, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:717, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:723, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:729, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:735, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:741, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:747, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:753, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:759, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:765, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:855, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:856, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:857, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:858, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:859, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:861, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:988, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:994, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1000, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1002, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1006, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1008, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1012, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1014, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1018, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1024, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1026, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1030, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1275, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1353, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1403, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1409, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1415, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1421, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1427, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1433, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1439, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1445, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1697, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1703, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1709, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1715, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1721, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1727, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1733, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1739, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1878, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1879, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1880, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1881, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1882, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1883, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1884, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1925, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1931, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1937, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1943, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:1949, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2184, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2190, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2196, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2202, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2208, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2214, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2220, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2226, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2327, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2328, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2329, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2330, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2332, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2460, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2466, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2479, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2485, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2490, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2496, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2502, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2700, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2706, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2712, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2718, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2724, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2730, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:2988, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3000, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3012, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3018, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3205, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3211, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3217, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3223, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3229, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3235, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3241, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3247, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3649, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3655, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3661, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3667, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3673, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3679, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3685, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3691, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3943, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3949, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3961, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:3967, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4100, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4106, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4118, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4124, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4145, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|~4148~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4157, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4160, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4169, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4172, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4181, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4184, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|~4185~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4193, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4196, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4205, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4208, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4217, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4220, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4229, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4232, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4241, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4244, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4253, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4256, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4265, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4268, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4277, rdfbits: 200050, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4289, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4293, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4294, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4301, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4304, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4313, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4316, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4323, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4324, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4325, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4328, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4335, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4336, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4337, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4340, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4347, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4348, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4349, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4356, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4357, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4358, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4361, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4364, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4371, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4372, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4373, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4376, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4383, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4384, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4385, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4388, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4391, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4394, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4397, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4405, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4406, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4409, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4412, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4419, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4420, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4421, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4424, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4427, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4430, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4437, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4438, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4439, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4442, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4445, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4453, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4454, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4457, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4460, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4466, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4469, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4472, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4479, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4480, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4481, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4484, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4487, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4490, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4493, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4501, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4502, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4505, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4508, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4514, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4517, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4520, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4523, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4526, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4529, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4532, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4535, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4538, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4541, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4549, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4550, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4553, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4556, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4563, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4564, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4565, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4568, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4575, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4576, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4577, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4580, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4583, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4586, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4589, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4597, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4598, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4601, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4604, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4610, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4613, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4616, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4619, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4626, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4627, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4628, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4635, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4636, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4637, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4645, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4646, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4649, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4652, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4658, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4661, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4664, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4667, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4674, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4675, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4676, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4683, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4684, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4685, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4693, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4694, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4697, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |ALU181:16|:4700, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: A0_B1, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: A0, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: A1, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: A2, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: A3, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: A4, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: A5, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: A6, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: A7, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: B0, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: B1, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: B2, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: B3, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: B4, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: B5, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: B6, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: B7, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: CN, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: CN4, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: F0, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: F1, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: F2, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: F3, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: F4, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: F5, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: F6, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: F7, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: IN0, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: IN1, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: IN2, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: IN3, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: IN4, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: IN5, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: IN6, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: IN7, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:5, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:6, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:7, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:8, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: M, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: Sclk, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: S0, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: S1, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: S2, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: S3, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:31|:12, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:31|:13, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:31|:14, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:31|:15, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:31|:16, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:31|:17, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:31|:18, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:31|:19, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:32|:12, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:32|:13, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:32|:14, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:32|:15, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:32|:16, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:32|:17, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:32|:18, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |74373b:32|:19, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+
+
+Virtual pin individual set-up and clock-to-output times:
+For pin A0_B1 delays are: tsu=-1, tco=-1;
+For pin A0 delays are: tsu=-1, tco=-1;
+For pin A1 delays are: tsu=-1, tco=-1;
+For pin A2 delays are: tsu=-1, tco=-1;
+For pin A3 delays are: tsu=-1, tco=-1;
+For pin A4 delays are: tsu=-1, tco=-1;
+For pin A5 delays are: tsu=-1, tco=-1;
+For pin A6 delays are: tsu=-1, tco=-1;
+For pin A7 delays are: tsu=-1, tco=-1;
+For pin B0 delays are: tsu=-1, tco=-1;
+For pin B1 delays are: tsu=-1, tco=-1;
+For pin B2 delays are: tsu=-1, tco=-1;
+For pin B3 delays are: tsu=-1, tco=-1;
+For pin B4 delays are: tsu=-1, tco=-1;
+For pin B5 delays are: tsu=-1, tco=-1;
+For pin B6 delays are: tsu=-1, tco=-1;
+For pin B7 delays are: tsu=-1, tco=-1;
+For pin CN delays are: tsu=-1, tco=-1;
+For pin CN4 delays are: tsu=-1, tco=-1;
+For pin F0 delays are: tsu=-1, tco=-1;
+For pin F1 delays are: tsu=-1, tco=-1;
+For pin F2 delays are: tsu=-1, tco=-1;
+For pin F3 delays are: tsu=-1, tco=-1;
+For pin F4 delays are: tsu=-1, tco=-1;
+For pin F5 delays are: tsu=-1, tco=-1;
+For pin F6 delays are: tsu=-1, tco=-1;
+For pin F7 delays are: tsu=-1, tco=-1;
+For pin IN0 delays are: tsu=-1, tco=-1;
+For pin IN1 delays are: tsu=-1, tco=-1;
+For pin IN2 delays are: tsu=-1, tco=-1;
+For pin IN3 delays are: tsu=-1, tco=-1;
+For pin IN4 delays are: tsu=-1, tco=-1;
+For pin IN5 delays are: tsu=-1, tco=-1;
+For pin IN6 delays are: tsu=-1, tco=-1;
+For pin IN7 delays are: tsu=-1, tco=-1;
+For pin M delays are: tsu=-1, tco=-1;
+For pin Sclk delays are: tsu=-1, tco=-1;
+For pin S0 delays are: tsu=-1, tco=-1;
+For pin S1 delays are: tsu=-1, tco=-1;
+For pin S2 delays are: tsu=-1, tco=-1;
+For pin S3 delays are: tsu=-1, tco=-1;
+
+
+Cells driven by pins
+	|74373b:31|:12 is driven by A0_B1
+	|74373b:31|:13 is driven by A0_B1
+	|74373b:31|:14 is driven by A0_B1
+	|74373b:31|:15 is driven by A0_B1
+	|74373b:31|:16 is driven by A0_B1
+	|74373b:31|:17 is driven by A0_B1
+	|74373b:31|:18 is driven by A0_B1
+	|74373b:31|:19 is driven by A0_B1
+	|74373b:32|:12 is driven by A0_B1
+	|74373b:32|:13 is driven by A0_B1
+	|74373b:32|:14 is driven by A0_B1
+	|74373b:32|:15 is driven by A0_B1
+	|74373b:32|:16 is driven by A0_B1
+	|74373b:32|:17 is driven by A0_B1
+	|74373b:32|:18 is driven by A0_B1
+	|74373b:32|:19 is driven by A0_B1
+	|ALU181:16|LPM_ADD_SUB:388|addcore:adder|:75 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:599|addcore:adder|:68 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:599|addcore:adder|:75 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:864|addcore:adder|:68 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:864|addcore:adder|:75 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:75 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:107 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:68 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:75 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:1813|addcore:adder|pcarry1 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:1813|addcore:adder|:107 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry0 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry1 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:68 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:75 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:75 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:107 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:68 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:75 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:3099|addcore:adder|pcarry0 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:68 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:68 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:4012|addcore:adder|pcarry1 is driven by CN
+	|ALU181:16|LPM_ADD_SUB:4012|addcore:adder|pcarry2 is driven by CN
+	|ALU181:16|:512 is driven by CN
+	|ALU181:16|:518 is driven by CN
+	|ALU181:16|:765 is driven by CN
+	|ALU181:16|:1030 is driven by CN
+	|ALU181:16|:1445 is driven by CN
+	|ALU181:16|:1739 is driven by CN
+	|ALU181:16|:2226 is driven by CN
+	|ALU181:16|:2502 is driven by CN
+	|ALU181:16|:3018 is driven by CN
+	|ALU181:16|:3247 is driven by CN
+	|ALU181:16|:3691 is driven by CN
+	|ALU181:16|:3967 is driven by CN
+	|ALU181:16|:4118 is driven by CN
+	|ALU181:16|:4124 is driven by CN
+	|ALU181:16|:4356 is driven by CN
+	|ALU181:16|:4664 is driven by CN
+	|ALU181:16|:4674 is driven by CN
+	|ALU181:16|:4683 is driven by CN
+	|74373b:31|:12 is driven by IN0
+	|74373b:32|:12 is driven by IN0
+	|74373b:31|:13 is driven by IN1
+	|74373b:32|:13 is driven by IN1
+	|74373b:31|:14 is driven by IN2
+	|74373b:32|:14 is driven by IN2
+	|74373b:31|:15 is driven by IN3
+	|74373b:32|:15 is driven by IN3
+	|74373b:31|:16 is driven by IN4
+	|74373b:32|:16 is driven by IN4
+	|74373b:31|:17 is driven by IN5
+	|74373b:32|:17 is driven by IN5
+	|74373b:31|:18 is driven by IN6
+	|74373b:32|:18 is driven by IN6
+	|74373b:31|:19 is driven by IN7
+	|74373b:32|:19 is driven by IN7
+	|ALU181:16|:476 is driven by M
+	|ALU181:16|:482 is driven by M
+	|ALU181:16|:488 is driven by M
+	|ALU181:16|:494 is driven by M
+	|ALU181:16|:500 is driven by M
+	|ALU181:16|:506 is driven by M
+	|ALU181:16|:512 is driven by M
+	|ALU181:16|:518 is driven by M
+	|ALU181:16|:717 is driven by M
+	|ALU181:16|:723 is driven by M
+	|ALU181:16|:729 is driven by M
+	|ALU181:16|:735 is driven by M
+	|ALU181:16|:741 is driven by M
+	|ALU181:16|:747 is driven by M
+	|ALU181:16|:753 is driven by M
+	|ALU181:16|:759 is driven by M
+	|ALU181:16|:765 is driven by M
+	|ALU181:16|:988 is driven by M
+	|ALU181:16|:994 is driven by M
+	|ALU181:16|:1000 is driven by M
+	|ALU181:16|:1002 is driven by M
+	|ALU181:16|:1006 is driven by M
+	|ALU181:16|:1008 is driven by M
+	|ALU181:16|:1012 is driven by M
+	|ALU181:16|:1014 is driven by M
+	|ALU181:16|:1018 is driven by M
+	|ALU181:16|:1024 is driven by M
+	|ALU181:16|:1026 is driven by M
+	|ALU181:16|:1030 is driven by M
+	|ALU181:16|:1403 is driven by M
+	|ALU181:16|:1409 is driven by M
+	|ALU181:16|:1415 is driven by M
+	|ALU181:16|:1421 is driven by M
+	|ALU181:16|:1427 is driven by M
+	|ALU181:16|:1433 is driven by M
+	|ALU181:16|:1439 is driven by M
+	|ALU181:16|:1445 is driven by M
+	|ALU181:16|:1697 is driven by M
+	|ALU181:16|:1703 is driven by M
+	|ALU181:16|:1709 is driven by M
+	|ALU181:16|:1715 is driven by M
+	|ALU181:16|:1721 is driven by M
+	|ALU181:16|:1727 is driven by M
+	|ALU181:16|:1733 is driven by M
+	|ALU181:16|:1739 is driven by M
+	|ALU181:16|:1925 is driven by M
+	|ALU181:16|:1931 is driven by M
+	|ALU181:16|:1937 is driven by M
+	|ALU181:16|:1943 is driven by M
+	|ALU181:16|:1949 is driven by M
+	|ALU181:16|:2184 is driven by M
+	|ALU181:16|:2190 is driven by M
+	|ALU181:16|:2196 is driven by M
+	|ALU181:16|:2202 is driven by M
+	|ALU181:16|:2208 is driven by M
+	|ALU181:16|:2214 is driven by M
+	|ALU181:16|:2220 is driven by M
+	|ALU181:16|:2226 is driven by M
+	|ALU181:16|:2460 is driven by M
+	|ALU181:16|:2466 is driven by M
+	|ALU181:16|:2479 is driven by M
+	|ALU181:16|:2485 is driven by M
+	|ALU181:16|:2490 is driven by M
+	|ALU181:16|:2496 is driven by M
+	|ALU181:16|:2502 is driven by M
+	|ALU181:16|:2700 is driven by M
+	|ALU181:16|:2706 is driven by M
+	|ALU181:16|:2712 is driven by M
+	|ALU181:16|:2718 is driven by M
+	|ALU181:16|:2724 is driven by M
+	|ALU181:16|:2730 is driven by M
+	|ALU181:16|:2988 is driven by M
+	|ALU181:16|:3000 is driven by M
+	|ALU181:16|:3012 is driven by M
+	|ALU181:16|:3018 is driven by M
+	|ALU181:16|:3205 is driven by M
+	|ALU181:16|:3211 is driven by M
+	|ALU181:16|:3217 is driven by M
+	|ALU181:16|:3223 is driven by M
+	|ALU181:16|:3229 is driven by M
+	|ALU181:16|:3235 is driven by M
+	|ALU181:16|:3241 is driven by M
+	|ALU181:16|:3247 is driven by M
+	|ALU181:16|:3649 is driven by M
+	|ALU181:16|:3655 is driven by M
+	|ALU181:16|:3661 is driven by M
+	|ALU181:16|:3667 is driven by M
+	|ALU181:16|:3673 is driven by M
+	|ALU181:16|:3679 is driven by M
+	|ALU181:16|:3685 is driven by M
+	|ALU181:16|:3691 is driven by M
+	|ALU181:16|:3943 is driven by M
+	|ALU181:16|:3949 is driven by M
+	|ALU181:16|:3961 is driven by M
+	|ALU181:16|:3967 is driven by M
+	|ALU181:16|:4100 is driven by M
+	|ALU181:16|:4106 is driven by M
+	|ALU181:16|:4118 is driven by M
+	|ALU181:16|:4124 is driven by M
+	|ALU181:16|:4160 is driven by M
+	|ALU181:16|:4172 is driven by M
+	|ALU181:16|~4185~1 is driven by M
+	|ALU181:16|:4196 is driven by M
+	|ALU181:16|:4208 is driven by M
+	|ALU181:16|:4220 is driven by M
+	|ALU181:16|:4232 is driven by M
+	|ALU181:16|:4244 is driven by M
+	|ALU181:16|:4256 is driven by M
+	|ALU181:16|:4268 is driven by M
+	|ALU181:16|:4293 is driven by M
+	|ALU181:16|:4316 is driven by M
+	|ALU181:16|:4323 is driven by M
+	|ALU181:16|:4324 is driven by M
+	|ALU181:16|:4328 is driven by M
+	|ALU181:16|:4335 is driven by M
+	|ALU181:16|:4347 is driven by M
+	|ALU181:16|:4356 is driven by M
+	|ALU181:16|:4371 is driven by M
+	|ALU181:16|:4372 is driven by M
+	|ALU181:16|:4376 is driven by M
+	|ALU181:16|:4383 is driven by M
+	|ALU181:16|:4419 is driven by M
+	|ALU181:16|:4420 is driven by M
+	|ALU181:16|:4424 is driven by M
+	|ALU181:16|:4437 is driven by M
+	|ALU181:16|:4472 is driven by M
+	|ALU181:16|:4479 is driven by M
+	|ALU181:16|:4520 is driven by M
+	|ALU181:16|:4563 is driven by M
+	|ALU181:16|:4564 is driven by M
+	|ALU181:16|:4568 is driven by M
+	|ALU181:16|:4575 is driven by M
+	|ALU181:16|:4616 is driven by M
+	|ALU181:16|:4626 is driven by M
+	|ALU181:16|:4635 is driven by M
+	|ALU181:16|:4664 is driven by M
+	|ALU181:16|:4674 is driven by M
+	|ALU181:16|:4683 is driven by M
+	|LPM_COUNTER:14|f8count:p8c0|:5 is driven by Sclk
+	|LPM_COUNTER:14|f8count:p8c0|:6 is driven by Sclk
+	|LPM_COUNTER:14|f8count:p8c0|:7 is driven by Sclk
+	|LPM_COUNTER:14|f8count:p8c0|:8 is driven by Sclk
+
+
+Cells driving pins
+	|74373b:31|:12 drives A0
+	|74373b:31|:13 drives A1
+	|74373b:31|:14 drives A2
+	|74373b:31|:15 drives A3
+	|74373b:31|:16 drives A4
+	|74373b:31|:17 drives A5
+	|74373b:31|:18 drives A6
+	|74373b:31|:19 drives A7
+	|74373b:32|:12 drives B0
+	|74373b:32|:13 drives B1
+	|74373b:32|:14 drives B2
+	|74373b:32|:15 drives B3
+	|74373b:32|:16 drives B4
+	|74373b:32|:17 drives B5
+	|74373b:32|:18 drives B6
+	|74373b:32|:19 drives B7
+	|ALU181:16|:4316 drives CN4
+	|ALU181:16|:4700 drives F0
+	|ALU181:16|:4652 drives F1
+	|ALU181:16|:4604 drives F2
+	|ALU181:16|:4556 drives F3
+	|ALU181:16|:4508 drives F4
+	|ALU181:16|:4460 drives F5
+	|ALU181:16|:4412 drives F6
+	|ALU181:16|:4364 drives F7
+	|LPM_COUNTER:14|f8count:p8c0|:8 drives S0
+	|LPM_COUNTER:14|f8count:p8c0|:7 drives S1
+	|LPM_COUNTER:14|f8count:p8c0|:6 drives S2
+	|LPM_COUNTER:14|f8count:p8c0|:5 drives S3
+
+
+FAST I/O assignement after cleaning up:
+A0_B1: fast_io=0
+A0: fast_io=0
+A1: fast_io=0
+A2: fast_io=0
+A3: fast_io=0
+A4: fast_io=0
+A5: fast_io=0
+A6: fast_io=0
+A7: fast_io=0
+B0: fast_io=0
+B1: fast_io=0
+B2: fast_io=0
+B3: fast_io=0
+B4: fast_io=0
+B5: fast_io=0
+B6: fast_io=0
+B7: fast_io=0
+CN: fast_io=0
+CN4: fast_io=0
+F0: fast_io=0
+F1: fast_io=0
+F2: fast_io=0
+F3: fast_io=0
+F4: fast_io=0
+F5: fast_io=0
+F6: fast_io=0
+F7: fast_io=0
+IN0: fast_io=0
+IN1: fast_io=0
+IN2: fast_io=0
+IN3: fast_io=0
+IN4: fast_io=0
+IN5: fast_io=0
+IN6: fast_io=0
+IN7: fast_io=0
+M: fast_io=0
+Sclk: fast_io=0
+S0: fast_io=0
+S1: fast_io=0
+S2: fast_io=0
+S3: fast_io=0
+
+
+Layer-by-layer logic: fast_io=0
+
+Layer 0
+	A0_B1, RDF bits: 5, lab#=0
+	A0, RDF bits: 3, lab#=0
+	A1, RDF bits: 3, lab#=0
+	A2, RDF bits: 3, lab#=0
+	A3, RDF bits: 3, lab#=0
+	A4, RDF bits: 3, lab#=0
+	A5, RDF bits: 3, lab#=0
+	A6, RDF bits: 3, lab#=0
+	A7, RDF bits: 3, lab#=0
+	B0, RDF bits: 3, lab#=0
+	B1, RDF bits: 3, lab#=0
+	B2, RDF bits: 3, lab#=0
+	B3, RDF bits: 3, lab#=0
+	B4, RDF bits: 3, lab#=0
+	B5, RDF bits: 3, lab#=0
+	B6, RDF bits: 3, lab#=0
+	B7, RDF bits: 3, lab#=0
+	CN, RDF bits: 5, lab#=0
+	CN4, RDF bits: 3, lab#=0
+	F0, RDF bits: 3, lab#=0
+	F1, RDF bits: 3, lab#=0
+	F2, RDF bits: 3, lab#=0
+	F3, RDF bits: 3, lab#=0
+	F4, RDF bits: 3, lab#=0
+	F5, RDF bits: 3, lab#=0
+	F6, RDF bits: 3, lab#=0
+	F7, RDF bits: 3, lab#=0
+	IN0, RDF bits: 5, lab#=0
+	IN1, RDF bits: 5, lab#=0
+	IN2, RDF bits: 5, lab#=0
+	IN3, RDF bits: 5, lab#=0
+	IN4, RDF bits: 5, lab#=0
+	IN5, RDF bits: 5, lab#=0
+	IN6, RDF bits: 5, lab#=0
+	IN7, RDF bits: 5, lab#=0
+	M, RDF bits: 5, lab#=0
+	Sclk, RDF bits: 5, lab#=0
+	S0, RDF bits: 3, lab#=0
+	S1, RDF bits: 3, lab#=0
+	S2, RDF bits: 3, lab#=0
+	S3, RDF bits: 3, lab#=0
+
+Layer 1
+	|ALU181:16|LPM_ADD_SUB:388|addcore:adder|:75, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:599|addcore:adder|:68, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:599|addcore:adder|:75, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:864|addcore:adder|:68, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:864|addcore:adder|:75, RDF bits: 200050, lab#=0
+	|ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:75, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:1279|addcore:adder|:107, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:68, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:1609|addcore:adder|:75, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:1813|addcore:adder|pcarry1, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:1813|addcore:adder|:107, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry0, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:2060|addcore:adder|pcarry1, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:68, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:2336|addcore:adder|:75, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:75, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:2576|addcore:adder|:107, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:68, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:2906|addcore:adder|:75, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:3099|addcore:adder|pcarry0, RDF bits: 200050, lab#=0
+	|ALU181:16|LPM_ADD_SUB:3525|addcore:adder|:68, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:3819|addcore:adder|:68, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:4012|addcore:adder|pcarry1, RDF bits: 50, lab#=0
+	|ALU181:16|LPM_ADD_SUB:4012|addcore:adder|pcarry2, RDF bits: 200050, lab#=0
+	|ALU181:16|:476, RDF bits: 50, lab#=0
+	|ALU181:16|:482, RDF bits: 50, lab#=0
+	|ALU181:16|:488, RDF bits: 50, lab#=0
+	|ALU181:16|:494, RDF bits: 50, lab#=0
+	|ALU181:16|:500, RDF bits: 50, lab#=0
+	|ALU181:16|:506, RDF bits: 50, lab#=0
+	|ALU181:16|:512, RDF bits: 50, lab#=0
+	|ALU181:16|:518, RDF bits: 50, lab#=0
+	|ALU181:16|:717, RDF bits: 50, lab#=0
+	|ALU181:16|:723, RDF bits: 50, lab#=0
+	|ALU181:16|:729, RDF bits: 50, lab#=0
+	|ALU181:16|:735, RDF bits: 50, lab#=0
+	|ALU181:16|:741, RDF bits: 50, lab#=0
+	|ALU181:16|:747, RDF bits: 50, lab#=0
+	|ALU181:16|:753, RDF bits: 50, lab#=0
+	|ALU181:16|:759, RDF bits: 50, lab#=0
+	|ALU181:16|:765, RDF bits: 50, lab#=0
+	|ALU181:16|:988, RDF bits: 50, lab#=0
+	|ALU181:16|:994, RDF bits: 50, lab#=0
+	|ALU181:16|:1000, RDF bits: 50, lab#=0
+	|ALU181:16|:1002, RDF bits: 50, lab#=0
+	|ALU181:16|:1006, RDF bits: 50, lab#=0
+	|ALU181:16|:1008, RDF bits: 50, lab#=0
+	|ALU181:16|:1012, RDF bits: 50, lab#=0
+	|ALU181:16|:1014, RDF bits: 50, lab#=0
+	|ALU181:16|:1018, RDF bits: 50, lab#=0
+	|ALU181:16|:1024, RDF bits: 50, lab#=0
+	|ALU181:16|:1026, RDF bits: 50, lab#=0
+	|ALU181:16|:1030, RDF bits: 50, lab#=0
+	|ALU181:16|:1403, RDF bits: 50, lab#=0
+	|ALU181:16|:1409, RDF bits: 50, lab#=0
+	|ALU181:16|:1415, RDF bits: 50, lab#=0
+	|ALU181:16|:1421, RDF bits: 50, lab#=0
+	|ALU181:16|:1427, RDF bits: 50, lab#=0
+	|ALU181:16|:1433, RDF bits: 50, lab#=0
+	|ALU181:16|:1439, RDF bits: 50, lab#=0
+	|ALU181:16|:1445, RDF bits: 50, lab#=0
+	|ALU181:16|:1697, RDF bits: 50, lab#=0
+	|ALU181:16|:1703, RDF bits: 50, lab#=0
+	|ALU181:16|:1709, RDF bits: 50, lab#=0
+	|ALU181:16|:1715, RDF bits: 50, lab#=0
+	|ALU181:16|:1721, RDF bits: 50, lab#=0
+	|ALU181:16|:1727, RDF bits: 50, lab#=0
+	|ALU181:16|:1733, RDF bits: 50, lab#=0
+	|ALU181:16|:1739, RDF bits: 50, lab#=0
+	|ALU181:16|:1925, RDF bits: 50, lab#=0
+	|ALU181:16|:1931, RDF bits: 50, lab#=0
+	|ALU181:16|:1937, RDF bits: 50, lab#=0
+	|ALU181:16|:1943, RDF bits: 50, lab#=0
+	|ALU181:16|:1949, RDF bits: 50, lab#=0
+	|ALU181:16|:2184, RDF bits: 50, lab#=0
+	|ALU181:16|:2190, RDF bits: 50, lab#=0
+	|ALU181:16|:2196, RDF bits: 50, lab#=0
+	|ALU181:16|:2202, RDF bits: 50, lab#=0
+	|ALU181:16|:2208, RDF bits: 50, lab#=0
+	|ALU181:16|:2214, RDF bits: 50, lab#=0
+	|ALU181:16|:2220, RDF bits: 50, lab#=0
+	|ALU181:16|:2226, RDF bits: 50, lab#=0
+	|ALU181:16|:2460, RDF bits: 50, lab#=0
+	|ALU181:16|:2466, RDF bits: 50, lab#=0
+	|ALU181:16|:2479, RDF bits: 50, lab#=0
+	|ALU181:16|:2485, RDF bits: 50, lab#=0
+	|ALU181:16|:2490, RDF bits: 50, lab#=0
+	|ALU181:16|:2496, RDF bits: 50, lab#=0
+	|ALU181:16|:2502, RDF bits: 50, lab#=0
+	|ALU181:16|:2700, RDF bits: 50, lab#=0
+	|ALU181:16|:2706, RDF bits: 50, lab#=0
+	|ALU181:16|:2712, RDF bits: 50, lab#=0
+	|ALU181:16|:2718, RDF bits: 50, lab#=0
+	|ALU181:16|:2724, RDF bits: 50, lab#=0
+	|ALU181:16|:2730, RDF bits: 50, lab#=0
+	|ALU181:16|:2988, RDF bits: 50, lab#=0
+	|ALU181:16|:3000, RDF bits: 50, lab#=0
+	|ALU181:16|:3012, RDF bits: 50, lab#=0
+	|ALU181:16|:3018, RDF bits: 50, lab#=0
+	|ALU181:16|:3205, RDF bits: 50, lab#=0
+	|ALU181:16|:3211, RDF bits: 50, lab#=0
+	|ALU181:16|:3217, RDF bits: 50, lab#=0
+	|ALU181:16|:3223, RDF bits: 50, lab#=0
+	|ALU181:16|:3229, RDF bits: 50, lab#=0
+	|ALU181:16|:3235, RDF bits: 50, lab#=0
+	|ALU181:16|:3241, RDF bits: 50, lab#=0
+	|ALU181:16|:3247, RDF bits: 50, lab#=0
+	|ALU181:16|:3649, RDF bits: 50, lab#=0
+	|ALU181:16|:3655, RDF bits: 50, lab#=0
+	|ALU181:16|:3661, RDF bits: 50, lab#=0
+	|ALU181:16|:3667, RDF bits: 50, lab#=0
+	|ALU181:16|:3673, RDF bits: 50, lab#=0
+	|ALU181:16|:3679, RDF bits: 50, lab#=0
+	|ALU181:16|:3685, RDF bits: 50, lab#=0
+	|ALU181:16|:3691, RDF bits: 50, lab#=0
+	|ALU181:16|:3943, RDF bits: 50, lab#=0
+	|ALU181:16|:3949, RDF bits: 50, lab#=0
+	|ALU181:16|:3961, RDF bits: 50, lab#=0
+	|ALU181:16|:3967, RDF bits: 50, lab#=0
+	|ALU181:16|:4100, RDF bits: 50, lab#=0
+	|ALU181:16|:4106, RDF bits: 50, lab#=0
+	|ALU181:16|:4118, RDF bits: 50, lab#=0
+	|ALU181:16|:4124, RDF bits: 50, lab#=0
+	|ALU181:16|:4160, RDF bits: 50, lab#=0
+	|ALU181:16|:4172, RDF bits: 50, lab#=0
+	|ALU181:16|~4185~1, RDF bits: 1050, lab#=0
+	|ALU181:16|:4196, RDF bits: 50, lab#=0
+	|ALU181:16|:4208, RDF bits: 50, lab#=0
+	|ALU181:16|:4220, RDF bits: 50, lab#=0
+	|ALU181:16|:4232, RDF bits: 50, lab#=0
+	|ALU181:16|:4244, RDF bits: 50, lab#=0
+	|ALU181:16|:4256, RDF bits: 50, lab#=0
+	|ALU181:16|:4268, RDF bits: 50, lab#=0
+	|ALU181:16|:4293, RDF bits: 50, lab#=0
+	|ALU181:16|:4316, RDF bits: 50, lab#=0
+	|ALU181:16|:4323, RDF bits: 50, lab#=0
+	|ALU181:16|:4324, RDF bits: 50, lab#=0
+	|ALU181:16|:4328, RDF bits: 50, lab#=0
+	|ALU181:16|:4335, RDF bits: 50, lab#=0
+	|ALU181:16|:4347, RDF bits: 50, lab#=0
+	|ALU181:16|:4356, RDF bits: 50, lab#=0
+	|ALU181:16|:4364, RDF bits: 50, lab#=0
+	|ALU181:16|:4371, RDF bits: 50, lab#=0
+	|ALU181:16|:4372, RDF bits: 50, lab#=0
+	|ALU181:16|:4376, RDF bits: 50, lab#=0
+	|ALU181:16|:4383, RDF bits: 50, lab#=0
+	|ALU181:16|:4412, RDF bits: 50, lab#=0
+	|ALU181:16|:4419, RDF bits: 50, lab#=0
+	|ALU181:16|:4420, RDF bits: 50, lab#=0
+	|ALU181:16|:4424, RDF bits: 50, lab#=0
+	|ALU181:16|:4437, RDF bits: 50, lab#=0
+	|ALU181:16|:4460, RDF bits: 50, lab#=0
+	|ALU181:16|:4472, RDF bits: 50, lab#=0
+	|ALU181:16|:4479, RDF bits: 50, lab#=0
+	|ALU181:16|:4508, RDF bits: 50, lab#=0
+	|ALU181:16|:4520, RDF bits: 50, lab#=0
+	|ALU181:16|:4556, RDF bits: 50, lab#=0
+	|ALU181:16|:4563, RDF bits: 50, lab#=0
+	|ALU181:16|:4564, RDF bits: 50, lab#=0
+	|ALU181:16|:4568, RDF bits: 50, lab#=0
+	|ALU181:16|:4575, RDF bits: 50, lab#=0
+	|ALU181:16|:4604, RDF bits: 50, lab#=0
+	|ALU181:16|:4616, RDF bits: 50, lab#=0
+	|ALU181:16|:4626, RDF bits: 50, lab#=0
+	|ALU181:16|:4635, RDF bits: 50, lab#=0
+	|ALU181:16|:4652, RDF bits: 50, lab#=0
+	|ALU181:16|:4664, RDF bits: 50, lab#=0
+	|ALU181:16|:4674, RDF bits: 50, lab#=0
+	|ALU181:16|:4683, RDF bits: 50, lab#=0
+	|ALU181:16|:4700, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:5, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:6, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:7, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:8, RDF bits: 210, lab#=0
+	|74373b:31|:12, RDF bits: 50, lab#=0
+	|74373b:31|:13, RDF bits: 50, lab#=0
+	|74373b:31|:14, RDF bits: 50, lab#=0
+	|74373b:31|:15, RDF bits: 50, lab#=0
+	|74373b:31|:16, RDF bits: 50, lab#=0
+	|74373b:31|:17, RDF bits: 50, lab#=0
+	|74373b:31|:18, RDF bits: 50, lab#=0
+	|74373b:31|:19, RDF bits: 50, lab#=0
+	|74373b:32|:12, RDF bits: 50, lab#=0
+	|74373b:32|:13, RDF bits: 50, lab#=0
+	|74373b:32|:14, RDF bits: 50, lab#=0
+	|74373b:32|:15, RDF bits: 50, lab#=0
+	|74373b:32|:16, RDF bits: 50, lab#=0
+	|74373b:32|:17, RDF bits: 50, lab#=0
+	|74373b:32|:18, RDF bits: 50, lab#=0
+	|74373b:32|:19, RDF bits: 50, lab#=0
+
+
+Physical pins available:
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: -1, col: 0 RDF: 800003c7
+row: -1, col: 1 RDF: 800003c7
+row: -1, col: 2 RDF: 800003c7
+row: -1, col: 3 RDF: 800003c7
+row: -1, col: 4 RDF: 800003c7
+row: -1, col: 5 RDF: 800003c7
+row: -1, col: 6 RDF: 800003c7
+row: -1, col: 7 RDF: 800003c7
+row: -1, col: 8 RDF: 800003c7
+row: -1, col: 12 RDF: 800003c7
+row: -1, col: 13 RDF: 800003c7
+row: -1, col: 14 RDF: 800003c7
+row: -1, col: 15 RDF: 800003c7
+row: -1, col: 17 RDF: 800003c7
+row: -1, col: 18 RDF: 800003c7
+row: -1, col: 20 RDF: 800003c7
+row: -1, col: 22 RDF: 800003c7
+row: -1, col: 23 RDF: 800003c7
+row: -1, col: 24 RDF: 800003c7
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: -1 RDF: 4000d
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: 26 RDF: 800003c7
+row: -1, col: 27 RDF: 800003c7
+row: -1, col: 28 RDF: 800003c7
+row: -1, col: 29 RDF: 800003c7
+row: -1, col: 30 RDF: 800003c7
+row: -1, col: 31 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 33 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+94.	62 (LOCK)	row: -1, col: 35 RDF: 800003c7
+row: -1, col: 39 RDF: 800003c7
+row: -1, col: 39 RDF: 800003c7
+row: -1, col: 41 RDF: 800003c7
+row: -1, col: 42 RDF: 800003c7
+row: -1, col: 44 RDF: 800003c7
+row: -1, col: 47 RDF: 800003c7
+row: -1, col: 50 RDF: 800003c7
+row: -1, col: 51 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+137.	19 (INIT_DONE)	row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+140.	16 (RDYnBUSY)	row: 3, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+146.	10 (CLKUSR)	row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+156.	208 (nCS)	row: -1, col: 51 RDF: 800003c7
+157.	207 (CS)	row: -1, col: 50 RDF: 800003c7
+158.	206 (nWS)	row: -1, col: 49 RDF: 800003c7
+row: -1, col: 49 RDF: 800003c7
+160.	204 (nRS)	row: -1, col: 48 RDF: 800003c7
+row: -1, col: 47 RDF: 800003c7
+row: -1, col: 46 RDF: 800003c7
+row: -1, col: 45 RDF: 800003c7
+row: -1, col: 44 RDF: 800003c7
+row: -1, col: 43 RDF: 800003c7
+row: -1, col: 42 RDF: 800003c7
+row: -1, col: 40 RDF: 800003c7
+row: -1, col: 38 RDF: 800003c7
+row: -1, col: 37 RDF: 800003c7
+row: -1, col: 36 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 29 RDF: 800003c7
+row: -1, col: 27 RDF: 800003c7
+178.	186 (DEV_OE)	row: -1, col: 26 RDF: 800003c7
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: -1 RDF: d
+row: -1, col: -1 RDF: 4601080d
+184.	180 (DEV_CLRn)	row: -1, col: 25 RDF: 800003c7
+row: -1, col: 24 RDF: 800003c7
+row: -1, col: 23 RDF: 800003c7
+row: -1, col: 22 RDF: 800003c7
+row: -1, col: 21 RDF: 800003c7
+row: -1, col: 21 RDF: 800003c7
+row: -1, col: 20 RDF: 800003c7
+row: -1, col: 19 RDF: 800003c7
+row: -1, col: 18 RDF: 800003c7
+row: -1, col: 17 RDF: 800003c7
+row: -1, col: 16 RDF: 800003c7
+row: -1, col: 15 RDF: 800003c7
+198.	166 (DATA7)	row: -1, col: 14 RDF: 800003c7
+200.	164 (DATA6)	row: -1, col: 13 RDF: 800003c7
+row: -1, col: 13 RDF: 800003c7
+202.	162 (DATA5)	row: -1, col: 12 RDF: 800003c7
+203.	161 (DATA4)	row: -1, col: 11 RDF: 800003c7
+row: -1, col: 11 RDF: 800003c7
+205.	159 (DATA3)	row: -1, col: 10 RDF: 800003c7
+206.	158 (DATA2)	row: -1, col: 9 RDF: 800003c7
+207.	157 (DATA1)	row: -1, col: 8 RDF: 800003c7
+
+Sorted pins:
+
+Pin A0_B1: Link strength=1784, fast_io=0, group No.=0
+Pin M: Link strength=1264, fast_io=0, group No.=0
+Pin CN: Link strength=744, fast_io=0, group No.=0
+Pin IN0: Link strength=704, fast_io=0, group No.=0
+Pin IN2: Link strength=704, fast_io=0, group No.=0
+Pin IN1: Link strength=692, fast_io=0, group No.=0
+Pin IN4: Link strength=688, fast_io=0, group No.=0
+Pin IN6: Link strength=680, fast_io=0, group No.=0
+Pin IN3: Link strength=676, fast_io=0, group No.=0
+Pin IN5: Link strength=676, fast_io=0, group No.=0
+Pin IN7: Link strength=668, fast_io=0, group No.=0
+Pin A0: Link strength=656, fast_io=0, group No.=0
+Pin A2: Link strength=656, fast_io=0, group No.=0
+Pin A1: Link strength=644, fast_io=0, group No.=0
+Pin A4: Link strength=640, fast_io=0, group No.=0
+Pin A6: Link strength=632, fast_io=0, group No.=0
+Pin A3: Link strength=628, fast_io=0, group No.=0
+Pin A5: Link strength=628, fast_io=0, group No.=0
+Pin A7: Link strength=620, fast_io=0, group No.=0
+Pin Sclk: Link strength=616, fast_io=0, group No.=0
+Pin B2: Link strength=612, fast_io=0, group No.=0
+Pin B0: Link strength=608, fast_io=0, group No.=0
+Pin B4: Link strength=604, fast_io=0, group No.=0
+Pin B6: Link strength=604, fast_io=0, group No.=0
+Pin B7: Link strength=604, fast_io=0, group No.=0
+Pin B1: Link strength=592, fast_io=0, group No.=0
+Pin B3: Link strength=584, fast_io=0, group No.=0
+Pin B5: Link strength=584, fast_io=0, group No.=0
+Pin CN4: Link strength=528, fast_io=0, group No.=0
+Pin S0: Link strength=520, fast_io=0, group No.=0
+Pin S1: Link strength=520, fast_io=0, group No.=0
+Pin S2: Link strength=520, fast_io=0, group No.=0
+Pin S3: Link strength=520, fast_io=0, group No.=0
+Pin F1: Link strength=436, fast_io=0, group No.=0
+Pin F3: Link strength=436, fast_io=0, group No.=0
+Pin F5: Link strength=428, fast_io=0, group No.=0
+Pin F7: Link strength=428, fast_io=0, group No.=0
+Pin F0: Link strength=412, fast_io=0, group No.=0
+Pin F2: Link strength=412, fast_io=0, group No.=0
+Pin F4: Link strength=404, fast_io=0, group No.=0
+Pin F6: Link strength=404, fast_io=0, group No.=0
+
+Output pin initial assignments:
+
+
+All the rest pin assignments:
+
+
+
+Layer-by-layer logic: fast_io=1
+
+Layer 0
+	A0_B1, RDF bits: 5, lab#=0
+	A0, RDF bits: 3, lab#=0
+	A1, RDF bits: 3, lab#=0
+	A2, RDF bits: 3, lab#=0
+	A3, RDF bits: 3, lab#=0
+	A4, RDF bits: 3, lab#=0
+	A5, RDF bits: 3, lab#=0
+	A6, RDF bits: 3, lab#=0
+	A7, RDF bits: 3, lab#=0
+	B0, RDF bits: 3, lab#=0
+	B1, RDF bits: 3, lab#=0
+	B2, RDF bits: 3, lab#=0
+	B3, RDF bits: 3, lab#=0
+	B4, RDF bits: 3, lab#=0
+	B5, RDF bits: 3, lab#=0
+	B6, RDF bits: 3, lab#=0
+	B7, RDF bits: 3, lab#=0
+	CN, RDF bits: 5, lab#=0
+	CN4, RDF bits: 3, lab#=0
+	F0, RDF bits: 3, lab#=0
+	F1, RDF bits: 3, lab#=0
+	F2, RDF bits: 3, lab#=0
+	F3, RDF bits: 3, lab#=0
+	F4, RDF bits: 3, lab#=0
+	F5, RDF bits: 3, lab#=0
+	F6, RDF bits: 3, lab#=0
+	F7, RDF bits: 3, lab#=0
+	IN0, RDF bits: 5, lab#=0
+	IN1, RDF bits: 5, lab#=0
+	IN2, RDF bits: 5, lab#=0
+	IN3, RDF bits: 5, lab#=0
+	IN4, RDF bits: 5, lab#=0
+	IN5, RDF bits: 5, lab#=0
+	IN6, RDF bits: 5, lab#=0
+	IN7, RDF bits: 5, lab#=0
+	M, RDF bits: 5, lab#=0
+	Sclk, RDF bits: 5, lab#=0
+	S0, RDF bits: 3, lab#=0
+	S1, RDF bits: 3, lab#=0
+	S2, RDF bits: 3, lab#=0
+	S3, RDF bits: 3, lab#=0
+
+Layer 1
+
+Logic level 1 allocation.

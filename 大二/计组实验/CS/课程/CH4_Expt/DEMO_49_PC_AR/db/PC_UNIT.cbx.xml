@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="PC_UNIT">
+		<CBX_INST_ENTRY INSTANCE_NAME="|pc_unit|BUSMUX:18|lpm_mux:$00000" CBX_FILE_NAME="mux_5qc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|pc_unit|LPM_COUNTER:14" CBX_FILE_NAME="cntr_25j.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

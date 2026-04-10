@@ -1,0 +1,45 @@
+1.数据结构定义：
+struct work_ctx {
+    struct work_struct work;  // 工作队列结构
+    int current_id;           // 标识ID
+};
+2.全局变量：
+struct delayed_work my_work;     // 延迟工作
+struct work_ctx works[10];       // 工作上下文数组
+struct task_struct *threads[10]; // 内核线程指针数组
+3.三个处理函数：
+	工作队列处理函数：
+	void work_queue_handler(struct work_struct *work) {
+		struct work_ctx *ctx = container_of(work, struct work_ctx, work);
+    		printk("work queue : %d\n", ctx->current_id); 
+	}
+	内核线程处理函数：
+	int kthread_handler(void *data) {
+    		struct work_ctx *ctx = (struct work_ctx *)data; 
+    		printk("kernel thread : %d\n", ctx->current_id);
+    		return 0;
+	}
+	延迟工作处理函数：
+	void delayed_work_handler(struct work_struct *work) {
+ 	   printk("延迟执行的任务输出\n"); 
+	}
+4.模块初始化函数 deferred_work_init
+	工作队列部分：
+		创建10个工作项，每个都有唯一ID（894-903）
+		使用 INIT_WORK初始化工作队列
+		schedule_work将工作加入系统默认工作队列
+	内核线程部分：
+		创建10个内核线程
+		kthread_create创建线程，wake_up_process启动线程
+	延迟工作部分：
+		INIT_DELAYED_WORK初始化延迟工作
+		schedule_delayed_work(&my_work, 5 * HZ)5秒后执行
+5.模块退出函数 deferred_work_exit
+	停止所有内核线程
+	清理资源
+6.三种延迟执行机制对比
+工作队列（Work Queue）：在中断下半部执行，适合延迟但不紧急的任务
+内核线程（Kernel Thread）：独立的执行上下文，适合长时间运行的任务
+延迟工作（Delayed Work）：可以指定延迟时间后执行的工作队列
+7.执行流程
+加载模块时，工作队列和内核线程会立即执行，而延迟工作会在5秒后执行。卸载模块时会清理所有资源。

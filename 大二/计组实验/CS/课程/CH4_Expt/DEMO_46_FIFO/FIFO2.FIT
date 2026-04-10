@@ -1,0 +1,249 @@
+-- MAX+plus II Compiler Fit File      
+-- Version 10.2 07/10/2002            
+-- Compiled: 08/09/2004 10:05:02      
+
+-- Copyright (C) 1988-2002 Altera Corporation
+-- Any megafunction design, and related net list (encrypted or decrypted),
+-- support information, device programming or simulation file, and any other
+-- associated documentation or information provided by Altera or a partner
+-- under Altera's Megafunction Partnership Program may be used only to
+-- program PLD devices (but not masked PLD devices) from Altera.  Any other
+-- use of such megafunction design, net list, support information, device
+-- programming or simulation file, or any other related documentation or
+-- information is prohibited for any other purpose, including, but not
+-- limited to modification, reverse engineering, de-compiling, or use with
+-- any other silicon devices, unless such use is explicitly licensed under
+-- a separate agreement with Altera or a megafunction partner.  Title to
+-- the intellectual property, including patents, copyrights, trademarks,
+-- trade secrets, or maskworks, embodied in any such megafunction design,
+-- net list, support information, device programming or simulation file, or
+-- any other related documentation or information provided by Altera or a
+-- megafunction partner, remains with Altera, the megafunction partner, or
+-- their respective licensors.  No other licenses, including any licenses
+-- needed under any third party's intellectual property, are provided herein.
+
+CHIP "fifo2"
+BEGIN
+
+    DEVICE = "EP1K100QC208-1";
+
+    "CLK"                          : INPUT_PIN  = 15     ;
+    "CLR"                          : INPUT_PIN  = 14     ;
+    "D0"                           : INPUT_PIN  = 17     ;
+    "D1"                           : INPUT_PIN  = 18     ;
+    "D2"                           : INPUT_PIN  = 24     ;
+    "D3"                           : INPUT_PIN  = 25     ;
+    "D4"                           : INPUT_PIN  = 26     ;
+    "D5"                           : INPUT_PIN  = 27     ;
+    "D6"                           : INPUT_PIN  = 28     ;
+    "D7"                           : INPUT_PIN  = 29     ;
+    "RD"                           : INPUT_PIN  = 11     ;
+    "WR"                           : INPUT_PIN  = 9      ;
+    "Q0"                           : OUTPUT_PIN = 30     ;
+    "Q1"                           : OUTPUT_PIN = 31     ;
+    "Q2"                           : OUTPUT_PIN = 36     ;
+    "Q3"                           : OUTPUT_PIN = 37     ;
+    "Q4"                           : OUTPUT_PIN = 38     ;
+    "Q5"                           : OUTPUT_PIN = 39     ;
+    "Q6"                           : OUTPUT_PIN = 40     ;
+    "Q7"                           : OUTPUT_PIN = 41     ;
+    "U0"                           : OUTPUT_PIN = 44     ;
+    "U1"                           : OUTPUT_PIN = 45     ;
+    "U2"                           : OUTPUT_PIN = 113    ;
+    "U3"                           : OUTPUT_PIN = 114    ;
+    "U4"                           : OUTPUT_PIN = 115    ;
+    "U5"                           : OUTPUT_PIN = 116    ;
+    "U6"                           : OUTPUT_PIN = 119    ;
+    "U7"                           : OUTPUT_PIN = 120    ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|b_full" : LOCATION   = LC1_C8 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|b_non_empty" : LOCATION   = LC5_C8 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|dffs0" : LOCATION   = LC8_K28;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|dffs1" : LOCATION   = LC3_L27;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|dffs2" : LOCATION   = LC5_K1 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|dffs3" : LOCATION   = LC1_K1 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|dffs4" : LOCATION   = LC5_J10;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|dffs5" : LOCATION   = LC5_I11;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|dffs6" : LOCATION   = LC5_H6 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|dffs7" : LOCATION   = LC1_H6 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|lpm_add_sub:add_sub|addcore:adder|pcarry1" : LOCATION   = LC6_K1 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|lpm_add_sub:add_sub|addcore:adder|pcarry2" : LOCATION   = LC4_K1 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|lpm_add_sub:add_sub|addcore:adder|pcarry3" : LOCATION   = LC3_K1 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|lpm_add_sub:add_sub|addcore:adder|pcarry4" : LOCATION   = LC2_K1 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|lpm_add_sub:add_sub|addcore:adder|pcarry5" : LOCATION   = LC6_H6 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|lpm_counter:59|lpm_add_sub:add_sub|addcore:adder|pcarry6" : LOCATION   = LC4_H6 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|~167~1" : LOCATION   = LC3_C8 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|~167~2" : LOCATION   = LC6_B4 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|~167~3" : LOCATION   = LC2_H6 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|~167~4" : LOCATION   = LC4_C8 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|~178~1" : LOCATION   = LC3_H6 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|~178~2" : LOCATION   = LC2_A2 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|a_fefifo:fifo_state|~178~3" : LOCATION   = LC2_C8 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:rd_ptr_msb|dffs0" : LOCATION   = LC1_C15;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:rd_ptr_msb|dffs1" : LOCATION   = LC5_C15;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:rd_ptr_msb|dffs2" : LOCATION   = LC1_C14;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:rd_ptr_msb|dffs3" : LOCATION   = LC3_C14;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:rd_ptr_msb|dffs4" : LOCATION   = LC5_C14;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:rd_ptr_msb|dffs5" : LOCATION   = LC7_C14;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:rd_ptr_msb|dffs6" : LOCATION   = LC6_C14;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:rd_ptr_msb|lpm_add_sub:add_sub|addcore:adder|:71" : LOCATION   = LC2_C14;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:rd_ptr_msb|lpm_add_sub:add_sub|addcore:adder|:75" : LOCATION   = LC4_C14;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:rd_ptr_msb|lpm_add_sub:add_sub|addcore:adder|:79" : LOCATION   = LC8_C14;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|dffs0" : LOCATION   = LC2_C17;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|dffs1" : LOCATION   = LC2_C21;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|dffs2" : LOCATION   = LC1_C23;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|dffs3" : LOCATION   = LC1_C13;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|dffs4" : LOCATION   = LC7_C13;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|dffs5" : LOCATION   = LC6_C13;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|dffs6" : LOCATION   = LC4_C13;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|dffs7" : LOCATION   = LC3_C13;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|lpm_add_sub:add_sub|addcore:adder|:125" : LOCATION   = LC2_C13;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|lpm_add_sub:add_sub|addcore:adder|:129" : LOCATION   = LC5_C13;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|lpm_counter:wr_ptr|lpm_add_sub:add_sub|addcore:adder|:137" : LOCATION   = LC8_C13;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|rd_ptr_lsb" : LOCATION   = LC4_C15;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|rd_ptr_lsb~1" : LOCATION   = LC2_C15;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|valid_rreq" : LOCATION   = LC2_B4 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|valid_wreq" : LOCATION   = LC1_A2 ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|:256" : LOCATION   = LC3_C15;
+    "Q0~fit~in1"                   : LOCATION   = LC2_H30;
+    "Q1~fit~in1"                   : LOCATION   = LC5_H32;
+    "Q2~fit~in1"                   : LOCATION   = LC7_H34;
+    "Q3~fit~in1"                   : LOCATION   = LC1_I36;
+    "Q4~fit~in1"                   : LOCATION   = LC5_I37;
+    "Q5~fit~in1"                   : LOCATION   = LC3_J39;
+    "Q6~fit~in1"                   : LOCATION   = LC6_J40;
+    "Q7~fit~in1"                   : LOCATION   = LC5_K41;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|altdpram:FIFOram|segment0_0" : LOCATION   = EC1_C  ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|altdpram:FIFOram|segment0_1" : LOCATION   = EC12_C ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|altdpram:FIFOram|segment0_2" : LOCATION   = EC4_C  ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|altdpram:FIFOram|segment0_3" : LOCATION   = EC11_C ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|altdpram:FIFOram|segment0_4" : LOCATION   = EC3_C  ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|altdpram:FIFOram|segment0_5" : LOCATION   = EC10_C ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|altdpram:FIFOram|segment0_6" : LOCATION   = EC2_C  ;
+    "|lpm_fifo:22|scfifo:scfifo_component|a_dpfifo:subfifo|altdpram:FIFOram|segment0_7" : LOCATION   = EC9_C  ;
+
+END;
+
+INTERNAL_INFO "fifo2"
+BEGIN
+	DEVICE = EP1K100QC208-1;
+    OH6R2P15 : LORAX = "1:G88R2|2:V10C23|3:HHL19R7,PA24R7C5->LC5_H6,->LC1_H6|,3:HHL19R8,PA24R8C10->LC5_I11|,3:HHL19R9,PA12R9C9->LC5_J10|,3:G2R10|4:PA23R10C27->LC8_K28|,4:PA23R10C0->LC5_K1,->LC1_K1||,3:G2R11,PA23R11C26->LC3_L27||,2:PA21R2C16->LC2_C17|,2:PA21R2C14->LC1_C15,->LC5_C15,->LC4_C15|,2:PA21R2C20->LC2_C21|,2:PA21R2C22->LC1_C23|,2:PA21R2C12->LC1_C13,->LC7_C13,->LC6_C13,->LC4_C13,->LC3_C13|,2:MWP4R2->EC12_C,->EC11_C,->EC10_C,->EC9_C|,2:LWP21R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:PA21R2C7->LC1_C8,->LC5_C8|,2:PA21R2C13->LC1_C14,->LC3_C14,->LC5_C14,->LC7_C14,->LC6_C14||";
+    OH2R2P14 : LORAX = "1:G78R2|2:V10C14|3:HHL9R7,PA8R7C5->LC5_H6,->LC1_H6|,3:HHL9R8,PA8R8C10->LC5_I11|,3:HHL9R9,PA8R9C9->LC5_J10|,3:G61R10|4:PA13R10C27->LC8_K28|,4:PA20R10C0->LC5_K1,->LC1_K1||,3:G61R11,PA20R11C26->LC3_L27||,2:PA6R2C16->LC2_C17|,2:PA6R2C14->LC1_C15,->LC5_C15,->LC4_C15|,2:PA6R2C20->LC2_C21|,2:PA6R2C22->LC1_C23|,2:PA6R2C12->LC1_C13,->LC7_C13,->LC6_C13,->LC4_C13,->LC3_C13|,2:LRP22R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MRP22R2->EC12_C,->EC11_C,->EC10_C,->EC9_C|,2:PA6R2C7->LC1_C8,->LC5_C8|,2:PA6R2C13->LC1_C14,->LC3_C14,->LC5_C14,->LC7_C14,->LC6_C14||";
+    OH3R3P17 : LORAX = "1:G89R3,V3C2,HHL21R2,LWP10R2->EC1_C|";
+    OH5R3P18 : LORAX = "1:G94R3,V9C12,HHL15R2,MWP15R2->EC12_C|";
+    OH2R4P24 : LORAX = "1:G127R4,V23C8,HHL87R2,LWP14R2->EC4_C|";
+    OH4R4P25 : LORAX = "1:G82R4,V5C24,HHL36R2,MWP1R2->EC11_C|";
+    OH2R5P26 : LORAX = "1:G78R5,V10C2,HHL13R2,LWP23R2->EC3_C|";
+    OH6R5P27 : LORAX = "1:G88R5,V10C11,HHL16R2,MWP21R2->EC10_C|";
+    OH3R6P28 : LORAX = "1:G89R6,V3C13,HHL20R2,LWP11R2->EC2_C|";
+    OH5R6P29 : LORAX = "1:G94R6,V9C24,HHL30R2,MWP23R2->EC9_C|";
+    LC1_C8  : LORAX = "1:MSW0R2C7,V1C7,HHL45R0,PA14R0C1->LC1_A2|";
+    LC5_C8  : LORAX = "1:MSW4R2C7|2:V13C7,HHL70R1,PA17R1C3->LC2_B4|,2:HHL70R2,PA17R2C14->LC1_C15||";
+    LC8_K28 : LORAX = "1:MSW7R10C27|2:V21C27|3:G135R2,PA15R2C7->LC3_C8|,3:HHR55R11,PA18R11C26->LC3_L27||,2:G135R10->OH7R10P44,3:PA5R10C0->LC6_K1,->LC4_K1|||";
+    LC3_L27 : LORAX = "1:MSW2R11C26|2:V7C26|3:G33R0,PA20R0C1->LC2_A2|,3:G33R1,PA20R1C3->LC6_B4|,3:G33R10,PA9R10C0->LC6_K1,->LC4_K1||,2:HHR31R11->OH2R11P45||";
+    LC5_K1  : LORAX = "1:MSW4R10C0|2:V12C0|3:HHL96R0,PA19R0C1->LC2_A2|,3:HHL96R1,PA19R1C3->LC6_B4||,2:HHL96R10->OH12R10P113||";
+    LC1_K1  : LORAX = "1:MSW0R10C0|2:V0C0,HHL47R2,PA12R2C7->LC4_C8,->LC2_C8|,2:HHL47R10->OH8R10P114||";
+    LC5_J10 : LORAX = "1:MSW4R9C9|2:V12C9|3:HHL60R7,PA13R7C5->LC2_H6,->LC3_H6|,3:HHL60R10,PA13R10C0->LC2_K1||,2:HHL60R9->OH12R9P115||";
+    LC5_I11 : LORAX = "1:MSW4R8C10|2:V13C10,HHL103R7,PA12R7C5->LC6_H6,->LC4_H6,->LC2_H6,->LC3_H6|,2:HHL103R8->OH12R8P116||";
+    LC5_H6  : LORAX = "1:MSW4R7C5,HHL58R7->OH12R7P119|";
+    LC1_H6  : LORAX = "1:MSW0R7C5,HHL48R7->OH8R7P120|";
+    LC3_K1  : LORAX = "1:MSW2R10C0,V6C0,HHL31R9,PA14R9C9->LC5_J10|";
+    LC2_K1  : LORAX = "1:MSW1R10C0,V3C0|2:HHL38R7,PA7R7C5->LC6_H6,->LC4_H6|,2:HHL38R8,PA7R8C10->LC5_I11||";
+    LC6_B4  : LORAX = "1:MSW5R1C3,V15C3,HHL85R2,PA5R2C7->LC4_C8|";
+    LC2_H6  : LORAX = "1:MSW2R7C4,V6C4,HHL37R2,PA8R2C7->LC4_C8|";
+    LC3_H6  : LORAX = "1:MSW2R7C5,V6C5,HHL23R2,PA3R2C7->LC2_C8|";
+    LC2_A2  : LORAX = "1:MSW2R0C0,V7C0,HHL31R2,PA24R2C7->LC2_C8|";
+    EC1_C   : LORAX = "1:RB0R2,RV31,G3R7,PA22R7C29->LC2_H30|";
+    EC12_C  : LORAX = "1:RB11R2,RV1,G50R7,PA17R7C31->LC5_H32|";
+    EC4_C   : LORAX = "1:RB3R2,RV25,G23R7,PA16R7C33->LC7_H34|";
+    EC11_C  : LORAX = "1:RB10R2,RV13,G37R8,PA16R8C35->LC1_I36|";
+    EC3_C   : LORAX = "1:RB2R2,RV37,G11R8,PA14R8C36->LC5_I37|";
+    EC10_C  : LORAX = "1:RB9R2,RV19,G20R9,PA19R9C38->LC3_J39|";
+    EC2_C   : LORAX = "1:RB1R2,RV43,G13R9,PA1R9C39->LC6_J40|";
+    EC9_C   : LORAX = "1:RB8R2,RV7,G42R10,PA0R10C40->LC5_K41|";
+    LC1_C15 : LORAX = "1:MSW0R2C14,G102R2|2:LRP16R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MRP16R2->EC12_C,->EC11_C,->EC10_C,->EC9_C|,2:PA18R2C13->LC1_C14,->LC2_C14||";
+    LC5_C15 : LORAX = "1:MSW4R2C15,G167R2|2:LRP1R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MRP1R2->EC12_C,->EC11_C,->EC10_C,->EC9_C|,2:PA1R2C13->LC1_C14,->LC2_C14||";
+    LC1_C14 : LORAX = "1:MSW1R2C12,G57R2|2:LRP24R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MRP24R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC3_C14 : LORAX = "1:MSW3R2C12,G66R2|2:MRP6R2->EC12_C,->EC11_C,->EC10_C,->EC9_C|,2:LRP6R2->EC1_C,->EC4_C,->EC3_C,->EC2_C||";
+    LC5_C14 : LORAX = "1:MSW4R2C13,G175R2|2:LRP19R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MRP19R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC7_C14 : LORAX = "1:MSW7R2C12,G188R2|2:MRP20R2->EC12_C,->EC11_C,->EC10_C,->EC9_C|,2:LRP20R2->EC1_C,->EC4_C,->EC3_C,->EC2_C||";
+    LC6_C14 : LORAX = "1:MSW5R2C13,G158R2|2:LRP14R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MRP14R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC2_C17 : LORAX = "1:MSW1R2C16,G12R2|2:PA13R2C20->LC2_C21|,2:PA13R2C22->LC1_C23|,2:PA12R2C12->LC2_C13|,2:MWP20R2->EC12_C,->EC11_C,->EC10_C,->EC9_C|,2:LWP20R2->EC1_C,->EC4_C,->EC3_C,->EC2_C||";
+    LC2_C21 : LORAX = "1:MSW1R2C20,G73R2|2:PA22R2C22->LC1_C23|,2:PA13R2C12->LC2_C13|,2:LWP22R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MWP22R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC1_C23 : LORAX = "1:MSW0R2C22,G101R2|2:PA22R2C12->LC2_C13|,2:LWP17R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MWP17R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC1_C13 : LORAX = "1:MSW0R2C13,G83R2|2:LWP1R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MWP11R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC7_C13 : LORAX = "1:MSW6R2C12,G179R2|2:LWP3R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MWP3R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC6_C13 : LORAX = "1:MSW5R2C12,G170R2|2:LWP12R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MWP12R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC4_C13 : LORAX = "1:MSW3R2C13,G28R2|2:LWP0R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MWP0R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC3_C13 : LORAX = "1:MSW2R2C13,G64R2|2:LWP16R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MWP16R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC2_C15 : LORAX = "1:MSW1R2C15,G9R2|2:LRP25R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,2:MRP25R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||";
+    LC2_B4  : LORAX = "1:MSW1R1C3,V3C3|2:G20R10|3:PA8R10C27->LC8_K28|,3:PA8R10C0->LC5_K1,->LC1_K1||,2:G20R11,PA19R11C26->LC3_L27|,2:G20R2|3:PA19R2C14->LC5_C15,->LC4_C15,->LC3_C15|,3:LRP8R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,3:MRP8R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||,2:HHL7R7,PA10R7C5->LC5_H6,->LC1_H6|,2:HHL7R8,PA10R8C10->LC5_I11|,2:HHL7R9,PA10R9C9->LC5_J10||";
+    LC1_A2  : LORAX = "1:MSW0R0C1,V0C1|2:G85R10|3:PA24R10C27->LC8_K28|,3:PA24R10C0->LC5_K1,->LC1_K1,->LC6_K1,->LC4_K1,->LC3_K1,->LC2_K1||,2:G85R11,PA13R11C26->LC3_L27|,2:G85R2|3:PA24R2C16->LC2_C17|,3:PA24R2C20->LC2_C21|,3:PA24R2C22->LC1_C23|,3:PA24R2C12->LC1_C13,->LC7_C13,->LC6_C13,->LC4_C13,->LC3_C13|,3:LWP24R2->EC1_C,->EC4_C,->EC3_C,->EC2_C|,3:MWP24R2->EC12_C,->EC11_C,->EC10_C,->EC9_C||,2:HHL42R7,PA23R7C5->LC5_H6,->LC1_H6,->LC6_H6,->LC4_H6|,2:HHL42R8,PA17R8C10->LC5_I11|,2:HHL42R9,PA17R9C9->LC5_J10||";
+    LC3_C15 : LORAX = "1:MSW2R2C15,HHL3R2,PA20R2C13->LC1_C14,->LC3_C14,->LC5_C14,->LC7_C14,->LC6_C14|";
+    LC2_H30 : LORAX = "1:MSW2R7C28,HHR17R7->OH2R7P30|";
+    LC5_H32 : LORAX = "1:MSW4R7C31,HHR58R7->OH4R7P31|";
+    LC7_H34 : LORAX = "1:MSW7R7C32,HHR83R7->OH7R7P36|";
+    LC1_I36 : LORAX = "1:MSW1R8C34,HHR34R8->OH1R8P37|";
+    LC5_I37 : LORAX = "1:MSW4R8C36,HHR103R8->OH4R8P38|";
+    LC3_J39 : LORAX = "1:MSW2R9C38,HHR14R9->OH2R9P39|";
+    LC6_J40 : LORAX = "1:MSW6R9C38,HHR100R9->OH6R9P40|";
+    LC5_K41 : LORAX = "1:MSW4R10C40,HHR96R10->OH4R10P41|";
+    OH0R1P11 : LORAX = "1:G90R1|2:V5C15,HHL10R2|3:PA7R2C14->LC1_C15|,3:PA7R2C7->LC1_C8||,2:PA18R1C3->LC6_B4,->LC2_B4||";
+    OH3R0P9 : LORAX = "1:G89R0|2:V3C25,HHL24R2,PA4R2C7->LC5_C8|,2:PA17R0C1->LC2_A2,->LC1_A2||";
+	LC1_C8  : LORAX2 = "LC2_C8, OH0R1P11, LC5_C8, LC1_C8";
+	LC5_C8  : LORAX2 = "LC4_C8, OH3R0P9, LC5_C8, LC1_C8";
+	LC8_K28 : LORAX2 = "X, LC8_K28, LC2_B4, LC1_A2";
+	LC3_L27 : LORAX2 = "LC8_K28, LC3_L27, LC2_B4, LC1_A2";
+	LC5_K1  : LORAX2 = "LC6_K1, LC5_K1, LC2_B4, LC1_A2";
+	LC1_K1  : LORAX2 = "LC4_K1, LC1_K1, LC2_B4, LC1_A2";
+	LC5_J10 : LORAX2 = "LC3_K1, LC5_J10, LC2_B4, LC1_A2";
+	LC5_I11 : LORAX2 = "LC2_K1, LC5_I11, LC2_B4, LC1_A2";
+	LC5_H6  : LORAX2 = "LC6_H6, LC5_H6, LC2_B4, LC1_A2";
+	LC1_H6  : LORAX2 = "LC4_H6, LC1_H6, LC2_B4, LC1_A2";
+	LC6_K1  : LORAX2 = "X, LC8_K28, LC3_L27, LC1_A2";
+	LC4_K1  : LORAX2 = "LC5_K1, LC3_L27, LC8_K28, LC1_A2";
+	LC3_K1  : LORAX2 = "X, LC4_K1, LC1_K1, LC1_A2";
+	LC2_K1  : LORAX2 = "LC4_K1, LC5_J10, LC1_K1, LC1_A2";
+	LC6_H6  : LORAX2 = "X, LC2_K1, LC5_I11, LC1_A2";
+	LC4_H6  : LORAX2 = "LC2_K1, LC5_H6, LC5_I11, LC1_A2";
+	LC3_C8  : LORAX2 = "X, LC8_K28, LC5_C8, LC1_C8";
+	LC6_B4  : LORAX2 = "X, LC3_L27, LC5_K1, OH0R1P11";
+	LC2_H6  : LORAX2 = "LC5_J10, LC5_I11, LC1_H6, LC5_H6";
+	LC4_C8  : LORAX2 = "LC2_H6, LC6_B4, LC3_C8, LC1_K1";
+	LC3_H6  : LORAX2 = "LC5_J10, LC5_I11, LC1_H6, LC5_H6";
+	LC2_A2  : LORAX2 = "X, LC3_L27, LC5_K1, OH3R0P9";
+	LC2_C8  : LORAX2 = "LC3_C8, LC3_H6, LC2_A2, LC1_K1";
+	LC1_C15 : LORAX2 = "LC1_C15, OH0R1P11, LC4_C15, LC5_C8";
+	LC5_C15 : LORAX2 = "LC5_C15, LC1_C15, LC4_C15, LC2_B4";
+	LC1_C14 : LORAX2 = "LC3_C15, LC1_C14, LC1_C15, LC5_C15";
+	LC3_C14 : LORAX2 = "X, LC3_C15, LC2_C14, LC3_C14";
+	LC5_C14 : LORAX2 = "LC3_C15, LC2_C14, LC5_C14, LC3_C14";
+	LC7_C14 : LORAX2 = "LC3_C15, LC4_C14, LC7_C14, LC5_C14";
+	LC6_C14 : LORAX2 = "LC3_C15, LC8_C14, LC6_C14, LC7_C14";
+	LC2_C14 : LORAX2 = "X, LC1_C14, LC5_C15, LC1_C15";
+	LC4_C14 : LORAX2 = "X, X, LC2_C14, LC3_C14";
+	LC8_C14 : LORAX2 = "X, LC2_C14, LC5_C14, LC3_C14";
+	LC2_C17 : LORAX2 = "X, X, LC2_C17, LC1_A2";
+	LC2_C21 : LORAX2 = "X, LC2_C21, LC2_C17, LC1_A2";
+	LC1_C23 : LORAX2 = "LC1_C23, LC2_C17, LC2_C21, LC1_A2";
+	LC1_C13 : LORAX2 = "X, LC2_C13, LC1_C13, LC1_A2";
+	LC7_C13 : LORAX2 = "LC2_C13, LC7_C13, LC1_C13, LC1_A2";
+	LC6_C13 : LORAX2 = "LC5_C13, LC6_C13, LC7_C13, LC1_A2";
+	LC4_C13 : LORAX2 = "X, LC8_C13, LC4_C13, LC1_A2";
+	LC3_C13 : LORAX2 = "LC8_C13, LC3_C13, LC4_C13, LC1_A2";
+	LC2_C13 : LORAX2 = "X, LC1_C23, LC2_C21, LC2_C17";
+	LC5_C13 : LORAX2 = "X, X, LC2_C13, LC1_C13";
+	LC8_C13 : LORAX2 = "LC2_C13, LC6_C13, LC7_C13, LC1_C13";
+	LC4_C15 : LORAX2 = "LC2_B4, X, X, LC4_C15";
+	LC2_C15 : LORAX2 = "X, X, X, LC4_C15";
+	LC2_B4  : LORAX2 = "X, X, OH0R1P11, LC5_C8";
+	LC1_A2  : LORAX2 = "X, X, OH3R0P9, LC1_C8";
+	LC3_C15 : LORAX2 = "X, X, LC2_B4, LC4_C15";
+	LC2_H30 : LORAX2 = "X, X, X, EC1_C";
+	LC5_H32 : LORAX2 = "X, X, X, EC12_C";
+	LC7_H34 : LORAX2 = "X, X, X, EC4_C";
+	LC1_I36 : LORAX2 = "X, X, X, EC11_C";
+	LC5_I37 : LORAX2 = "X, X, X, EC3_C";
+	LC3_J39 : LORAX2 = "X, X, X, EC10_C";
+	LC6_J40 : LORAX2 = "X, X, X, EC2_C";
+	LC5_K41 : LORAX2 = "X, X, X, EC9_C";
+END;

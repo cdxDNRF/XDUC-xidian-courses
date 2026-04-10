@@ -1,0 +1,340 @@
+Debug for fit_fastio_pin_reassign program (iteration 1):
+
+I/O delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk 	N/A	19	N/A	44	N/A	N/A
+Clr 	N/A	10	N/A	35	N/A	N/A
+Pre 	N/A	13	N/A	38	N/A	N/A
+Ena 	N/A	N/A	8	N/A	N/A	N/A
+Ald 	N/A	13	N/A	38	N/A	N/A
+OE  	N/A	N/A	N/A	35	N/A	N/A
+Cin 	N/A	N/A	N/A	N/A	N/A	N/A
+Casc	N/A	N/A	N/A	N/A	N/A	N/A
+Pin 	5	N/A	33	N/A	N/A	N/A
+A   	N/A	N/A	8	35	N/A	N/A
+B   	N/A	N/A	N/A	N/A	N/A	N/A
+C   	N/A	N/A	N/A	N/A	N/A	N/A
+D   	N/A	N/A	N/A	N/A	N/A	N/A
+
+Global clock delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk :	N/A	14	18	N/A	18	N/A
+Clr :	N/A	16	N/A	N/A	20	N/A
+Pre :	N/A	16	N/A	N/A	20	N/A
+Ena :	N/A	N/A	N/A	N/A	N/A	N/A
+Ald :	N/A	16	N/A	N/A	20	N/A
+OE  :	N/A	N/A	N/A	N/A	N/A	N/A
+Cin :	9	N/A	1	N/A	1	11
+Casc:	4	N/A	N/A	N/A	N/A	6
+Pin :	N/A	N/A	N/A	N/A	N/A	N/A
+A   :	11	N/A	3	N/A	4	13
+B   :	10	N/A	2	N/A	4	12
+C   :	9	N/A	1	N/A	N/A	11
+D   :	8	N/A	0	N/A	N/A	10
+
+I/O delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk 	N/A	19	N/A	44	N/A	N/A
+Clr 	N/A	10	N/A	35	N/A	N/A
+Pre 	N/A	13	N/A	38	N/A	N/A
+Ena 	N/A	N/A	8	N/A	N/A	N/A
+Ald 	N/A	13	N/A	38	N/A	N/A
+OE  	N/A	N/A	N/A	35	N/A	N/A
+Cin 	N/A	N/A	N/A	N/A	N/A	N/A
+Casc	N/A	N/A	N/A	N/A	N/A	N/A
+Pin 	5	N/A	33	N/A	N/A	N/A
+A   	N/A	N/A	8	35	N/A	N/A
+B   	N/A	N/A	N/A	N/A	N/A	N/A
+C   	N/A	N/A	N/A	N/A	N/A	N/A
+D   	N/A	N/A	N/A	N/A	N/A	N/A
+
+Global clock delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk :	N/A	14	18	N/A	18	N/A
+Clr :	N/A	16	N/A	N/A	20	N/A
+Pre :	N/A	16	N/A	N/A	20	N/A
+Ena :	N/A	N/A	N/A	N/A	N/A	N/A
+Ald :	N/A	16	N/A	N/A	20	N/A
+OE  :	N/A	N/A	N/A	N/A	N/A	N/A
+Cin :	9	N/A	1	N/A	1	11
+Casc:	4	N/A	N/A	N/A	N/A	6
+Pin :	N/A	N/A	N/A	N/A	N/A	N/A
+A   :	11	N/A	3	N/A	4	13
+B   :	10	N/A	2	N/A	4	12
+C   :	9	N/A	1	N/A	N/A	11
+D   :	8	N/A	0	N/A	N/A	10
+
+Threshold are: for Tsu - 6.700000ns and for Tco - 15.900000ns
+Global Tsu=-1(-1.000000), Tco=-1(-1.000000)
+
+
+Input/output cells:
+	CLK1 -> 182 : IN
+	RST1 -> 144 : IN
+	S0 -> 143 : IN
+	T1 -> 121 : OUT
+	T2 -> 122 : OUT
+	T3 -> 125 : OUT
+	T4 -> 126 : OUT
+
+Set clique dont_touch:
+
+Cell: CLK1, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: RST1, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: S0, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: T1, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: T2, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: T3, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: T4, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: :1, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: :3, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: :4, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: :5, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: :16, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: :18, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |21mux:35|~5~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+
+
+Virtual pin individual set-up and clock-to-output times:
+For pin CLK1 delays are: tsu=-1, tco=-1;
+For pin RST1 delays are: tsu=-1, tco=-1;
+For pin S0 delays are: tsu=-1, tco=-1;
+For pin T1 delays are: tsu=-1, tco=-1;
+For pin T2 delays are: tsu=-1, tco=-1;
+For pin T3 delays are: tsu=-1, tco=-1;
+For pin T4 delays are: tsu=-1, tco=-1;
+
+
+Cells driven by pins
+	:18 is driven by CLK1
+	:1 is driven by RST1
+	:3 is driven by RST1
+	:4 is driven by RST1
+	:5 is driven by RST1
+	:16 is driven by RST1
+	:18 is driven by S0
+	|21mux:35|~5~1 is driven by S0
+
+
+Cells driving pins
+	:3 drives T1
+	:1 drives T2
+	:4 drives T3
+	:5 drives T4
+
+
+FAST I/O assignement after cleaning up:
+CLK1: fast_io=0
+RST1: fast_io=0
+S0: fast_io=0
+T1: fast_io=0
+T2: fast_io=0
+T3: fast_io=0
+T4: fast_io=0
+
+
+Layer-by-layer logic: fast_io=0
+
+Layer 0
+	CLK1, RDF bits: 5, lab#=0
+	RST1, RDF bits: 5, lab#=0
+	S0, RDF bits: 5, lab#=0
+	T1, RDF bits: 3, lab#=0
+	T2, RDF bits: 3, lab#=0
+	T3, RDF bits: 3, lab#=0
+	T4, RDF bits: 3, lab#=0
+
+Layer 1
+	:1, RDF bits: 210, lab#=0
+	:3, RDF bits: 210, lab#=0
+	:4, RDF bits: 210, lab#=0
+	:5, RDF bits: 210, lab#=0
+	:16, RDF bits: 210, lab#=0
+	:18, RDF bits: 50, lab#=0
+	|21mux:35|~5~1, RDF bits: 1050, lab#=0
+
+
+Physical pins available:
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: -1, col: 0 RDF: 800003c7
+row: -1, col: 1 RDF: 800003c7
+row: -1, col: 2 RDF: 800003c7
+row: -1, col: 3 RDF: 800003c7
+row: -1, col: 4 RDF: 800003c7
+row: -1, col: 5 RDF: 800003c7
+row: -1, col: 6 RDF: 800003c7
+row: -1, col: 7 RDF: 800003c7
+row: -1, col: 8 RDF: 800003c7
+row: -1, col: 12 RDF: 800003c7
+row: -1, col: 13 RDF: 800003c7
+row: -1, col: 14 RDF: 800003c7
+row: -1, col: 15 RDF: 800003c7
+row: -1, col: 17 RDF: 800003c7
+row: -1, col: 18 RDF: 800003c7
+row: -1, col: 20 RDF: 800003c7
+row: -1, col: 22 RDF: 800003c7
+row: -1, col: 23 RDF: 800003c7
+row: -1, col: 24 RDF: 800003c7
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: -1 RDF: 4000d
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: 26 RDF: 800003c7
+row: -1, col: 27 RDF: 800003c7
+row: -1, col: 28 RDF: 800003c7
+row: -1, col: 29 RDF: 800003c7
+row: -1, col: 30 RDF: 800003c7
+row: -1, col: 31 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 33 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+94.	62 (LOCK)	row: -1, col: 35 RDF: 800003c7
+row: -1, col: 39 RDF: 800003c7
+row: -1, col: 39 RDF: 800003c7
+row: -1, col: 41 RDF: 800003c7
+row: -1, col: 42 RDF: 800003c7
+row: -1, col: 44 RDF: 800003c7
+row: -1, col: 47 RDF: 800003c7
+row: -1, col: 50 RDF: 800003c7
+row: -1, col: 51 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+137.	19 (INIT_DONE)	row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+140.	16 (RDYnBUSY)	row: 3, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+146.	10 (CLKUSR)	row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+156.	208 (nCS)	row: -1, col: 51 RDF: 800003c7
+157.	207 (CS)	row: -1, col: 50 RDF: 800003c7
+158.	206 (nWS)	row: -1, col: 49 RDF: 800003c7
+row: -1, col: 49 RDF: 800003c7
+160.	204 (nRS)	row: -1, col: 48 RDF: 800003c7
+row: -1, col: 47 RDF: 800003c7
+row: -1, col: 46 RDF: 800003c7
+row: -1, col: 45 RDF: 800003c7
+row: -1, col: 44 RDF: 800003c7
+row: -1, col: 43 RDF: 800003c7
+row: -1, col: 42 RDF: 800003c7
+row: -1, col: 40 RDF: 800003c7
+row: -1, col: 38 RDF: 800003c7
+row: -1, col: 37 RDF: 800003c7
+row: -1, col: 36 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 29 RDF: 800003c7
+row: -1, col: 27 RDF: 800003c7
+178.	186 (DEV_OE)	row: -1, col: 26 RDF: 800003c7
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: -1 RDF: d
+row: -1, col: -1 RDF: 4601080d
+184.	180 (DEV_CLRn)	row: -1, col: 25 RDF: 800003c7
+row: -1, col: 24 RDF: 800003c7
+row: -1, col: 23 RDF: 800003c7
+row: -1, col: 22 RDF: 800003c7
+row: -1, col: 21 RDF: 800003c7
+row: -1, col: 21 RDF: 800003c7
+row: -1, col: 20 RDF: 800003c7
+row: -1, col: 19 RDF: 800003c7
+row: -1, col: 18 RDF: 800003c7
+row: -1, col: 17 RDF: 800003c7
+row: -1, col: 16 RDF: 800003c7
+row: -1, col: 15 RDF: 800003c7
+198.	166 (DATA7)	row: -1, col: 14 RDF: 800003c7
+200.	164 (DATA6)	row: -1, col: 13 RDF: 800003c7
+row: -1, col: 13 RDF: 800003c7
+202.	162 (DATA5)	row: -1, col: 12 RDF: 800003c7
+203.	161 (DATA4)	row: -1, col: 11 RDF: 800003c7
+row: -1, col: 11 RDF: 800003c7
+205.	159 (DATA3)	row: -1, col: 10 RDF: 800003c7
+206.	158 (DATA2)	row: -1, col: 9 RDF: 800003c7
+207.	157 (DATA1)	row: -1, col: 8 RDF: 800003c7
+
+Sorted pins:
+
+Pin RST1: Link strength=320, fast_io=0, group No.=0
+Pin CLK1: Link strength=224, fast_io=0, group No.=0
+Pin S0: Link strength=224, fast_io=0, group No.=0
+Pin T3: Link strength=224, fast_io=0, group No.=0
+Pin T1: Link strength=208, fast_io=0, group No.=0
+Pin T2: Link strength=208, fast_io=0, group No.=0
+Pin T4: Link strength=192, fast_io=0, group No.=0
+
+Output pin initial assignments:
+
+
+All the rest pin assignments:
+
+
+
+Layer-by-layer logic: fast_io=1
+
+Layer 0
+	CLK1, RDF bits: 5, lab#=0
+	RST1, RDF bits: 5, lab#=0
+	S0, RDF bits: 5, lab#=0
+	T1, RDF bits: 3, lab#=0
+	T2, RDF bits: 3, lab#=0
+	T3, RDF bits: 3, lab#=0
+	T4, RDF bits: 3, lab#=0
+
+Layer 1
+
+Logic level 1 allocation.

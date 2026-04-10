@@ -1,0 +1,89 @@
+NDB006
+The number of symbol table entries is: 3
+The length of the symbol table is: 33
+
+Index Hierarchy Path
+----- --------------
+!	&null_hpath&
+.	|74139:5|
+8	|74139:6|
+
+The number of name info structs is : 75
+
+InsOrder BitField SymTableIndex NextSyn SynParent Loc ChainType NextChain ChainParent FanOut DirExp ParExp ShareExp NodeName
+-------- -------- ------------- ------- --------- --- --------- --------- ----------- ------ ------ ------ -------- --------
+"	IGdW	!	:16	";
+#	IGdW	!	:17	">
+$	IGdW	!	:18	"=
+%	Ky'E	!	1	2	:19	"?
+&	Ky'E	!	1	3	:20	"A
+'	IGdW	!	:21	"B
+(	Ky'E	!	1	4	:22	"@
+)	IGdW	!	:30	"<
+*	Ky&|	!	6	(	?	@	A	C	D	I0	m
++	Ky&|	!	6	(	?	@	A	C	D	I1	p
+,	Ky&|	!	3	%	&	l	I2	q
+-	Ky&|	!	3	%	&	l	I3	r
+.	IGdq	!	LDR0	w
+/	IGdq	!	LDR1	v
+0	IGdq	!	LDR2	u
+1	Ky&|	!	3	?	@	A	LDRI	o
+2	IGdq	!	R0_B	x
+3	IGdq	!	R1_B	y
+4	IGdq	!	R2_B	z
+5	Ky&|	!	3	(	C	D	RD_B	n
+6	Ky&|	!	1	l	RJ_B	t
+7	Ky&|	!	3	%	&	l	RS_B	s
+8	IGdW	.	:10	"d
+9	IGdW	.	:11	"c
+:	IGdW	.	:12	"b
+;	IGdW	.	:13	"a
+<	IGdW	.	:14	"`
+=	IGdW	.	:15	"_
+>	IGdW	.	:16	"^
+?	L)p?	.	J	1	.	:33	"V
+@	L)p?	.	K	1	/	:34	"W
+A	L)p?	.	L	1	0	:35	"X
+B	IVOQ	.	M	:36	"Y
+C	L)p?	.	N	1	%	:37	"Z
+D	L)p?	.	O	1	&	:38	"[
+E	IVOQ	.	P	:39	"\
+F	IVOQ	.	Q	:40	"]
+G	IGdW	.	:7	"g
+H	IGdW	.	:8	"f
+I	IGdW	.	:9	"e
+J	INv_	.	?	Y10N	"V
+K	INv_	.	@	Y11N	"W
+L	INv_	.	A	Y12N	"X
+M	INu}	.	B	Y13N	"Y
+N	INv_	.	C	Y20N	"Z
+O	INv_	.	D	Y21N	"[
+P	INu}	.	E	Y22N	"\
+Q	INu}	.	F	Y23N	"]
+R	IGdW	8	:10	#+
+S	IGdW	8	:11	#*
+T	IGdW	8	:12	#)
+U	IGdW	8	:13	#(
+V	IGdW	8	:14	#'
+W	IGdW	8	:15	#&
+X	IGdW	8	:16	#%
+Y	IVOQ	8	d	:33	"{
+Z	IVOQ	8	e	:34	"|
+[	IVOQ	8	f	:35	"}
+\	IVOQ	8	g	:36	"~
+]	IVOQ	8	h	:37	#!
+^	IVOQ	8	i	:38	#"
+_	IVOQ	8	j	:39	##
+`	IVOQ	8	k	:40	#$
+a	IGdW	8	:7	#.
+b	IGdW	8	:8	#-
+c	IGdW	8	:9	#,
+d	INu}	8	Y	Y10N	"{
+e	INu}	8	Z	Y11N	"|
+f	INu}	8	[	Y12N	"}
+g	INu}	8	\	Y13N	"~
+h	INu}	8	]	Y20N	#!
+i	INu}	8	^	Y21N	#"
+j	INu}	8	_	Y22N	##
+k	INu}	8	`	Y23N	#$
+l	Kx(k	!	1	(	~22~1	$4

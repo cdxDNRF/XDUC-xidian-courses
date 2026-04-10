@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Fri Nov 17 10:51:58 2017
+Quartus II Version : 9.0 Build 132 02/25/2009 SJ Full Version
+Revision Name : RAM_DP1
+Top-level Entity Name : ram_dp1
+Family : Cyclone III
+Total logic elements : 163
+    Total combinational functions : 149
+    Dedicated logic registers : 99
+Total registers : 99
+Total pins : 26
+Total virtual pins : 0
+Total memory bits : 2,048
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

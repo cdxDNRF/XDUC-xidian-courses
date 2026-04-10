@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Tue Jan 16 09:17:17 2018
+Quartus II Version : 9.0 Build 132 02/25/2009 SJ Full Version
+Revision Name : CPU8
+Top-level Entity Name : CPU8
+Family : Cyclone III
+Total logic elements : 1,003
+    Total combinational functions : 980
+    Dedicated logic registers : 200
+Total registers : 200
+Total pins : 51
+Total virtual pins : 0
+Total memory bits : 3,584
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

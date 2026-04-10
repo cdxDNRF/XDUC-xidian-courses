@@ -1,0 +1,2158 @@
+-- Copyright (C) 1991-2005 Altera Corporation
+-- Your use of Altera Corporation's design tools, logic functions 
+-- and other software and tools, and its AMPP partner logic 
+-- functions, and any output files any of the foregoing 
+-- (including device programming or simulation files), and any 
+-- associated documentation or information are expressly subject 
+-- to the terms and conditions of the Altera Program License 
+-- Subscription Agreement, Altera MegaCore Function License 
+-- Agreement, or other applicable license agreement, including, 
+-- without limitation, that your use is for the sole purpose of 
+-- programming logic devices manufactured by Altera and sold by 
+-- Altera or its authorized distributors.  Please refer to the 
+-- applicable agreement for further details.
+--K1_q_a[7] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_a[7] at M4K_X17_Y15
+--RAM Block Operation Mode: True Dual-Port
+--Port A Depth: 256, Port A Width: 8, Port B Depth: 256, Port B Width: 8
+--Port A Logical Depth: 256, Port A Logical Width: 8, Port B Logical Depth: 256, Port B Logical Width: 8
+--Port A Input: Registered, Port A Output: Un-registered, Port B Input: Registered, Port B Output: Un-registered
+K1_q_a[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_a[7]_PORT_A_data_in_reg = DFFE(K1_q_a[7]_PORT_A_data_in, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_a[7]_PORT_B_data_in_reg = DFFE(K1_q_a[7]_PORT_B_data_in, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_a[7]_PORT_A_address_reg = DFFE(K1_q_a[7]_PORT_A_address, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_a[7]_PORT_B_address_reg = DFFE(K1_q_a[7]_PORT_B_address, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_write_enable = WE;
+K1_q_a[7]_PORT_A_write_enable_reg = DFFE(K1_q_a[7]_PORT_A_write_enable, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_write_enable = L1L2;
+K1_q_a[7]_PORT_B_write_enable_reg = DFFE(K1_q_a[7]_PORT_B_write_enable, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_clock_0 = GLOBAL(RAM);
+K1_q_a[7]_clock_1 = GLOBAL(A1L47);
+K1_q_a[7]_PORT_A_data_out = MEMORY(K1_q_a[7]_PORT_A_data_in_reg, K1_q_a[7]_PORT_B_data_in_reg, K1_q_a[7]_PORT_A_address_reg, K1_q_a[7]_PORT_B_address_reg, K1_q_a[7]_PORT_A_write_enable_reg, K1_q_a[7]_PORT_B_write_enable_reg, , , K1_q_a[7]_clock_0, K1_q_a[7]_clock_1, , , , );
+K1_q_a[7] = K1_q_a[7]_PORT_A_data_out[0];
+
+--K1_q_b[7] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_b[7] at M4K_X17_Y15
+K1_q_b[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_b[7]_PORT_A_data_in_reg = DFFE(K1_q_b[7]_PORT_A_data_in, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_b[7]_PORT_B_data_in_reg = DFFE(K1_q_b[7]_PORT_B_data_in, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_b[7]_PORT_A_address_reg = DFFE(K1_q_b[7]_PORT_A_address, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_b[7]_PORT_B_address_reg = DFFE(K1_q_b[7]_PORT_B_address, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_write_enable = WE;
+K1_q_b[7]_PORT_A_write_enable_reg = DFFE(K1_q_b[7]_PORT_A_write_enable, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_write_enable = L1L2;
+K1_q_b[7]_PORT_B_write_enable_reg = DFFE(K1_q_b[7]_PORT_B_write_enable, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_clock_0 = GLOBAL(RAM);
+K1_q_b[7]_clock_1 = GLOBAL(A1L47);
+K1_q_b[7]_PORT_B_data_out = MEMORY(K1_q_b[7]_PORT_A_data_in_reg, K1_q_b[7]_PORT_B_data_in_reg, K1_q_b[7]_PORT_A_address_reg, K1_q_b[7]_PORT_B_address_reg, K1_q_b[7]_PORT_A_write_enable_reg, K1_q_b[7]_PORT_B_write_enable_reg, , , K1_q_b[7]_clock_0, K1_q_b[7]_clock_1, , , , );
+K1_q_b[7] = K1_q_b[7]_PORT_B_data_out[0];
+
+--K1_q_a[0] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_a[0] at M4K_X17_Y15
+K1_q_a[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_a[7]_PORT_A_data_in_reg = DFFE(K1_q_a[7]_PORT_A_data_in, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_a[7]_PORT_B_data_in_reg = DFFE(K1_q_a[7]_PORT_B_data_in, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_a[7]_PORT_A_address_reg = DFFE(K1_q_a[7]_PORT_A_address, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_a[7]_PORT_B_address_reg = DFFE(K1_q_a[7]_PORT_B_address, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_write_enable = WE;
+K1_q_a[7]_PORT_A_write_enable_reg = DFFE(K1_q_a[7]_PORT_A_write_enable, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_write_enable = L1L2;
+K1_q_a[7]_PORT_B_write_enable_reg = DFFE(K1_q_a[7]_PORT_B_write_enable, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_clock_0 = GLOBAL(RAM);
+K1_q_a[7]_clock_1 = GLOBAL(A1L47);
+K1_q_a[7]_PORT_A_data_out = MEMORY(K1_q_a[7]_PORT_A_data_in_reg, K1_q_a[7]_PORT_B_data_in_reg, K1_q_a[7]_PORT_A_address_reg, K1_q_a[7]_PORT_B_address_reg, K1_q_a[7]_PORT_A_write_enable_reg, K1_q_a[7]_PORT_B_write_enable_reg, , , K1_q_a[7]_clock_0, K1_q_a[7]_clock_1, , , , );
+K1_q_a[0] = K1_q_a[7]_PORT_A_data_out[7];
+
+--K1_q_a[1] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_a[1] at M4K_X17_Y15
+K1_q_a[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_a[7]_PORT_A_data_in_reg = DFFE(K1_q_a[7]_PORT_A_data_in, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_a[7]_PORT_B_data_in_reg = DFFE(K1_q_a[7]_PORT_B_data_in, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_a[7]_PORT_A_address_reg = DFFE(K1_q_a[7]_PORT_A_address, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_a[7]_PORT_B_address_reg = DFFE(K1_q_a[7]_PORT_B_address, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_write_enable = WE;
+K1_q_a[7]_PORT_A_write_enable_reg = DFFE(K1_q_a[7]_PORT_A_write_enable, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_write_enable = L1L2;
+K1_q_a[7]_PORT_B_write_enable_reg = DFFE(K1_q_a[7]_PORT_B_write_enable, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_clock_0 = GLOBAL(RAM);
+K1_q_a[7]_clock_1 = GLOBAL(A1L47);
+K1_q_a[7]_PORT_A_data_out = MEMORY(K1_q_a[7]_PORT_A_data_in_reg, K1_q_a[7]_PORT_B_data_in_reg, K1_q_a[7]_PORT_A_address_reg, K1_q_a[7]_PORT_B_address_reg, K1_q_a[7]_PORT_A_write_enable_reg, K1_q_a[7]_PORT_B_write_enable_reg, , , K1_q_a[7]_clock_0, K1_q_a[7]_clock_1, , , , );
+K1_q_a[1] = K1_q_a[7]_PORT_A_data_out[6];
+
+--K1_q_a[2] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_a[2] at M4K_X17_Y15
+K1_q_a[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_a[7]_PORT_A_data_in_reg = DFFE(K1_q_a[7]_PORT_A_data_in, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_a[7]_PORT_B_data_in_reg = DFFE(K1_q_a[7]_PORT_B_data_in, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_a[7]_PORT_A_address_reg = DFFE(K1_q_a[7]_PORT_A_address, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_a[7]_PORT_B_address_reg = DFFE(K1_q_a[7]_PORT_B_address, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_write_enable = WE;
+K1_q_a[7]_PORT_A_write_enable_reg = DFFE(K1_q_a[7]_PORT_A_write_enable, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_write_enable = L1L2;
+K1_q_a[7]_PORT_B_write_enable_reg = DFFE(K1_q_a[7]_PORT_B_write_enable, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_clock_0 = GLOBAL(RAM);
+K1_q_a[7]_clock_1 = GLOBAL(A1L47);
+K1_q_a[7]_PORT_A_data_out = MEMORY(K1_q_a[7]_PORT_A_data_in_reg, K1_q_a[7]_PORT_B_data_in_reg, K1_q_a[7]_PORT_A_address_reg, K1_q_a[7]_PORT_B_address_reg, K1_q_a[7]_PORT_A_write_enable_reg, K1_q_a[7]_PORT_B_write_enable_reg, , , K1_q_a[7]_clock_0, K1_q_a[7]_clock_1, , , , );
+K1_q_a[2] = K1_q_a[7]_PORT_A_data_out[5];
+
+--K1_q_a[3] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_a[3] at M4K_X17_Y15
+K1_q_a[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_a[7]_PORT_A_data_in_reg = DFFE(K1_q_a[7]_PORT_A_data_in, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_a[7]_PORT_B_data_in_reg = DFFE(K1_q_a[7]_PORT_B_data_in, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_a[7]_PORT_A_address_reg = DFFE(K1_q_a[7]_PORT_A_address, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_a[7]_PORT_B_address_reg = DFFE(K1_q_a[7]_PORT_B_address, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_write_enable = WE;
+K1_q_a[7]_PORT_A_write_enable_reg = DFFE(K1_q_a[7]_PORT_A_write_enable, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_write_enable = L1L2;
+K1_q_a[7]_PORT_B_write_enable_reg = DFFE(K1_q_a[7]_PORT_B_write_enable, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_clock_0 = GLOBAL(RAM);
+K1_q_a[7]_clock_1 = GLOBAL(A1L47);
+K1_q_a[7]_PORT_A_data_out = MEMORY(K1_q_a[7]_PORT_A_data_in_reg, K1_q_a[7]_PORT_B_data_in_reg, K1_q_a[7]_PORT_A_address_reg, K1_q_a[7]_PORT_B_address_reg, K1_q_a[7]_PORT_A_write_enable_reg, K1_q_a[7]_PORT_B_write_enable_reg, , , K1_q_a[7]_clock_0, K1_q_a[7]_clock_1, , , , );
+K1_q_a[3] = K1_q_a[7]_PORT_A_data_out[4];
+
+--K1_q_a[4] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_a[4] at M4K_X17_Y15
+K1_q_a[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_a[7]_PORT_A_data_in_reg = DFFE(K1_q_a[7]_PORT_A_data_in, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_a[7]_PORT_B_data_in_reg = DFFE(K1_q_a[7]_PORT_B_data_in, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_a[7]_PORT_A_address_reg = DFFE(K1_q_a[7]_PORT_A_address, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_a[7]_PORT_B_address_reg = DFFE(K1_q_a[7]_PORT_B_address, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_write_enable = WE;
+K1_q_a[7]_PORT_A_write_enable_reg = DFFE(K1_q_a[7]_PORT_A_write_enable, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_write_enable = L1L2;
+K1_q_a[7]_PORT_B_write_enable_reg = DFFE(K1_q_a[7]_PORT_B_write_enable, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_clock_0 = GLOBAL(RAM);
+K1_q_a[7]_clock_1 = GLOBAL(A1L47);
+K1_q_a[7]_PORT_A_data_out = MEMORY(K1_q_a[7]_PORT_A_data_in_reg, K1_q_a[7]_PORT_B_data_in_reg, K1_q_a[7]_PORT_A_address_reg, K1_q_a[7]_PORT_B_address_reg, K1_q_a[7]_PORT_A_write_enable_reg, K1_q_a[7]_PORT_B_write_enable_reg, , , K1_q_a[7]_clock_0, K1_q_a[7]_clock_1, , , , );
+K1_q_a[4] = K1_q_a[7]_PORT_A_data_out[3];
+
+--K1_q_a[5] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_a[5] at M4K_X17_Y15
+K1_q_a[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_a[7]_PORT_A_data_in_reg = DFFE(K1_q_a[7]_PORT_A_data_in, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_a[7]_PORT_B_data_in_reg = DFFE(K1_q_a[7]_PORT_B_data_in, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_a[7]_PORT_A_address_reg = DFFE(K1_q_a[7]_PORT_A_address, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_a[7]_PORT_B_address_reg = DFFE(K1_q_a[7]_PORT_B_address, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_write_enable = WE;
+K1_q_a[7]_PORT_A_write_enable_reg = DFFE(K1_q_a[7]_PORT_A_write_enable, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_write_enable = L1L2;
+K1_q_a[7]_PORT_B_write_enable_reg = DFFE(K1_q_a[7]_PORT_B_write_enable, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_clock_0 = GLOBAL(RAM);
+K1_q_a[7]_clock_1 = GLOBAL(A1L47);
+K1_q_a[7]_PORT_A_data_out = MEMORY(K1_q_a[7]_PORT_A_data_in_reg, K1_q_a[7]_PORT_B_data_in_reg, K1_q_a[7]_PORT_A_address_reg, K1_q_a[7]_PORT_B_address_reg, K1_q_a[7]_PORT_A_write_enable_reg, K1_q_a[7]_PORT_B_write_enable_reg, , , K1_q_a[7]_clock_0, K1_q_a[7]_clock_1, , , , );
+K1_q_a[5] = K1_q_a[7]_PORT_A_data_out[2];
+
+--K1_q_a[6] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_a[6] at M4K_X17_Y15
+K1_q_a[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_a[7]_PORT_A_data_in_reg = DFFE(K1_q_a[7]_PORT_A_data_in, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_a[7]_PORT_B_data_in_reg = DFFE(K1_q_a[7]_PORT_B_data_in, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_a[7]_PORT_A_address_reg = DFFE(K1_q_a[7]_PORT_A_address, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_a[7]_PORT_B_address_reg = DFFE(K1_q_a[7]_PORT_B_address, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_PORT_A_write_enable = WE;
+K1_q_a[7]_PORT_A_write_enable_reg = DFFE(K1_q_a[7]_PORT_A_write_enable, K1_q_a[7]_clock_0, , , );
+K1_q_a[7]_PORT_B_write_enable = L1L2;
+K1_q_a[7]_PORT_B_write_enable_reg = DFFE(K1_q_a[7]_PORT_B_write_enable, K1_q_a[7]_clock_1, , , );
+K1_q_a[7]_clock_0 = GLOBAL(RAM);
+K1_q_a[7]_clock_1 = GLOBAL(A1L47);
+K1_q_a[7]_PORT_A_data_out = MEMORY(K1_q_a[7]_PORT_A_data_in_reg, K1_q_a[7]_PORT_B_data_in_reg, K1_q_a[7]_PORT_A_address_reg, K1_q_a[7]_PORT_B_address_reg, K1_q_a[7]_PORT_A_write_enable_reg, K1_q_a[7]_PORT_B_write_enable_reg, , , K1_q_a[7]_clock_0, K1_q_a[7]_clock_1, , , , );
+K1_q_a[6] = K1_q_a[7]_PORT_A_data_out[1];
+
+--K1_q_b[0] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_b[0] at M4K_X17_Y15
+K1_q_b[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_b[7]_PORT_A_data_in_reg = DFFE(K1_q_b[7]_PORT_A_data_in, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_b[7]_PORT_B_data_in_reg = DFFE(K1_q_b[7]_PORT_B_data_in, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_b[7]_PORT_A_address_reg = DFFE(K1_q_b[7]_PORT_A_address, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_b[7]_PORT_B_address_reg = DFFE(K1_q_b[7]_PORT_B_address, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_write_enable = WE;
+K1_q_b[7]_PORT_A_write_enable_reg = DFFE(K1_q_b[7]_PORT_A_write_enable, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_write_enable = L1L2;
+K1_q_b[7]_PORT_B_write_enable_reg = DFFE(K1_q_b[7]_PORT_B_write_enable, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_clock_0 = GLOBAL(RAM);
+K1_q_b[7]_clock_1 = GLOBAL(A1L47);
+K1_q_b[7]_PORT_B_data_out = MEMORY(K1_q_b[7]_PORT_A_data_in_reg, K1_q_b[7]_PORT_B_data_in_reg, K1_q_b[7]_PORT_A_address_reg, K1_q_b[7]_PORT_B_address_reg, K1_q_b[7]_PORT_A_write_enable_reg, K1_q_b[7]_PORT_B_write_enable_reg, , , K1_q_b[7]_clock_0, K1_q_b[7]_clock_1, , , , );
+K1_q_b[0] = K1_q_b[7]_PORT_B_data_out[7];
+
+--K1_q_b[1] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_b[1] at M4K_X17_Y15
+K1_q_b[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_b[7]_PORT_A_data_in_reg = DFFE(K1_q_b[7]_PORT_A_data_in, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_b[7]_PORT_B_data_in_reg = DFFE(K1_q_b[7]_PORT_B_data_in, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_b[7]_PORT_A_address_reg = DFFE(K1_q_b[7]_PORT_A_address, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_b[7]_PORT_B_address_reg = DFFE(K1_q_b[7]_PORT_B_address, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_write_enable = WE;
+K1_q_b[7]_PORT_A_write_enable_reg = DFFE(K1_q_b[7]_PORT_A_write_enable, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_write_enable = L1L2;
+K1_q_b[7]_PORT_B_write_enable_reg = DFFE(K1_q_b[7]_PORT_B_write_enable, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_clock_0 = GLOBAL(RAM);
+K1_q_b[7]_clock_1 = GLOBAL(A1L47);
+K1_q_b[7]_PORT_B_data_out = MEMORY(K1_q_b[7]_PORT_A_data_in_reg, K1_q_b[7]_PORT_B_data_in_reg, K1_q_b[7]_PORT_A_address_reg, K1_q_b[7]_PORT_B_address_reg, K1_q_b[7]_PORT_A_write_enable_reg, K1_q_b[7]_PORT_B_write_enable_reg, , , K1_q_b[7]_clock_0, K1_q_b[7]_clock_1, , , , );
+K1_q_b[1] = K1_q_b[7]_PORT_B_data_out[6];
+
+--K1_q_b[2] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_b[2] at M4K_X17_Y15
+K1_q_b[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_b[7]_PORT_A_data_in_reg = DFFE(K1_q_b[7]_PORT_A_data_in, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_b[7]_PORT_B_data_in_reg = DFFE(K1_q_b[7]_PORT_B_data_in, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_b[7]_PORT_A_address_reg = DFFE(K1_q_b[7]_PORT_A_address, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_b[7]_PORT_B_address_reg = DFFE(K1_q_b[7]_PORT_B_address, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_write_enable = WE;
+K1_q_b[7]_PORT_A_write_enable_reg = DFFE(K1_q_b[7]_PORT_A_write_enable, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_write_enable = L1L2;
+K1_q_b[7]_PORT_B_write_enable_reg = DFFE(K1_q_b[7]_PORT_B_write_enable, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_clock_0 = GLOBAL(RAM);
+K1_q_b[7]_clock_1 = GLOBAL(A1L47);
+K1_q_b[7]_PORT_B_data_out = MEMORY(K1_q_b[7]_PORT_A_data_in_reg, K1_q_b[7]_PORT_B_data_in_reg, K1_q_b[7]_PORT_A_address_reg, K1_q_b[7]_PORT_B_address_reg, K1_q_b[7]_PORT_A_write_enable_reg, K1_q_b[7]_PORT_B_write_enable_reg, , , K1_q_b[7]_clock_0, K1_q_b[7]_clock_1, , , , );
+K1_q_b[2] = K1_q_b[7]_PORT_B_data_out[5];
+
+--K1_q_b[3] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_b[3] at M4K_X17_Y15
+K1_q_b[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_b[7]_PORT_A_data_in_reg = DFFE(K1_q_b[7]_PORT_A_data_in, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_b[7]_PORT_B_data_in_reg = DFFE(K1_q_b[7]_PORT_B_data_in, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_b[7]_PORT_A_address_reg = DFFE(K1_q_b[7]_PORT_A_address, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_b[7]_PORT_B_address_reg = DFFE(K1_q_b[7]_PORT_B_address, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_write_enable = WE;
+K1_q_b[7]_PORT_A_write_enable_reg = DFFE(K1_q_b[7]_PORT_A_write_enable, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_write_enable = L1L2;
+K1_q_b[7]_PORT_B_write_enable_reg = DFFE(K1_q_b[7]_PORT_B_write_enable, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_clock_0 = GLOBAL(RAM);
+K1_q_b[7]_clock_1 = GLOBAL(A1L47);
+K1_q_b[7]_PORT_B_data_out = MEMORY(K1_q_b[7]_PORT_A_data_in_reg, K1_q_b[7]_PORT_B_data_in_reg, K1_q_b[7]_PORT_A_address_reg, K1_q_b[7]_PORT_B_address_reg, K1_q_b[7]_PORT_A_write_enable_reg, K1_q_b[7]_PORT_B_write_enable_reg, , , K1_q_b[7]_clock_0, K1_q_b[7]_clock_1, , , , );
+K1_q_b[3] = K1_q_b[7]_PORT_B_data_out[4];
+
+--K1_q_b[4] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_b[4] at M4K_X17_Y15
+K1_q_b[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_b[7]_PORT_A_data_in_reg = DFFE(K1_q_b[7]_PORT_A_data_in, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_b[7]_PORT_B_data_in_reg = DFFE(K1_q_b[7]_PORT_B_data_in, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_b[7]_PORT_A_address_reg = DFFE(K1_q_b[7]_PORT_A_address, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_b[7]_PORT_B_address_reg = DFFE(K1_q_b[7]_PORT_B_address, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_write_enable = WE;
+K1_q_b[7]_PORT_A_write_enable_reg = DFFE(K1_q_b[7]_PORT_A_write_enable, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_write_enable = L1L2;
+K1_q_b[7]_PORT_B_write_enable_reg = DFFE(K1_q_b[7]_PORT_B_write_enable, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_clock_0 = GLOBAL(RAM);
+K1_q_b[7]_clock_1 = GLOBAL(A1L47);
+K1_q_b[7]_PORT_B_data_out = MEMORY(K1_q_b[7]_PORT_A_data_in_reg, K1_q_b[7]_PORT_B_data_in_reg, K1_q_b[7]_PORT_A_address_reg, K1_q_b[7]_PORT_B_address_reg, K1_q_b[7]_PORT_A_write_enable_reg, K1_q_b[7]_PORT_B_write_enable_reg, , , K1_q_b[7]_clock_0, K1_q_b[7]_clock_1, , , , );
+K1_q_b[4] = K1_q_b[7]_PORT_B_data_out[3];
+
+--K1_q_b[5] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_b[5] at M4K_X17_Y15
+K1_q_b[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_b[7]_PORT_A_data_in_reg = DFFE(K1_q_b[7]_PORT_A_data_in, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_b[7]_PORT_B_data_in_reg = DFFE(K1_q_b[7]_PORT_B_data_in, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_b[7]_PORT_A_address_reg = DFFE(K1_q_b[7]_PORT_A_address, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_b[7]_PORT_B_address_reg = DFFE(K1_q_b[7]_PORT_B_address, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_write_enable = WE;
+K1_q_b[7]_PORT_A_write_enable_reg = DFFE(K1_q_b[7]_PORT_A_write_enable, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_write_enable = L1L2;
+K1_q_b[7]_PORT_B_write_enable_reg = DFFE(K1_q_b[7]_PORT_B_write_enable, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_clock_0 = GLOBAL(RAM);
+K1_q_b[7]_clock_1 = GLOBAL(A1L47);
+K1_q_b[7]_PORT_B_data_out = MEMORY(K1_q_b[7]_PORT_A_data_in_reg, K1_q_b[7]_PORT_B_data_in_reg, K1_q_b[7]_PORT_A_address_reg, K1_q_b[7]_PORT_B_address_reg, K1_q_b[7]_PORT_A_write_enable_reg, K1_q_b[7]_PORT_B_write_enable_reg, , , K1_q_b[7]_clock_0, K1_q_b[7]_clock_1, , , , );
+K1_q_b[5] = K1_q_b[7]_PORT_B_data_out[2];
+
+--K1_q_b[6] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|q_b[6] at M4K_X17_Y15
+K1_q_b[7]_PORT_A_data_in = BUS(F1L16, F1L14, F1L12, F1L10, F1L8, F1L6, F1L4, F1L2);
+K1_q_b[7]_PORT_A_data_in_reg = DFFE(K1_q_b[7]_PORT_A_data_in, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_data_in = BUS(L1_ram_rom_data_reg[7], L1_ram_rom_data_reg[6], L1_ram_rom_data_reg[5], L1_ram_rom_data_reg[4], L1_ram_rom_data_reg[3], L1_ram_rom_data_reg[2], L1_ram_rom_data_reg[1], L1_ram_rom_data_reg[0]);
+K1_q_b[7]_PORT_B_data_in_reg = DFFE(K1_q_b[7]_PORT_B_data_in, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_address = BUS(G1_latches[0], G1_latches[1], G1_latches[2], G1_latches[3], G1_latches[4], G1_latches[5], G1_latches[6], G1_latches[7]);
+K1_q_b[7]_PORT_A_address_reg = DFFE(K1_q_b[7]_PORT_A_address, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_address = BUS(L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7]);
+K1_q_b[7]_PORT_B_address_reg = DFFE(K1_q_b[7]_PORT_B_address, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_PORT_A_write_enable = WE;
+K1_q_b[7]_PORT_A_write_enable_reg = DFFE(K1_q_b[7]_PORT_A_write_enable, K1_q_b[7]_clock_0, , , );
+K1_q_b[7]_PORT_B_write_enable = L1L2;
+K1_q_b[7]_PORT_B_write_enable_reg = DFFE(K1_q_b[7]_PORT_B_write_enable, K1_q_b[7]_clock_1, , , );
+K1_q_b[7]_clock_0 = GLOBAL(RAM);
+K1_q_b[7]_clock_1 = GLOBAL(A1L47);
+K1_q_b[7]_PORT_B_data_out = MEMORY(K1_q_b[7]_PORT_A_data_in_reg, K1_q_b[7]_PORT_B_data_in_reg, K1_q_b[7]_PORT_A_address_reg, K1_q_b[7]_PORT_B_address_reg, K1_q_b[7]_PORT_A_write_enable_reg, K1_q_b[7]_PORT_B_write_enable_reg, , , K1_q_b[7]_clock_0, K1_q_b[7]_clock_1, , , , );
+K1_q_b[6] = K1_q_b[7]_PORT_B_data_out[1];
+
+
+--F1L15 is lpm_mux:3|mux_dfc:auto_generated|result_node[7]~352 at LC_X20_Y15_N9
+--operation mode is normal
+
+F1L15 = s[1] & (s[0] # K1_q_a[7]) # !s[1] & !s[0] & d[0][7];
+
+
+--F1L16 is lpm_mux:3|mux_dfc:auto_generated|result_node[7]~353 at LC_X20_Y15_N2
+--operation mode is normal
+
+F1L16 = F1L15 & (G1_latches[7] # !s[0]) # !F1L15 & G2_latches[7] & (s[0]);
+
+
+--F1L13 is lpm_mux:3|mux_dfc:auto_generated|result_node[6]~354 at LC_X20_Y15_N8
+--operation mode is normal
+
+F1L13 = s[1] & (s[0]) # !s[1] & (s[0] & (G2_latches[6]) # !s[0] & d[0][6]);
+
+
+--F1L14 is lpm_mux:3|mux_dfc:auto_generated|result_node[6]~355 at LC_X20_Y15_N7
+--operation mode is normal
+
+F1L14 = s[1] & (F1L13 & G1_latches[6] # !F1L13 & (K1_q_a[6])) # !s[1] & (F1L13);
+
+
+--F1L11 is lpm_mux:3|mux_dfc:auto_generated|result_node[5]~356 at LC_X20_Y15_N1
+--operation mode is normal
+
+F1L11 = s[1] & (K1_q_a[5] # s[0]) # !s[1] & d[0][5] & (!s[0]);
+
+
+--F1L12 is lpm_mux:3|mux_dfc:auto_generated|result_node[5]~357 at LC_X20_Y15_N4
+--operation mode is normal
+
+F1L12 = F1L11 & (G1_latches[5] # !s[0]) # !F1L11 & G2_latches[5] & (s[0]);
+
+
+--F1L9 is lpm_mux:3|mux_dfc:auto_generated|result_node[4]~358 at LC_X16_Y15_N6
+--operation mode is normal
+
+F1L9 = s[1] & (s[0]) # !s[1] & (s[0] & (G2_latches[4]) # !s[0] & d[0][4]);
+
+
+--F1L10 is lpm_mux:3|mux_dfc:auto_generated|result_node[4]~359 at LC_X16_Y15_N4
+--operation mode is normal
+
+F1L10 = s[1] & (F1L9 & (G1_latches[4]) # !F1L9 & K1_q_a[4]) # !s[1] & (F1L9);
+
+
+--F1L7 is lpm_mux:3|mux_dfc:auto_generated|result_node[3]~360 at LC_X16_Y15_N1
+--operation mode is normal
+
+F1L7 = s[1] & (K1_q_a[3] # s[0]) # !s[1] & (d[0][3] & !s[0]);
+
+
+--F1L8 is lpm_mux:3|mux_dfc:auto_generated|result_node[3]~361 at LC_X16_Y15_N2
+--operation mode is normal
+
+F1L8 = s[0] & (F1L7 & (G1_latches[3]) # !F1L7 & G2_latches[3]) # !s[0] & (F1L7);
+
+
+--F1L5 is lpm_mux:3|mux_dfc:auto_generated|result_node[2]~362 at LC_X16_Y15_N3
+--operation mode is normal
+
+F1L5 = s[1] & (s[0]) # !s[1] & (s[0] & (G2_latches[2]) # !s[0] & d[0][2]);
+
+
+--F1L6 is lpm_mux:3|mux_dfc:auto_generated|result_node[2]~363 at LC_X16_Y15_N9
+--operation mode is normal
+
+F1L6 = s[1] & (F1L5 & (G1_latches[2]) # !F1L5 & K1_q_a[2]) # !s[1] & (F1L5);
+
+
+--F1L3 is lpm_mux:3|mux_dfc:auto_generated|result_node[1]~364 at LC_X19_Y15_N5
+--operation mode is normal
+
+F1L3 = s[1] & (K1_q_a[1] # s[0]) # !s[1] & (d[0][1] & !s[0]);
+
+
+--F1L4 is lpm_mux:3|mux_dfc:auto_generated|result_node[1]~365 at LC_X19_Y15_N7
+--operation mode is normal
+
+F1L4 = s[0] & (F1L3 & (G1_latches[1]) # !F1L3 & G2_latches[1]) # !s[0] & (F1L3);
+
+
+--F1L1 is lpm_mux:3|mux_dfc:auto_generated|result_node[0]~366 at LC_X19_Y15_N6
+--operation mode is normal
+
+F1L1 = s[0] & (G2_latches[0] # s[1]) # !s[0] & (d[0][0] & !s[1]);
+
+
+--F1L2 is lpm_mux:3|mux_dfc:auto_generated|result_node[0]~367 at LC_X19_Y15_N8
+--operation mode is normal
+
+F1L2 = s[1] & (F1L1 & (G1_latches[0]) # !F1L1 & K1_q_a[0]) # !s[1] & (F1L1);
+
+
+--14[7] is 14[7] at LC_X1_Y16_N6
+--operation mode is arithmetic
+
+14[7]_cout_0 = d[0][7];
+14[7] = CARRY(14[7]_cout_0);
+
+--A1L41 is 14[7]~COUT1 at LC_X1_Y16_N6
+--operation mode is arithmetic
+
+A1L41_cout_1 = d[0][7];
+A1L41 = CARRY(A1L41_cout_1);
+
+
+--14[6] is 14[6] at LC_X1_Y14_N7
+--operation mode is arithmetic
+
+14[6]_cout_0 = d[0][6];
+14[6] = CARRY(14[6]_cout_0);
+
+--A1L36 is 14[6]~COUT1 at LC_X1_Y14_N7
+--operation mode is arithmetic
+
+A1L36_cout_1 = d[0][6];
+A1L36 = CARRY(A1L36_cout_1);
+
+
+--14[5] is 14[5] at LC_X2_Y15_N3
+--operation mode is arithmetic
+
+14[5]_cout_0 = d[0][5];
+14[5] = CARRY(14[5]_cout_0);
+
+--A1L31 is 14[5]~COUT1 at LC_X2_Y15_N3
+--operation mode is arithmetic
+
+A1L31_cout_1 = d[0][5];
+A1L31 = CARRY(A1L31_cout_1);
+
+
+--14[4] is 14[4] at LC_X1_Y15_N8
+--operation mode is arithmetic
+
+14[4]_cout_0 = d[0][4];
+14[4] = CARRY(14[4]_cout_0);
+
+--A1L26 is 14[4]~COUT1 at LC_X1_Y15_N8
+--operation mode is arithmetic
+
+A1L26_cout_1 = d[0][4];
+A1L26 = CARRY(A1L26_cout_1);
+
+
+--14[3] is 14[3] at LC_X3_Y16_N8
+--operation mode is arithmetic
+
+14[3]_cout_0 = d[0][3];
+14[3] = CARRY(14[3]_cout_0);
+
+--A1L21 is 14[3]~COUT1 at LC_X3_Y16_N8
+--operation mode is arithmetic
+
+A1L21_cout_1 = d[0][3];
+A1L21 = CARRY(A1L21_cout_1);
+
+
+--14[2] is 14[2] at LC_X2_Y16_N6
+--operation mode is arithmetic
+
+14[2]_cout_0 = d[0][2];
+14[2] = CARRY(14[2]_cout_0);
+
+--A1L16 is 14[2]~COUT1 at LC_X2_Y16_N6
+--operation mode is arithmetic
+
+A1L16_cout_1 = d[0][2];
+A1L16 = CARRY(A1L16_cout_1);
+
+
+--14[1] is 14[1] at LC_X19_Y15_N3
+--operation mode is arithmetic
+
+14[1]_cout_0 = d[0][1];
+14[1] = CARRY(14[1]_cout_0);
+
+--A1L11 is 14[1]~COUT1 at LC_X19_Y15_N3
+--operation mode is arithmetic
+
+A1L11_cout_1 = d[0][1];
+A1L11 = CARRY(A1L11_cout_1);
+
+
+--14[0] is 14[0] at LC_X1_Y17_N1
+--operation mode is arithmetic
+
+14[0]_cout_0 = d[0][0];
+14[0] = CARRY(14[0]_cout_0);
+
+--A1L6 is 14[0]~COUT1 at LC_X1_Y17_N1
+--operation mode is arithmetic
+
+A1L6_cout_1 = d[0][0];
+A1L6 = CARRY(A1L6_cout_1);
+
+
+--A1L48 is altera_internal_jtag~TDO at JTAG_X1_Y10_N1
+A1L48 = STRATIX_ELA(altera_reserved_tms, altera_reserved_tck, altera_reserved_tdi, , , !E1_hub_tdo);
+
+--A1L49 is altera_internal_jtag~TMSUTAP at JTAG_X1_Y10_N1
+A1L49 = STRATIX_ELA(altera_reserved_tms, altera_reserved_tck, altera_reserved_tdi, , , !E1_hub_tdo);
+
+--A1L47 is altera_internal_jtag~TCKUTAP at JTAG_X1_Y10_N1
+A1L47 = STRATIX_ELA(altera_reserved_tms, altera_reserved_tck, altera_reserved_tdi, , , !E1_hub_tdo);
+
+--altera_internal_jtag is altera_internal_jtag at JTAG_X1_Y10_N1
+altera_internal_jtag = STRATIX_ELA(altera_reserved_tms, altera_reserved_tck, altera_reserved_tdi, , , !E1_hub_tdo);
+
+
+--R1_state[5] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[5] at LC_X26_Y11_N0
+--operation mode is normal
+
+R1_state[5] = AMPP_FUNCTION(A1L47, A1L49, R1_state[3], R1_state[4], VCC);
+
+
+--N4_Q[2] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[2] at LC_X26_Y11_N6
+--operation mode is normal
+
+N4_Q[2] = AMPP_FUNCTION(A1L47, N2_Q[0], N3_Q[2], N5_Q[2], E1_CLRN_SIGNAL, E1L18);
+
+
+--E1_jtag_debug_mode is sld_hub:sld_hub_inst|jtag_debug_mode at LC_X27_Y12_N1
+--operation mode is normal
+
+E1_jtag_debug_mode = AMPP_FUNCTION(A1L47, E1L23, R1_state[15], E1L22, E1_jtag_debug_mode, R1_state[0]);
+
+
+--E1_jtag_debug_mode_usr1 is sld_hub:sld_hub_inst|jtag_debug_mode_usr1 at LC_X25_Y13_N3
+--operation mode is normal
+
+E1_jtag_debug_mode_usr1 = AMPP_FUNCTION(A1L47, Q1_dffs[0], Q1_dffs[1], A1L96, A1L95, R1_state[0], R1_state[12]);
+
+
+--N2_Q[0] is sld_hub:sld_hub_inst|sld_dffex:BROADCAST|Q[0] at LC_X27_Y11_N4
+--operation mode is normal
+
+N2_Q[0] = AMPP_FUNCTION(A1L47, N1L3, E1L17, N2_Q[0], N2L3, E1_CLRN_SIGNAL);
+
+
+--L1L9 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|name_gen~33 at LC_X26_Y12_N7
+--operation mode is normal
+
+L1L9 = AMPP_FUNCTION(N2_Q[0], E1_jtag_debug_mode_usr1, N6_Q[0], E1_jtag_debug_mode);
+
+
+--L1L2 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|enable_write~11 at LC_X26_Y11_N2
+--operation mode is normal
+
+L1L2 = AMPP_FUNCTION(N4_Q[2], R1_state[5], L1L9);
+
+
+--L1_ram_rom_data_reg[7] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[7] at LC_X25_Y9_N4
+--operation mode is normal
+
+L1_ram_rom_data_reg[7] = AMPP_FUNCTION(A1L47, L1L11, altera_internal_jtag, K1_q_b[7], VCC, L1L48);
+
+
+--L1_ram_rom_addr_reg[0] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[0] at LC_X26_Y9_N0
+--operation mode is arithmetic
+
+L1_ram_rom_addr_reg[0] = AMPP_FUNCTION(A1L47, L1_ram_rom_incr_addr, L1_ram_rom_addr_reg[0], L1_ram_rom_addr_reg[1], !N4_Q[0], L1L10);
+
+--L1L17 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[0]~121 at LC_X26_Y9_N0
+--operation mode is arithmetic
+
+L1L17 = AMPP_FUNCTION(L1_ram_rom_incr_addr, L1_ram_rom_addr_reg[0]);
+
+--L1L18 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[0]~121COUT1_153 at LC_X26_Y9_N0
+--operation mode is arithmetic
+
+L1L18 = AMPP_FUNCTION(L1_ram_rom_incr_addr, L1_ram_rom_addr_reg[0]);
+
+
+--L1_ram_rom_addr_reg[1] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[1] at LC_X26_Y9_N1
+--operation mode is arithmetic
+
+L1_ram_rom_addr_reg[1] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[1], L1_ram_rom_addr_reg[2], !N4_Q[0], L1L10, L1L17, L1L18);
+
+--L1L20 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[1]~125 at LC_X26_Y9_N1
+--operation mode is arithmetic
+
+L1L20 = AMPP_FUNCTION(L1_ram_rom_addr_reg[1], L1L17);
+
+--L1L21 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[1]~125COUT1_154 at LC_X26_Y9_N1
+--operation mode is arithmetic
+
+L1L21 = AMPP_FUNCTION(L1_ram_rom_addr_reg[1], L1L18);
+
+
+--L1_ram_rom_addr_reg[2] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[2] at LC_X26_Y9_N2
+--operation mode is arithmetic
+
+L1_ram_rom_addr_reg[2] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[2], L1_ram_rom_addr_reg[3], !N4_Q[0], L1L10, L1L20, L1L21);
+
+--L1L23 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[2]~129 at LC_X26_Y9_N2
+--operation mode is arithmetic
+
+L1L23 = AMPP_FUNCTION(L1_ram_rom_addr_reg[2], L1L20);
+
+--L1L24 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[2]~129COUT1_155 at LC_X26_Y9_N2
+--operation mode is arithmetic
+
+L1L24 = AMPP_FUNCTION(L1_ram_rom_addr_reg[2], L1L21);
+
+
+--L1_ram_rom_addr_reg[3] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[3] at LC_X26_Y9_N3
+--operation mode is arithmetic
+
+L1_ram_rom_addr_reg[3] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[3], L1_ram_rom_addr_reg[4], !N4_Q[0], L1L10, L1L23, L1L24);
+
+--L1L26 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[3]~133 at LC_X26_Y9_N3
+--operation mode is arithmetic
+
+L1L26 = AMPP_FUNCTION(L1_ram_rom_addr_reg[3], L1L23);
+
+--L1L27 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[3]~133COUT1 at LC_X26_Y9_N3
+--operation mode is arithmetic
+
+L1L27 = AMPP_FUNCTION(L1_ram_rom_addr_reg[3], L1L24);
+
+
+--L1_ram_rom_addr_reg[4] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[4] at LC_X26_Y9_N4
+--operation mode is arithmetic
+
+L1_ram_rom_addr_reg[4] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[4], L1_ram_rom_addr_reg[5], !N4_Q[0], L1L10, L1L26, L1L27);
+
+--L1L29 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[4]~137 at LC_X26_Y9_N4
+--operation mode is arithmetic
+
+L1L29 = AMPP_FUNCTION(L1_ram_rom_addr_reg[4], L1L26, L1L27);
+
+
+--L1_ram_rom_addr_reg[5] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[5] at LC_X26_Y9_N5
+--operation mode is arithmetic
+
+L1_ram_rom_addr_reg[5] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[5], L1_ram_rom_addr_reg[6], !N4_Q[0], L1L10, L1L29);
+
+--L1L33 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[5]~141 at LC_X26_Y9_N5
+--operation mode is arithmetic
+
+L1L33 = AMPP_FUNCTION(L1_ram_rom_addr_reg[5]);
+
+--L1L34 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[5]~141COUT1_156 at LC_X26_Y9_N5
+--operation mode is arithmetic
+
+L1L34 = AMPP_FUNCTION(L1_ram_rom_addr_reg[5]);
+
+
+--L1_ram_rom_addr_reg[6] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[6] at LC_X26_Y9_N6
+--operation mode is arithmetic
+
+L1_ram_rom_addr_reg[6] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[6], L1_ram_rom_addr_reg[7], !N4_Q[0], L1L10, L1L29, L1L33, L1L34);
+
+--L1L36 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[6]~145 at LC_X26_Y9_N6
+--operation mode is arithmetic
+
+L1L36 = AMPP_FUNCTION(L1_ram_rom_addr_reg[6], L1L33);
+
+--L1L37 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[6]~145COUT1_157 at LC_X26_Y9_N6
+--operation mode is arithmetic
+
+L1L37 = AMPP_FUNCTION(L1_ram_rom_addr_reg[6], L1L34);
+
+
+--L1_ram_rom_addr_reg[7] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[7] at LC_X26_Y9_N7
+--operation mode is normal
+
+L1_ram_rom_addr_reg[7] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[7], altera_internal_jtag, !N4_Q[0], L1L10, L1L29, L1L36, L1L37);
+
+
+--L1_ram_rom_data_reg[6] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[6] at LC_X20_Y13_N8
+--operation mode is normal
+
+L1_ram_rom_data_reg[6] = AMPP_FUNCTION(A1L47, L1_ram_rom_data_reg[7], L1L11, K1_q_b[6], VCC, L1L48);
+
+
+--L1_ram_rom_data_reg[5] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[5] at LC_X20_Y13_N6
+--operation mode is normal
+
+L1_ram_rom_data_reg[5] = AMPP_FUNCTION(A1L47, L1L11, L1_ram_rom_data_reg[6], K1_q_b[5], VCC, L1L48);
+
+
+--L1_ram_rom_data_reg[4] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[4] at LC_X20_Y13_N4
+--operation mode is normal
+
+L1_ram_rom_data_reg[4] = AMPP_FUNCTION(A1L47, L1L11, K1_q_b[4], L1_ram_rom_data_reg[5], VCC, L1L48);
+
+
+--L1_ram_rom_data_reg[3] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[3] at LC_X20_Y13_N5
+--operation mode is normal
+
+L1_ram_rom_data_reg[3] = AMPP_FUNCTION(A1L47, L1L11, L1_ram_rom_data_reg[4], K1_q_b[3], VCC, L1L48);
+
+
+--L1_ram_rom_data_reg[2] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[2] at LC_X20_Y13_N2
+--operation mode is normal
+
+L1_ram_rom_data_reg[2] = AMPP_FUNCTION(A1L47, K1_q_b[2], L1L11, L1_ram_rom_data_reg[3], VCC, L1L48);
+
+
+--L1_ram_rom_data_reg[1] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[1] at LC_X20_Y13_N9
+--operation mode is normal
+
+L1_ram_rom_data_reg[1] = AMPP_FUNCTION(A1L47, L1L11, K1_q_b[1], L1_ram_rom_data_reg[2], VCC, L1L48);
+
+
+--L1_ram_rom_data_reg[0] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[0] at LC_X20_Y13_N7
+--operation mode is normal
+
+L1_ram_rom_data_reg[0] = AMPP_FUNCTION(A1L47, L1L11, L1_ram_rom_data_reg[1], K1_q_b[0], VCC, L1L48);
+
+
+--E1_hub_tdo is sld_hub:sld_hub_inst|hub_tdo at LC_X26_Y12_N6
+--operation mode is normal
+
+E1_hub_tdo = AMPP_FUNCTION(!A1L47, E1L9, E1L10, E1L12, E1L13, !R1_state[8]);
+
+
+--R1_state[4] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[4] at LC_X26_Y11_N3
+--operation mode is normal
+
+R1_state[4] = AMPP_FUNCTION(A1L47, R1_state[3], R1_state[4], R1_state[7], VCC, A1L49);
+
+
+--R1_state[3] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[3] at LC_X27_Y10_N1
+--operation mode is normal
+
+R1_state[3] = AMPP_FUNCTION(A1L47, R1_state[2], A1L49, VCC);
+
+
+--N5_Q[2] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:1:S_IRF|Q[2] at LC_X27_Y9_N4
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+N5_Q[2] = AMPP_FUNCTION(A1L47, N3_Q[2], E1_CLRN_SIGNAL, GND, E1L4);
+
+
+--N3_Q[2] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[2] at LC_X26_Y10_N0
+--operation mode is normal
+
+N3_Q[2] = AMPP_FUNCTION(A1L47, L1_ir_loaded_address_reg[1], N3_Q[3], R1_state[4], E1_CLRN_SIGNAL, N3L4);
+
+
+--E1_CLRN_SIGNAL is sld_hub:sld_hub_inst|CLRN_SIGNAL at LC_X27_Y13_N1
+--operation mode is normal
+
+E1_CLRN_SIGNAL = AMPP_FUNCTION(A1L47, R1_state[1], N1_Q[0], VCC);
+
+
+--E1_OK_TO_UPDATE_IR_Q is sld_hub:sld_hub_inst|OK_TO_UPDATE_IR_Q at LC_X25_Y10_N9
+--operation mode is normal
+
+E1_OK_TO_UPDATE_IR_Q = AMPP_FUNCTION(A1L47, E1_jtag_debug_mode_usr1, R1_state[4], E1_OK_TO_UPDATE_IR_Q, R1_state[8], VCC);
+
+
+--E1L5 is sld_hub:sld_hub_inst|GEN_SHADOW_IRF~9 at LC_X26_Y11_N5
+--operation mode is normal
+
+E1L5 = AMPP_FUNCTION(R1_state[5], E1_OK_TO_UPDATE_IR_Q);
+
+
+--N7_Q[0] is sld_hub:sld_hub_inst|sld_dffex:IRF_ENA_0|Q[0] at LC_X26_Y14_N9
+--operation mode is normal
+
+N7_Q[0] = AMPP_FUNCTION(A1L47, altera_internal_jtag, VCC, E1L15);
+
+
+--S1_dffe1a[2] is sld_hub:sld_hub_inst|lpm_decode:instruction_decoder|decode_9ie:auto_generated|dffe1a[2] at LC_X27_Y10_N5
+--operation mode is normal
+
+S1_dffe1a[2] = AMPP_FUNCTION(A1L47, E1L22, N3_Q[1], N3_Q[2], N3_Q[3], E1_CLRN_SIGNAL, E1L3);
+
+
+--E1L17 is sld_hub:sld_hub_inst|IRF_ENABLE[1]~64 at LC_X26_Y11_N7
+--operation mode is normal
+
+E1L17 = AMPP_FUNCTION(N7_Q[0], S1_dffe1a[2]);
+
+
+--E1L18 is sld_hub:sld_hub_inst|IRF_ENABLE[1]~65 at LC_X26_Y11_N8
+--operation mode is normal
+
+E1L18 = AMPP_FUNCTION(E1L17, N2_Q[0], N6_Q[0], E1L5);
+
+
+--E1_jtag_debug_mode_usr0 is sld_hub:sld_hub_inst|jtag_debug_mode_usr0 at LC_X26_Y13_N5
+--operation mode is normal
+
+E1_jtag_debug_mode_usr0 = AMPP_FUNCTION(A1L47, A1L96, Q1_dffs[0], A1L95, Q1_dffs[1], R1_state[0], R1_state[12]);
+
+
+--E1L22 is sld_hub:sld_hub_inst|jtag_debug_mode~2 at LC_X26_Y13_N0
+--operation mode is normal
+
+E1L22 = AMPP_FUNCTION(E1_jtag_debug_mode_usr1, E1_jtag_debug_mode_usr0);
+
+
+--R1_state[12] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[12] at LC_X27_Y12_N5
+--operation mode is normal
+
+R1_state[12] = AMPP_FUNCTION(A1L47, R1_state[10], R1_state[11], VCC, !A1L49);
+
+
+--R1_state[2] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[2] at LC_X27_Y12_N2
+--operation mode is normal
+
+R1_state[2] = AMPP_FUNCTION(A1L47, R1_state[8], R1_state[15], R1_state[1], VCC, !A1L49);
+
+
+--E1L23 is sld_hub:sld_hub_inst|jtag_debug_mode~171 at LC_X27_Y12_N6
+--operation mode is normal
+
+E1L23 = AMPP_FUNCTION(A1L49, R1_state[2], R1_state[12]);
+
+
+--R1_state[15] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[15] at LC_X27_Y12_N8
+--operation mode is normal
+
+R1_state[15] = AMPP_FUNCTION(A1L47, R1_state[12], R1_state[14], VCC, !A1L49);
+
+
+--R1_state[0] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[0] at LC_X27_Y12_N4
+--operation mode is normal
+
+R1_state[0] = AMPP_FUNCTION(A1L47, A1L49, R1L19, R1_state[0], R1_state[9], VCC);
+
+
+--E1L15 is sld_hub:sld_hub_inst|IRF_ENA_ENABLE~21 at LC_X25_Y10_N6
+--operation mode is normal
+
+E1L15 = AMPP_FUNCTION(A1L49, R1_state[4], E1_OK_TO_UPDATE_IR_Q, E1_jtag_debug_mode_usr1);
+
+
+--Q1_dffs[1] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[1] at LC_X26_Y14_N4
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+Q1_dffs[1] = AMPP_FUNCTION(A1L47, Q1_dffs[2], R1_state[0], GND, R1_state[11]);
+
+
+--Q1_dffs[8] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[8] at LC_X26_Y14_N6
+--operation mode is normal
+
+Q1_dffs[8] = AMPP_FUNCTION(A1L47, Q1_dffs[9], R1_state[0], R1_state[11]);
+
+
+--Q1_dffs[7] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[7] at LC_X26_Y14_N0
+--operation mode is normal
+
+Q1_dffs[7] = AMPP_FUNCTION(A1L47, Q1_dffs[8], R1_state[0], R1_state[11]);
+
+
+--Q1_dffs[6] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[6] at LC_X26_Y14_N2
+--operation mode is normal
+
+Q1_dffs[6] = AMPP_FUNCTION(A1L47, Q1_dffs[7], R1_state[0], R1_state[11]);
+
+
+--A1L95 is rtl~76 at LC_X26_Y14_N1
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+Q1_dffs[9]_qfbk = Q1_dffs[9];
+A1L95 = !Q1_dffs[6] & !Q1_dffs[7] & !Q1_dffs[9]_qfbk & !Q1_dffs[8];
+
+--Q1_dffs[9] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[9] at LC_X26_Y14_N1
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+Q1_dffs[9] = AMPP_FUNCTION(A1L47, altera_internal_jtag, R1_state[0], GND, R1_state[11]);
+
+
+--Q1_dffs[2] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[2] at LC_X26_Y14_N7
+--operation mode is normal
+
+Q1_dffs[2] = AMPP_FUNCTION(A1L47, Q1_dffs[3], R1_state[0], R1_state[11]);
+
+
+--Q1_dffs[5] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[5] at LC_X26_Y14_N3
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+Q1_dffs[5] = AMPP_FUNCTION(A1L47, Q1_dffs[6], R1_state[0], GND, R1_state[11]);
+
+
+--Q1_dffs[4] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[4] at LC_X26_Y14_N8
+--operation mode is normal
+
+Q1_dffs[4] = AMPP_FUNCTION(A1L47, Q1_dffs[5], R1_state[0], R1_state[11]);
+
+
+--A1L96 is rtl~77 at LC_X26_Y14_N5
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+Q1_dffs[3]_qfbk = Q1_dffs[3];
+A1L96 = Q1_dffs[2] & !Q1_dffs[4] & Q1_dffs[3]_qfbk & !Q1_dffs[5];
+
+--Q1_dffs[3] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[3] at LC_X26_Y14_N5
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+Q1_dffs[3] = AMPP_FUNCTION(A1L47, Q1_dffs[4], R1_state[0], GND, R1_state[11]);
+
+
+--Q1_dffs[0] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[0] at LC_X27_Y13_N9
+--operation mode is normal
+
+Q1_dffs[0] = AMPP_FUNCTION(A1L47, Q1_dffs[1], R1_state[0], R1_state[11]);
+
+
+--S1_dffe1a[1] is sld_hub:sld_hub_inst|lpm_decode:instruction_decoder|decode_9ie:auto_generated|dffe1a[1] at LC_X27_Y10_N6
+--operation mode is normal
+
+S1_dffe1a[1] = AMPP_FUNCTION(A1L47, E1L22, N3_Q[1], N3_Q[2], N3_Q[3], E1_CLRN_SIGNAL, E1L3);
+
+
+--N2L3 is sld_hub:sld_hub_inst|sld_dffex:BROADCAST|Q[0]~52 at LC_X27_Y11_N3
+--operation mode is normal
+
+N2L3 = AMPP_FUNCTION(N7_Q[0], S1_dffe1a[1]);
+
+
+--R1_state[8] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[8] at LC_X25_Y10_N0
+--operation mode is normal
+
+R1_state[8] = AMPP_FUNCTION(A1L47, R1_state[5], R1_state[7], VCC, !A1L49);
+
+
+--N1L3 is sld_hub:sld_hub_inst|sld_dffex:RESET|Q[0]~59 at LC_X25_Y10_N5
+--operation mode is normal
+
+N1L3 = AMPP_FUNCTION(E1_OK_TO_UPDATE_IR_Q, R1_state[8]);
+
+
+--N4_Q[3] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[3] at LC_X26_Y9_N9
+--operation mode is normal
+
+N4_Q[3] = AMPP_FUNCTION(A1L47, N2_Q[0], N3_Q[3], N5_Q[3], E1_CLRN_SIGNAL, E1L18);
+
+
+--L1_ram_rom_data_shift_cntr_reg[1] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[1] at LC_X25_Y9_N7
+--operation mode is arithmetic
+
+L1_ram_rom_data_shift_cntr_reg[1] = AMPP_FUNCTION(A1L47, L1_ram_rom_data_shift_cntr_reg[1], !N4_Q[3], L1L62, L1L51, L1L52);
+
+--L1L54 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[1]~51 at LC_X25_Y9_N7
+--operation mode is arithmetic
+
+L1L54 = AMPP_FUNCTION(L1_ram_rom_data_shift_cntr_reg[1], L1L51);
+
+--L1L55 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[1]~51COUT1 at LC_X25_Y9_N7
+--operation mode is arithmetic
+
+L1L55 = AMPP_FUNCTION(L1_ram_rom_data_shift_cntr_reg[1], L1L52);
+
+
+--N4_Q[1] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[1] at LC_X26_Y11_N4
+--operation mode is normal
+
+N4_Q[1] = AMPP_FUNCTION(A1L47, N3_Q[1], N2_Q[0], N5_Q[1], E1_CLRN_SIGNAL, E1L18);
+
+
+--L1_ram_rom_data_shift_cntr_reg[0] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[0] at LC_X25_Y9_N6
+--operation mode is arithmetic
+
+L1_ram_rom_data_shift_cntr_reg[0] = AMPP_FUNCTION(A1L47, L1_ram_rom_data_shift_cntr_reg[0], L1L12, !N4_Q[3], L1L62);
+
+--L1L51 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[0]~55 at LC_X25_Y9_N6
+--operation mode is arithmetic
+
+L1L51 = AMPP_FUNCTION(L1_ram_rom_data_shift_cntr_reg[0], L1L12);
+
+--L1L52 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[0]~55COUT1_67 at LC_X25_Y9_N6
+--operation mode is arithmetic
+
+L1L52 = AMPP_FUNCTION(L1_ram_rom_data_shift_cntr_reg[0], L1L12);
+
+
+--L1_ram_rom_data_shift_cntr_reg[2] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[2] at LC_X25_Y9_N8
+--operation mode is arithmetic
+
+L1_ram_rom_data_shift_cntr_reg[2] = AMPP_FUNCTION(A1L47, L1_ram_rom_data_shift_cntr_reg[2], !N4_Q[3], L1L62, L1L54, L1L55);
+
+--L1L57 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[2]~59 at LC_X25_Y9_N8
+--operation mode is arithmetic
+
+L1L57 = AMPP_FUNCTION(L1_ram_rom_data_shift_cntr_reg[2], L1L54);
+
+--L1L58 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[2]~59COUT1_68 at LC_X25_Y9_N8
+--operation mode is arithmetic
+
+L1L58 = AMPP_FUNCTION(L1_ram_rom_data_shift_cntr_reg[2], L1L55);
+
+
+--L1_ram_rom_data_shift_cntr_reg[3] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[3] at LC_X25_Y9_N9
+--operation mode is normal
+
+L1_ram_rom_data_shift_cntr_reg[3] = AMPP_FUNCTION(A1L47, L1_ram_rom_data_shift_cntr_reg[3], !N4_Q[3], L1L62, L1L57, L1L58);
+
+
+--L1L63 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|rtl~26 at LC_X25_Y9_N5
+--operation mode is normal
+
+L1L63 = AMPP_FUNCTION(L1_ram_rom_data_shift_cntr_reg[3], L1_ram_rom_data_shift_cntr_reg[2], L1_ram_rom_data_shift_cntr_reg[0]);
+
+
+--L1L11 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|process1~1 at LC_X25_Y9_N3
+--operation mode is normal
+
+L1L11 = AMPP_FUNCTION(N4_Q[3], N4_Q[1], L1_ram_rom_data_shift_cntr_reg[1], L1L63);
+
+
+--N4L4 is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[1]~61 at LC_X26_Y12_N3
+--operation mode is normal
+
+N4L4 = AMPP_FUNCTION(N4_Q[1], N4_Q[2]);
+
+
+--L1L48 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[7]~653 at LC_X25_Y9_N2
+--operation mode is normal
+
+L1L48 = AMPP_FUNCTION(N4L4, L1L9, R1_state[4], L1L11);
+
+
+--L1L61 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_incr_addr~0 at LC_X25_Y9_N0
+--operation mode is normal
+
+L1L61 = AMPP_FUNCTION(N4_Q[1], L1_ram_rom_data_shift_cntr_reg[1], L1L63);
+
+
+--L1_ram_rom_incr_addr is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_incr_addr at LC_X25_Y9_N1
+--operation mode is normal
+
+L1_ram_rom_incr_addr = AMPP_FUNCTION(R1_state[8], L1L9, N4_Q[2], L1L61);
+
+
+--N4_Q[0] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[0] at LC_X26_Y11_N9
+--operation mode is normal
+
+N4_Q[0] = AMPP_FUNCTION(A1L47, N2_Q[0], N3_Q[0], N5_Q[0], E1_CLRN_SIGNAL, E1L18);
+
+
+--L1L10 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|process0~11 at LC_X26_Y9_N8
+--operation mode is normal
+
+L1L10 = AMPP_FUNCTION(N4_Q[3], R1_state[4], L1L9);
+
+
+--R1L18 is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state~13 at LC_X26_Y12_N1
+--operation mode is normal
+
+R1L18 = AMPP_FUNCTION(R1_state[4], R1_state[3]);
+
+
+--M2_WORD_SR[0] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR[0] at LC_X26_Y13_N7
+--operation mode is normal
+
+M2_WORD_SR[0] = AMPP_FUNCTION(A1L47, M2L25, M2_WORD_SR[1], M2L20, M2L26, VCC, M2L21);
+
+
+--E1_HUB_BYPASS_REG is sld_hub:sld_hub_inst|HUB_BYPASS_REG at LC_X27_Y14_N2
+--operation mode is normal
+
+E1_HUB_BYPASS_REG = AMPP_FUNCTION(A1L47, altera_internal_jtag, R1_state[4], VCC);
+
+
+--S1_dffe1a[0] is sld_hub:sld_hub_inst|lpm_decode:instruction_decoder|decode_9ie:auto_generated|dffe1a[0] at LC_X27_Y10_N4
+--operation mode is normal
+
+S1_dffe1a[0] = AMPP_FUNCTION(A1L47, E1L22, N3_Q[1], N3_Q[2], N3_Q[3], E1_CLRN_SIGNAL, E1L3);
+
+
+--E1L8 is sld_hub:sld_hub_inst|hub_tdo~538 at LC_X26_Y12_N4
+--operation mode is normal
+
+E1L8 = AMPP_FUNCTION(E1_HUB_BYPASS_REG, M2_WORD_SR[0], S1_dffe1a[0]);
+
+
+--E1L9 is sld_hub:sld_hub_inst|hub_tdo~539 at LC_X26_Y12_N2
+--operation mode is normal
+
+E1L9 = AMPP_FUNCTION(R1L18, E1_jtag_debug_mode_usr1, E1L8, N7_Q[0]);
+
+
+--N3_Q[0] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[0] at LC_X26_Y10_N6
+--operation mode is normal
+
+N3_Q[0] = AMPP_FUNCTION(A1L47, R1_state[4], N3_Q[1], L1_is_in_use_reg, E1_CLRN_SIGNAL, N3L4);
+
+
+--E1L10 is sld_hub:sld_hub_inst|hub_tdo~540 at LC_X26_Y12_N0
+--operation mode is normal
+
+E1L10 = AMPP_FUNCTION(R1L18, E1_jtag_debug_mode_usr1, N3_Q[0], E1_hub_tdo);
+
+
+--M1_WORD_SR[0] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[0] at LC_X25_Y12_N1
+--operation mode is normal
+
+M1_WORD_SR[0] = AMPP_FUNCTION(A1L47, M2_clear_signal, R1_state[4], M1_WORD_SR[1], M1L26, VCC, M1L22);
+
+
+--L1_bypass_reg_out is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|bypass_reg_out at LC_X27_Y11_N6
+--operation mode is normal
+
+L1_bypass_reg_out = AMPP_FUNCTION(A1L47, altera_internal_jtag, E1L24, E1_jtag_debug_mode, L1_bypass_reg_out, E1_CLRN_SIGNAL);
+
+
+--E1L11 is sld_hub:sld_hub_inst|hub_tdo~541 at LC_X26_Y12_N9
+--operation mode is normal
+
+E1L11 = AMPP_FUNCTION(M1_WORD_SR[0], N4L4, N4_Q[0], L1_bypass_reg_out);
+
+
+--E1L12 is sld_hub:sld_hub_inst|hub_tdo~542 at LC_X26_Y12_N8
+--operation mode is normal
+
+E1L12 = AMPP_FUNCTION(N4_Q[0], L1_ram_rom_data_reg[0], E1L11, N4L4);
+
+
+--E1L13 is sld_hub:sld_hub_inst|hub_tdo~543 at LC_X26_Y12_N5
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+E1L13 = AMPP_FUNCTION(R1_state[3], E1_jtag_debug_mode_usr1, R1_state[4]);
+
+--N6_Q[0] is sld_hub:sld_hub_inst|sld_dffex:IRF_ENA|Q[0] at LC_X26_Y12_N5
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+N6_Q[0] = AMPP_FUNCTION(A1L47, altera_internal_jtag, E1_CLRN_SIGNAL, GND, E1L15);
+
+
+--R1_state[7] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[7] at LC_X27_Y13_N8
+--operation mode is normal
+
+R1_state[7] = AMPP_FUNCTION(A1L47, A1L49, R1_state[6], VCC);
+
+
+--E1L4 is sld_hub:sld_hub_inst|GEN_SHADOW_IRF~0 at LC_X25_Y10_N4
+--operation mode is normal
+
+E1L4 = AMPP_FUNCTION(E1_OK_TO_UPDATE_IR_Q, R1_state[5], N6_Q[0]);
+
+
+--N3_Q[3] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[3] at LC_X26_Y10_N4
+--operation mode is normal
+
+N3_Q[3] = AMPP_FUNCTION(A1L47, L1_ir_loaded_address_reg[2], R1_state[4], N3_Q[4], E1_CLRN_SIGNAL, N3L4);
+
+
+--L1_ir_loaded_address_reg[1] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[1] at LC_X25_Y10_N3
+--operation mode is normal
+
+L1_ir_loaded_address_reg[1] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[1], !L1L13, L1L14);
+
+
+--E1L14 is sld_hub:sld_hub_inst|hub_tdo~545 at LC_X26_Y10_N1
+--operation mode is normal
+
+E1L14 = AMPP_FUNCTION(R1_state[3], R1_state[4], E1_jtag_debug_mode_usr1);
+
+
+--N3_Q[5] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[5] at LC_X26_Y10_N9
+--operation mode is normal
+
+N3_Q[5] = AMPP_FUNCTION(A1L47, N3_Q[5], altera_internal_jtag, E1L16, E1L14, E1_CLRN_SIGNAL);
+
+
+--S1_dffe1a[3] is sld_hub:sld_hub_inst|lpm_decode:instruction_decoder|decode_9ie:auto_generated|dffe1a[3] at LC_X27_Y10_N7
+--operation mode is normal
+
+S1_dffe1a[3] = AMPP_FUNCTION(A1L47, E1L22, N3_Q[1], N3_Q[2], N3_Q[3], E1_CLRN_SIGNAL, E1L3);
+
+
+--N3L3 is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[0]~199 at LC_X27_Y10_N3
+--operation mode is normal
+
+N3L3 = AMPP_FUNCTION(R1_state[4], N3_Q[3], S1_dffe1a[3], N3_Q[5]);
+
+
+--R1_state[1] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[1] at LC_X27_Y13_N6
+--operation mode is normal
+
+R1_state[1] = AMPP_FUNCTION(A1L47, R1_state[15], R1_state[0], R1_state[8], R1_state[1], VCC, A1L49);
+
+
+--N1_Q[0] is sld_hub:sld_hub_inst|sld_dffex:RESET|Q[0] at LC_X27_Y11_N2
+--operation mode is normal
+
+N1_Q[0] = AMPP_FUNCTION(A1L47, N1L3, N2_Q[0], N1_Q[0], S1_dffe1a[7], E1_jtag_debug_mode_usr1);
+
+
+--N3_Q[1] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[1] at LC_X26_Y10_N2
+--operation mode is normal
+
+N3_Q[1] = AMPP_FUNCTION(A1L47, L1_ir_loaded_address_reg[0], N3_Q[2], R1_state[4], E1_CLRN_SIGNAL, N3L4);
+
+
+--E1L16 is sld_hub:sld_hub_inst|IRF_ENA_ENABLE~22 at LC_X27_Y10_N9
+--operation mode is normal
+
+E1L16 = AMPP_FUNCTION(R1_state[4], E1_jtag_debug_mode_usr1);
+
+
+--E1L2 is sld_hub:sld_hub_inst|comb~51 at LC_X27_Y10_N0
+--operation mode is normal
+
+E1L2 = AMPP_FUNCTION(R1_state[3], E1_jtag_debug_mode_usr0);
+
+
+--E1L3 is sld_hub:sld_hub_inst|comb~52 at LC_X27_Y10_N2
+--operation mode is normal
+
+E1L3 = AMPP_FUNCTION(E1L16, A1L49, altera_internal_jtag, E1L2);
+
+
+--R1_state[11] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[11] at LC_X27_Y13_N7
+--operation mode is normal
+
+R1_state[11] = AMPP_FUNCTION(A1L47, R1_state[14], R1_state[10], R1_state[11], VCC, A1L49);
+
+
+--R1_state[10] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[10] at LC_X27_Y12_N9
+--operation mode is normal
+
+R1_state[10] = AMPP_FUNCTION(A1L47, A1L49, R1_state[9], VCC);
+
+
+--R1_state[14] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[14] at LC_X27_Y13_N2
+--operation mode is normal
+
+R1_state[14] = AMPP_FUNCTION(A1L47, A1L49, R1_state[13], VCC);
+
+
+--R1_tms_cnt[2] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|tms_cnt[2] at LC_X27_Y12_N7
+--operation mode is normal
+
+R1_tms_cnt[2] = AMPP_FUNCTION(A1L47, R1_tms_cnt[1], R1_tms_cnt[2], R1_tms_cnt[0], VCC, !A1L49);
+
+
+--R1_tms_cnt[1] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|tms_cnt[1] at LC_X24_Y12_N2
+--operation mode is normal
+
+R1_tms_cnt[1] = AMPP_FUNCTION(A1L47, R1_tms_cnt[1], R1_tms_cnt[0], VCC, !A1L49);
+
+
+--R1_tms_cnt[0] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|tms_cnt[0] at LC_X27_Y13_N4
+--operation mode is normal
+
+R1_tms_cnt[0] = AMPP_FUNCTION(A1L47, A1L49, R1_tms_cnt[0], VCC);
+
+
+--R1L19 is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state~264 at LC_X27_Y12_N0
+--operation mode is normal
+
+R1L19 = AMPP_FUNCTION(A1L49, R1_tms_cnt[1], R1_tms_cnt[2], R1_tms_cnt[0]);
+
+
+--R1_state[9] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[9] at LC_X27_Y12_N3
+--operation mode is normal
+
+R1_state[9] = AMPP_FUNCTION(A1L47, R1_state[2], A1L49, VCC);
+
+
+--N5_Q[3] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:1:S_IRF|Q[3] at LC_X27_Y9_N9
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+N5_Q[3] = AMPP_FUNCTION(A1L47, N3_Q[3], E1_CLRN_SIGNAL, GND, E1L4);
+
+
+--L1L62 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|rtl~0 at LC_X24_Y9_N2
+--operation mode is normal
+
+L1L62 = AMPP_FUNCTION(L1_ram_rom_data_shift_cntr_reg[0], L1_ram_rom_data_shift_cntr_reg[3], L1_ram_rom_data_shift_cntr_reg[1], L1_ram_rom_data_shift_cntr_reg[2]);
+
+
+--N5_Q[1] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:1:S_IRF|Q[1] at LC_X27_Y9_N2
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+N5_Q[1] = AMPP_FUNCTION(A1L47, N3_Q[1], E1_CLRN_SIGNAL, GND, E1L4);
+
+
+--N5_Q[0] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:1:S_IRF|Q[0] at LC_X27_Y9_N5
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+N5_Q[0] = AMPP_FUNCTION(A1L47, N3_Q[0], E1_CLRN_SIGNAL, GND, E1L4);
+
+
+--M2L20 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR[0]~715 at LC_X26_Y13_N8
+--operation mode is normal
+
+M2L20 = AMPP_FUNCTION(R1_state[4], E1_jtag_debug_mode_usr1, R1_state[8]);
+
+
+--M2_word_counter[0] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[0] at LC_X25_Y13_N5
+--operation mode is arithmetic
+
+M2_word_counter[0] = AMPP_FUNCTION(A1L47, M2_word_counter[0], VCC, M2L6, M2L7);
+
+--M2L4 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[0]~240 at LC_X25_Y13_N5
+--operation mode is arithmetic
+
+M2L4 = AMPP_FUNCTION(M2_word_counter[0]);
+
+--M2L5 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[0]~240COUT1_262 at LC_X25_Y13_N5
+--operation mode is arithmetic
+
+M2L5 = AMPP_FUNCTION(M2_word_counter[0]);
+
+
+--M2_word_counter[2] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[2] at LC_X25_Y13_N7
+--operation mode is arithmetic
+
+M2_word_counter[2] = AMPP_FUNCTION(A1L47, M2_word_counter[2], VCC, M2L6, M2L7, M2L9, M2L10);
+
+--M2L12 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[2]~244 at LC_X25_Y13_N7
+--operation mode is arithmetic
+
+M2L12 = AMPP_FUNCTION(M2_word_counter[2], M2L9);
+
+--M2L13 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[2]~244COUT1_263 at LC_X25_Y13_N7
+--operation mode is arithmetic
+
+M2L13 = AMPP_FUNCTION(M2_word_counter[2], M2L10);
+
+
+--M2_word_counter[3] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[3] at LC_X25_Y13_N8
+--operation mode is arithmetic
+
+M2_word_counter[3] = AMPP_FUNCTION(A1L47, M2_word_counter[3], VCC, M2L6, M2L7, M2L12, M2L13);
+
+--M2L15 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[3]~248 at LC_X25_Y13_N8
+--operation mode is arithmetic
+
+M2L15 = AMPP_FUNCTION(M2_word_counter[3], M2L12);
+
+--M2L16 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[3]~248COUT1_264 at LC_X25_Y13_N8
+--operation mode is arithmetic
+
+M2L16 = AMPP_FUNCTION(M2_word_counter[3], M2L13);
+
+
+--M2_word_counter[4] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[4] at LC_X25_Y13_N9
+--operation mode is normal
+
+M2_word_counter[4] = AMPP_FUNCTION(A1L47, M2_word_counter[4], VCC, M2L6, M2L7, M2L15, M2L16);
+
+
+--M2L25 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR~716 at LC_X25_Y14_N5
+--operation mode is normal
+
+M2L25 = AMPP_FUNCTION(M2_word_counter[3], M2_word_counter[4], M2_word_counter[0], M2_word_counter[2]);
+
+
+--M2_word_counter[1] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[1] at LC_X25_Y13_N6
+--operation mode is arithmetic
+
+M2_word_counter[1] = AMPP_FUNCTION(A1L47, M2_word_counter[1], VCC, M2L6, M2L7, M2L4, M2L5);
+
+--M2L9 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[1]~256 at LC_X25_Y13_N6
+--operation mode is arithmetic
+
+M2L9 = AMPP_FUNCTION(M2_word_counter[1], M2L4);
+
+--M2L10 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[1]~256COUT1 at LC_X25_Y13_N6
+--operation mode is arithmetic
+
+M2L10 = AMPP_FUNCTION(M2_word_counter[1], M2L5);
+
+
+--M2L26 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR~717 at LC_X26_Y13_N6
+--operation mode is normal
+
+M2L26 = AMPP_FUNCTION(R1_state[8], R1_state[4], E1_jtag_debug_mode_usr1, M2_word_counter[1]);
+
+
+--M2_WORD_SR[1] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR[1] at LC_X26_Y13_N4
+--operation mode is normal
+
+M2_WORD_SR[1] = AMPP_FUNCTION(A1L47, M2L28, M2_WORD_SR[2], M2L20, M2_word_counter[1], VCC, M2L21);
+
+
+--M2_clear_signal is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|clear_signal at LC_X25_Y13_N1
+--operation mode is normal
+
+M2_clear_signal = AMPP_FUNCTION(R1_state[8], E1_jtag_debug_mode_usr1);
+
+
+--L1_is_in_use_reg is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|is_in_use_reg at LC_X26_Y10_N5
+--operation mode is normal
+
+L1_is_in_use_reg = AMPP_FUNCTION(A1L47, N4_Q[4], L1_is_in_use_reg, N4_Q[0], E1_CLRN_SIGNAL);
+
+
+--M1_WORD_SR[1] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[1] at LC_X25_Y12_N9
+--operation mode is normal
+
+M1_WORD_SR[1] = AMPP_FUNCTION(A1L47, M2_clear_signal, R1_state[4], M1_WORD_SR[2], M1L27, VCC, M1L22);
+
+
+--M1_word_counter[4] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[4] at LC_X25_Y11_N9
+--operation mode is normal
+
+M1_word_counter[4] = AMPP_FUNCTION(A1L47, M1_word_counter[4], VCC, M1L9, M1L10, M1L15, M1L16);
+
+
+--M1_word_counter[2] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[2] at LC_X25_Y11_N7
+--operation mode is arithmetic
+
+M1_word_counter[2] = AMPP_FUNCTION(A1L47, M1_word_counter[2], VCC, M1L9, M1L10, M1L6, M1L7);
+
+--M1L12 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[2]~214 at LC_X25_Y11_N7
+--operation mode is arithmetic
+
+M1L12 = AMPP_FUNCTION(M1_word_counter[2], M1L6);
+
+--M1L13 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[2]~214COUT1_234 at LC_X25_Y11_N7
+--operation mode is arithmetic
+
+M1L13 = AMPP_FUNCTION(M1_word_counter[2], M1L7);
+
+
+--M1_word_counter[0] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[0] at LC_X25_Y11_N5
+--operation mode is arithmetic
+
+M1_word_counter[0] = AMPP_FUNCTION(A1L47, M1_word_counter[0], VCC, M1L9, M1L10);
+
+--M1L3 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[0]~218 at LC_X25_Y11_N5
+--operation mode is arithmetic
+
+M1L3 = AMPP_FUNCTION(M1_word_counter[0]);
+
+--M1L4 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[0]~218COUT1_233 at LC_X25_Y11_N5
+--operation mode is arithmetic
+
+M1L4 = AMPP_FUNCTION(M1_word_counter[0]);
+
+
+--M1L24 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR~1179 at LC_X25_Y8_N2
+--operation mode is normal
+
+M1L24 = AMPP_FUNCTION(M1_word_counter[4], M1_word_counter[2], M1_word_counter[0]);
+
+
+--M1_word_counter[3] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[3] at LC_X25_Y11_N8
+--operation mode is arithmetic
+
+M1_word_counter[3] = AMPP_FUNCTION(A1L47, M1_word_counter[3], VCC, M1L9, M1L10, M1L12, M1L13);
+
+--M1L15 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[3]~222 at LC_X25_Y11_N8
+--operation mode is arithmetic
+
+M1L15 = AMPP_FUNCTION(M1_word_counter[3], M1L12);
+
+--M1L16 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[3]~222COUT1_235 at LC_X25_Y11_N8
+--operation mode is arithmetic
+
+M1L16 = AMPP_FUNCTION(M1_word_counter[3], M1L13);
+
+
+--M1L25 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR~1180 at LC_X25_Y11_N4
+--operation mode is normal
+
+M1L25 = AMPP_FUNCTION(M1_word_counter[2], M1_word_counter[3], M1_word_counter[0]);
+
+
+--M1_word_counter[1] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[1] at LC_X25_Y11_N6
+--operation mode is arithmetic
+
+M1_word_counter[1] = AMPP_FUNCTION(A1L47, M1_word_counter[1], VCC, M1L9, M1L10, M1L3, M1L4);
+
+--M1L6 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[1]~226 at LC_X25_Y11_N6
+--operation mode is arithmetic
+
+M1L6 = AMPP_FUNCTION(M1_word_counter[1], M1L3);
+
+--M1L7 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[1]~226COUT1 at LC_X25_Y11_N6
+--operation mode is arithmetic
+
+M1L7 = AMPP_FUNCTION(M1_word_counter[1], M1L4);
+
+
+--M1L26 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR~1181 at LC_X25_Y12_N0
+--operation mode is normal
+
+M1L26 = AMPP_FUNCTION(M1_word_counter[4], M1L25, M1L24, M1_word_counter[1]);
+
+
+--E1L24 is sld_hub:sld_hub_inst|node_ena~18 at LC_X27_Y11_N5
+--operation mode is normal
+
+E1L24 = AMPP_FUNCTION(N6_Q[0], N2_Q[0]);
+
+
+--R1_state[6] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[6] at LC_X27_Y13_N3
+--operation mode is normal
+
+R1_state[6] = AMPP_FUNCTION(A1L47, R1_state[5], R1_state[6], VCC, A1L49);
+
+
+--N3_Q[4] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[4] at LC_X26_Y10_N3
+--operation mode is normal
+
+N3_Q[4] = AMPP_FUNCTION(A1L47, N3_Q[5], R1_state[4], L1_ir_loaded_address_reg[3], E1_CLRN_SIGNAL, N3L4);
+
+
+--L1_ir_loaded_address_reg[2] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[2] at LC_X25_Y10_N1
+--operation mode is normal
+
+L1_ir_loaded_address_reg[2] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[2], !L1L13, L1L14);
+
+
+--N4_Q[4] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[4] at LC_X27_Y9_N8
+--operation mode is normal
+
+N4_Q[4] = AMPP_FUNCTION(A1L47, N2_Q[0], N3_Q[4], N5_Q[4], E1_CLRN_SIGNAL, E1L18);
+
+
+--L1L13 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|process4~0 at LC_X26_Y10_N8
+--operation mode is normal
+
+L1L13 = AMPP_FUNCTION(N4_Q[4], N4_Q[0]);
+
+
+--L1L14 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|process4~13 at LC_X25_Y10_N2
+--operation mode is normal
+
+L1L14 = AMPP_FUNCTION(L1L9, N4_Q[3], R1_state[5]);
+
+
+--S1_dffe1a[7] is sld_hub:sld_hub_inst|lpm_decode:instruction_decoder|decode_9ie:auto_generated|dffe1a[7] at LC_X27_Y11_N0
+--operation mode is normal
+
+S1_dffe1a[7] = AMPP_FUNCTION(A1L47, N3_Q[2], N3_Q[1], N3_Q[3], E1L22, E1_CLRN_SIGNAL, E1L3);
+
+
+--L1_ir_loaded_address_reg[0] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[0] at LC_X25_Y10_N8
+--operation mode is normal
+
+L1_ir_loaded_address_reg[0] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[0], !L1L13, L1L14);
+
+
+--R1_state[13] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[13] at LC_X27_Y13_N5
+--operation mode is normal
+
+R1_state[13] = AMPP_FUNCTION(A1L47, R1_state[12], R1_state[13], VCC, A1L49);
+
+
+--M2L27 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR~719 at LC_X25_Y13_N0
+--operation mode is normal
+
+M2L27 = AMPP_FUNCTION(M2_word_counter[3], M2_word_counter[2], M2_word_counter[0]);
+
+
+--M2L6 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[0]~259 at LC_X25_Y13_N4
+--operation mode is normal
+
+M2L6 = AMPP_FUNCTION(M2_word_counter[4], M2L27, M2_clear_signal, M2_word_counter[1]);
+
+
+--M2L7 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[0]~260 at LC_X25_Y13_N2
+--operation mode is normal
+
+M2L7 = AMPP_FUNCTION(E1_jtag_debug_mode_usr0, R1_state[3], R1_state[4], M2_clear_signal);
+
+
+--M2_WORD_SR[2] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR[2] at LC_X26_Y13_N3
+--operation mode is normal
+
+M2_WORD_SR[2] = AMPP_FUNCTION(A1L47, M2L28, M2L20, M2_WORD_SR[3], M2L29, VCC, M2L21);
+
+
+--M2L28 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR~720 at LC_X26_Y13_N1
+--operation mode is normal
+
+M2L28 = AMPP_FUNCTION(R1_state[4], M2_word_counter[2], E1_jtag_debug_mode_usr1, R1_state[8]);
+
+
+--M1_WORD_SR[2] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[2] at LC_X25_Y12_N4
+--operation mode is normal
+
+M1_WORD_SR[2] = AMPP_FUNCTION(A1L47, M2_clear_signal, R1_state[4], M1_WORD_SR[3], M1L32, VCC, M1L22);
+
+
+--M1L27 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR~1183 at LC_X25_Y12_N5
+--operation mode is normal
+
+M1L27 = AMPP_FUNCTION(M1_word_counter[4], M1L25, M1_word_counter[1]);
+
+
+--M1L28 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR~1185 at LC_X25_Y11_N0
+--operation mode is normal
+
+M1L28 = AMPP_FUNCTION(M1_word_counter[2], M1_word_counter[0]);
+
+
+--M1L8 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[1]~229 at LC_X25_Y11_N1
+--operation mode is normal
+
+M1L8 = AMPP_FUNCTION(M1_word_counter[3], M1_word_counter[1]);
+
+
+--M1L9 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[1]~230 at LC_X25_Y11_N3
+--operation mode is normal
+
+M1L9 = AMPP_FUNCTION(M1L8, M2_clear_signal, M1_word_counter[4], M1L28);
+
+
+--M1L10 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[1]~231 at LC_X25_Y11_N2
+--operation mode is normal
+
+M1L10 = AMPP_FUNCTION(R1_state[4], L1L9, M2_clear_signal, R1_state[3]);
+
+
+--L1_ir_loaded_address_reg[3] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[3] at LC_X25_Y10_N7
+--operation mode is normal
+
+L1_ir_loaded_address_reg[3] = AMPP_FUNCTION(A1L47, L1_ram_rom_addr_reg[3], !L1L13, L1L14);
+
+
+--N5_Q[4] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:1:S_IRF|Q[4] at LC_X27_Y9_N6
+--operation mode is normal
+--sload is tied to vcc, which is functionally the same as treating the sdata port as the data input.
+
+N5_Q[4] = AMPP_FUNCTION(A1L47, N3_Q[4], E1_CLRN_SIGNAL, GND, E1L4);
+
+
+--M2L29 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR~722 at LC_X25_Y14_N2
+--operation mode is normal
+
+M2L29 = AMPP_FUNCTION(M2_word_counter[3], M2_word_counter[4], M2_word_counter[0], M2_word_counter[1]);
+
+
+--M2_WORD_SR[3] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR[3] at LC_X26_Y13_N2
+--operation mode is normal
+
+M2_WORD_SR[3] = AMPP_FUNCTION(A1L47, M2L31, M2L30, M2_word_counter[0], M2L32, VCC, M2L21);
+
+
+--M1_WORD_SR[3] is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[3] at LC_X25_Y12_N8
+--operation mode is normal
+
+M1_WORD_SR[3] = AMPP_FUNCTION(A1L47, M2L30, M1L30, M2L31, M1L29, VCC, M1L22);
+
+
+--M2L30 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR~724 at LC_X26_Y10_N7
+--operation mode is normal
+
+M2L30 = AMPP_FUNCTION(E1_jtag_debug_mode_usr1, R1_state[4], R1_state[8], altera_internal_jtag);
+
+
+--M2L31 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR~725 at LC_X27_Y11_N7
+--operation mode is normal
+
+M2L31 = AMPP_FUNCTION(R1_state[8], R1_state[4], E1_jtag_debug_mode_usr1);
+
+
+--M2L32 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR~726 at LC_X25_Y14_N4
+--operation mode is normal
+
+M2L32 = AMPP_FUNCTION(M2_word_counter[2], M2_word_counter[1]);
+
+
+--M1L29 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR~1187 at LC_X25_Y12_N6
+--operation mode is normal
+
+M1L29 = AMPP_FUNCTION(M1_word_counter[4], M1_word_counter[0], M1_word_counter[2], M1L8);
+
+
+--M1L30 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR~1188 at LC_X25_Y8_N4
+--operation mode is normal
+
+M1L30 = AMPP_FUNCTION(M1_word_counter[1], M1_word_counter[0], M1_word_counter[2], M1_word_counter[3]);
+
+
+--N3L4 is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[0]~201 at LC_X27_Y10_N8
+--operation mode is normal
+
+N3L4 = AMPP_FUNCTION(R1_state[3], R1_state[4], E1_jtag_debug_mode_usr1, N3L3);
+
+
+--L1L12 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|process1~3 at LC_X26_Y11_N1
+--operation mode is normal
+
+L1L12 = AMPP_FUNCTION(N4_Q[2], N4_Q[1], L1L9, R1_state[4]);
+
+
+--M2L21 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR[0]~728 at LC_X26_Y13_N9
+--operation mode is normal
+
+M2L21 = AMPP_FUNCTION(M2_clear_signal, E1_jtag_debug_mode_usr0, R1_state[4], R1_state[3]);
+
+
+--M1L22 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[2]~1190 at LC_X25_Y12_N7
+--operation mode is normal
+
+M1L22 = AMPP_FUNCTION(E1_jtag_debug_mode_usr1, R1_state[8], L1L9, R1L18);
+
+
+--M1L31 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR~1191 at LC_X25_Y12_N2
+--operation mode is normal
+
+M1L31 = AMPP_FUNCTION(M1_word_counter[4], M1_word_counter[1], M1_word_counter[2], M1_word_counter[3]);
+
+
+--M1L32 is SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR~1192 at LC_X25_Y12_N3
+--operation mode is normal
+
+M1L32 = AMPP_FUNCTION(M1_word_counter[4], M1_word_counter[0], M1L31, M1_word_counter[3]);
+
+
+--A1L40 is 14[7]~11 at LC_X1_Y16_N7
+--operation mode is normal
+
+A1L40 = 14[7];
+
+
+--A1L35 is 14[6]~17 at LC_X1_Y14_N8
+--operation mode is normal
+
+A1L35 = 14[6];
+
+
+--A1L30 is 14[5]~23 at LC_X2_Y15_N4
+--operation mode is normal
+
+A1L30 = 14[5];
+
+
+--A1L25 is 14[4]~29 at LC_X1_Y15_N9
+--operation mode is normal
+
+A1L25 = 14[4];
+
+
+--A1L20 is 14[3]~35 at LC_X3_Y16_N9
+--operation mode is normal
+
+A1L20 = 14[3];
+
+
+--A1L15 is 14[2]~41 at LC_X2_Y16_N7
+--operation mode is normal
+
+A1L15 = 14[2];
+
+
+--A1L10 is 14[1]~47 at LC_X19_Y15_N4
+--operation mode is normal
+
+A1L10 = 14[1];
+
+
+--A1L5 is 14[0]~53 at LC_X1_Y17_N2
+--operation mode is normal
+
+A1L5 = 14[0];
+
+
+--G2_latches[7] is L273:inst|lpm_latch:lpm_latch_component|latches[7] at LC_X20_Y15_N6
+--operation mode is normal
+
+G2_latches[7] = GLOBAL(REG) & F1L16 # !GLOBAL(REG) & (G2_latches[7]);
+
+
+--G1_latches[7] is L273:inst2|lpm_latch:lpm_latch_component|latches[7] at LC_X20_Y15_N5
+--operation mode is normal
+
+G1_latches[7] = GLOBAL(addr) & (F1L16) # !GLOBAL(addr) & G1_latches[7];
+
+
+--G2_latches[6] is L273:inst|lpm_latch:lpm_latch_component|latches[6] at LC_X21_Y15_N5
+--operation mode is normal
+
+G2_latches[6] = GLOBAL(REG) & F1L14 # !GLOBAL(REG) & (G2_latches[6]);
+
+
+--G1_latches[6] is L273:inst2|lpm_latch:lpm_latch_component|latches[6] at LC_X21_Y15_N2
+--operation mode is normal
+
+G1_latches[6] = GLOBAL(addr) & F1L14 # !GLOBAL(addr) & (G1_latches[6]);
+
+
+--G2_latches[5] is L273:inst|lpm_latch:lpm_latch_component|latches[5] at LC_X20_Y15_N3
+--operation mode is normal
+
+G2_latches[5] = GLOBAL(REG) & F1L12 # !GLOBAL(REG) & (G2_latches[5]);
+
+
+--G1_latches[5] is L273:inst2|lpm_latch:lpm_latch_component|latches[5] at LC_X20_Y15_N0
+--operation mode is normal
+
+G1_latches[5] = GLOBAL(addr) & (F1L12) # !GLOBAL(addr) & G1_latches[5];
+
+
+--G2_latches[4] is L273:inst|lpm_latch:lpm_latch_component|latches[4] at LC_X16_Y15_N5
+--operation mode is normal
+
+G2_latches[4] = GLOBAL(REG) & F1L10 # !GLOBAL(REG) & (G2_latches[4]);
+
+
+--G1_latches[4] is L273:inst2|lpm_latch:lpm_latch_component|latches[4] at LC_X16_Y15_N7
+--operation mode is normal
+
+G1_latches[4] = GLOBAL(addr) & F1L10 # !GLOBAL(addr) & (G1_latches[4]);
+
+
+--G2_latches[3] is L273:inst|lpm_latch:lpm_latch_component|latches[3] at LC_X16_Y15_N0
+--operation mode is normal
+
+G2_latches[3] = GLOBAL(REG) & F1L8 # !GLOBAL(REG) & (G2_latches[3]);
+
+
+--G1_latches[3] is L273:inst2|lpm_latch:lpm_latch_component|latches[3] at LC_X16_Y15_N8
+--operation mode is normal
+
+G1_latches[3] = GLOBAL(addr) & F1L8 # !GLOBAL(addr) & (G1_latches[3]);
+
+
+--G2_latches[2] is L273:inst|lpm_latch:lpm_latch_component|latches[2] at LC_X15_Y15_N5
+--operation mode is normal
+
+G2_latches[2] = GLOBAL(REG) & F1L6 # !GLOBAL(REG) & (G2_latches[2]);
+
+
+--G1_latches[2] is L273:inst2|lpm_latch:lpm_latch_component|latches[2] at LC_X15_Y15_N2
+--operation mode is normal
+
+G1_latches[2] = GLOBAL(addr) & F1L6 # !GLOBAL(addr) & (G1_latches[2]);
+
+
+--G2_latches[1] is L273:inst|lpm_latch:lpm_latch_component|latches[1] at LC_X19_Y15_N1
+--operation mode is normal
+
+G2_latches[1] = GLOBAL(REG) & F1L4 # !GLOBAL(REG) & (G2_latches[1]);
+
+
+--G1_latches[1] is L273:inst2|lpm_latch:lpm_latch_component|latches[1] at LC_X19_Y15_N0
+--operation mode is normal
+
+G1_latches[1] = GLOBAL(addr) & (F1L4) # !GLOBAL(addr) & G1_latches[1];
+
+
+--G2_latches[0] is L273:inst|lpm_latch:lpm_latch_component|latches[0] at LC_X19_Y15_N9
+--operation mode is normal
+
+G2_latches[0] = GLOBAL(REG) & (F1L2) # !GLOBAL(REG) & G2_latches[0];
+
+
+--G1_latches[0] is L273:inst2|lpm_latch:lpm_latch_component|latches[0] at LC_X19_Y15_N2
+--operation mode is normal
+
+G1_latches[0] = GLOBAL(addr) & F1L2 # !GLOBAL(addr) & (G1_latches[0]);
+
+
+--G3_latches[7] is L273:inst3|lpm_latch:lpm_latch_component|latches[7] at LC_X34_Y14_N2
+--operation mode is normal
+
+G3_latches[7] = GLOBAL(LED) & F1L16 # !GLOBAL(LED) & (G3_latches[7]);
+
+
+--G3_latches[6] is L273:inst3|lpm_latch:lpm_latch_component|latches[6] at LC_X21_Y15_N6
+--operation mode is normal
+
+G3_latches[6] = GLOBAL(LED) & F1L14 # !GLOBAL(LED) & (G3_latches[6]);
+
+
+--G3_latches[5] is L273:inst3|lpm_latch:lpm_latch_component|latches[5] at LC_X34_Y15_N2
+--operation mode is normal
+
+G3_latches[5] = GLOBAL(LED) & F1L12 # !GLOBAL(LED) & (G3_latches[5]);
+
+
+--G3_latches[4] is L273:inst3|lpm_latch:lpm_latch_component|latches[4] at LC_X34_Y8_N3
+--operation mode is normal
+
+G3_latches[4] = GLOBAL(LED) & (F1L10) # !GLOBAL(LED) & G3_latches[4];
+
+
+--G3_latches[3] is L273:inst3|lpm_latch:lpm_latch_component|latches[3] at LC_X34_Y9_N2
+--operation mode is normal
+
+G3_latches[3] = GLOBAL(LED) & F1L8 # !GLOBAL(LED) & (G3_latches[3]);
+
+
+--G3_latches[2] is L273:inst3|lpm_latch:lpm_latch_component|latches[2] at LC_X15_Y15_N6
+--operation mode is normal
+
+G3_latches[2] = GLOBAL(LED) & F1L6 # !GLOBAL(LED) & (G3_latches[2]);
+
+
+--G3_latches[1] is L273:inst3|lpm_latch:lpm_latch_component|latches[1] at LC_X34_Y7_N2
+--operation mode is normal
+
+G3_latches[1] = GLOBAL(LED) & F1L4 # !GLOBAL(LED) & (G3_latches[1]);
+
+
+--G3_latches[0] is L273:inst3|lpm_latch:lpm_latch_component|latches[0] at LC_X34_Y13_N3
+--operation mode is normal
+
+G3_latches[0] = GLOBAL(LED) & (F1L2) # !GLOBAL(LED) & G3_latches[0];
+
+
+--s[0] is s[0] at PIN_235
+--operation mode is input
+
+s[0] = INPUT();
+
+
+--s[1] is s[1] at PIN_236
+--operation mode is input
+
+s[1] = INPUT();
+
+
+--d[0][7] is d[0][7] at PIN_12
+--operation mode is input
+
+d[0][7] = INPUT();
+
+
+--d[0][6] is d[0][6] at PIN_8
+--operation mode is input
+
+d[0][6] = INPUT();
+
+
+--d[0][5] is d[0][5] at PIN_7
+--operation mode is input
+
+d[0][5] = INPUT();
+
+
+--d[0][4] is d[0][4] at PIN_6
+--operation mode is input
+
+d[0][4] = INPUT();
+
+
+--d[0][3] is d[0][3] at PIN_4
+--operation mode is input
+
+d[0][3] = INPUT();
+
+
+--d[0][2] is d[0][2] at PIN_3
+--operation mode is input
+
+d[0][2] = INPUT();
+
+
+--d[0][1] is d[0][1] at PIN_2
+--operation mode is input
+
+d[0][1] = INPUT();
+
+
+--d[0][0] is d[0][0] at PIN_1
+--operation mode is input
+
+d[0][0] = INPUT();
+
+
+--REG is REG at PIN_237
+--operation mode is input
+
+REG = INPUT();
+
+
+--WE is WE at PIN_240
+--operation mode is input
+
+WE = INPUT();
+
+
+--RAM is RAM at PIN_239
+--operation mode is input
+
+RAM = INPUT();
+
+
+--addr is addr at PIN_238
+--operation mode is input
+
+addr = INPUT();
+
+
+--LED is LED at PIN_227
+--operation mode is input
+
+LED = INPUT();
+
+
+
+
+
+--Bus[7] is Bus[7] at PIN_168
+--operation mode is output
+
+Bus[7] = OUTPUT(F1L16);
+
+
+--Bus[6] is Bus[6] at PIN_167
+--operation mode is output
+
+Bus[6] = OUTPUT(F1L14);
+
+
+--Bus[5] is Bus[5] at PIN_166
+--operation mode is output
+
+Bus[5] = OUTPUT(F1L12);
+
+
+--Bus[4] is Bus[4] at PIN_165
+--operation mode is output
+
+Bus[4] = OUTPUT(F1L10);
+
+
+--Bus[3] is Bus[3] at PIN_164
+--operation mode is output
+
+Bus[3] = OUTPUT(F1L8);
+
+
+--Bus[2] is Bus[2] at PIN_163
+--operation mode is output
+
+Bus[2] = OUTPUT(F1L6);
+
+
+--Bus[1] is Bus[1] at PIN_162
+--operation mode is output
+
+Bus[1] = OUTPUT(F1L4);
+
+
+--Bus[0] is Bus[0] at PIN_161
+--operation mode is output
+
+Bus[0] = OUTPUT(F1L2);
+
+
+--in[7] is in[7] at PIN_20
+--operation mode is output
+
+in[7] = OUTPUT(A1L40);
+
+
+--in[6] is in[6] at PIN_19
+--operation mode is output
+
+in[6] = OUTPUT(A1L35);
+
+
+--in[5] is in[5] at PIN_18
+--operation mode is output
+
+in[5] = OUTPUT(A1L30);
+
+
+--in[4] is in[4] at PIN_17
+--operation mode is output
+
+in[4] = OUTPUT(A1L25);
+
+
+--in[3] is in[3] at PIN_16
+--operation mode is output
+
+in[3] = OUTPUT(A1L20);
+
+
+--in[2] is in[2] at PIN_15
+--operation mode is output
+
+in[2] = OUTPUT(A1L15);
+
+
+--in[1] is in[1] at PIN_14
+--operation mode is output
+
+in[1] = OUTPUT(A1L10);
+
+
+--in[0] is in[0] at PIN_13
+--operation mode is output
+
+in[0] = OUTPUT(A1L5);
+
+
+--out[7] is out[7] at PIN_160
+--operation mode is output
+
+out[7] = OUTPUT(G3_latches[7]);
+
+
+--out[6] is out[6] at PIN_159
+--operation mode is output
+
+out[6] = OUTPUT(G3_latches[6]);
+
+
+--out[5] is out[5] at PIN_158
+--operation mode is output
+
+out[5] = OUTPUT(G3_latches[5]);
+
+
+--out[4] is out[4] at PIN_141
+--operation mode is output
+
+out[4] = OUTPUT(G3_latches[4]);
+
+
+--out[3] is out[3] at PIN_140
+--operation mode is output
+
+out[3] = OUTPUT(G3_latches[3]);
+
+
+--out[2] is out[2] at PIN_139
+--operation mode is output
+
+out[2] = OUTPUT(G3_latches[2]);
+
+
+--out[1] is out[1] at PIN_138
+--operation mode is output
+
+out[1] = OUTPUT(G3_latches[1]);
+
+
+--out[0] is out[0] at PIN_137
+--operation mode is output
+
+out[0] = OUTPUT(G3_latches[0]);
+
+
+
+
+

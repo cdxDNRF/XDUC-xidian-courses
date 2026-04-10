@@ -1,0 +1,69 @@
+Version 9.0 Build 132 02/25/2009 SJ Full Version
+10
+821
+OFF
+OFF
+OFF
+ON
+ON
+OFF
+FV_OFF
+Level2
+0
+0
+VRSM_ON
+VHSM_ON
+synplcty.lmf
+-- Start Library Paths --
+-- End Library Paths --
+-- Start VHDL Libraries --
+-- End VHDL Libraries --
+# entity
+ldr0_2
+# storage
+db|LDR0_2.(0).cnf
+db|LDR0_2.(0).cnf
+# case_insensitive
+# source_file
+ldr0_2.bdf
+9bde99c5852e1f7a689f4ae244726
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+|
+}
+# lmf
+f:|altera|90|quartus|lmf|synplcty.lmf
+3057712873b497a38b70a3917f30cc38
+# macro_sequence
+
+# end
+# entity
+74139
+# storage
+db|LDR0_2.(1).cnf
+db|LDR0_2.(1).cnf
+# case_insensitive
+# source_file
+f:|altera|90|quartus|libraries|others|maxplus2|74139.bdf
+4ab546d7302e8fe86bee1b6b8b90e8c6
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+74139:5
+74139:6
+}
+# lmf
+f:|altera|90|quartus|lmf|synplcty.lmf
+3057712873b497a38b70a3917f30cc38
+# macro_sequence
+
+# end
+# complete
+

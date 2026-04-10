@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Fri Nov 17 12:06:48 2017
+Quartus II Version : 9.0 Build 132 02/25/2009 SJ Full Version
+Revision Name : T4
+Top-level Entity Name : t4
+Family : Cyclone III
+Total logic elements : 4
+    Total combinational functions : 2
+    Dedicated logic registers : 4
+Total registers : 4
+Total pins : 6
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

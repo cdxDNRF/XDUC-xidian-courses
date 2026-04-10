@@ -1,0 +1,21 @@
+<internal_error>
+	<executable>quartus.exe</executable>
+	<sub_system>unknown</sub_system>
+	<file>unknown</file>
+	<line>0</line>
+	<callstack>
+	0x12d3822b: edt_ged + 0x9822b (_DllMain@12 + 0x6b46b)
+	0x00352559: ccl_thr + 0x2559 (thr_mutex_unlock + 0x59)
+	0x12d24543: edt_ged + 0x84543 (_DllMain@12 + 0x57783)
+	0x12d1da8e: edt_ged + 0x7da8e (_DllMain@12 + 0x50cce)
+	0x12d3638c: edt_ged + 0x9638c (_DllMain@12 + 0x695cc)
+	0x5a4bbe82: mfc90 + 0x5be82
+	</callstack>
+	<error>Current editor: GED, RPW</error>
+	<date>Fri Nov 17 15:51:03 2017</date>
+	<version>Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version</version>
+	<full_error>Access Violation at 0X12D3822B
+Current editor: GED, RPW
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version </full_error>
+</internal_error>
+

@@ -1,0 +1,16 @@
+Fitter Status : Successful - Sat Mar 17 20:00:44 2018
+Quartus II Version : 9.0 Build 132 02/25/2009 SJ Full Version
+Revision Name : BUS_4
+Top-level Entity Name : BUS_4
+Family : Cyclone III
+Device : EP3C40Q240C8
+Timing Models : Final
+Total logic elements : 201 / 39,600 ( < 1 % )
+    Total combinational functions : 189 / 39,600 ( < 1 % )
+    Dedicated logic registers : 99 / 39,600 ( < 1 % )
+Total registers : 99
+Total pins : 39 / 129 ( 30 % )
+Total virtual pins : 0
+Total memory bits : 2,048 / 1,161,216 ( < 1 % )
+Embedded Multiplier 9-bit elements : 0 / 252 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )

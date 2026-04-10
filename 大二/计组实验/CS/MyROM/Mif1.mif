@@ -1,0 +1,87 @@
+-- Copyright (C) 1991-2009 Altera Corporation
+-- Your use of Altera Corporation's design tools, logic functions 
+-- and other software and tools, and its AMPP partner logic 
+-- functions, and any output files from any of the foregoing 
+-- (including device programming or simulation files), and any 
+-- associated documentation or information are expressly subject 
+-- to the terms and conditions of the Altera Program License 
+-- Subscription Agreement, Altera MegaCore Function License 
+-- Agreement, or other applicable license agreement, including, 
+-- without limitation, that your use is for the sole purpose of 
+-- programming logic devices manufactured by Altera and sold by 
+-- Altera or its authorized distributors.  Please refer to the 
+-- applicable agreement for further details.
+
+-- Quartus II generated Memory Initialization File (.mif)
+
+WIDTH=24;
+DEPTH=64;
+
+ADDRESS_RADIX=UNS;
+DATA_RADIX=UNS;
+
+CONTENT BEGIN
+	0   :   000000;
+	1   :   154315;
+	2   :   657;
+	3   :   356;
+	4   :   0164;
+	5   :   2564;
+	6   :   56887;
+	7   :   7890;
+	8   :   1345;
+	9   :   23;
+	10  :   99;
+	11  :   9;
+	12  :   3145;
+	13  :   31456;
+	14  :   56;
+	15  :   25146;
+	16  :   345456;
+	17  :   2542;
+	18  :   789;
+	19  :   999;
+	20  :   43345;
+	21  :   0;
+	22  :   5;
+	23  :   3435;
+	24  :   125467;
+	25  :   7788;
+	26  :   67;
+	27  :   9999;
+	28  :   3333;
+	29  :   0987;
+	30  :   64;
+	31  :   5423;
+	32  :   78;
+	33  :   5834;
+	34  :   46;
+	35  :   111;
+	36  :   3333;
+	37  :   8790;
+	38  :   6547;
+	39  :   456;
+	40  :   789;
+	41  :   3467;
+	42  :   1;
+	43  :   2222;
+	44  :   33;
+	45  :   95;
+	46  :   3;
+	47  :   34;
+	[48..49]  :   546;
+	50  :   11111;
+	51  :   222;
+	52  :   33333;
+	53  :   7846;
+	54  :   3245;
+	55  :   56789;
+	56  :   894;
+	57  :   437;
+	58  :   1111;
+	59  :   22;
+	60  :   4555;
+	61  :   2356;
+	62  :   0;
+	63  :   657;
+END;

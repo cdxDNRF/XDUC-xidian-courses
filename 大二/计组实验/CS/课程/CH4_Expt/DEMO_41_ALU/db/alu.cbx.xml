@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="alu">
+		<CBX_INST_ENTRY INSTANCE_NAME="|alu|LPM_COUNTER:14" CBX_FILE_NAME="cntr_i0g.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

@@ -1,0 +1,119 @@
+$VAR1 = {
+          'alu181' => {
+                        'entity' => 'ALU181',
+                        'generics' => undef,
+                        'io' => [
+                                  {
+                                    '-type' => 'std_logic_vector',
+                                    '-name' => 'S',
+                                    '-range' => '[3:0]',
+                                    '-val' => 'S',
+                                    '-dir' => 'input'
+                                  },
+                                  {
+                                    '-type' => 'std_logic_vector',
+                                    '-name' => 'A',
+                                    '-range' => '[7:0]',
+                                    '-val' => 'A',
+                                    '-dir' => 'input'
+                                  },
+                                  {
+                                    '-type' => 'std_logic_vector',
+                                    '-name' => 'B',
+                                    '-range' => '[7:0]',
+                                    '-val' => 'B',
+                                    '-dir' => 'input'
+                                  },
+                                  {
+                                    '-type' => 'std_logic_vector',
+                                    '-name' => 'F',
+                                    '-range' => '[7:0]',
+                                    '-val' => 'F',
+                                    '-dir' => 'output'
+                                  },
+                                  {
+                                    '-type' => 'std_logic',
+                                    '-name' => 'M',
+                                    '-range' => '',
+                                    '-val' => 'M',
+                                    '-dir' => 'input'
+                                  },
+                                  {
+                                    '-type' => 'std_logic',
+                                    '-name' => 'CN',
+                                    '-range' => '',
+                                    '-val' => 'CN',
+                                    '-dir' => 'input'
+                                  },
+                                  {
+                                    '-type' => 'std_logic',
+                                    '-name' => 'CO',
+                                    '-range' => '',
+                                    '-val' => 'CO',
+                                    '-dir' => 'output'
+                                  },
+                                  {
+                                    '-type' => 'std_logic',
+                                    '-name' => 'FZ',
+                                    '-range' => '',
+                                    '-val' => 'FZ',
+                                    '-dir' => 'output'
+                                  }
+                                ]
+                      },
+          'sft8' => {
+                      'entity' => 'SFT8',
+                      'generics' => undef,
+                      'io' => [
+                                {
+                                  '-type' => 'std_logic',
+                                  '-name' => 'CLK',
+                                  '-range' => '',
+                                  '-dir' => 'input',
+                                  '-val' => 'CLK'
+                                },
+                                {
+                                  '-type' => 'std_logic',
+                                  '-name' => 'M',
+                                  '-range' => '',
+                                  '-dir' => 'input',
+                                  '-val' => 'M'
+                                },
+                                {
+                                  '-type' => 'std_logic',
+                                  '-name' => 'C0',
+                                  '-range' => '',
+                                  '-dir' => 'input',
+                                  '-val' => 'C0'
+                                },
+                                {
+                                  '-type' => 'std_logic_vector',
+                                  '-name' => 'S',
+                                  '-range' => '[1:0]',
+                                  '-dir' => 'input',
+                                  '-val' => 'S'
+                                },
+                                {
+                                  '-type' => 'std_logic_vector',
+                                  '-name' => 'D',
+                                  '-range' => '[7:0]',
+                                  '-dir' => 'input',
+                                  '-val' => 'D'
+                                },
+                                {
+                                  '-type' => 'std_logic_vector',
+                                  '-name' => 'QB',
+                                  '-range' => '[7:0]',
+                                  '-dir' => 'output',
+                                  '-val' => 'QB'
+                                },
+                                {
+                                  '-type' => 'std_logic',
+                                  '-name' => 'CN',
+                                  '-range' => '',
+                                  '-dir' => 'output',
+                                  '-val' => 'CN'
+                                }
+                              ]
+                    }
+        };

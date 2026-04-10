@@ -1,0 +1,120 @@
+-- MAX+plus II Compiler Fit File      
+-- Version 10.2 07/10/2002            
+-- Compiled: 08/09/2004 09:55:54      
+
+-- Copyright (C) 1988-2002 Altera Corporation
+-- Any megafunction design, and related net list (encrypted or decrypted),
+-- support information, device programming or simulation file, and any other
+-- associated documentation or information provided by Altera or a partner
+-- under Altera's Megafunction Partnership Program may be used only to
+-- program PLD devices (but not masked PLD devices) from Altera.  Any other
+-- use of such megafunction design, net list, support information, device
+-- programming or simulation file, or any other related documentation or
+-- information is prohibited for any other purpose, including, but not
+-- limited to modification, reverse engineering, de-compiling, or use with
+-- any other silicon devices, unless such use is explicitly licensed under
+-- a separate agreement with Altera or a megafunction partner.  Title to
+-- the intellectual property, including patents, copyrights, trademarks,
+-- trade secrets, or maskworks, embodied in any such megafunction design,
+-- net list, support information, device programming or simulation file, or
+-- any other related documentation or information provided by Altera or a
+-- megafunction partner, remains with Altera, the megafunction partner, or
+-- their respective licensors.  No other licenses, including any licenses
+-- needed under any third party's intellectual property, are provided herein.
+
+CHIP "ram_dp1"
+BEGIN
+
+    DEVICE = "EP1K100QC208-1";
+
+    "a0"                           : INPUT_PIN  = 17     ;
+    "a1"                           : INPUT_PIN  = 18     ;
+    "a2"                           : INPUT_PIN  = 24     ;
+    "a3"                           : INPUT_PIN  = 25     ;
+    "a4"                           : INPUT_PIN  = 26     ;
+    "a5"                           : INPUT_PIN  = 27     ;
+    "a6"                           : INPUT_PIN  = 28     ;
+    "a7"                           : INPUT_PIN  = 29     ;
+    "CLK0"                         : INPUT_PIN  = 143    ;
+    "d0"                           : INPUT_PIN  = 7      ;
+    "d1"                           : INPUT_PIN  = 8      ;
+    "d2"                           : INPUT_PIN  = 9      ;
+    "d3"                           : INPUT_PIN  = 11     ;
+    "d4"                           : INPUT_PIN  = 12     ;
+    "d5"                           : INPUT_PIN  = 13     ;
+    "d6"                           : INPUT_PIN  = 14     ;
+    "d7"                           : INPUT_PIN  = 15     ;
+    "r/w"                          : INPUT_PIN  = 144    ;
+    "q0"                           : OUTPUT_PIN = 44     ;
+    "q1"                           : OUTPUT_PIN = 45     ;
+    "q2"                           : OUTPUT_PIN = 113    ;
+    "q3"                           : OUTPUT_PIN = 114    ;
+    "q4"                           : OUTPUT_PIN = 115    ;
+    "q5"                           : OUTPUT_PIN = 116    ;
+    "q6"                           : OUTPUT_PIN = 119    ;
+    "q7"                           : OUTPUT_PIN = 120    ;
+    "q0~fit~in1"                   : LOCATION   = LC7_K28;
+    "q1~fit~in1"                   : LOCATION   = LC2_L32;
+    "q2~fit~in1"                   : LOCATION   = LC5_K15;
+    "q3~fit~in1"                   : LOCATION   = LC1_K17;
+    "q4~fit~in1"                   : LOCATION   = LC5_J11;
+    "q5~fit~in1"                   : LOCATION   = LC5_I10;
+    "q6~fit~in1"                   : LOCATION   = LC5_H2 ;
+    "q7~fit~in1"                   : LOCATION   = LC1_H6 ;
+    "|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0" : LOCATION   = EC1_B  ;
+    "|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1" : LOCATION   = EC9_B  ;
+    "|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2" : LOCATION   = EC2_B  ;
+    "|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3" : LOCATION   = EC10_B ;
+    "|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4" : LOCATION   = EC3_B  ;
+    "|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5" : LOCATION   = EC11_B ;
+    "|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6" : LOCATION   = EC4_B  ;
+    "|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7" : LOCATION   = EC12_B ;
+
+END;
+
+INTERNAL_INFO "ram_dp1"
+BEGIN
+	DEVICE = EP1K100QC208-1;
+    OH3R3P17 : LORAX = "1:G89R3,V3C25,HHL24R1|2:LRP7R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MRP7R1->EC9_B,->EC10_B,->EC11_B,->EC12_B|,2:LWP7R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MWP7R1->EC9_B,->EC10_B,->EC11_B,->EC12_B||";
+    OH5R3P18 : LORAX = "1:G94R3,V9C24,HHL30R1|2:LRP15R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MRP15R1->EC9_B,->EC10_B,->EC11_B,->EC12_B|,2:LWP15R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MWP15R1->EC9_B,->EC10_B,->EC11_B,->EC12_B||";
+    OH2R4P24 : LORAX = "1:G127R4,V23C20,HHL83R1|2:LRP3R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MRP3R1->EC9_B,->EC10_B,->EC11_B,->EC12_B|,2:LWP3R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MWP3R1->EC9_B,->EC10_B,->EC11_B,->EC12_B||";
+    OH4R4P25 : LORAX = "1:G82R4,V5C1,HHL10R1|2:LRP13R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MRP13R1->EC9_B,->EC10_B,->EC11_B,->EC12_B|,2:LWP13R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MWP13R1->EC9_B,->EC10_B,->EC11_B,->EC12_B||";
+    OH2R5P26 : LORAX = "1:G78R5,V10C14,HHL9R1|2:LRP8R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MRP8R1->EC9_B,->EC10_B,->EC11_B,->EC12_B|,2:LWP8R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MWP8R1->EC9_B,->EC10_B,->EC11_B,->EC12_B||";
+    OH6R5P27 : LORAX = "1:G88R5,V10C23,HHL19R1|2:LRP12R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MRP12R1->EC9_B,->EC10_B,->EC11_B,->EC12_B|,2:MWP12R1->EC9_B,->EC10_B,->EC11_B,->EC12_B|,2:LWP12R1->EC1_B,->EC2_B,->EC3_B,->EC4_B||";
+    OH3R6P28 : LORAX = "1:G89R6,V3C13,HHL20R1|2:LRP11R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MRP11R1->EC9_B,->EC10_B,->EC11_B,->EC12_B|,2:LWP11R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MWP11R1->EC9_B,->EC10_B,->EC11_B,->EC12_B||";
+    OH5R6P29 : LORAX = "1:G94R6,V9C12,HHL15R1|2:LRP20R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MRP20R1->EC9_B,->EC10_B,->EC11_B,->EC12_B|,2:LWP16R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MWP20R1->EC9_B,->EC10_B,->EC11_B,->EC12_B||";
+    OH13R1P143 : LORAX = "1:G84R1|2:LWP19R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MWP19R1->EC9_B,->EC10_B,->EC11_B,->EC12_B||";
+    OH0R0P7 : LORAX = "1:G90R0,V3C3,HHL7R1,LWP24R1->EC1_B|";
+    OH1R0P8 : LORAX = "1:G87R0,V9C3,HHL0R1,MWP6R1->EC9_B|";
+    OH3R0P9 : LORAX = "1:G89R0,V3C2,HHL21R1,LWP6R1->EC2_B|";
+    OH0R1P11 : LORAX = "1:G90R1,MWP10R1->EC10_B|";
+    OH3R1P12 : LORAX = "1:G89R1,LWP20R1->EC3_B|";
+    OH7R1P13 : LORAX = "1:G114R1,MWP22R1->EC11_B|";
+    OH2R2P14 : LORAX = "1:G127R2,V22C8,HHL87R1,LWP14R1->EC4_B|";
+    OH6R2P15 : LORAX = "1:G195R2,V22C5,HHL57R1,MWP4R1->EC12_B|";
+    LC7_K28 : LORAX = "1:MSW7R10C26,HHR61R10->OH7R10P44|";
+    LC2_L32 : LORAX = "1:MSW2R11C30,HHR37R11->OH2R11P45|";
+    LC5_K15 : LORAX = "1:MSW4R10C14,HHL96R10->OH12R10P113|";
+    LC1_K17 : LORAX = "1:MSW0R10C16,HHL44R10->OH8R10P114|";
+    LC5_J11 : LORAX = "1:MSW4R9C10,HHL103R9->OH12R9P115|";
+    LC5_I10 : LORAX = "1:MSW4R8C9,HHL60R8->OH12R8P116|";
+    LC5_H2  : LORAX = "1:MSW4R7C1,HHL72R7->OH12R7P119|";
+    LC1_H6  : LORAX = "1:MSW0R7C5,HHL48R7->OH8R7P120|";
+    EC1_B   : LORAX = "1:RB0R1,RV27,G2R10,PA23R10C27->LC7_K28|";
+    EC9_B   : LORAX = "1:RB8R1,RV3,G73R11,PA22R11C31->LC2_L32|";
+    EC2_B   : LORAX = "1:RB1R1,RV39,G12R10,PA13R10C14->LC5_K15|";
+    EC10_B  : LORAX = "1:RB9R1,RV15,G69R10,PA1R10C16->LC1_K17|";
+    EC3_B   : LORAX = "1:RB2R1,RV33,G5R9,PA20R9C10->LC5_J11|";
+    EC11_B  : LORAX = "1:RB10R1,RV9,G21R8,PA18R8C9->LC5_I10|";
+    EC4_B   : LORAX = "1:RB3R1,RV45,G14R7,PA0R7C1->LC5_H2|";
+    EC12_B  : LORAX = "1:RB11R1,RV21,G19R7,PA20R7C5->LC1_H6|";
+    OH11R1P144 : LORAX = "1:G86R1|2:LRP23R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MRP23R1->EC9_B,->EC10_B,->EC11_B,->EC12_B|,2:LWP23R1->EC1_B,->EC2_B,->EC3_B,->EC4_B|,2:MWP23R1->EC9_B,->EC10_B,->EC11_B,->EC12_B||";
+	LC7_K28 : LORAX2 = "X, X, X, EC1_B";
+	LC2_L32 : LORAX2 = "X, X, X, EC9_B";
+	LC5_K15 : LORAX2 = "X, X, X, EC2_B";
+	LC1_K17 : LORAX2 = "X, X, X, EC10_B";
+	LC5_J11 : LORAX2 = "X, X, X, EC3_B";
+	LC5_I10 : LORAX2 = "X, X, X, EC11_B";
+	LC5_H2  : LORAX2 = "X, X, X, EC4_B";
+	LC1_H6  : LORAX2 = "X, X, X, EC12_B";
+END;

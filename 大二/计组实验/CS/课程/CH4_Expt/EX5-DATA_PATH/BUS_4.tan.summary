@@ -1,0 +1,96 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tsu
+Slack          : N/A
+Required Time  : None
+Actual Time    : 7.972 ns
+From           : s[1]
+To             : L273:inst3|lpm_latch:lpm_latch_component|latches[3]
+From Clock     : --
+To Clock       : LED
+Failed Paths   : 0
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 23.283 ns
+From           : SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|ram_block3a7~porta_address_reg7
+To             : Bus[3]
+From Clock     : RAM
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case tpd
+Slack          : N/A
+Required Time  : None
+Actual Time    : 17.285 ns
+From           : s[1]
+To             : Bus[3]
+From Clock     : --
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case th
+Slack          : N/A
+Required Time  : None
+Actual Time    : 2.006 ns
+From           : altera_internal_jtag~TMSUTAP
+To             : sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[9]
+From Clock     : --
+To Clock       : altera_internal_jtag~TCKUTAP
+Failed Paths   : 0
+
+Type           : Clock Setup: 'RAM'
+Slack          : N/A
+Required Time  : None
+Actual Time    : 109.47 MHz ( period = 9.135 ns )
+From           : SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|ram_block3a7~porta_address_reg7
+To             : SRAM:inst4|altsyncram:altsyncram_component|altsyncram_6p51:auto_generated|altsyncram_bfb2:altsyncram1|ram_block3a7~porta_datain_reg2
+From Clock     : RAM
+To Clock       : RAM
+Failed Paths   : 0
+
+Type           : Clock Setup: 'altera_internal_jtag~TCKUTAP'
+Slack          : N/A
+Required Time  : None
+Actual Time    : 110.94 MHz ( period = 9.014 ns )
+From           : sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[1]
+To             : sld_hub:sld_hub_inst|hub_tdo
+From Clock     : altera_internal_jtag~TCKUTAP
+To Clock       : altera_internal_jtag~TCKUTAP
+Failed Paths   : 0
+
+Type           : Clock Setup: 'addr'
+Slack          : N/A
+Required Time  : None
+Actual Time    : 221.29 MHz ( period = 4.519 ns )
+From           : L273:inst2|lpm_latch:lpm_latch_component|latches[6]
+To             : L273:inst2|lpm_latch:lpm_latch_component|latches[6]
+From Clock     : addr
+To Clock       : addr
+Failed Paths   : 0
+
+Type           : Clock Setup: 'REG'
+Slack          : N/A
+Required Time  : None
+Actual Time    : 264.13 MHz ( period = 3.786 ns )
+From           : L273:inst|lpm_latch:lpm_latch_component|latches[6]
+To             : L273:inst|lpm_latch:lpm_latch_component|latches[6]
+From Clock     : REG
+To Clock       : REG
+Failed Paths   : 0
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 0
+
+--------------------------------------------------------------------------------------
+

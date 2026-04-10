@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Wed Nov 22 16:51:23 2017
+Quartus II Version : 9.0 Build 132 02/25/2009 SJ Full Version
+Revision Name : MCU8951
+Top-level Entity Name : MCU8951
+Family : Cyclone III
+Total logic elements : 2,085
+    Total combinational functions : 2,041
+    Dedicated logic registers : 805
+Total registers : 805
+Total pins : 73
+Total virtual pins : 0
+Total memory bits : 34,816
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1

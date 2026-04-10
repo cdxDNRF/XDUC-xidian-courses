@@ -1,0 +1,3932 @@
+--NB1_q_a[7] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_a[7]
+--RAM Block Operation Mode: True Dual-Port
+--Port A Depth: 64, Port A Width: 1, Port B Depth: 64, Port B Width: 1
+--Port A Logical Depth: 64, Port A Logical Width: 8, Port B Logical Depth: 64, Port B Logical Width: 8
+--Port A Input: Registered, Port A Output: Un-registered, Port B Input: Registered, Port B Output: Un-registered
+NB1_q_a[7]_PORT_A_data_in = VCC;
+NB1_q_a[7]_PORT_A_data_in_reg = DFFE(NB1_q_a[7]_PORT_A_data_in, NB1_q_a[7]_clock_0, , , );
+NB1_q_a[7]_PORT_B_data_in = PB1_ram_rom_data_reg[7];
+NB1_q_a[7]_PORT_B_data_in_reg = DFFE(NB1_q_a[7]_PORT_B_data_in, NB1_q_a[7]_clock_1, , , );
+NB1_q_a[7]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_a[7]_PORT_A_address_reg = DFFE(NB1_q_a[7]_PORT_A_address, NB1_q_a[7]_clock_0, , , );
+NB1_q_a[7]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_a[7]_PORT_B_address_reg = DFFE(NB1_q_a[7]_PORT_B_address, NB1_q_a[7]_clock_1, , , );
+NB1_q_a[7]_PORT_A_write_enable = GND;
+NB1_q_a[7]_PORT_A_write_enable_reg = DFFE(NB1_q_a[7]_PORT_A_write_enable, NB1_q_a[7]_clock_0, , , );
+NB1_q_a[7]_PORT_B_write_enable = PB1L92;
+NB1_q_a[7]_PORT_B_write_enable_reg = DFFE(NB1_q_a[7]_PORT_B_write_enable, NB1_q_a[7]_clock_1, , , );
+NB1_q_a[7]_clock_0 = CLK;
+NB1_q_a[7]_clock_1 = A1L5;
+NB1_q_a[7]_PORT_A_data_out = MEMORY(NB1_q_a[7]_PORT_A_data_in_reg, NB1_q_a[7]_PORT_B_data_in_reg, NB1_q_a[7]_PORT_A_address_reg, NB1_q_a[7]_PORT_B_address_reg, NB1_q_a[7]_PORT_A_write_enable_reg, NB1_q_a[7]_PORT_B_write_enable_reg, , , NB1_q_a[7]_clock_0, NB1_q_a[7]_clock_1, , , , );
+NB1_q_a[7] = NB1_q_a[7]_PORT_A_data_out[0];
+
+--NB1_q_b[7] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_b[7]
+NB1_q_b[7]_PORT_A_data_in = VCC;
+NB1_q_b[7]_PORT_A_data_in_reg = DFFE(NB1_q_b[7]_PORT_A_data_in, NB1_q_b[7]_clock_0, , , );
+NB1_q_b[7]_PORT_B_data_in = PB1_ram_rom_data_reg[7];
+NB1_q_b[7]_PORT_B_data_in_reg = DFFE(NB1_q_b[7]_PORT_B_data_in, NB1_q_b[7]_clock_1, , , );
+NB1_q_b[7]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_b[7]_PORT_A_address_reg = DFFE(NB1_q_b[7]_PORT_A_address, NB1_q_b[7]_clock_0, , , );
+NB1_q_b[7]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_b[7]_PORT_B_address_reg = DFFE(NB1_q_b[7]_PORT_B_address, NB1_q_b[7]_clock_1, , , );
+NB1_q_b[7]_PORT_A_write_enable = GND;
+NB1_q_b[7]_PORT_A_write_enable_reg = DFFE(NB1_q_b[7]_PORT_A_write_enable, NB1_q_b[7]_clock_0, , , );
+NB1_q_b[7]_PORT_B_write_enable = PB1L92;
+NB1_q_b[7]_PORT_B_write_enable_reg = DFFE(NB1_q_b[7]_PORT_B_write_enable, NB1_q_b[7]_clock_1, , , );
+NB1_q_b[7]_clock_0 = CLK;
+NB1_q_b[7]_clock_1 = A1L5;
+NB1_q_b[7]_PORT_B_data_out = MEMORY(NB1_q_b[7]_PORT_A_data_in_reg, NB1_q_b[7]_PORT_B_data_in_reg, NB1_q_b[7]_PORT_A_address_reg, NB1_q_b[7]_PORT_B_address_reg, NB1_q_b[7]_PORT_A_write_enable_reg, NB1_q_b[7]_PORT_B_write_enable_reg, , , NB1_q_b[7]_clock_0, NB1_q_b[7]_clock_1, , , , );
+NB1_q_b[7] = NB1_q_b[7]_PORT_B_data_out[0];
+
+
+--NB1_q_a[6] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_a[6]
+--RAM Block Operation Mode: True Dual-Port
+--Port A Depth: 64, Port A Width: 1, Port B Depth: 64, Port B Width: 1
+--Port A Logical Depth: 64, Port A Logical Width: 8, Port B Logical Depth: 64, Port B Logical Width: 8
+--Port A Input: Registered, Port A Output: Un-registered, Port B Input: Registered, Port B Output: Un-registered
+NB1_q_a[6]_PORT_A_data_in = VCC;
+NB1_q_a[6]_PORT_A_data_in_reg = DFFE(NB1_q_a[6]_PORT_A_data_in, NB1_q_a[6]_clock_0, , , );
+NB1_q_a[6]_PORT_B_data_in = PB1_ram_rom_data_reg[6];
+NB1_q_a[6]_PORT_B_data_in_reg = DFFE(NB1_q_a[6]_PORT_B_data_in, NB1_q_a[6]_clock_1, , , );
+NB1_q_a[6]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_a[6]_PORT_A_address_reg = DFFE(NB1_q_a[6]_PORT_A_address, NB1_q_a[6]_clock_0, , , );
+NB1_q_a[6]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_a[6]_PORT_B_address_reg = DFFE(NB1_q_a[6]_PORT_B_address, NB1_q_a[6]_clock_1, , , );
+NB1_q_a[6]_PORT_A_write_enable = GND;
+NB1_q_a[6]_PORT_A_write_enable_reg = DFFE(NB1_q_a[6]_PORT_A_write_enable, NB1_q_a[6]_clock_0, , , );
+NB1_q_a[6]_PORT_B_write_enable = PB1L92;
+NB1_q_a[6]_PORT_B_write_enable_reg = DFFE(NB1_q_a[6]_PORT_B_write_enable, NB1_q_a[6]_clock_1, , , );
+NB1_q_a[6]_clock_0 = CLK;
+NB1_q_a[6]_clock_1 = A1L5;
+NB1_q_a[6]_PORT_A_data_out = MEMORY(NB1_q_a[6]_PORT_A_data_in_reg, NB1_q_a[6]_PORT_B_data_in_reg, NB1_q_a[6]_PORT_A_address_reg, NB1_q_a[6]_PORT_B_address_reg, NB1_q_a[6]_PORT_A_write_enable_reg, NB1_q_a[6]_PORT_B_write_enable_reg, , , NB1_q_a[6]_clock_0, NB1_q_a[6]_clock_1, , , , );
+NB1_q_a[6] = NB1_q_a[6]_PORT_A_data_out[0];
+
+--NB1_q_b[6] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_b[6]
+NB1_q_b[6]_PORT_A_data_in = VCC;
+NB1_q_b[6]_PORT_A_data_in_reg = DFFE(NB1_q_b[6]_PORT_A_data_in, NB1_q_b[6]_clock_0, , , );
+NB1_q_b[6]_PORT_B_data_in = PB1_ram_rom_data_reg[6];
+NB1_q_b[6]_PORT_B_data_in_reg = DFFE(NB1_q_b[6]_PORT_B_data_in, NB1_q_b[6]_clock_1, , , );
+NB1_q_b[6]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_b[6]_PORT_A_address_reg = DFFE(NB1_q_b[6]_PORT_A_address, NB1_q_b[6]_clock_0, , , );
+NB1_q_b[6]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_b[6]_PORT_B_address_reg = DFFE(NB1_q_b[6]_PORT_B_address, NB1_q_b[6]_clock_1, , , );
+NB1_q_b[6]_PORT_A_write_enable = GND;
+NB1_q_b[6]_PORT_A_write_enable_reg = DFFE(NB1_q_b[6]_PORT_A_write_enable, NB1_q_b[6]_clock_0, , , );
+NB1_q_b[6]_PORT_B_write_enable = PB1L92;
+NB1_q_b[6]_PORT_B_write_enable_reg = DFFE(NB1_q_b[6]_PORT_B_write_enable, NB1_q_b[6]_clock_1, , , );
+NB1_q_b[6]_clock_0 = CLK;
+NB1_q_b[6]_clock_1 = A1L5;
+NB1_q_b[6]_PORT_B_data_out = MEMORY(NB1_q_b[6]_PORT_A_data_in_reg, NB1_q_b[6]_PORT_B_data_in_reg, NB1_q_b[6]_PORT_A_address_reg, NB1_q_b[6]_PORT_B_address_reg, NB1_q_b[6]_PORT_A_write_enable_reg, NB1_q_b[6]_PORT_B_write_enable_reg, , , NB1_q_b[6]_clock_0, NB1_q_b[6]_clock_1, , , , );
+NB1_q_b[6] = NB1_q_b[6]_PORT_B_data_out[0];
+
+
+--NB1_q_a[5] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_a[5]
+--RAM Block Operation Mode: True Dual-Port
+--Port A Depth: 64, Port A Width: 1, Port B Depth: 64, Port B Width: 1
+--Port A Logical Depth: 64, Port A Logical Width: 8, Port B Logical Depth: 64, Port B Logical Width: 8
+--Port A Input: Registered, Port A Output: Un-registered, Port B Input: Registered, Port B Output: Un-registered
+NB1_q_a[5]_PORT_A_data_in = VCC;
+NB1_q_a[5]_PORT_A_data_in_reg = DFFE(NB1_q_a[5]_PORT_A_data_in, NB1_q_a[5]_clock_0, , , );
+NB1_q_a[5]_PORT_B_data_in = PB1_ram_rom_data_reg[5];
+NB1_q_a[5]_PORT_B_data_in_reg = DFFE(NB1_q_a[5]_PORT_B_data_in, NB1_q_a[5]_clock_1, , , );
+NB1_q_a[5]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_a[5]_PORT_A_address_reg = DFFE(NB1_q_a[5]_PORT_A_address, NB1_q_a[5]_clock_0, , , );
+NB1_q_a[5]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_a[5]_PORT_B_address_reg = DFFE(NB1_q_a[5]_PORT_B_address, NB1_q_a[5]_clock_1, , , );
+NB1_q_a[5]_PORT_A_write_enable = GND;
+NB1_q_a[5]_PORT_A_write_enable_reg = DFFE(NB1_q_a[5]_PORT_A_write_enable, NB1_q_a[5]_clock_0, , , );
+NB1_q_a[5]_PORT_B_write_enable = PB1L92;
+NB1_q_a[5]_PORT_B_write_enable_reg = DFFE(NB1_q_a[5]_PORT_B_write_enable, NB1_q_a[5]_clock_1, , , );
+NB1_q_a[5]_clock_0 = CLK;
+NB1_q_a[5]_clock_1 = A1L5;
+NB1_q_a[5]_PORT_A_data_out = MEMORY(NB1_q_a[5]_PORT_A_data_in_reg, NB1_q_a[5]_PORT_B_data_in_reg, NB1_q_a[5]_PORT_A_address_reg, NB1_q_a[5]_PORT_B_address_reg, NB1_q_a[5]_PORT_A_write_enable_reg, NB1_q_a[5]_PORT_B_write_enable_reg, , , NB1_q_a[5]_clock_0, NB1_q_a[5]_clock_1, , , , );
+NB1_q_a[5] = NB1_q_a[5]_PORT_A_data_out[0];
+
+--NB1_q_b[5] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_b[5]
+NB1_q_b[5]_PORT_A_data_in = VCC;
+NB1_q_b[5]_PORT_A_data_in_reg = DFFE(NB1_q_b[5]_PORT_A_data_in, NB1_q_b[5]_clock_0, , , );
+NB1_q_b[5]_PORT_B_data_in = PB1_ram_rom_data_reg[5];
+NB1_q_b[5]_PORT_B_data_in_reg = DFFE(NB1_q_b[5]_PORT_B_data_in, NB1_q_b[5]_clock_1, , , );
+NB1_q_b[5]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_b[5]_PORT_A_address_reg = DFFE(NB1_q_b[5]_PORT_A_address, NB1_q_b[5]_clock_0, , , );
+NB1_q_b[5]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_b[5]_PORT_B_address_reg = DFFE(NB1_q_b[5]_PORT_B_address, NB1_q_b[5]_clock_1, , , );
+NB1_q_b[5]_PORT_A_write_enable = GND;
+NB1_q_b[5]_PORT_A_write_enable_reg = DFFE(NB1_q_b[5]_PORT_A_write_enable, NB1_q_b[5]_clock_0, , , );
+NB1_q_b[5]_PORT_B_write_enable = PB1L92;
+NB1_q_b[5]_PORT_B_write_enable_reg = DFFE(NB1_q_b[5]_PORT_B_write_enable, NB1_q_b[5]_clock_1, , , );
+NB1_q_b[5]_clock_0 = CLK;
+NB1_q_b[5]_clock_1 = A1L5;
+NB1_q_b[5]_PORT_B_data_out = MEMORY(NB1_q_b[5]_PORT_A_data_in_reg, NB1_q_b[5]_PORT_B_data_in_reg, NB1_q_b[5]_PORT_A_address_reg, NB1_q_b[5]_PORT_B_address_reg, NB1_q_b[5]_PORT_A_write_enable_reg, NB1_q_b[5]_PORT_B_write_enable_reg, , , NB1_q_b[5]_clock_0, NB1_q_b[5]_clock_1, , , , );
+NB1_q_b[5] = NB1_q_b[5]_PORT_B_data_out[0];
+
+
+--NB1_q_a[4] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_a[4]
+--RAM Block Operation Mode: True Dual-Port
+--Port A Depth: 64, Port A Width: 1, Port B Depth: 64, Port B Width: 1
+--Port A Logical Depth: 64, Port A Logical Width: 8, Port B Logical Depth: 64, Port B Logical Width: 8
+--Port A Input: Registered, Port A Output: Un-registered, Port B Input: Registered, Port B Output: Un-registered
+NB1_q_a[4]_PORT_A_data_in = VCC;
+NB1_q_a[4]_PORT_A_data_in_reg = DFFE(NB1_q_a[4]_PORT_A_data_in, NB1_q_a[4]_clock_0, , , );
+NB1_q_a[4]_PORT_B_data_in = PB1_ram_rom_data_reg[4];
+NB1_q_a[4]_PORT_B_data_in_reg = DFFE(NB1_q_a[4]_PORT_B_data_in, NB1_q_a[4]_clock_1, , , );
+NB1_q_a[4]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_a[4]_PORT_A_address_reg = DFFE(NB1_q_a[4]_PORT_A_address, NB1_q_a[4]_clock_0, , , );
+NB1_q_a[4]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_a[4]_PORT_B_address_reg = DFFE(NB1_q_a[4]_PORT_B_address, NB1_q_a[4]_clock_1, , , );
+NB1_q_a[4]_PORT_A_write_enable = GND;
+NB1_q_a[4]_PORT_A_write_enable_reg = DFFE(NB1_q_a[4]_PORT_A_write_enable, NB1_q_a[4]_clock_0, , , );
+NB1_q_a[4]_PORT_B_write_enable = PB1L92;
+NB1_q_a[4]_PORT_B_write_enable_reg = DFFE(NB1_q_a[4]_PORT_B_write_enable, NB1_q_a[4]_clock_1, , , );
+NB1_q_a[4]_clock_0 = CLK;
+NB1_q_a[4]_clock_1 = A1L5;
+NB1_q_a[4]_PORT_A_data_out = MEMORY(NB1_q_a[4]_PORT_A_data_in_reg, NB1_q_a[4]_PORT_B_data_in_reg, NB1_q_a[4]_PORT_A_address_reg, NB1_q_a[4]_PORT_B_address_reg, NB1_q_a[4]_PORT_A_write_enable_reg, NB1_q_a[4]_PORT_B_write_enable_reg, , , NB1_q_a[4]_clock_0, NB1_q_a[4]_clock_1, , , , );
+NB1_q_a[4] = NB1_q_a[4]_PORT_A_data_out[0];
+
+--NB1_q_b[4] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_b[4]
+NB1_q_b[4]_PORT_A_data_in = VCC;
+NB1_q_b[4]_PORT_A_data_in_reg = DFFE(NB1_q_b[4]_PORT_A_data_in, NB1_q_b[4]_clock_0, , , );
+NB1_q_b[4]_PORT_B_data_in = PB1_ram_rom_data_reg[4];
+NB1_q_b[4]_PORT_B_data_in_reg = DFFE(NB1_q_b[4]_PORT_B_data_in, NB1_q_b[4]_clock_1, , , );
+NB1_q_b[4]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_b[4]_PORT_A_address_reg = DFFE(NB1_q_b[4]_PORT_A_address, NB1_q_b[4]_clock_0, , , );
+NB1_q_b[4]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_b[4]_PORT_B_address_reg = DFFE(NB1_q_b[4]_PORT_B_address, NB1_q_b[4]_clock_1, , , );
+NB1_q_b[4]_PORT_A_write_enable = GND;
+NB1_q_b[4]_PORT_A_write_enable_reg = DFFE(NB1_q_b[4]_PORT_A_write_enable, NB1_q_b[4]_clock_0, , , );
+NB1_q_b[4]_PORT_B_write_enable = PB1L92;
+NB1_q_b[4]_PORT_B_write_enable_reg = DFFE(NB1_q_b[4]_PORT_B_write_enable, NB1_q_b[4]_clock_1, , , );
+NB1_q_b[4]_clock_0 = CLK;
+NB1_q_b[4]_clock_1 = A1L5;
+NB1_q_b[4]_PORT_B_data_out = MEMORY(NB1_q_b[4]_PORT_A_data_in_reg, NB1_q_b[4]_PORT_B_data_in_reg, NB1_q_b[4]_PORT_A_address_reg, NB1_q_b[4]_PORT_B_address_reg, NB1_q_b[4]_PORT_A_write_enable_reg, NB1_q_b[4]_PORT_B_write_enable_reg, , , NB1_q_b[4]_clock_0, NB1_q_b[4]_clock_1, , , , );
+NB1_q_b[4] = NB1_q_b[4]_PORT_B_data_out[0];
+
+
+--NB1_q_a[3] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_a[3]
+--RAM Block Operation Mode: True Dual-Port
+--Port A Depth: 64, Port A Width: 1, Port B Depth: 64, Port B Width: 1
+--Port A Logical Depth: 64, Port A Logical Width: 8, Port B Logical Depth: 64, Port B Logical Width: 8
+--Port A Input: Registered, Port A Output: Un-registered, Port B Input: Registered, Port B Output: Un-registered
+NB1_q_a[3]_PORT_A_data_in = VCC;
+NB1_q_a[3]_PORT_A_data_in_reg = DFFE(NB1_q_a[3]_PORT_A_data_in, NB1_q_a[3]_clock_0, , , );
+NB1_q_a[3]_PORT_B_data_in = PB1_ram_rom_data_reg[3];
+NB1_q_a[3]_PORT_B_data_in_reg = DFFE(NB1_q_a[3]_PORT_B_data_in, NB1_q_a[3]_clock_1, , , );
+NB1_q_a[3]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_a[3]_PORT_A_address_reg = DFFE(NB1_q_a[3]_PORT_A_address, NB1_q_a[3]_clock_0, , , );
+NB1_q_a[3]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_a[3]_PORT_B_address_reg = DFFE(NB1_q_a[3]_PORT_B_address, NB1_q_a[3]_clock_1, , , );
+NB1_q_a[3]_PORT_A_write_enable = GND;
+NB1_q_a[3]_PORT_A_write_enable_reg = DFFE(NB1_q_a[3]_PORT_A_write_enable, NB1_q_a[3]_clock_0, , , );
+NB1_q_a[3]_PORT_B_write_enable = PB1L92;
+NB1_q_a[3]_PORT_B_write_enable_reg = DFFE(NB1_q_a[3]_PORT_B_write_enable, NB1_q_a[3]_clock_1, , , );
+NB1_q_a[3]_clock_0 = CLK;
+NB1_q_a[3]_clock_1 = A1L5;
+NB1_q_a[3]_PORT_A_data_out = MEMORY(NB1_q_a[3]_PORT_A_data_in_reg, NB1_q_a[3]_PORT_B_data_in_reg, NB1_q_a[3]_PORT_A_address_reg, NB1_q_a[3]_PORT_B_address_reg, NB1_q_a[3]_PORT_A_write_enable_reg, NB1_q_a[3]_PORT_B_write_enable_reg, , , NB1_q_a[3]_clock_0, NB1_q_a[3]_clock_1, , , , );
+NB1_q_a[3] = NB1_q_a[3]_PORT_A_data_out[0];
+
+--NB1_q_b[3] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_b[3]
+NB1_q_b[3]_PORT_A_data_in = VCC;
+NB1_q_b[3]_PORT_A_data_in_reg = DFFE(NB1_q_b[3]_PORT_A_data_in, NB1_q_b[3]_clock_0, , , );
+NB1_q_b[3]_PORT_B_data_in = PB1_ram_rom_data_reg[3];
+NB1_q_b[3]_PORT_B_data_in_reg = DFFE(NB1_q_b[3]_PORT_B_data_in, NB1_q_b[3]_clock_1, , , );
+NB1_q_b[3]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_b[3]_PORT_A_address_reg = DFFE(NB1_q_b[3]_PORT_A_address, NB1_q_b[3]_clock_0, , , );
+NB1_q_b[3]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_b[3]_PORT_B_address_reg = DFFE(NB1_q_b[3]_PORT_B_address, NB1_q_b[3]_clock_1, , , );
+NB1_q_b[3]_PORT_A_write_enable = GND;
+NB1_q_b[3]_PORT_A_write_enable_reg = DFFE(NB1_q_b[3]_PORT_A_write_enable, NB1_q_b[3]_clock_0, , , );
+NB1_q_b[3]_PORT_B_write_enable = PB1L92;
+NB1_q_b[3]_PORT_B_write_enable_reg = DFFE(NB1_q_b[3]_PORT_B_write_enable, NB1_q_b[3]_clock_1, , , );
+NB1_q_b[3]_clock_0 = CLK;
+NB1_q_b[3]_clock_1 = A1L5;
+NB1_q_b[3]_PORT_B_data_out = MEMORY(NB1_q_b[3]_PORT_A_data_in_reg, NB1_q_b[3]_PORT_B_data_in_reg, NB1_q_b[3]_PORT_A_address_reg, NB1_q_b[3]_PORT_B_address_reg, NB1_q_b[3]_PORT_A_write_enable_reg, NB1_q_b[3]_PORT_B_write_enable_reg, , , NB1_q_b[3]_clock_0, NB1_q_b[3]_clock_1, , , , );
+NB1_q_b[3] = NB1_q_b[3]_PORT_B_data_out[0];
+
+
+--NB1_q_a[2] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_a[2]
+--RAM Block Operation Mode: True Dual-Port
+--Port A Depth: 64, Port A Width: 1, Port B Depth: 64, Port B Width: 1
+--Port A Logical Depth: 64, Port A Logical Width: 8, Port B Logical Depth: 64, Port B Logical Width: 8
+--Port A Input: Registered, Port A Output: Un-registered, Port B Input: Registered, Port B Output: Un-registered
+NB1_q_a[2]_PORT_A_data_in = VCC;
+NB1_q_a[2]_PORT_A_data_in_reg = DFFE(NB1_q_a[2]_PORT_A_data_in, NB1_q_a[2]_clock_0, , , );
+NB1_q_a[2]_PORT_B_data_in = PB1_ram_rom_data_reg[2];
+NB1_q_a[2]_PORT_B_data_in_reg = DFFE(NB1_q_a[2]_PORT_B_data_in, NB1_q_a[2]_clock_1, , , );
+NB1_q_a[2]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_a[2]_PORT_A_address_reg = DFFE(NB1_q_a[2]_PORT_A_address, NB1_q_a[2]_clock_0, , , );
+NB1_q_a[2]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_a[2]_PORT_B_address_reg = DFFE(NB1_q_a[2]_PORT_B_address, NB1_q_a[2]_clock_1, , , );
+NB1_q_a[2]_PORT_A_write_enable = GND;
+NB1_q_a[2]_PORT_A_write_enable_reg = DFFE(NB1_q_a[2]_PORT_A_write_enable, NB1_q_a[2]_clock_0, , , );
+NB1_q_a[2]_PORT_B_write_enable = PB1L92;
+NB1_q_a[2]_PORT_B_write_enable_reg = DFFE(NB1_q_a[2]_PORT_B_write_enable, NB1_q_a[2]_clock_1, , , );
+NB1_q_a[2]_clock_0 = CLK;
+NB1_q_a[2]_clock_1 = A1L5;
+NB1_q_a[2]_PORT_A_data_out = MEMORY(NB1_q_a[2]_PORT_A_data_in_reg, NB1_q_a[2]_PORT_B_data_in_reg, NB1_q_a[2]_PORT_A_address_reg, NB1_q_a[2]_PORT_B_address_reg, NB1_q_a[2]_PORT_A_write_enable_reg, NB1_q_a[2]_PORT_B_write_enable_reg, , , NB1_q_a[2]_clock_0, NB1_q_a[2]_clock_1, , , , );
+NB1_q_a[2] = NB1_q_a[2]_PORT_A_data_out[0];
+
+--NB1_q_b[2] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_b[2]
+NB1_q_b[2]_PORT_A_data_in = VCC;
+NB1_q_b[2]_PORT_A_data_in_reg = DFFE(NB1_q_b[2]_PORT_A_data_in, NB1_q_b[2]_clock_0, , , );
+NB1_q_b[2]_PORT_B_data_in = PB1_ram_rom_data_reg[2];
+NB1_q_b[2]_PORT_B_data_in_reg = DFFE(NB1_q_b[2]_PORT_B_data_in, NB1_q_b[2]_clock_1, , , );
+NB1_q_b[2]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_b[2]_PORT_A_address_reg = DFFE(NB1_q_b[2]_PORT_A_address, NB1_q_b[2]_clock_0, , , );
+NB1_q_b[2]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_b[2]_PORT_B_address_reg = DFFE(NB1_q_b[2]_PORT_B_address, NB1_q_b[2]_clock_1, , , );
+NB1_q_b[2]_PORT_A_write_enable = GND;
+NB1_q_b[2]_PORT_A_write_enable_reg = DFFE(NB1_q_b[2]_PORT_A_write_enable, NB1_q_b[2]_clock_0, , , );
+NB1_q_b[2]_PORT_B_write_enable = PB1L92;
+NB1_q_b[2]_PORT_B_write_enable_reg = DFFE(NB1_q_b[2]_PORT_B_write_enable, NB1_q_b[2]_clock_1, , , );
+NB1_q_b[2]_clock_0 = CLK;
+NB1_q_b[2]_clock_1 = A1L5;
+NB1_q_b[2]_PORT_B_data_out = MEMORY(NB1_q_b[2]_PORT_A_data_in_reg, NB1_q_b[2]_PORT_B_data_in_reg, NB1_q_b[2]_PORT_A_address_reg, NB1_q_b[2]_PORT_B_address_reg, NB1_q_b[2]_PORT_A_write_enable_reg, NB1_q_b[2]_PORT_B_write_enable_reg, , , NB1_q_b[2]_clock_0, NB1_q_b[2]_clock_1, , , , );
+NB1_q_b[2] = NB1_q_b[2]_PORT_B_data_out[0];
+
+
+--NB1_q_a[1] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_a[1]
+--RAM Block Operation Mode: True Dual-Port
+--Port A Depth: 64, Port A Width: 1, Port B Depth: 64, Port B Width: 1
+--Port A Logical Depth: 64, Port A Logical Width: 8, Port B Logical Depth: 64, Port B Logical Width: 8
+--Port A Input: Registered, Port A Output: Un-registered, Port B Input: Registered, Port B Output: Un-registered
+NB1_q_a[1]_PORT_A_data_in = VCC;
+NB1_q_a[1]_PORT_A_data_in_reg = DFFE(NB1_q_a[1]_PORT_A_data_in, NB1_q_a[1]_clock_0, , , );
+NB1_q_a[1]_PORT_B_data_in = PB1_ram_rom_data_reg[1];
+NB1_q_a[1]_PORT_B_data_in_reg = DFFE(NB1_q_a[1]_PORT_B_data_in, NB1_q_a[1]_clock_1, , , );
+NB1_q_a[1]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_a[1]_PORT_A_address_reg = DFFE(NB1_q_a[1]_PORT_A_address, NB1_q_a[1]_clock_0, , , );
+NB1_q_a[1]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_a[1]_PORT_B_address_reg = DFFE(NB1_q_a[1]_PORT_B_address, NB1_q_a[1]_clock_1, , , );
+NB1_q_a[1]_PORT_A_write_enable = GND;
+NB1_q_a[1]_PORT_A_write_enable_reg = DFFE(NB1_q_a[1]_PORT_A_write_enable, NB1_q_a[1]_clock_0, , , );
+NB1_q_a[1]_PORT_B_write_enable = PB1L92;
+NB1_q_a[1]_PORT_B_write_enable_reg = DFFE(NB1_q_a[1]_PORT_B_write_enable, NB1_q_a[1]_clock_1, , , );
+NB1_q_a[1]_clock_0 = CLK;
+NB1_q_a[1]_clock_1 = A1L5;
+NB1_q_a[1]_PORT_A_data_out = MEMORY(NB1_q_a[1]_PORT_A_data_in_reg, NB1_q_a[1]_PORT_B_data_in_reg, NB1_q_a[1]_PORT_A_address_reg, NB1_q_a[1]_PORT_B_address_reg, NB1_q_a[1]_PORT_A_write_enable_reg, NB1_q_a[1]_PORT_B_write_enable_reg, , , NB1_q_a[1]_clock_0, NB1_q_a[1]_clock_1, , , , );
+NB1_q_a[1] = NB1_q_a[1]_PORT_A_data_out[0];
+
+--NB1_q_b[1] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_b[1]
+NB1_q_b[1]_PORT_A_data_in = VCC;
+NB1_q_b[1]_PORT_A_data_in_reg = DFFE(NB1_q_b[1]_PORT_A_data_in, NB1_q_b[1]_clock_0, , , );
+NB1_q_b[1]_PORT_B_data_in = PB1_ram_rom_data_reg[1];
+NB1_q_b[1]_PORT_B_data_in_reg = DFFE(NB1_q_b[1]_PORT_B_data_in, NB1_q_b[1]_clock_1, , , );
+NB1_q_b[1]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_b[1]_PORT_A_address_reg = DFFE(NB1_q_b[1]_PORT_A_address, NB1_q_b[1]_clock_0, , , );
+NB1_q_b[1]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_b[1]_PORT_B_address_reg = DFFE(NB1_q_b[1]_PORT_B_address, NB1_q_b[1]_clock_1, , , );
+NB1_q_b[1]_PORT_A_write_enable = GND;
+NB1_q_b[1]_PORT_A_write_enable_reg = DFFE(NB1_q_b[1]_PORT_A_write_enable, NB1_q_b[1]_clock_0, , , );
+NB1_q_b[1]_PORT_B_write_enable = PB1L92;
+NB1_q_b[1]_PORT_B_write_enable_reg = DFFE(NB1_q_b[1]_PORT_B_write_enable, NB1_q_b[1]_clock_1, , , );
+NB1_q_b[1]_clock_0 = CLK;
+NB1_q_b[1]_clock_1 = A1L5;
+NB1_q_b[1]_PORT_B_data_out = MEMORY(NB1_q_b[1]_PORT_A_data_in_reg, NB1_q_b[1]_PORT_B_data_in_reg, NB1_q_b[1]_PORT_A_address_reg, NB1_q_b[1]_PORT_B_address_reg, NB1_q_b[1]_PORT_A_write_enable_reg, NB1_q_b[1]_PORT_B_write_enable_reg, , , NB1_q_b[1]_clock_0, NB1_q_b[1]_clock_1, , , , );
+NB1_q_b[1] = NB1_q_b[1]_PORT_B_data_out[0];
+
+
+--NB1_q_a[0] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_a[0]
+--RAM Block Operation Mode: True Dual-Port
+--Port A Depth: 64, Port A Width: 1, Port B Depth: 64, Port B Width: 1
+--Port A Logical Depth: 64, Port A Logical Width: 8, Port B Logical Depth: 64, Port B Logical Width: 8
+--Port A Input: Registered, Port A Output: Un-registered, Port B Input: Registered, Port B Output: Un-registered
+NB1_q_a[0]_PORT_A_data_in = VCC;
+NB1_q_a[0]_PORT_A_data_in_reg = DFFE(NB1_q_a[0]_PORT_A_data_in, NB1_q_a[0]_clock_0, , , );
+NB1_q_a[0]_PORT_B_data_in = PB1_ram_rom_data_reg[0];
+NB1_q_a[0]_PORT_B_data_in_reg = DFFE(NB1_q_a[0]_PORT_B_data_in, NB1_q_a[0]_clock_1, , , );
+NB1_q_a[0]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_a[0]_PORT_A_address_reg = DFFE(NB1_q_a[0]_PORT_A_address, NB1_q_a[0]_clock_0, , , );
+NB1_q_a[0]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_a[0]_PORT_B_address_reg = DFFE(NB1_q_a[0]_PORT_B_address, NB1_q_a[0]_clock_1, , , );
+NB1_q_a[0]_PORT_A_write_enable = GND;
+NB1_q_a[0]_PORT_A_write_enable_reg = DFFE(NB1_q_a[0]_PORT_A_write_enable, NB1_q_a[0]_clock_0, , , );
+NB1_q_a[0]_PORT_B_write_enable = PB1L92;
+NB1_q_a[0]_PORT_B_write_enable_reg = DFFE(NB1_q_a[0]_PORT_B_write_enable, NB1_q_a[0]_clock_1, , , );
+NB1_q_a[0]_clock_0 = CLK;
+NB1_q_a[0]_clock_1 = A1L5;
+NB1_q_a[0]_PORT_A_data_out = MEMORY(NB1_q_a[0]_PORT_A_data_in_reg, NB1_q_a[0]_PORT_B_data_in_reg, NB1_q_a[0]_PORT_A_address_reg, NB1_q_a[0]_PORT_B_address_reg, NB1_q_a[0]_PORT_A_write_enable_reg, NB1_q_a[0]_PORT_B_write_enable_reg, , , NB1_q_a[0]_clock_0, NB1_q_a[0]_clock_1, , , , );
+NB1_q_a[0] = NB1_q_a[0]_PORT_A_data_out[0];
+
+--NB1_q_b[0] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|altsyncram_s5a2:altsyncram1|q_b[0]
+NB1_q_b[0]_PORT_A_data_in = VCC;
+NB1_q_b[0]_PORT_A_data_in_reg = DFFE(NB1_q_b[0]_PORT_A_data_in, NB1_q_b[0]_clock_0, , , );
+NB1_q_b[0]_PORT_B_data_in = PB1_ram_rom_data_reg[0];
+NB1_q_b[0]_PORT_B_data_in_reg = DFFE(NB1_q_b[0]_PORT_B_data_in, NB1_q_b[0]_clock_1, , , );
+NB1_q_b[0]_PORT_A_address = BUS(F1_safe_q[0], F1_safe_q[1], F1_safe_q[2], F1_safe_q[3], F1_safe_q[4], F1_safe_q[5]);
+NB1_q_b[0]_PORT_A_address_reg = DFFE(NB1_q_b[0]_PORT_A_address, NB1_q_b[0]_clock_0, , , );
+NB1_q_b[0]_PORT_B_address = BUS(QB1_safe_q[0], QB1_safe_q[1], QB1_safe_q[2], QB1_safe_q[3], QB1_safe_q[4], QB1_safe_q[5]);
+NB1_q_b[0]_PORT_B_address_reg = DFFE(NB1_q_b[0]_PORT_B_address, NB1_q_b[0]_clock_1, , , );
+NB1_q_b[0]_PORT_A_write_enable = GND;
+NB1_q_b[0]_PORT_A_write_enable_reg = DFFE(NB1_q_b[0]_PORT_A_write_enable, NB1_q_b[0]_clock_0, , , );
+NB1_q_b[0]_PORT_B_write_enable = PB1L92;
+NB1_q_b[0]_PORT_B_write_enable_reg = DFFE(NB1_q_b[0]_PORT_B_write_enable, NB1_q_b[0]_clock_1, , , );
+NB1_q_b[0]_clock_0 = CLK;
+NB1_q_b[0]_clock_1 = A1L5;
+NB1_q_b[0]_PORT_B_data_out = MEMORY(NB1_q_b[0]_PORT_A_data_in_reg, NB1_q_b[0]_PORT_B_data_in_reg, NB1_q_b[0]_PORT_A_address_reg, NB1_q_b[0]_PORT_B_address_reg, NB1_q_b[0]_PORT_A_write_enable_reg, NB1_q_b[0]_PORT_B_write_enable_reg, , , NB1_q_b[0]_clock_0, NB1_q_b[0]_clock_1, , , , );
+NB1_q_b[0] = NB1_q_b[0]_PORT_B_data_out[0];
+
+
+--A1L6 is altera_internal_jtag~TDO
+A1L6 = STRATIX_ELA(altera_reserved_tms, altera_reserved_tck, altera_reserved_tdi, , , !C1L32Q);
+
+--A1L7 is altera_internal_jtag~TMSUTAP
+A1L7 = STRATIX_ELA(altera_reserved_tms, altera_reserved_tck, altera_reserved_tdi, , , !C1L32Q);
+
+--A1L5 is altera_internal_jtag~TCKUTAP
+A1L5 = STRATIX_ELA(altera_reserved_tms, altera_reserved_tck, altera_reserved_tdi, , , !C1L32Q);
+
+--altera_internal_jtag is altera_internal_jtag
+altera_internal_jtag = STRATIX_ELA(altera_reserved_tms, altera_reserved_tck, altera_reserved_tdi, , , !C1L32Q);
+
+
+--PB1_ram_rom_incr_write_addr_reg is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_incr_write_addr_reg
+--operation mode is normal
+
+PB1_ram_rom_incr_write_addr_reg = AMPP_FUNCTION(A1L5, PB1_ram_rom_load_read_data, VCC);
+
+
+--G1_Q[2] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[2]
+--operation mode is normal
+
+G1_Q[2] = AMPP_FUNCTION(A1L5, G3_Q[2], G8_Q[2], G5_Q[0], !C1L2, C1L63);
+
+
+--PB1L92 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_incr_addr~1
+--operation mode is normal
+
+PB1L92 = AMPP_FUNCTION(PB1_ram_rom_incr_write_addr_reg, G1_Q[2]);
+
+
+--F1_safe_q[0] is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|safe_q[0]
+--operation mode is arithmetic
+
+F1_safe_q[0]_lut_out = !F1_safe_q[0];
+F1_safe_q[0] = DFFEA(F1_safe_q[0]_lut_out, CLK, VCC, , , , );
+
+--F1L2 is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|counter_cella0~COUT
+--operation mode is arithmetic
+
+F1L2 = CARRY(F1_safe_q[0]);
+
+
+--F1_safe_q[1] is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|safe_q[1]
+--operation mode is arithmetic
+
+F1_safe_q[1]_carry_eqn = F1L2;
+F1_safe_q[1]_lut_out = F1_safe_q[1] $ F1_safe_q[1]_carry_eqn;
+F1_safe_q[1] = DFFEA(F1_safe_q[1]_lut_out, CLK, VCC, , , , );
+
+--F1L4 is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|counter_cella1~COUT
+--operation mode is arithmetic
+
+F1L4 = CARRY(!F1L2 # !F1_safe_q[1]);
+
+
+--F1_safe_q[2] is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|safe_q[2]
+--operation mode is arithmetic
+
+F1_safe_q[2]_carry_eqn = F1L4;
+F1_safe_q[2]_lut_out = F1_safe_q[2] $ !F1_safe_q[2]_carry_eqn;
+F1_safe_q[2] = DFFEA(F1_safe_q[2]_lut_out, CLK, VCC, , , , );
+
+--F1L6 is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|counter_cella2~COUT
+--operation mode is arithmetic
+
+F1L6 = CARRY(F1_safe_q[2] & !F1L4);
+
+
+--F1_safe_q[3] is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|safe_q[3]
+--operation mode is arithmetic
+
+F1_safe_q[3]_carry_eqn = F1L6;
+F1_safe_q[3]_lut_out = F1_safe_q[3] $ F1_safe_q[3]_carry_eqn;
+F1_safe_q[3] = DFFEA(F1_safe_q[3]_lut_out, CLK, VCC, , , , );
+
+--F1L8 is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|counter_cella3~COUT
+--operation mode is arithmetic
+
+F1L8 = CARRY(!F1L6 # !F1_safe_q[3]);
+
+
+--F1_safe_q[4] is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|safe_q[4]
+--operation mode is arithmetic
+
+F1_safe_q[4]_carry_eqn = F1L8;
+F1_safe_q[4]_lut_out = F1_safe_q[4] $ !F1_safe_q[4]_carry_eqn;
+F1_safe_q[4] = DFFEA(F1_safe_q[4]_lut_out, CLK, VCC, , , , );
+
+--F1L01 is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|counter_cella4~COUT
+--operation mode is arithmetic
+
+F1L01 = CARRY(F1_safe_q[4] & !F1L8);
+
+
+--F1_safe_q[5] is lpm_counter:Q1_rtl_0|cntr_es6:auto_generated|safe_q[5]
+--operation mode is normal
+
+F1_safe_q[5]_carry_eqn = F1L01;
+F1_safe_q[5]_lut_out = F1_safe_q[5] $ F1_safe_q[5]_carry_eqn;
+F1_safe_q[5] = DFFEA(F1_safe_q[5]_lut_out, CLK, VCC, , , , );
+
+
+--PB1_ram_rom_data_reg[7] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[7]
+--operation mode is normal
+
+PB1_ram_rom_data_reg[7] = AMPP_FUNCTION(A1L5, PB1_ram_rom_data_reg[7], altera_internal_jtag, NB1_q_b[7], PB1L01, VCC, PB1L9);
+
+
+--QB1_safe_q[0] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|safe_q[0]
+--operation mode is arithmetic
+
+QB1_safe_q[0] = AMPP_FUNCTION(A1L5, QB1_safe_q[0], PB1L31, !G1_Q[0], PB1_ram_rom_incr_addr);
+
+--QB1L2 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|counter_cella0~COUT
+--operation mode is arithmetic
+
+QB1L2 = AMPP_FUNCTION(QB1_safe_q[0]);
+
+
+--QB1_safe_q[1] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|safe_q[1]
+--operation mode is arithmetic
+
+QB1_safe_q[1] = AMPP_FUNCTION(A1L5, QB1_safe_q[1], PB1L41, !G1_Q[0], PB1_ram_rom_incr_addr, QB1L2);
+
+--QB1L4 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|counter_cella1~COUT
+--operation mode is arithmetic
+
+QB1L4 = AMPP_FUNCTION(QB1_safe_q[1], QB1L2);
+
+
+--QB1_safe_q[2] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|safe_q[2]
+--operation mode is arithmetic
+
+QB1_safe_q[2] = AMPP_FUNCTION(A1L5, QB1_safe_q[2], PB1L51, !G1_Q[0], PB1_ram_rom_incr_addr, QB1L4);
+
+--QB1L6 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|counter_cella2~COUT
+--operation mode is arithmetic
+
+QB1L6 = AMPP_FUNCTION(QB1_safe_q[2], QB1L4);
+
+
+--QB1_safe_q[3] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|safe_q[3]
+--operation mode is arithmetic
+
+QB1_safe_q[3] = AMPP_FUNCTION(A1L5, QB1_safe_q[3], PB1L61, !G1_Q[0], PB1_ram_rom_incr_addr, QB1L6);
+
+--QB1L8 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|counter_cella3~COUT
+--operation mode is arithmetic
+
+QB1L8 = AMPP_FUNCTION(QB1_safe_q[3], QB1L6);
+
+
+--QB1_safe_q[4] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|safe_q[4]
+--operation mode is arithmetic
+
+QB1_safe_q[4] = AMPP_FUNCTION(A1L5, QB1_safe_q[4], PB1L71, !G1_Q[0], PB1_ram_rom_incr_addr, QB1L8);
+
+--QB1L01 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|counter_cella4~COUT
+--operation mode is arithmetic
+
+QB1L01 = AMPP_FUNCTION(QB1_safe_q[4], QB1L8);
+
+
+--QB1_safe_q[5] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_addr_reg_rtl_0|cntr_t98:auto_generated|safe_q[5]
+--operation mode is normal
+
+QB1_safe_q[5] = AMPP_FUNCTION(A1L5, QB1_safe_q[5], PB1L81, !G1_Q[0], PB1_ram_rom_incr_addr, QB1L01);
+
+
+--PB1_ram_rom_data_reg[6] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[6]
+--operation mode is normal
+
+PB1_ram_rom_data_reg[6] = AMPP_FUNCTION(A1L5, PB1_ram_rom_data_reg[6], PB1_ram_rom_data_reg[7], NB1_q_b[6], PB1L01, VCC, PB1L9);
+
+
+--PB1_ram_rom_data_reg[5] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[5]
+--operation mode is normal
+
+PB1_ram_rom_data_reg[5] = AMPP_FUNCTION(A1L5, PB1_ram_rom_data_reg[5], PB1_ram_rom_data_reg[6], NB1_q_b[5], PB1L01, VCC, PB1L9);
+
+
+--PB1_ram_rom_data_reg[4] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[4]
+--operation mode is normal
+
+PB1_ram_rom_data_reg[4] = AMPP_FUNCTION(A1L5, PB1_ram_rom_data_reg[4], PB1_ram_rom_data_reg[5], NB1_q_b[4], PB1L01, VCC, PB1L9);
+
+
+--PB1_ram_rom_data_reg[3] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[3]
+--operation mode is normal
+
+PB1_ram_rom_data_reg[3] = AMPP_FUNCTION(A1L5, PB1_ram_rom_data_reg[3], PB1_ram_rom_data_reg[4], NB1_q_b[3], PB1L01, VCC, PB1L9);
+
+
+--PB1_ram_rom_data_reg[2] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[2]
+--operation mode is normal
+
+PB1_ram_rom_data_reg[2] = AMPP_FUNCTION(A1L5, PB1_ram_rom_data_reg[2], PB1_ram_rom_data_reg[3], NB1_q_b[2], PB1L01, VCC, PB1L9);
+
+
+--PB1_ram_rom_data_reg[1] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[1]
+--operation mode is normal
+
+PB1_ram_rom_data_reg[1] = AMPP_FUNCTION(A1L5, PB1_ram_rom_data_reg[1], PB1_ram_rom_data_reg[2], NB1_q_b[1], PB1L01, VCC, PB1L9);
+
+
+--PB1_ram_rom_data_reg[0] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[0]
+--operation mode is normal
+
+PB1_ram_rom_data_reg[0] = AMPP_FUNCTION(A1L5, PB1_ram_rom_data_reg[0], PB1_ram_rom_data_reg[1], NB1_q_b[0], PB1L01, VCC, PB1L9);
+
+
+--C1L32Q is sld_hub:sld_hub_inst|HUB_TDO~reg0
+--operation mode is normal
+
+C1L32Q = AMPP_FUNCTION(!A1L5, C1_jtag_debug_mode_usr1, C1L22, C1L81, C1L41, !L1_state[8], C1L94);
+
+
+--RB1_safe_q[3] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_data_shift_cntr_reg_rtl_1|cntr_pd8:auto_generated|safe_q[3]
+--operation mode is normal
+
+RB1_safe_q[3] = AMPP_FUNCTION(A1L5, RB1_safe_q[3], PB1L01, !G1_Q[3], PB1_ram_rom_load_read_data, RB1L6);
+
+
+--RB1_safe_q[1] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_data_shift_cntr_reg_rtl_1|cntr_pd8:auto_generated|safe_q[1]
+--operation mode is arithmetic
+
+RB1_safe_q[1] = AMPP_FUNCTION(A1L5, RB1_safe_q[1], PB1L01, !G1_Q[3], PB1_ram_rom_load_read_data, RB1L2);
+
+--RB1L4 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_data_shift_cntr_reg_rtl_1|cntr_pd8:auto_generated|counter_cella1~COUT
+--operation mode is arithmetic
+
+RB1L4 = AMPP_FUNCTION(RB1_safe_q[1], RB1L2);
+
+
+--RB1_safe_q[0] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_data_shift_cntr_reg_rtl_1|cntr_pd8:auto_generated|safe_q[0]
+--operation mode is arithmetic
+
+RB1_safe_q[0] = AMPP_FUNCTION(A1L5, RB1_safe_q[0], PB1L01, !G1_Q[3], PB1_ram_rom_load_read_data);
+
+--RB1L2 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_data_shift_cntr_reg_rtl_1|cntr_pd8:auto_generated|counter_cella0~COUT
+--operation mode is arithmetic
+
+RB1L2 = AMPP_FUNCTION(RB1_safe_q[0]);
+
+
+--RB1_safe_q[2] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_data_shift_cntr_reg_rtl_1|cntr_pd8:auto_generated|safe_q[2]
+--operation mode is arithmetic
+
+RB1_safe_q[2] = AMPP_FUNCTION(A1L5, RB1_safe_q[2], PB1L01, !G1_Q[3], PB1_ram_rom_load_read_data, RB1L4);
+
+--RB1L6 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|lpm_counter:ram_rom_data_shift_cntr_reg_rtl_1|cntr_pd8:auto_generated|counter_cella2~COUT
+--operation mode is arithmetic
+
+RB1L6 = AMPP_FUNCTION(RB1_safe_q[2], RB1L4);
+
+
+--PB1_ram_rom_load_read_data is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_load_read_data
+--operation mode is normal
+
+PB1_ram_rom_load_read_data = AMPP_FUNCTION(RB1_safe_q[3], RB1_safe_q[1], RB1_safe_q[0], RB1_safe_q[2]);
+
+
+--G3_Q[2] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:1:S_IRF|Q[2]
+--operation mode is normal
+
+G3_Q[2] = AMPP_FUNCTION(A1L5, G8_Q[2], !C1L2, C1L9);
+
+
+--G8_Q[2] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[2]
+--operation mode is normal
+
+G8_Q[2] = AMPP_FUNCTION(A1L5, PB1_ir_loaded_address_reg[1], C1L82, G8_Q[3], C1L13, !C1L2, L1_state[4], C1_IRSR_ENA);
+
+
+--G5_Q[0] is sld_hub:sld_hub_inst|sld_dffex:BROADCAST|Q[0]
+--operation mode is normal
+
+G5_Q[0] = AMPP_FUNCTION(A1L5, M1_dffe1a[1], !C1L2, C1L1);
+
+
+--G9_Q[0] is sld_hub:sld_hub_inst|sld_dffex:RESET|Q[0]
+--operation mode is normal
+
+G9_Q[0] = AMPP_FUNCTION(A1L5, M1_dffe1a[7], C1_jtag_debug_mode_usr1, C1L3);
+
+
+--L1_state[1] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[1]
+--operation mode is normal
+
+L1_state[1] = AMPP_FUNCTION(A1L5, L1_state[0], L1L81, A1L7, VCC);
+
+
+--C1L2 is sld_hub:sld_hub_inst|CLEAR_SIGNAL~0
+--operation mode is normal
+
+C1L2 = AMPP_FUNCTION(G9_Q[0], L1_state[1]);
+
+
+--L1_state[5] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[5]
+--operation mode is normal
+
+L1_state[5] = AMPP_FUNCTION(A1L5, A1L7, L1_state[4], L1_state[3], VCC);
+
+
+--C1_OK_TO_UPDATE_IR_Q is sld_hub:sld_hub_inst|OK_TO_UPDATE_IR_Q
+--operation mode is normal
+
+C1_OK_TO_UPDATE_IR_Q = AMPP_FUNCTION(A1L5, C1_jtag_debug_mode_usr1, L1_state[8], VCC, C1L84);
+
+
+--C1L01 is sld_hub:sld_hub_inst|GEN_SHADOW_IRF~18
+--operation mode is normal
+
+C1L01 = AMPP_FUNCTION(L1_state[5], C1_OK_TO_UPDATE_IR_Q);
+
+
+--G7_Q[0] is sld_hub:sld_hub_inst|sld_dffex:IRF_ENA_0|Q[0]
+--operation mode is normal
+
+G7_Q[0] = AMPP_FUNCTION(A1L5, altera_internal_jtag, G8_Q[8], VCC, C1L33);
+
+
+--M1_dffe1a[2] is sld_hub:sld_hub_inst|lpm_decode:instruction_decoder|decode_9ie:auto_generated|dffe1a[2]
+--operation mode is normal
+
+M1_dffe1a[2] = AMPP_FUNCTION(A1L5, G8_Q[2], C1L34, G8_Q[3], G8_Q[1], !C1L2, C1L7);
+
+
+--C1L53 is sld_hub:sld_hub_inst|IRF_ENABLE[1]~125
+--operation mode is normal
+
+C1L53 = AMPP_FUNCTION(G7_Q[0], M1_dffe1a[2]);
+
+
+--G6_Q[0] is sld_hub:sld_hub_inst|sld_dffex:IRF_ENA|Q[0]
+--operation mode is normal
+
+G6_Q[0] = AMPP_FUNCTION(A1L5, altera_internal_jtag, G8_Q[8], !C1L2, C1L33);
+
+
+--C1L63 is sld_hub:sld_hub_inst|IRF_ENABLE[1]~126
+--operation mode is normal
+
+C1L63 = AMPP_FUNCTION(C1L01, C1L53, G6_Q[0], G5_Q[0]);
+
+
+--C1_jtag_debug_mode is sld_hub:sld_hub_inst|jtag_debug_mode
+--operation mode is normal
+
+C1_jtag_debug_mode = AMPP_FUNCTION(A1L5, C1L34, C1_jtag_debug_mode, C1L44, L1_state[15], L1_state[0]);
+
+
+--C1L54 is sld_hub:sld_hub_inst|NODE_ENA~32
+--operation mode is normal
+
+C1L54 = AMPP_FUNCTION(G6_Q[0], C1_jtag_debug_mode, G5_Q[0]);
+
+
+--L1_state[4] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[4]
+--operation mode is normal
+
+L1_state[4] = AMPP_FUNCTION(A1L5, L1_state[4], L1_state[3], L1_state[7], A1L7, VCC);
+
+
+--C1_jtag_debug_mode_usr1 is sld_hub:sld_hub_inst|jtag_debug_mode_usr1
+--operation mode is normal
+
+C1_jtag_debug_mode_usr1 = AMPP_FUNCTION(A1L5, K1_dffs[0], K1_dffs[1], C1L05, C1L15, L1_state[0], L1_state[12]);
+
+
+--G1_Q[1] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[1]
+--operation mode is normal
+
+G1_Q[1] = AMPP_FUNCTION(A1L5, G3_Q[1], G8_Q[1], G5_Q[0], !C1L2, C1L63);
+
+
+--C1L02 is sld_hub:sld_hub_inst|HUB_TDO~529
+--operation mode is normal
+
+C1L02 = AMPP_FUNCTION(G1_Q[2], G1_Q[1]);
+
+
+--PB1L01 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|process1~55
+--operation mode is normal
+
+PB1L01 = AMPP_FUNCTION(C1L54, L1_state[4], C1_jtag_debug_mode_usr1, C1L02);
+
+
+--G1_Q[3] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[3]
+--operation mode is normal
+
+G1_Q[3] = AMPP_FUNCTION(A1L5, G3_Q[3], G8_Q[3], G5_Q[0], !C1L2, C1L63);
+
+
+--PB1L03 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_incr_addr~44
+--operation mode is normal
+
+PB1L03 = AMPP_FUNCTION(RB1_safe_q[0], RB1_safe_q[2], RB1_safe_q[3]);
+
+
+--PB1L9 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|process1~3
+--operation mode is normal
+
+PB1L9 = AMPP_FUNCTION(G1_Q[3], RB1_safe_q[1], PB1L03, G1_Q[1]);
+
+
+--PB1L11 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|process5~12
+--operation mode is normal
+
+PB1L11 = AMPP_FUNCTION(C1L54, G1_Q[3], C1_jtag_debug_mode_usr1);
+
+
+--PB1L31 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg~547
+--operation mode is normal
+
+PB1L31 = AMPP_FUNCTION(QB1_safe_q[1], QB1_safe_q[0], L1_state[4], PB1L11);
+
+
+--G1_Q[0] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[0]
+--operation mode is normal
+
+G1_Q[0] = AMPP_FUNCTION(A1L5, G3_Q[0], G8_Q[0], G5_Q[0], !C1L2, C1L63);
+
+
+--PB1_ram_rom_incr_addr is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_incr_addr
+--operation mode is normal
+
+PB1_ram_rom_incr_addr = AMPP_FUNCTION(PB1L92, PB1L03, G1_Q[1], RB1_safe_q[1]);
+
+
+--PB1L41 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg~548
+--operation mode is normal
+
+PB1L41 = AMPP_FUNCTION(QB1_safe_q[2], QB1_safe_q[1], L1_state[4], PB1L11);
+
+
+--PB1L51 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg~549
+--operation mode is normal
+
+PB1L51 = AMPP_FUNCTION(QB1_safe_q[3], QB1_safe_q[2], L1_state[4], PB1L11);
+
+
+--PB1L61 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg~550
+--operation mode is normal
+
+PB1L61 = AMPP_FUNCTION(QB1_safe_q[4], QB1_safe_q[3], L1_state[4], PB1L11);
+
+
+--PB1L71 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg~551
+--operation mode is normal
+
+PB1L71 = AMPP_FUNCTION(QB1_safe_q[5], QB1_safe_q[4], L1_state[4], PB1L11);
+
+
+--PB1L81 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg~552
+--operation mode is normal
+
+PB1L81 = AMPP_FUNCTION(altera_internal_jtag, QB1_safe_q[5], L1_state[4], PB1L11);
+
+
+--H3_WORD_SR[0] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[0]
+--operation mode is normal
+
+H3_WORD_SR[0] = AMPP_FUNCTION(A1L5, H3_WORD_SR[1], H3L01, L1_state[4], !H2_clear_signal, PB1L8);
+
+
+--PB1_bypass_reg_out is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|bypass_reg_out
+--operation mode is normal
+
+PB1_bypass_reg_out = AMPP_FUNCTION(A1L5, altera_internal_jtag, !C1L2, C1L54);
+
+
+--C1L31 is sld_hub:sld_hub_inst|HUB_TDO~498
+--operation mode is normal
+
+C1L31 = AMPP_FUNCTION(H3_WORD_SR[0], G1_Q[0], C1L91);
+
+
+--C1L41 is sld_hub:sld_hub_inst|HUB_TDO~499
+--operation mode is normal
+
+C1L41 = AMPP_FUNCTION(G6_Q[0], C1_jtag_debug_mode_usr1, C1L31);
+
+
+--G6_Q[1] is sld_hub:sld_hub_inst|sld_dffex:IRF_ENA|Q[1]
+--operation mode is normal
+
+G6_Q[1] = AMPP_FUNCTION(A1L5, G8_Q[8], altera_internal_jtag, !C1L2, C1L33);
+
+
+--H1_WORD_SR[0] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR[0]
+--operation mode is normal
+
+H1_WORD_SR[0] = AMPP_FUNCTION(A1L5, H1L11, H1L31, H1_WORD_SR[1], H1_word_counter[4], !H2_clear_signal, L1_state[4], C1L4);
+
+
+--C1_HUB_BYPASS_REG is sld_hub:sld_hub_inst|HUB_BYPASS_REG
+--operation mode is normal
+
+C1_HUB_BYPASS_REG = AMPP_FUNCTION(A1L5, C1L21, VCC);
+
+
+--M1_dffe1a[0] is sld_hub:sld_hub_inst|lpm_decode:instruction_decoder|decode_9ie:auto_generated|dffe1a[0]
+--operation mode is normal
+
+M1_dffe1a[0] = AMPP_FUNCTION(A1L5, C1L34, G8_Q[2], G8_Q[3], G8_Q[1], !C1L2, C1L7);
+
+
+--C1L12 is sld_hub:sld_hub_inst|HUB_TDO~530
+--operation mode is normal
+
+C1L12 = AMPP_FUNCTION(G7_Q[0], H1_WORD_SR[0], C1_HUB_BYPASS_REG, M1_dffe1a[0]);
+
+
+--D1_bypass_reg_out is sld_signaltap:snt|bypass_reg_out
+--operation mode is normal
+
+D1_bypass_reg_out = AMPP_FUNCTION(A1L5, altera_internal_jtag, !D1_reset_all, C1L64);
+
+
+--G2_Q[5] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:2:IRF|Q[5]
+--operation mode is normal
+
+G2_Q[5] = AMPP_FUNCTION(A1L5, G4_Q[5], G8_Q[5], G5_Q[0], !C1L2, C1L73);
+
+
+--G2_Q[4] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:2:IRF|Q[4]
+--operation mode is normal
+
+G2_Q[4] = AMPP_FUNCTION(A1L5, G4_Q[4], G8_Q[4], G5_Q[0], !C1L2, C1L73);
+
+
+--G2_Q[3] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:2:IRF|Q[3]
+--operation mode is normal
+
+G2_Q[3] = AMPP_FUNCTION(A1L5, G4_Q[3], G8_Q[3], G5_Q[0], !C1L2, C1L73);
+
+
+--C1L51 is sld_hub:sld_hub_inst|HUB_TDO~512
+--operation mode is normal
+
+C1L51 = AMPP_FUNCTION(D1_bypass_reg_out, G2_Q[5], G2_Q[4], G2_Q[3]);
+
+
+--K2_dffs[0] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[0]
+--operation mode is normal
+
+K2_dffs[0] = AMPP_FUNCTION(A1L5, K2_dffs[1], R1_is_max_write_address_ff, L1_state[4], D1L63, !D1_reset_all);
+
+
+--K4_dffs[0] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[0]
+--operation mode is normal
+
+K4_dffs[0] = AMPP_FUNCTION(A1L5, K4_dffs[1], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--C1L61 is sld_hub:sld_hub_inst|HUB_TDO~519
+--operation mode is normal
+
+C1L61 = AMPP_FUNCTION(G2_Q[4], K2_dffs[0], G2_Q[3], K4_dffs[0]);
+
+
+--G8_Q[0] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[0]
+--operation mode is normal
+
+G8_Q[0] = AMPP_FUNCTION(A1L5, PB1_is_in_use_reg, C1L42, G8_Q[1], C1L13, !C1L2, L1_state[4], C1_IRSR_ENA);
+
+
+--H2_WORD_SR[0] is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|WORD_SR[0]
+--operation mode is normal
+
+H2_WORD_SR[0] = AMPP_FUNCTION(A1L5, H2_WORD_SR[1], L1_state[4], H2L3, !H2_clear_signal, D1L43);
+
+
+--C1L71 is sld_hub:sld_hub_inst|HUB_TDO~521
+--operation mode is normal
+
+C1L71 = AMPP_FUNCTION(G6_Q[1], G2_Q[5], H2_WORD_SR[0]);
+
+
+--C1L81 is sld_hub:sld_hub_inst|HUB_TDO~522
+--operation mode is normal
+
+C1L81 = AMPP_FUNCTION(C1_jtag_debug_mode_usr1, G8_Q[0], C1L71);
+
+
+--L1_state[8] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[8]
+--operation mode is normal
+
+L1_state[8] = AMPP_FUNCTION(A1L5, A1L7, L1_state[5], L1_state[7], VCC);
+
+
+--L1_state[3] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[3]
+--operation mode is normal
+
+L1_state[3] = AMPP_FUNCTION(A1L5, L1_state[2], A1L7, VCC);
+
+
+--C1L94 is sld_hub:sld_hub_inst|process14~0
+--operation mode is normal
+
+C1L94 = AMPP_FUNCTION(L1_state[4], L1_state[3]);
+
+
+--C1L9 is sld_hub:sld_hub_inst|GEN_SHADOW_IRF~1
+--operation mode is normal
+
+C1L9 = AMPP_FUNCTION(G6_Q[0], L1_state[5], C1_OK_TO_UPDATE_IR_Q);
+
+
+--PB1_ir_loaded_address_reg[1] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[1]
+--operation mode is normal
+
+PB1_ir_loaded_address_reg[1] = AMPP_FUNCTION(A1L5, QB1_safe_q[1], !G1_Q[0], PB1L21);
+
+
+--G8_Q[4] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[4]
+--operation mode is normal
+
+G8_Q[4] = AMPP_FUNCTION(A1L5, PB1_ir_loaded_address_reg[3], C1L03, G8_Q[5], C1L13, !C1L2, L1_state[4], C1_IRSR_ENA);
+
+
+--G8_Q[8] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[8]
+--operation mode is normal
+
+G8_Q[8] = AMPP_FUNCTION(A1L5, C1L21, !C1L2, C1_IRSR_ENA);
+
+
+--M1_dffe1a[3] is sld_hub:sld_hub_inst|lpm_decode:instruction_decoder|decode_9ie:auto_generated|dffe1a[3]
+--operation mode is normal
+
+M1_dffe1a[3] = AMPP_FUNCTION(A1L5, G8_Q[2], G8_Q[1], C1L34, G8_Q[3], !C1L2, C1L7);
+
+
+--C1L23 is sld_hub:sld_hub_inst|IR_MUX_SEL[1]~16
+--operation mode is normal
+
+C1L23 = AMPP_FUNCTION(G8_Q[4], G8_Q[8], M1_dffe1a[3]);
+
+
+--BB1_status_out[2] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_seg_state_machine:sm2|status_out[2]
+--operation mode is normal
+
+BB1_status_out[2] = AMPP_FUNCTION(CLK, G2_Q[1], !D1_reset_all);
+
+
+--AB1_post_trigger_count_enable is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_state_machine:sm1|post_trigger_count_enable
+--operation mode is normal
+
+AB1_post_trigger_count_enable = AMPP_FUNCTION(CLK, R1_is_max_write_address_ff, Z1L4, AB1L5, !D1_reset_all);
+
+
+--AB1_edq is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_state_machine:sm1|edq
+--operation mode is normal
+
+AB1_edq = AMPP_FUNCTION(CLK, G2_Q[1], DB1_counter_cella10, W1L1, AB1L3, !D1_reset_all);
+
+
+--R1_is_max_write_address_ff is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|is_max_write_address_ff
+--operation mode is normal
+
+R1_is_max_write_address_ff = AMPP_FUNCTION(CLK, !D1_reset_all, LB1_cout);
+
+
+--G2_Q[1] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:2:IRF|Q[1]
+--operation mode is normal
+
+G2_Q[1] = AMPP_FUNCTION(A1L5, G4_Q[1], G8_Q[1], G5_Q[0], !C1L2, C1L73);
+
+
+--C1L62 is sld_hub:sld_hub_inst|IR_MUX_OUT[2]~545
+--operation mode is normal
+
+C1L62 = AMPP_FUNCTION(AB1_post_trigger_count_enable, AB1_edq, R1_is_max_write_address_ff, G2_Q[1]);
+
+
+--K4_dffs[5] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[5]
+--operation mode is normal
+
+K4_dffs[5] = AMPP_FUNCTION(A1L5, K4_dffs[6], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--C1L72 is sld_hub:sld_hub_inst|IR_MUX_OUT[2]~546
+--operation mode is normal
+
+C1L72 = AMPP_FUNCTION(C1L23, BB1_status_out[2], C1L62, K4_dffs[5]);
+
+
+--C1L82 is sld_hub:sld_hub_inst|IR_MUX_OUT[2]~547
+--operation mode is normal
+
+C1L82 = AMPP_FUNCTION(C1L72, G8_Q[2], C1L23);
+
+
+--G8_Q[3] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[3]
+--operation mode is normal
+
+G8_Q[3] = AMPP_FUNCTION(A1L5, PB1_ir_loaded_address_reg[2], C1L92, G8_Q[4], C1L13, !C1L2, L1_state[4], C1_IRSR_ENA);
+
+
+--G8_Q[7] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[7]
+--operation mode is normal
+
+G8_Q[7] = AMPP_FUNCTION(A1L5, G8_Q[8], !C1L2, C1L43);
+
+
+--C1L13 is sld_hub:sld_hub_inst|IR_MUX_SEL[0]~17
+--operation mode is normal
+
+C1L13 = AMPP_FUNCTION(G8_Q[3], G8_Q[7], M1_dffe1a[3]);
+
+
+--C1_IRSR_ENA is sld_hub:sld_hub_inst|IRSR_ENA
+--operation mode is normal
+
+C1_IRSR_ENA = AMPP_FUNCTION(C1_jtag_debug_mode_usr1, L1_state[4], L1_state[3]);
+
+
+--M1_dffe1a[1] is sld_hub:sld_hub_inst|lpm_decode:instruction_decoder|decode_9ie:auto_generated|dffe1a[1]
+--operation mode is normal
+
+M1_dffe1a[1] = AMPP_FUNCTION(A1L5, G8_Q[1], C1L34, G8_Q[2], G8_Q[3], !C1L2, C1L7);
+
+
+--C1L5 is sld_hub:sld_hub_inst|comb~79
+--operation mode is normal
+
+C1L5 = AMPP_FUNCTION(C1_OK_TO_UPDATE_IR_Q, L1_state[8]);
+
+
+--C1L1 is sld_hub:sld_hub_inst|BROADCAST_ENA~27
+--operation mode is normal
+
+C1L1 = AMPP_FUNCTION(G7_Q[0], C1L5, M1_dffe1a[2], M1_dffe1a[1]);
+
+
+--M1_dffe1a[7] is sld_hub:sld_hub_inst|lpm_decode:instruction_decoder|decode_9ie:auto_generated|dffe1a[7]
+--operation mode is normal
+
+M1_dffe1a[7] = AMPP_FUNCTION(A1L5, G8_Q[2], G8_Q[3], G8_Q[1], C1L34, !C1L2, C1L7);
+
+
+--C1L3 is sld_hub:sld_hub_inst|comb~7
+--operation mode is normal
+
+C1L3 = AMPP_FUNCTION(C1_OK_TO_UPDATE_IR_Q, L1_state[8], G5_Q[0]);
+
+
+--L1_state[0] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[0]
+--operation mode is normal
+
+L1_state[0] = AMPP_FUNCTION(A1L5, A1L7, L1_state[9], L1L91, L1_state[0], VCC);
+
+
+--L1_state[15] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[15]
+--operation mode is normal
+
+L1_state[15] = AMPP_FUNCTION(A1L5, A1L7, L1_state[12], L1_state[14], VCC);
+
+
+--L1L81 is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state~462
+--operation mode is normal
+
+L1L81 = AMPP_FUNCTION(L1_state[1], L1_state[8], L1_state[15]);
+
+
+--C1L84 is sld_hub:sld_hub_inst|process2~0
+--operation mode is normal
+
+C1L84 = AMPP_FUNCTION(L1_state[4], L1_state[8]);
+
+
+--C1L33 is sld_hub:sld_hub_inst|IRF_ENA_ENABLE~21
+--operation mode is normal
+
+C1L33 = AMPP_FUNCTION(A1L7, C1_OK_TO_UPDATE_IR_Q, C1_jtag_debug_mode_usr1, L1_state[4]);
+
+
+--C1_jtag_debug_mode_usr0 is sld_hub:sld_hub_inst|jtag_debug_mode_usr0
+--operation mode is normal
+
+C1_jtag_debug_mode_usr0 = AMPP_FUNCTION(A1L5, K1_dffs[1], K1_dffs[0], C1L05, C1L15, L1_state[0], L1_state[12]);
+
+
+--C1L34 is sld_hub:sld_hub_inst|jtag_debug_mode~2
+--operation mode is normal
+
+C1L34 = AMPP_FUNCTION(C1_jtag_debug_mode_usr1, C1_jtag_debug_mode_usr0);
+
+
+--G8_Q[1] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[1]
+--operation mode is normal
+
+G8_Q[1] = AMPP_FUNCTION(A1L5, PB1_ir_loaded_address_reg[0], C1L52, G8_Q[2], C1L13, !C1L2, L1_state[4], C1_IRSR_ENA);
+
+
+--C1L6 is sld_hub:sld_hub_inst|comb~80
+--operation mode is normal
+
+C1L6 = AMPP_FUNCTION(C1_jtag_debug_mode_usr1, L1_state[3], C1_jtag_debug_mode_usr0, L1_state[4]);
+
+
+--C1L7 is sld_hub:sld_hub_inst|comb~81
+--operation mode is normal
+
+C1L7 = AMPP_FUNCTION(A1L7, C1L6, altera_internal_jtag, G8_Q[8]);
+
+
+--L1_state[12] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[12]
+--operation mode is normal
+
+L1_state[12] = AMPP_FUNCTION(A1L5, A1L7, L1_state[11], L1_state[10], VCC);
+
+
+--L1_state[2] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[2]
+--operation mode is normal
+
+L1_state[2] = AMPP_FUNCTION(A1L5, A1L7, L1_state[1], L1_state[8], L1_state[15], VCC);
+
+
+--C1L44 is sld_hub:sld_hub_inst|jtag_debug_mode~135
+--operation mode is normal
+
+C1L44 = AMPP_FUNCTION(L1_state[12], A1L7, L1_state[2]);
+
+
+--L1_state[7] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[7]
+--operation mode is normal
+
+L1_state[7] = AMPP_FUNCTION(A1L5, A1L7, L1_state[6], VCC);
+
+
+--K1_dffs[0] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[0]
+--operation mode is normal
+
+K1_dffs[0] = AMPP_FUNCTION(A1L5, K1_dffs[1], L1_state[0], L1_state[11]);
+
+
+--K1_dffs[1] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[1]
+--operation mode is normal
+
+K1_dffs[1] = AMPP_FUNCTION(A1L5, K1_dffs[2], L1_state[0], L1_state[11]);
+
+
+--K1_dffs[9] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[9]
+--operation mode is normal
+
+K1_dffs[9] = AMPP_FUNCTION(A1L5, altera_internal_jtag, L1_state[0], L1_state[11]);
+
+
+--K1_dffs[8] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[8]
+--operation mode is normal
+
+K1_dffs[8] = AMPP_FUNCTION(A1L5, K1_dffs[9], L1_state[0], L1_state[11]);
+
+
+--K1_dffs[7] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[7]
+--operation mode is normal
+
+K1_dffs[7] = AMPP_FUNCTION(A1L5, K1_dffs[8], L1_state[0], L1_state[11]);
+
+
+--K1_dffs[6] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[6]
+--operation mode is normal
+
+K1_dffs[6] = AMPP_FUNCTION(A1L5, K1_dffs[7], L1_state[0], L1_state[11]);
+
+
+--C1L05 is sld_hub:sld_hub_inst|reduce_nor~57
+--operation mode is normal
+
+C1L05 = AMPP_FUNCTION(K1_dffs[9], K1_dffs[8], K1_dffs[7], K1_dffs[6]);
+
+
+--K1_dffs[3] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[3]
+--operation mode is normal
+
+K1_dffs[3] = AMPP_FUNCTION(A1L5, K1_dffs[4], L1_state[0], L1_state[11]);
+
+
+--K1_dffs[2] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[2]
+--operation mode is normal
+
+K1_dffs[2] = AMPP_FUNCTION(A1L5, K1_dffs[3], L1_state[0], L1_state[11]);
+
+
+--K1_dffs[5] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[5]
+--operation mode is normal
+
+K1_dffs[5] = AMPP_FUNCTION(A1L5, K1_dffs[6], L1_state[0], L1_state[11]);
+
+
+--K1_dffs[4] is sld_hub:sld_hub_inst|lpm_shiftreg:jtag_ir_register|dffs[4]
+--operation mode is normal
+
+K1_dffs[4] = AMPP_FUNCTION(A1L5, K1_dffs[5], L1_state[0], L1_state[11]);
+
+
+--C1L15 is sld_hub:sld_hub_inst|reduce_nor~58
+--operation mode is normal
+
+C1L15 = AMPP_FUNCTION(K1_dffs[3], K1_dffs[2], K1_dffs[5], K1_dffs[4]);
+
+
+--G3_Q[1] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:1:S_IRF|Q[1]
+--operation mode is normal
+
+G3_Q[1] = AMPP_FUNCTION(A1L5, G8_Q[1], !C1L2, C1L9);
+
+
+--G3_Q[3] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:1:S_IRF|Q[3]
+--operation mode is normal
+
+G3_Q[3] = AMPP_FUNCTION(A1L5, G8_Q[3], !C1L2, C1L9);
+
+
+--G3_Q[0] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:1:S_IRF|Q[0]
+--operation mode is normal
+
+G3_Q[0] = AMPP_FUNCTION(A1L5, G8_Q[0], !C1L2, C1L9);
+
+
+--H3_WORD_SR[1] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[1]
+--operation mode is normal
+
+H3_WORD_SR[1] = AMPP_FUNCTION(A1L5, H3_WORD_SR[2], L1_state[4], H3L11, H3_word_counter[3], !H2_clear_signal, PB1L8);
+
+
+--H3_word_counter[0] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[0]
+--operation mode is normal
+
+H3_word_counter[0] = AMPP_FUNCTION(A1L5, H3_word_counter[3], H3L41, H3L1, !H2_clear_signal, H3L12);
+
+
+--H3_word_counter[1] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[1]
+--operation mode is normal
+
+H3_word_counter[1] = AMPP_FUNCTION(A1L5, H3L3, !H2_clear_signal, H3L12);
+
+
+--H3_word_counter[2] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[2]
+--operation mode is normal
+
+H3_word_counter[2] = AMPP_FUNCTION(A1L5, H3_word_counter[3], H3L41, H3L5, !H2_clear_signal, H3L12);
+
+
+--H3_word_counter[4] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[4]
+--operation mode is normal
+
+H3_word_counter[4] = AMPP_FUNCTION(A1L5, H3_word_counter[3], H3L41, H3L9, !H2_clear_signal, H3L12);
+
+
+--H3L01 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|Mux~371
+--operation mode is normal
+
+H3L01 = AMPP_FUNCTION(H3_word_counter[0], H3_word_counter[1], H3_word_counter[2], H3_word_counter[4]);
+
+
+--H2_clear_signal is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|clear_signal
+--operation mode is normal
+
+H2_clear_signal = AMPP_FUNCTION(C1_jtag_debug_mode_usr1, L1_state[8]);
+
+
+--H1_word_counter[0] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[0]
+--operation mode is normal
+
+H1_word_counter[0] = AMPP_FUNCTION(A1L5, H1_word_counter[4], H1L41, H1L1, !H2_clear_signal, H1L12);
+
+
+--H1_word_counter[1] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[1]
+--operation mode is normal
+
+H1_word_counter[1] = AMPP_FUNCTION(A1L5, H1L3, !H2_clear_signal, H1L12);
+
+
+--H1_word_counter[2] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[2]
+--operation mode is normal
+
+H1_word_counter[2] = AMPP_FUNCTION(A1L5, H1L5, !H2_clear_signal, H1L12);
+
+
+--H1_word_counter[3] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[3]
+--operation mode is normal
+
+H1_word_counter[3] = AMPP_FUNCTION(A1L5, H1_word_counter[4], H1L41, H1L7, !H2_clear_signal, H1L12);
+
+
+--H1L11 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|Mux~252
+--operation mode is normal
+
+H1L11 = AMPP_FUNCTION(H1_word_counter[0], H1_word_counter[1], H1_word_counter[2], H1_word_counter[3]);
+
+
+--H1L31 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|Mux~286
+--operation mode is normal
+
+H1L31 = AMPP_FUNCTION(H1_word_counter[0], H1_word_counter[1], H1_word_counter[2], H1_word_counter[3]);
+
+
+--H1_WORD_SR[1] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR[1]
+--operation mode is normal
+
+H1_WORD_SR[1] = AMPP_FUNCTION(A1L5, H1_WORD_SR[2], L1_state[4], H1_word_counter[2], H1L21, !H2_clear_signal, C1L4);
+
+
+--H1_word_counter[4] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[4]
+--operation mode is normal
+
+H1_word_counter[4] = AMPP_FUNCTION(A1L5, H1_word_counter[4], H1L41, H1L9, !H2_clear_signal, H1L12);
+
+
+--C1L4 is sld_hub:sld_hub_inst|comb~9
+--operation mode is normal
+
+C1L4 = AMPP_FUNCTION(C1_jtag_debug_mode_usr0, L1_state[4], L1_state[3]);
+
+
+--C1L21 is sld_hub:sld_hub_inst|HUB_BYPASS_REG~1
+--operation mode is normal
+
+C1L21 = AMPP_FUNCTION(altera_internal_jtag, L1_state[4]);
+
+
+--G2_Q[0] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:2:IRF|Q[0]
+--operation mode is normal
+
+G2_Q[0] = AMPP_FUNCTION(A1L5, G4_Q[0], G8_Q[0], G5_Q[0], !C1L2, C1L73);
+
+
+--D1_reset_all is sld_signaltap:snt|reset_all
+--operation mode is normal
+
+D1_reset_all = AMPP_FUNCTION(G2_Q[0], G9_Q[0], L1_state[1]);
+
+
+--C1L64 is sld_hub:sld_hub_inst|NODE_ENA~33
+--operation mode is normal
+
+C1L64 = AMPP_FUNCTION(C1_jtag_debug_mode, G6_Q[1], G5_Q[0]);
+
+
+--G4_Q[5] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:2:S_IRF|Q[5]
+--operation mode is normal
+
+G4_Q[5] = AMPP_FUNCTION(A1L5, G8_Q[5], !C1L2, C1L8);
+
+
+--G8_Q[5] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[5]
+--operation mode is normal
+
+G8_Q[5] = AMPP_FUNCTION(A1L5, L1_state[4], G8_Q[5], C1L83, G8_Q[6], !C1L2, C1_IRSR_ENA);
+
+
+--C1L73 is sld_hub:sld_hub_inst|IRF_ENABLE[2]~127
+--operation mode is normal
+
+C1L73 = AMPP_FUNCTION(C1L01, C1L53, G6_Q[1], G5_Q[0]);
+
+
+--G4_Q[4] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:2:S_IRF|Q[4]
+--operation mode is normal
+
+G4_Q[4] = AMPP_FUNCTION(A1L5, G8_Q[4], !C1L2, C1L8);
+
+
+--G4_Q[3] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:2:S_IRF|Q[3]
+--operation mode is normal
+
+G4_Q[3] = AMPP_FUNCTION(A1L5, G8_Q[3], !C1L2, C1L8);
+
+
+--K2_dffs[1] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[1]
+--operation mode is normal
+
+K2_dffs[1] = AMPP_FUNCTION(A1L5, K2_dffs[2], LB1_safe_q[0], L1_state[4], D1L63, !D1_reset_all);
+
+
+--D1L63 is sld_signaltap:snt|sdr~13
+--operation mode is normal
+
+D1L63 = AMPP_FUNCTION(C1_jtag_debug_mode, G6_Q[1], G5_Q[0], C1_jtag_debug_mode_usr1);
+
+
+--K4_dffs[1] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[1]
+--operation mode is normal
+
+K4_dffs[1] = AMPP_FUNCTION(A1L5, K4_dffs[2], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--Q1_trigger_setup_ena is sld_signaltap:snt|sld_ela_control:ela_control|trigger_setup_ena
+--operation mode is normal
+
+Q1_trigger_setup_ena = AMPP_FUNCTION(L1_state[4], G2_Q[3], D1L63);
+
+
+--PB1_is_in_use_reg is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|is_in_use_reg
+--operation mode is normal
+
+PB1_is_in_use_reg = AMPP_FUNCTION(A1L5, G1_Q[0], PB1_is_in_use_reg, G1_Q[4], !C1L2);
+
+
+--BB1_status_out[0] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_seg_state_machine:sm2|status_out[0]
+--operation mode is normal
+
+BB1_status_out[0] = AMPP_FUNCTION(CLK, X1L1, BB1_status_out[0], Z1L4, !D1_reset_all);
+
+
+--Q1L3 is sld_signaltap:snt|sld_ela_control:ela_control|ela_status[0]~71
+--operation mode is normal
+
+Q1L3 = AMPP_FUNCTION(BB1_status_out[0], AB1_post_trigger_count_enable, K4_dffs[5]);
+
+
+--C1L42 is sld_hub:sld_hub_inst|IR_MUX_OUT[0]~548
+--operation mode is normal
+
+C1L42 = AMPP_FUNCTION(Q1L3, G8_Q[0], C1L23);
+
+
+--H2_WORD_SR[1] is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|WORD_SR[1]
+--operation mode is normal
+
+H2_WORD_SR[1] = AMPP_FUNCTION(A1L5, H2L1, H2L5, H2_WORD_SR[2], H2_word_counter[2], !H2_clear_signal, L1_state[4], D1L43);
+
+
+--H2_word_counter[0] is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|word_counter[0]
+--operation mode is normal
+
+H2_word_counter[0] = AMPP_FUNCTION(A1L5, H2_word_counter[0], !H2_clear_signal, H2L8);
+
+
+--H2_word_counter[1] is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|word_counter[1]
+--operation mode is normal
+
+H2_word_counter[1] = AMPP_FUNCTION(A1L5, H2_word_counter[1], !H2_clear_signal, H2L01);
+
+
+--H2_word_counter[2] is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|word_counter[2]
+--operation mode is normal
+
+H2_word_counter[2] = AMPP_FUNCTION(A1L5, H2_word_counter[0], H2_word_counter[1], H2_word_counter[2], !H2_clear_signal, H2L31);
+
+
+--H2_word_counter[3] is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|word_counter[3]
+--operation mode is normal
+
+H2_word_counter[3] = AMPP_FUNCTION(A1L5, H2_word_counter[0], H2_word_counter[1], H2_word_counter[2], H2_word_counter[3], !H2_clear_signal, H2L31);
+
+
+--H2L3 is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|Mux~247
+--operation mode is normal
+
+H2L3 = AMPP_FUNCTION(H2_word_counter[0], H2_word_counter[1], H2_word_counter[2], H2_word_counter[3]);
+
+
+--D1L43 is sld_signaltap:snt|comb~26
+--operation mode is normal
+
+D1L43 = AMPP_FUNCTION(D1L63, L1_state[4], L1_state[3]);
+
+
+--PB1L21 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|process5~13
+--operation mode is normal
+
+PB1L21 = AMPP_FUNCTION(L1_state[5], C1L54, G1_Q[3], C1_jtag_debug_mode_usr1);
+
+
+--PB1_ir_loaded_address_reg[3] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[3]
+--operation mode is normal
+
+PB1_ir_loaded_address_reg[3] = AMPP_FUNCTION(A1L5, QB1_safe_q[3], !G1_Q[0], PB1L21);
+
+
+--CB51_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:14:sm1|regoutff
+--operation mode is normal
+
+CB51_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[14], CB51L2, K5_dffs[44], CB51_holdff, VCC);
+
+
+--CB1_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:0:sm1|regoutff
+--operation mode is normal
+
+CB1_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[0], CB1L2, K5_dffs[2], CB1_holdff, VCC);
+
+
+--CB2_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:1:sm1|regoutff
+--operation mode is normal
+
+CB2_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[1], CB2L2, K5_dffs[5], CB2_holdff, VCC);
+
+
+--CB3_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:2:sm1|regoutff
+--operation mode is normal
+
+CB3_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[2], CB3L2, K5_dffs[8], CB3_holdff, VCC);
+
+
+--Y2L1 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|all_bits_matched~133
+--operation mode is normal
+
+Y2L1 = AMPP_FUNCTION(CB51_regoutff, CB1_regoutff, CB2_regoutff, CB3_regoutff);
+
+
+--CB4_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:3:sm1|regoutff
+--operation mode is normal
+
+CB4_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[3], CB4L2, K5_dffs[11], CB4_holdff, VCC);
+
+
+--CB5_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:4:sm1|regoutff
+--operation mode is normal
+
+CB5_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[4], CB5L2, K5_dffs[14], CB5_holdff, VCC);
+
+
+--CB6_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:5:sm1|regoutff
+--operation mode is normal
+
+CB6_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[5], CB6L2, K5_dffs[17], CB6_holdff, VCC);
+
+
+--CB7_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:6:sm1|regoutff
+--operation mode is normal
+
+CB7_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[6], CB7L2, K5_dffs[20], CB7_holdff, VCC);
+
+
+--Y2L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|all_bits_matched~134
+--operation mode is normal
+
+Y2L2 = AMPP_FUNCTION(CB4_regoutff, CB5_regoutff, CB6_regoutff, CB7_regoutff);
+
+
+--CB8_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:7:sm1|regoutff
+--operation mode is normal
+
+CB8_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[7], CB8L2, K5_dffs[23], CB8_holdff, VCC);
+
+
+--CB9_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:8:sm1|regoutff
+--operation mode is normal
+
+CB9_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[8], CB9L2, K5_dffs[26], CB9_holdff, VCC);
+
+
+--CB01_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:9:sm1|regoutff
+--operation mode is normal
+
+CB01_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[9], CB01L2, K5_dffs[29], CB01_holdff, VCC);
+
+
+--CB11_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:10:sm1|regoutff
+--operation mode is normal
+
+CB11_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[10], CB11L2, K5_dffs[32], CB11_holdff, VCC);
+
+
+--Y2L3 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|all_bits_matched~135
+--operation mode is normal
+
+Y2L3 = AMPP_FUNCTION(CB8_regoutff, CB9_regoutff, CB01_regoutff, CB11_regoutff);
+
+
+--CB21_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:11:sm1|regoutff
+--operation mode is normal
+
+CB21_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[11], CB21L2, K5_dffs[35], CB21_holdff, VCC);
+
+
+--CB41_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:13:sm1|regoutff
+--operation mode is normal
+
+CB41_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[13], CB41L2, K5_dffs[41], CB41_holdff, VCC);
+
+
+--CB31_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:12:sm1|regoutff
+--operation mode is normal
+
+CB31_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[12], CB31L2, K5_dffs[38], CB31_holdff, VCC);
+
+
+--Y2L4 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|all_bits_matched~136
+--operation mode is normal
+
+Y2L4 = AMPP_FUNCTION(CB21_regoutff, CB41_regoutff, CB31_regoutff);
+
+
+--Y2L5 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|all_bits_matched~137
+--operation mode is normal
+
+Y2L5 = AMPP_FUNCTION(Y2L1, Y2L2, Y2L3, Y2L4);
+
+
+--Z1_trigger_happened_ff[0] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_level_seq_mgr:ela_level_seq_mgr|trigger_happened_ff[0]
+--operation mode is normal
+
+Z1_trigger_happened_ff[0] = AMPP_FUNCTION(CLK, CB61_regoutff, G2_Q[1], Z1L1);
+
+
+--Z1_trigger_happened_ff[1] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_level_seq_mgr:ela_level_seq_mgr|trigger_happened_ff[1]
+--operation mode is normal
+
+Z1_trigger_happened_ff[1] = AMPP_FUNCTION(CLK, Y2L5, G2_Q[1], Z1L2);
+
+
+--K4_dffs[2] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[2]
+--operation mode is normal
+
+K4_dffs[2] = AMPP_FUNCTION(A1L5, K4_dffs[3], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--Z1L3 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_level_seq_mgr:ela_level_seq_mgr|trigger_happened[1]~103
+--operation mode is normal
+
+Z1L3 = AMPP_FUNCTION(Z1_trigger_happened_ff[1], Z1_trigger_happened_ff[0], K4_dffs[2]);
+
+
+--Z1L4 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_level_seq_mgr:ela_level_seq_mgr|trigger_happened[1]~104
+--operation mode is normal
+
+Z1L4 = AMPP_FUNCTION(Y2L5, Z1_trigger_happened_ff[0], Z1L3, K4_dffs[5]);
+
+
+--K4_dffs[3] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[3]
+--operation mode is normal
+
+K4_dffs[3] = AMPP_FUNCTION(A1L5, K4_dffs[4], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--DB1_counter_cella8 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella8
+--operation mode is arithmetic
+
+DB1_counter_cella8 = AMPP_FUNCTION(CLK, DB1_counter_cella8, !D1_reset_all, AB1_post_trigger_count_enable, DB1L61);
+
+--DB1L81 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella8~COUT
+--operation mode is arithmetic
+
+DB1L81 = AMPP_FUNCTION(DB1_counter_cella8, DB1L61);
+
+
+--K4_dffs[4] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[4]
+--operation mode is normal
+
+K4_dffs[4] = AMPP_FUNCTION(A1L5, K4_dffs[5], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--AB1L3 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_state_machine:sm1|edq~84
+--operation mode is normal
+
+AB1L3 = AMPP_FUNCTION(K4_dffs[3], DB1_counter_cella8, K4_dffs[4], AB1_edq);
+
+
+--DB1_counter_cella10 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella10
+--operation mode is normal
+
+DB1_counter_cella10 = AMPP_FUNCTION(CLK, DB1_counter_cella10, !D1_reset_all, AB1_post_trigger_count_enable, DB1L02);
+
+
+--DB1_counter_cella9 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella9
+--operation mode is arithmetic
+
+DB1_counter_cella9 = AMPP_FUNCTION(CLK, DB1_counter_cella9, !D1_reset_all, AB1_post_trigger_count_enable, DB1L81);
+
+--DB1L02 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella9~COUT
+--operation mode is arithmetic
+
+DB1L02 = AMPP_FUNCTION(DB1_counter_cella9, DB1L81);
+
+
+--W1L1 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|stop_acquisition~97
+--operation mode is normal
+
+W1L1 = AMPP_FUNCTION(DB1_counter_cella8, DB1_counter_cella9, K4_dffs[3], K4_dffs[4]);
+
+
+--AB1L5 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_state_machine:sm1|post_trigger_count_enable~89
+--operation mode is normal
+
+AB1L5 = AMPP_FUNCTION(G2_Q[1], AB1L3, DB1_counter_cella10, W1L1);
+
+
+--LB1_cout is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|cout
+--operation mode is normal
+
+LB1_cout = AMPP_FUNCTION(LB1L22);
+
+
+--G4_Q[1] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:2:S_IRF|Q[1]
+--operation mode is normal
+
+G4_Q[1] = AMPP_FUNCTION(A1L5, G8_Q[1], !C1L2, C1L8);
+
+
+--K4_dffs[6] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[6]
+--operation mode is normal
+
+K4_dffs[6] = AMPP_FUNCTION(A1L5, K4_dffs[7], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--PB1_ir_loaded_address_reg[2] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[2]
+--operation mode is normal
+
+PB1_ir_loaded_address_reg[2] = AMPP_FUNCTION(A1L5, QB1_safe_q[2], !G1_Q[0], PB1L21);
+
+
+--C1L92 is sld_hub:sld_hub_inst|IR_MUX_OUT[3]~549
+--operation mode is normal
+
+C1L92 = AMPP_FUNCTION(G8_Q[3], Z1_trigger_happened_ff[0], C1L23, Z1L4);
+
+
+--C1L43 is sld_hub:sld_hub_inst|IRF_ENA_ENABLE~22
+--operation mode is normal
+
+C1L43 = AMPP_FUNCTION(C1_jtag_debug_mode_usr1, L1_state[4]);
+
+
+--L1_state[9] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[9]
+--operation mode is normal
+
+L1_state[9] = AMPP_FUNCTION(A1L5, A1L7, L1_state[2], VCC);
+
+
+--L1_tms_cnt[2] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|tms_cnt[2]
+--operation mode is normal
+
+L1_tms_cnt[2] = AMPP_FUNCTION(A1L5, A1L7, L1_tms_cnt[2], L1_tms_cnt[1], L1_tms_cnt[0], VCC);
+
+
+--L1_tms_cnt[1] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|tms_cnt[1]
+--operation mode is normal
+
+L1_tms_cnt[1] = AMPP_FUNCTION(A1L5, A1L7, L1_tms_cnt[1], L1_tms_cnt[0], VCC);
+
+
+--L1_tms_cnt[0] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|tms_cnt[0]
+--operation mode is normal
+
+L1_tms_cnt[0] = AMPP_FUNCTION(A1L5, A1L7, L1_tms_cnt[0], VCC);
+
+
+--L1L91 is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state~466
+--operation mode is normal
+
+L1L91 = AMPP_FUNCTION(L1_tms_cnt[2], L1_tms_cnt[1], L1_tms_cnt[0]);
+
+
+--L1_state[14] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[14]
+--operation mode is normal
+
+L1_state[14] = AMPP_FUNCTION(A1L5, A1L7, L1_state[13], VCC);
+
+
+--PB1_ir_loaded_address_reg[0] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[0]
+--operation mode is normal
+
+PB1_ir_loaded_address_reg[0] = AMPP_FUNCTION(A1L5, QB1_safe_q[0], !G1_Q[0], PB1L21);
+
+
+--BB1_status_out[1] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_seg_state_machine:sm2|status_out[1]
+--operation mode is normal
+
+BB1_status_out[1] = AMPP_FUNCTION(CLK, X1L1, !D1_reset_all);
+
+
+--AB1_buffer_write_enable is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_state_machine:sm1|buffer_write_enable
+--operation mode is normal
+
+AB1_buffer_write_enable = AMPP_FUNCTION(CLK, AB1L5, !D1_reset_all);
+
+
+--R1L4 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|trigger_write_addr_latch_ena~50
+--operation mode is normal
+
+R1L4 = AMPP_FUNCTION(BB1_status_out[1], AB1_buffer_write_enable, K4_dffs[5]);
+
+
+--C1L52 is sld_hub:sld_hub_inst|IR_MUX_OUT[1]~550
+--operation mode is normal
+
+C1L52 = AMPP_FUNCTION(R1L4, G8_Q[1], C1L23);
+
+
+--L1_state[11] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[11]
+--operation mode is normal
+
+L1_state[11] = AMPP_FUNCTION(A1L5, L1_state[14], L1_state[11], L1_state[10], A1L7, VCC);
+
+
+--L1_state[10] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[10]
+--operation mode is normal
+
+L1_state[10] = AMPP_FUNCTION(A1L5, L1_state[9], A1L7, VCC);
+
+
+--L1_state[6] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[6]
+--operation mode is normal
+
+L1_state[6] = AMPP_FUNCTION(A1L5, L1_state[5], L1_state[6], A1L7, VCC);
+
+
+--H3_WORD_SR[2] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[2]
+--operation mode is normal
+
+H3_WORD_SR[2] = AMPP_FUNCTION(A1L5, H3_WORD_SR[3], L1_state[4], H3_word_counter[3], H3L21, !H2_clear_signal, PB1L8);
+
+
+--H3L11 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|Mux~383
+--operation mode is normal
+
+H3L11 = AMPP_FUNCTION(H3_word_counter[0], H3_word_counter[1], H3_word_counter[2], H3_word_counter[4]);
+
+
+--H3_word_counter[3] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[3]
+--operation mode is normal
+
+H3_word_counter[3] = AMPP_FUNCTION(A1L5, H3L7, !H2_clear_signal, H3L12);
+
+
+--H3L41 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|reduce_nor~23
+--operation mode is normal
+
+H3L41 = AMPP_FUNCTION(H3_word_counter[0], H3_word_counter[1], H3_word_counter[2], H3_word_counter[4]);
+
+
+--H3L1 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|add~1
+--operation mode is arithmetic
+
+H3L1 = AMPP_FUNCTION(H3_word_counter[0]);
+
+--H3L2 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|add~1COUT
+--operation mode is arithmetic
+
+H3L2 = AMPP_FUNCTION(H3_word_counter[0]);
+
+
+--H3L3 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|add~2
+--operation mode is arithmetic
+
+H3L3 = AMPP_FUNCTION(H3_word_counter[1], H3L2);
+
+--H3L4 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|add~2COUT
+--operation mode is arithmetic
+
+H3L4 = AMPP_FUNCTION(H3_word_counter[1], H3L2);
+
+
+--H3L5 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|add~3
+--operation mode is arithmetic
+
+H3L5 = AMPP_FUNCTION(H3_word_counter[2], H3L4);
+
+--H3L6 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|add~3COUT
+--operation mode is arithmetic
+
+H3L6 = AMPP_FUNCTION(H3_word_counter[2], H3L4);
+
+
+--H3L9 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|add~5
+--operation mode is normal
+
+H3L9 = AMPP_FUNCTION(H3_word_counter[4], H3L8);
+
+
+--H1L41 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|reduce_nor~23
+--operation mode is normal
+
+H1L41 = AMPP_FUNCTION(H1_word_counter[0], H1_word_counter[1], H1_word_counter[2], H1_word_counter[3]);
+
+
+--H1L1 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|add~1
+--operation mode is arithmetic
+
+H1L1 = AMPP_FUNCTION(H1_word_counter[0]);
+
+--H1L2 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|add~1COUT
+--operation mode is arithmetic
+
+H1L2 = AMPP_FUNCTION(H1_word_counter[0]);
+
+
+--H1L12 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|word_counter[4]~9
+--operation mode is normal
+
+H1L12 = AMPP_FUNCTION(L1_state[3], C1_jtag_debug_mode_usr0, L1_state[4]);
+
+
+--H1L3 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|add~2
+--operation mode is arithmetic
+
+H1L3 = AMPP_FUNCTION(H1_word_counter[1], H1L2);
+
+--H1L4 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|add~2COUT
+--operation mode is arithmetic
+
+H1L4 = AMPP_FUNCTION(H1_word_counter[1], H1L2);
+
+
+--H1L5 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|add~3
+--operation mode is arithmetic
+
+H1L5 = AMPP_FUNCTION(H1_word_counter[2], H1L4);
+
+--H1L6 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|add~3COUT
+--operation mode is arithmetic
+
+H1L6 = AMPP_FUNCTION(H1_word_counter[2], H1L4);
+
+
+--H1L7 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|add~4
+--operation mode is arithmetic
+
+H1L7 = AMPP_FUNCTION(H1_word_counter[3], H1L6);
+
+--H1L8 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|add~4COUT
+--operation mode is arithmetic
+
+H1L8 = AMPP_FUNCTION(H1_word_counter[3], H1L6);
+
+
+--H1_WORD_SR[2] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR[2]
+--operation mode is normal
+
+H1_WORD_SR[2] = AMPP_FUNCTION(A1L5, H1_WORD_SR[3], L1_state[4], H1_word_counter[2], H1L21, !H2_clear_signal, C1L4);
+
+
+--H1L21 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|Mux~256
+--operation mode is normal
+
+H1L21 = AMPP_FUNCTION(H1_word_counter[0], H1_word_counter[1], H1_word_counter[4], H1_word_counter[3]);
+
+
+--H1L9 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|add~5
+--operation mode is normal
+
+H1L9 = AMPP_FUNCTION(H1_word_counter[4], H1L8);
+
+
+--G4_Q[0] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:2:S_IRF|Q[0]
+--operation mode is normal
+
+G4_Q[0] = AMPP_FUNCTION(A1L5, G8_Q[0], !C1L2, C1L8);
+
+
+--C1L8 is sld_hub:sld_hub_inst|GEN_SHADOW_IRF~0
+--operation mode is normal
+
+C1L8 = AMPP_FUNCTION(L1_state[5], C1_OK_TO_UPDATE_IR_Q, G6_Q[1]);
+
+
+--C1L83 is sld_hub:sld_hub_inst|IRSR_D[6]~130
+--operation mode is normal
+
+C1L83 = AMPP_FUNCTION(L1_state[4], C1L23, C1L13);
+
+
+--G8_Q[6] is sld_hub:sld_hub_inst|sld_dffex:IRSR|Q[6]
+--operation mode is normal
+
+G8_Q[6] = AMPP_FUNCTION(A1L5, L1_state[4], G8_Q[6], C1L83, G8_Q[7], !C1L2, C1_IRSR_ENA);
+
+
+--K2_dffs[2] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[2]
+--operation mode is normal
+
+K2_dffs[2] = AMPP_FUNCTION(A1L5, K2_dffs[3], LB1_safe_q[1], L1_state[4], D1L63, !D1_reset_all);
+
+
+--LB1_safe_q[0] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[0]
+--operation mode is arithmetic
+
+LB1_safe_q[0] = AMPP_FUNCTION(CLK, LB1_safe_q[0], !D1_reset_all, Q1L1);
+
+--LB1L2 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella0~COUT
+--operation mode is arithmetic
+
+LB1L2 = AMPP_FUNCTION(LB1_safe_q[0]);
+
+
+--G1_Q[4] is sld_hub:sld_hub_inst|sld_dffex:\GEN_IRF:1:IRF|Q[4]
+--operation mode is normal
+
+G1_Q[4] = AMPP_FUNCTION(A1L5, G3_Q[4], G8_Q[4], G5_Q[0], !C1L2, C1L63);
+
+
+--X1L1 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|buffer_write_enable~23
+--operation mode is normal
+
+X1L1 = AMPP_FUNCTION(G2_Q[1], LB1_cout, R1_is_max_write_address_ff);
+
+
+--H2L1 is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|add~8
+--operation mode is normal
+
+H2L1 = AMPP_FUNCTION(H2_word_counter[0], H2_word_counter[1]);
+
+
+--H2L5 is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|reduce_nor~14
+--operation mode is normal
+
+H2L5 = AMPP_FUNCTION(H2_word_counter[0], H2_word_counter[1]);
+
+
+--H2_WORD_SR[2] is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|WORD_SR[2]
+--operation mode is normal
+
+H2_WORD_SR[2] = AMPP_FUNCTION(A1L5, H2_WORD_SR[3], L1_state[4], H2L4, !H2_clear_signal, D1L43);
+
+
+--H2L31 is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|word_counter[3]~7
+--operation mode is normal
+
+H2L31 = AMPP_FUNCTION(L1_state[3], D1L63, L1_state[4]);
+
+
+--H2L8 is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|word_counter[0]~10
+--operation mode is normal
+
+H2L8 = AMPP_FUNCTION(H2L31, H2_word_counter[2], H2_word_counter[3], H2L5);
+
+
+--H2L01 is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|word_counter[1]~11
+--operation mode is normal
+
+H2L01 = AMPP_FUNCTION(L1_state[3], D1L63, H2_word_counter[0], L1_state[4]);
+
+
+--K5_dffs[42] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[42]
+--operation mode is normal
+
+K5_dffs[42] = AMPP_FUNCTION(A1L5, K5_dffs[43], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[43] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[43]
+--operation mode is normal
+
+K5_dffs[43] = AMPP_FUNCTION(A1L5, K5_dffs[44], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[14] is sld_signaltap:snt|acq_trigger_in_reg[14]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[14] = AMPP_FUNCTION(CLK, F1_safe_q[5], VCC);
+
+
+--CB51_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:14:sm1|holdff
+--operation mode is normal
+
+CB51_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[14], VCC);
+
+
+--K5_dffs[44] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[44]
+--operation mode is normal
+
+K5_dffs[44] = AMPP_FUNCTION(A1L5, altera_internal_jtag, !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[0] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[0]
+--operation mode is normal
+
+K5_dffs[0] = AMPP_FUNCTION(A1L5, K5_dffs[1], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[1] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[1]
+--operation mode is normal
+
+K5_dffs[1] = AMPP_FUNCTION(A1L5, K5_dffs[2], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[0] is sld_signaltap:snt|acq_trigger_in_reg[0]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[0] = AMPP_FUNCTION(CLK, CLK, VCC);
+
+
+--CB1_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:0:sm1|holdff
+--operation mode is normal
+
+CB1_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[0], VCC);
+
+
+--K5_dffs[2] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[2]
+--operation mode is normal
+
+K5_dffs[2] = AMPP_FUNCTION(A1L5, K5_dffs[3], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[3] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[3]
+--operation mode is normal
+
+K5_dffs[3] = AMPP_FUNCTION(A1L5, K5_dffs[4], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[4] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[4]
+--operation mode is normal
+
+K5_dffs[4] = AMPP_FUNCTION(A1L5, K5_dffs[5], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[1] is sld_signaltap:snt|acq_trigger_in_reg[1]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[1] = AMPP_FUNCTION(CLK, NB1_q_a[0], VCC);
+
+
+--CB2_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:1:sm1|holdff
+--operation mode is normal
+
+CB2_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[1], VCC);
+
+
+--K5_dffs[5] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[5]
+--operation mode is normal
+
+K5_dffs[5] = AMPP_FUNCTION(A1L5, K5_dffs[6], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[6] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[6]
+--operation mode is normal
+
+K5_dffs[6] = AMPP_FUNCTION(A1L5, K5_dffs[7], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[7] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[7]
+--operation mode is normal
+
+K5_dffs[7] = AMPP_FUNCTION(A1L5, K5_dffs[8], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[2] is sld_signaltap:snt|acq_trigger_in_reg[2]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[2] = AMPP_FUNCTION(CLK, NB1_q_a[1], VCC);
+
+
+--CB3_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:2:sm1|holdff
+--operation mode is normal
+
+CB3_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[2], VCC);
+
+
+--K5_dffs[8] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[8]
+--operation mode is normal
+
+K5_dffs[8] = AMPP_FUNCTION(A1L5, K5_dffs[9], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[9] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[9]
+--operation mode is normal
+
+K5_dffs[9] = AMPP_FUNCTION(A1L5, K5_dffs[10], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[10] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[10]
+--operation mode is normal
+
+K5_dffs[10] = AMPP_FUNCTION(A1L5, K5_dffs[11], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[3] is sld_signaltap:snt|acq_trigger_in_reg[3]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[3] = AMPP_FUNCTION(CLK, NB1_q_a[2], VCC);
+
+
+--CB4_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:3:sm1|holdff
+--operation mode is normal
+
+CB4_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[3], VCC);
+
+
+--K5_dffs[11] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[11]
+--operation mode is normal
+
+K5_dffs[11] = AMPP_FUNCTION(A1L5, K5_dffs[12], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[12] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[12]
+--operation mode is normal
+
+K5_dffs[12] = AMPP_FUNCTION(A1L5, K5_dffs[13], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[13] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[13]
+--operation mode is normal
+
+K5_dffs[13] = AMPP_FUNCTION(A1L5, K5_dffs[14], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[4] is sld_signaltap:snt|acq_trigger_in_reg[4]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[4] = AMPP_FUNCTION(CLK, NB1_q_a[3], VCC);
+
+
+--CB5_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:4:sm1|holdff
+--operation mode is normal
+
+CB5_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[4], VCC);
+
+
+--K5_dffs[14] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[14]
+--operation mode is normal
+
+K5_dffs[14] = AMPP_FUNCTION(A1L5, K5_dffs[15], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[15] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[15]
+--operation mode is normal
+
+K5_dffs[15] = AMPP_FUNCTION(A1L5, K5_dffs[16], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[16] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[16]
+--operation mode is normal
+
+K5_dffs[16] = AMPP_FUNCTION(A1L5, K5_dffs[17], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[5] is sld_signaltap:snt|acq_trigger_in_reg[5]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[5] = AMPP_FUNCTION(CLK, NB1_q_a[4], VCC);
+
+
+--CB6_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:5:sm1|holdff
+--operation mode is normal
+
+CB6_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[5], VCC);
+
+
+--K5_dffs[17] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[17]
+--operation mode is normal
+
+K5_dffs[17] = AMPP_FUNCTION(A1L5, K5_dffs[18], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[18] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[18]
+--operation mode is normal
+
+K5_dffs[18] = AMPP_FUNCTION(A1L5, K5_dffs[19], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[19] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[19]
+--operation mode is normal
+
+K5_dffs[19] = AMPP_FUNCTION(A1L5, K5_dffs[20], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[6] is sld_signaltap:snt|acq_trigger_in_reg[6]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[6] = AMPP_FUNCTION(CLK, NB1_q_a[5], VCC);
+
+
+--CB7_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:6:sm1|holdff
+--operation mode is normal
+
+CB7_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[6], VCC);
+
+
+--K5_dffs[20] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[20]
+--operation mode is normal
+
+K5_dffs[20] = AMPP_FUNCTION(A1L5, K5_dffs[21], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[21] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[21]
+--operation mode is normal
+
+K5_dffs[21] = AMPP_FUNCTION(A1L5, K5_dffs[22], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[22] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[22]
+--operation mode is normal
+
+K5_dffs[22] = AMPP_FUNCTION(A1L5, K5_dffs[23], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[7] is sld_signaltap:snt|acq_trigger_in_reg[7]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[7] = AMPP_FUNCTION(CLK, NB1_q_a[6], VCC);
+
+
+--CB8_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:7:sm1|holdff
+--operation mode is normal
+
+CB8_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[7], VCC);
+
+
+--K5_dffs[23] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[23]
+--operation mode is normal
+
+K5_dffs[23] = AMPP_FUNCTION(A1L5, K5_dffs[24], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[24] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[24]
+--operation mode is normal
+
+K5_dffs[24] = AMPP_FUNCTION(A1L5, K5_dffs[25], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[25] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[25]
+--operation mode is normal
+
+K5_dffs[25] = AMPP_FUNCTION(A1L5, K5_dffs[26], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[8] is sld_signaltap:snt|acq_trigger_in_reg[8]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[8] = AMPP_FUNCTION(CLK, NB1_q_a[7], VCC);
+
+
+--CB9_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:8:sm1|holdff
+--operation mode is normal
+
+CB9_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[8], VCC);
+
+
+--K5_dffs[26] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[26]
+--operation mode is normal
+
+K5_dffs[26] = AMPP_FUNCTION(A1L5, K5_dffs[27], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[27] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[27]
+--operation mode is normal
+
+K5_dffs[27] = AMPP_FUNCTION(A1L5, K5_dffs[28], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[28] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[28]
+--operation mode is normal
+
+K5_dffs[28] = AMPP_FUNCTION(A1L5, K5_dffs[29], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[9] is sld_signaltap:snt|acq_trigger_in_reg[9]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[9] = AMPP_FUNCTION(CLK, F1_safe_q[0], VCC);
+
+
+--CB01_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:9:sm1|holdff
+--operation mode is normal
+
+CB01_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[9], VCC);
+
+
+--K5_dffs[29] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[29]
+--operation mode is normal
+
+K5_dffs[29] = AMPP_FUNCTION(A1L5, K5_dffs[30], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[30] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[30]
+--operation mode is normal
+
+K5_dffs[30] = AMPP_FUNCTION(A1L5, K5_dffs[31], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[31] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[31]
+--operation mode is normal
+
+K5_dffs[31] = AMPP_FUNCTION(A1L5, K5_dffs[32], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[10] is sld_signaltap:snt|acq_trigger_in_reg[10]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[10] = AMPP_FUNCTION(CLK, F1_safe_q[1], VCC);
+
+
+--CB11_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:10:sm1|holdff
+--operation mode is normal
+
+CB11_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[10], VCC);
+
+
+--K5_dffs[32] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[32]
+--operation mode is normal
+
+K5_dffs[32] = AMPP_FUNCTION(A1L5, K5_dffs[33], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[33] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[33]
+--operation mode is normal
+
+K5_dffs[33] = AMPP_FUNCTION(A1L5, K5_dffs[34], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[34] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[34]
+--operation mode is normal
+
+K5_dffs[34] = AMPP_FUNCTION(A1L5, K5_dffs[35], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[11] is sld_signaltap:snt|acq_trigger_in_reg[11]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[11] = AMPP_FUNCTION(CLK, F1_safe_q[2], VCC);
+
+
+--CB21_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:11:sm1|holdff
+--operation mode is normal
+
+CB21_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[11], VCC);
+
+
+--K5_dffs[35] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[35]
+--operation mode is normal
+
+K5_dffs[35] = AMPP_FUNCTION(A1L5, K5_dffs[36], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[39] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[39]
+--operation mode is normal
+
+K5_dffs[39] = AMPP_FUNCTION(A1L5, K5_dffs[40], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[40] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[40]
+--operation mode is normal
+
+K5_dffs[40] = AMPP_FUNCTION(A1L5, K5_dffs[41], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[13] is sld_signaltap:snt|acq_trigger_in_reg[13]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[13] = AMPP_FUNCTION(CLK, F1_safe_q[4], VCC);
+
+
+--CB41_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:13:sm1|holdff
+--operation mode is normal
+
+CB41_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[13], VCC);
+
+
+--K5_dffs[41] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[41]
+--operation mode is normal
+
+K5_dffs[41] = AMPP_FUNCTION(A1L5, K5_dffs[42], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[36] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[36]
+--operation mode is normal
+
+K5_dffs[36] = AMPP_FUNCTION(A1L5, K5_dffs[37], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K5_dffs[37] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[37]
+--operation mode is normal
+
+K5_dffs[37] = AMPP_FUNCTION(A1L5, K5_dffs[38], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--D1_acq_trigger_in_reg[12] is sld_signaltap:snt|acq_trigger_in_reg[12]
+--operation mode is normal
+
+D1_acq_trigger_in_reg[12] = AMPP_FUNCTION(CLK, F1_safe_q[3], VCC);
+
+
+--CB31_holdff is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:12:sm1|holdff
+--operation mode is normal
+
+CB31_holdff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[12], VCC);
+
+
+--K5_dffs[38] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|lpm_shiftreg:trigger_condition_deserialize|dffs[38]
+--operation mode is normal
+
+K5_dffs[38] = AMPP_FUNCTION(A1L5, K5_dffs[39], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--CB61_regoutff is sld_signaltap:snt|sld_ela_control:ela_control|sld_mbpmg:\trigger_in_trigger_module_enabled_gen:trigger_in_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:0:sm1|regoutff
+--operation mode is normal
+
+CB61_regoutff = AMPP_FUNCTION(CLK, D1_acq_trigger_in_reg[9], CB61L1, K4_dffs[19], CB01_holdff, VCC);
+
+
+--Z1L1 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_level_seq_mgr:ela_level_seq_mgr|process0~19
+--operation mode is normal
+
+Z1L1 = AMPP_FUNCTION(R1_is_max_write_address_ff, K4_dffs[5], Z1_trigger_happened_ff[0]);
+
+
+--Z1L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_level_seq_mgr:ela_level_seq_mgr|process1~0
+--operation mode is normal
+
+Z1L2 = AMPP_FUNCTION(Z1_trigger_happened_ff[0], Z1_trigger_happened_ff[1]);
+
+
+--DB1_counter_cella7 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella7
+--operation mode is arithmetic
+
+DB1_counter_cella7 = AMPP_FUNCTION(CLK, DB1_counter_cella7, !D1_reset_all, AB1_post_trigger_count_enable, DB1L41);
+
+--DB1L61 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella7~COUT
+--operation mode is arithmetic
+
+DB1L61 = AMPP_FUNCTION(DB1_counter_cella7, DB1L41);
+
+
+--LB1_safe_q[10] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[10]
+--operation mode is arithmetic
+
+LB1_safe_q[10] = AMPP_FUNCTION(CLK, LB1_safe_q[10], !D1_reset_all, Q1L1, LB1L02);
+
+--LB1L22 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella10~COUT
+--operation mode is arithmetic
+
+LB1L22 = AMPP_FUNCTION(LB1_safe_q[10], LB1L02);
+
+
+--K4_dffs[7] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[7]
+--operation mode is normal
+
+K4_dffs[7] = AMPP_FUNCTION(A1L5, K4_dffs[8], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--L1_state[13] is sld_hub:sld_hub_inst|sld_jtag_state_machine:jtag_state_machine|state[13]
+--operation mode is normal
+
+L1_state[13] = AMPP_FUNCTION(A1L5, L1_state[12], L1_state[13], A1L7, VCC);
+
+
+--H3_WORD_SR[3] is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[3]
+--operation mode is normal
+
+H3_WORD_SR[3] = AMPP_FUNCTION(A1L5, altera_internal_jtag, L1_state[4], H3L31, H3_word_counter[3], !H2_clear_signal, PB1L8);
+
+
+--H3L21 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|Mux~385
+--operation mode is normal
+
+H3L21 = AMPP_FUNCTION(H3_word_counter[0], H3_word_counter[1], H3_word_counter[2], H3_word_counter[4]);
+
+
+--H3L7 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|add~4
+--operation mode is arithmetic
+
+H3L7 = AMPP_FUNCTION(H3_word_counter[3], H3L6);
+
+--H3L8 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|add~4COUT
+--operation mode is arithmetic
+
+H3L8 = AMPP_FUNCTION(H3_word_counter[3], H3L6);
+
+
+--H1_WORD_SR[3] is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|WORD_SR[3]
+--operation mode is normal
+
+H1_WORD_SR[3] = AMPP_FUNCTION(A1L5, altera_internal_jtag, H1L01, L1_state[4], !H2_clear_signal, C1L4);
+
+
+--K2_dffs[3] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[3]
+--operation mode is normal
+
+K2_dffs[3] = AMPP_FUNCTION(A1L5, K2_dffs[4], LB1_safe_q[2], L1_state[4], D1L63, !D1_reset_all);
+
+
+--LB1_safe_q[1] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[1]
+--operation mode is arithmetic
+
+LB1_safe_q[1] = AMPP_FUNCTION(CLK, LB1_safe_q[1], !D1_reset_all, Q1L1, LB1L2);
+
+--LB1L4 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella1~COUT
+--operation mode is arithmetic
+
+LB1L4 = AMPP_FUNCTION(LB1_safe_q[1], LB1L2);
+
+
+--R1L1 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|is_buffer_wrapped~0
+--operation mode is normal
+
+R1L1 = AMPP_FUNCTION(LB1_cout, R1_is_max_write_address_ff);
+
+
+--X1_segment_write_addr_adv_ena is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|segment_write_addr_adv_ena
+--operation mode is normal
+
+X1_segment_write_addr_adv_ena = AMPP_FUNCTION(CLK, Z1L4, X1_segment_write_addr_adv_ena, G2_Q[1], HB21L1, !D1_reset_all);
+
+
+--Q1L1 is sld_signaltap:snt|sld_ela_control:ela_control|buffer_write_addr_adv_ena_int~51
+--operation mode is normal
+
+Q1L1 = AMPP_FUNCTION(R1L1, X1_segment_write_addr_adv_ena, AB1_buffer_write_enable, K4_dffs[5]);
+
+
+--G3_Q[4] is sld_hub:sld_hub_inst|sld_dffex:\GEN_SHADOW_IRF:1:S_IRF|Q[4]
+--operation mode is normal
+
+G3_Q[4] = AMPP_FUNCTION(A1L5, G8_Q[4], !C1L2, C1L9);
+
+
+--H2_WORD_SR[3] is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|WORD_SR[3]
+--operation mode is normal
+
+H2_WORD_SR[3] = AMPP_FUNCTION(A1L5, altera_internal_jtag, H2_word_counter[0], H2L91, L1_state[4], !H2_clear_signal, D1L43);
+
+
+--H2L4 is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|Mux~249
+--operation mode is normal
+
+H2L4 = AMPP_FUNCTION(H2_word_counter[0], H2_word_counter[1], H2_word_counter[2], H2_word_counter[3]);
+
+
+--K4_dffs[17] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[17]
+--operation mode is normal
+
+K4_dffs[17] = AMPP_FUNCTION(A1L5, K4_dffs[18], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K4_dffs[18] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[18]
+--operation mode is normal
+
+K4_dffs[18] = AMPP_FUNCTION(A1L5, K4_dffs[19], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K4_dffs[19] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[19]
+--operation mode is normal
+
+K4_dffs[19] = AMPP_FUNCTION(A1L5, K5_dffs[0], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--DB1_counter_cella6 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella6
+--operation mode is arithmetic
+
+DB1_counter_cella6 = AMPP_FUNCTION(CLK, DB1_counter_cella6, !D1_reset_all, AB1_post_trigger_count_enable, DB1L21);
+
+--DB1L41 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella6~COUT
+--operation mode is arithmetic
+
+DB1L41 = AMPP_FUNCTION(DB1_counter_cella6, DB1L21);
+
+
+--LB1_safe_q[9] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[9]
+--operation mode is arithmetic
+
+LB1_safe_q[9] = AMPP_FUNCTION(CLK, LB1_safe_q[9], !D1_reset_all, Q1L1, LB1L81);
+
+--LB1L02 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella9~COUT
+--operation mode is arithmetic
+
+LB1L02 = AMPP_FUNCTION(LB1_safe_q[9], LB1L81);
+
+
+--K4_dffs[8] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[8]
+--operation mode is normal
+
+K4_dffs[8] = AMPP_FUNCTION(A1L5, K4_dffs[9], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--H3L31 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|Mux~387
+--operation mode is normal
+
+H3L31 = AMPP_FUNCTION(H3_word_counter[0], H3_word_counter[1], H3_word_counter[2], H3_word_counter[4]);
+
+
+--H1L01 is sld_hub:sld_hub_inst|sld_rom_sr:HUB_INFO_REG|Mux~243
+--operation mode is normal
+
+H1L01 = AMPP_FUNCTION(H1_word_counter[0], H1_word_counter[1], H1_word_counter[2], H1_word_counter[3]);
+
+
+--K2_dffs[4] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[4]
+--operation mode is normal
+
+K2_dffs[4] = AMPP_FUNCTION(A1L5, K2_dffs[5], LB1_safe_q[3], L1_state[4], D1L63, !D1_reset_all);
+
+
+--LB1_safe_q[2] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[2]
+--operation mode is arithmetic
+
+LB1_safe_q[2] = AMPP_FUNCTION(CLK, LB1_safe_q[2], !D1_reset_all, Q1L1, LB1L4);
+
+--LB1L6 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella2~COUT
+--operation mode is arithmetic
+
+LB1L6 = AMPP_FUNCTION(LB1_safe_q[2], LB1L4);
+
+
+--JB1_safe_q[10] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[10]
+--operation mode is normal
+
+JB1_safe_q[10] = AMPP_FUNCTION(CLK, JB1_safe_q[10], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1, JB1L02);
+
+
+--JB1_safe_q[6] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[6]
+--operation mode is arithmetic
+
+JB1_safe_q[6] = AMPP_FUNCTION(CLK, JB1_safe_q[6], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1, JB1L21);
+
+--JB1L41 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|counter_cella6~COUT
+--operation mode is arithmetic
+
+JB1L41 = AMPP_FUNCTION(JB1_safe_q[6], JB1L21);
+
+
+--K4_dffs[12] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[12]
+--operation mode is normal
+
+K4_dffs[12] = AMPP_FUNCTION(A1L5, K4_dffs[13], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K4_dffs[16] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[16]
+--operation mode is normal
+
+K4_dffs[16] = AMPP_FUNCTION(A1L5, K4_dffs[17], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--HB21L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_compare:\non_zero_sample_depth_gen:segment_addr_compare|comptree:comparator|cmpchain:cmp_end|comptree:comp|comptree:sub_comptree|comptree:sub_comptree|cmpchain:cmp_end|aeb_out~71
+--operation mode is normal
+
+HB21L2 = AMPP_FUNCTION(JB1_safe_q[10], JB1_safe_q[6], K4_dffs[12], K4_dffs[16]);
+
+
+--JB1_safe_q[0] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[0]
+--operation mode is arithmetic
+
+JB1_safe_q[0] = AMPP_FUNCTION(CLK, JB1_safe_q[0], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1);
+
+--JB1L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|counter_cella0~COUT
+--operation mode is arithmetic
+
+JB1L2 = AMPP_FUNCTION(JB1_safe_q[0]);
+
+
+--JB1_safe_q[2] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[2]
+--operation mode is arithmetic
+
+JB1_safe_q[2] = AMPP_FUNCTION(CLK, JB1_safe_q[2], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1, JB1L4);
+
+--JB1L6 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|counter_cella2~COUT
+--operation mode is arithmetic
+
+JB1L6 = AMPP_FUNCTION(JB1_safe_q[2], JB1L4);
+
+
+--HB21L3 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_compare:\non_zero_sample_depth_gen:segment_addr_compare|comptree:comparator|cmpchain:cmp_end|comptree:comp|comptree:sub_comptree|comptree:sub_comptree|cmpchain:cmp_end|aeb_out~72
+--operation mode is normal
+
+HB21L3 = AMPP_FUNCTION(JB1_safe_q[0], JB1_safe_q[2], K4_dffs[8], K4_dffs[6]);
+
+
+--JB1_safe_q[3] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[3]
+--operation mode is arithmetic
+
+JB1_safe_q[3] = AMPP_FUNCTION(CLK, JB1_safe_q[3], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1, JB1L6);
+
+--JB1L8 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|counter_cella3~COUT
+--operation mode is arithmetic
+
+JB1L8 = AMPP_FUNCTION(JB1_safe_q[3], JB1L6);
+
+
+--JB1_safe_q[9] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[9]
+--operation mode is arithmetic
+
+JB1_safe_q[9] = AMPP_FUNCTION(CLK, JB1_safe_q[9], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1, JB1L81);
+
+--JB1L02 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|counter_cella9~COUT
+--operation mode is arithmetic
+
+JB1L02 = AMPP_FUNCTION(JB1_safe_q[9], JB1L81);
+
+
+--K4_dffs[15] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[15]
+--operation mode is normal
+
+K4_dffs[15] = AMPP_FUNCTION(A1L5, K4_dffs[16], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K4_dffs[9] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[9]
+--operation mode is normal
+
+K4_dffs[9] = AMPP_FUNCTION(A1L5, K4_dffs[10], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--HB21L4 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_compare:\non_zero_sample_depth_gen:segment_addr_compare|comptree:comparator|cmpchain:cmp_end|comptree:comp|comptree:sub_comptree|comptree:sub_comptree|cmpchain:cmp_end|aeb_out~73
+--operation mode is normal
+
+HB21L4 = AMPP_FUNCTION(JB1_safe_q[3], JB1_safe_q[9], K4_dffs[15], K4_dffs[9]);
+
+
+--JB1_safe_q[4] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[4]
+--operation mode is arithmetic
+
+JB1_safe_q[4] = AMPP_FUNCTION(CLK, JB1_safe_q[4], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1, JB1L8);
+
+--JB1L01 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|counter_cella4~COUT
+--operation mode is arithmetic
+
+JB1L01 = AMPP_FUNCTION(JB1_safe_q[4], JB1L8);
+
+
+--JB1_safe_q[1] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[1]
+--operation mode is arithmetic
+
+JB1_safe_q[1] = AMPP_FUNCTION(CLK, JB1_safe_q[1], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1, JB1L2);
+
+--JB1L4 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|counter_cella1~COUT
+--operation mode is arithmetic
+
+JB1L4 = AMPP_FUNCTION(JB1_safe_q[1], JB1L2);
+
+
+--K4_dffs[10] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[10]
+--operation mode is normal
+
+K4_dffs[10] = AMPP_FUNCTION(A1L5, K4_dffs[11], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--HB21L5 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_compare:\non_zero_sample_depth_gen:segment_addr_compare|comptree:comparator|cmpchain:cmp_end|comptree:comp|comptree:sub_comptree|comptree:sub_comptree|cmpchain:cmp_end|aeb_out~74
+--operation mode is normal
+
+HB21L5 = AMPP_FUNCTION(JB1_safe_q[4], JB1_safe_q[1], K4_dffs[7], K4_dffs[10]);
+
+
+--HB21L6 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_compare:\non_zero_sample_depth_gen:segment_addr_compare|comptree:comparator|cmpchain:cmp_end|comptree:comp|comptree:sub_comptree|comptree:sub_comptree|cmpchain:cmp_end|aeb_out~75
+--operation mode is normal
+
+HB21L6 = AMPP_FUNCTION(HB21L2, HB21L3, HB21L4, HB21L5);
+
+
+--JB1_safe_q[7] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[7]
+--operation mode is arithmetic
+
+JB1_safe_q[7] = AMPP_FUNCTION(CLK, JB1_safe_q[7], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1, JB1L41);
+
+--JB1L61 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|counter_cella7~COUT
+--operation mode is arithmetic
+
+JB1L61 = AMPP_FUNCTION(JB1_safe_q[7], JB1L41);
+
+
+--JB1_safe_q[8] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[8]
+--operation mode is arithmetic
+
+JB1_safe_q[8] = AMPP_FUNCTION(CLK, JB1_safe_q[8], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1, JB1L61);
+
+--JB1L81 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|counter_cella8~COUT
+--operation mode is arithmetic
+
+JB1L81 = AMPP_FUNCTION(JB1_safe_q[8], JB1L61);
+
+
+--K4_dffs[14] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[14]
+--operation mode is normal
+
+K4_dffs[14] = AMPP_FUNCTION(A1L5, K4_dffs[15], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--K4_dffs[13] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[13]
+--operation mode is normal
+
+K4_dffs[13] = AMPP_FUNCTION(A1L5, K4_dffs[14], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--HB21L7 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_compare:\non_zero_sample_depth_gen:segment_addr_compare|comptree:comparator|cmpchain:cmp_end|comptree:comp|comptree:sub_comptree|comptree:sub_comptree|cmpchain:cmp_end|aeb_out~76
+--operation mode is normal
+
+HB21L7 = AMPP_FUNCTION(JB1_safe_q[7], JB1_safe_q[8], K4_dffs[14], K4_dffs[13]);
+
+
+--JB1_safe_q[5] is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|safe_q[5]
+--operation mode is arithmetic
+
+JB1_safe_q[5] = AMPP_FUNCTION(CLK, JB1_safe_q[5], X1_segment_write_addr_adv_ena, !D1_reset_all, HB21L1, JB1L01);
+
+--JB1L21 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_counter:\non_zero_sample_depth_gen:segment_addr_counter|cntr_f29:auto_generated|counter_cella5~COUT
+--operation mode is arithmetic
+
+JB1L21 = AMPP_FUNCTION(JB1_safe_q[5], JB1L01);
+
+
+--K4_dffs[11] is sld_signaltap:snt|sld_ela_control:ela_control|lpm_shiftreg:trigger_config_deserialize|dffs[11]
+--operation mode is normal
+
+K4_dffs[11] = AMPP_FUNCTION(A1L5, K4_dffs[12], !D1_reset_all, Q1_trigger_setup_ena);
+
+
+--HB21L1 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_segment_mgr:\gen_non_zero_sample_depth_segment:seg_mgr|lpm_compare:\non_zero_sample_depth_gen:segment_addr_compare|comptree:comparator|cmpchain:cmp_end|comptree:comp|comptree:sub_comptree|comptree:sub_comptree|cmpchain:cmp_end|aeb_out~0
+--operation mode is normal
+
+HB21L1 = AMPP_FUNCTION(HB21L6, HB21L7, JB1_safe_q[5], K4_dffs[11]);
+
+
+--H2L91 is sld_signaltap:snt|sld_rom_sr:crc_rom_sr|WORD_SR~51
+--operation mode is normal
+
+H2L91 = AMPP_FUNCTION(H2_word_counter[2], H2_word_counter[1]);
+
+
+--DB1_counter_cella5 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella5
+--operation mode is arithmetic
+
+DB1_counter_cella5 = AMPP_FUNCTION(CLK, DB1_counter_cella5, !D1_reset_all, AB1_post_trigger_count_enable, DB1L01);
+
+--DB1L21 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella5~COUT
+--operation mode is arithmetic
+
+DB1L21 = AMPP_FUNCTION(DB1_counter_cella5, DB1L01);
+
+
+--LB1_safe_q[8] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[8]
+--operation mode is arithmetic
+
+LB1_safe_q[8] = AMPP_FUNCTION(CLK, LB1_safe_q[8], !D1_reset_all, Q1L1, LB1L61);
+
+--LB1L81 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella8~COUT
+--operation mode is arithmetic
+
+LB1L81 = AMPP_FUNCTION(LB1_safe_q[8], LB1L61);
+
+
+--K2_dffs[5] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[5]
+--operation mode is normal
+
+K2_dffs[5] = AMPP_FUNCTION(A1L5, K2_dffs[6], LB1_safe_q[4], L1_state[4], D1L63, !D1_reset_all);
+
+
+--LB1_safe_q[3] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[3]
+--operation mode is arithmetic
+
+LB1_safe_q[3] = AMPP_FUNCTION(CLK, LB1_safe_q[3], !D1_reset_all, Q1L1, LB1L6);
+
+--LB1L8 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella3~COUT
+--operation mode is arithmetic
+
+LB1L8 = AMPP_FUNCTION(LB1_safe_q[3], LB1L6);
+
+
+--DB1_counter_cella4 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella4
+--operation mode is arithmetic
+
+DB1_counter_cella4 = AMPP_FUNCTION(CLK, DB1_counter_cella4, !D1_reset_all, AB1_post_trigger_count_enable, DB1L8);
+
+--DB1L01 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella4~COUT
+--operation mode is arithmetic
+
+DB1L01 = AMPP_FUNCTION(DB1_counter_cella4, DB1L8);
+
+
+--LB1_safe_q[7] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[7]
+--operation mode is arithmetic
+
+LB1_safe_q[7] = AMPP_FUNCTION(CLK, LB1_safe_q[7], !D1_reset_all, Q1L1, LB1L41);
+
+--LB1L61 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella7~COUT
+--operation mode is arithmetic
+
+LB1L61 = AMPP_FUNCTION(LB1_safe_q[7], LB1L41);
+
+
+--K2_dffs[6] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[6]
+--operation mode is normal
+
+K2_dffs[6] = AMPP_FUNCTION(A1L5, K2_dffs[7], LB1_safe_q[5], L1_state[4], D1L63, !D1_reset_all);
+
+
+--LB1_safe_q[4] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[4]
+--operation mode is arithmetic
+
+LB1_safe_q[4] = AMPP_FUNCTION(CLK, LB1_safe_q[4], !D1_reset_all, Q1L1, LB1L8);
+
+--LB1L01 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella4~COUT
+--operation mode is arithmetic
+
+LB1L01 = AMPP_FUNCTION(LB1_safe_q[4], LB1L8);
+
+
+--DB1_counter_cella3 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella3
+--operation mode is arithmetic
+
+DB1_counter_cella3 = AMPP_FUNCTION(CLK, DB1_counter_cella3, !D1_reset_all, AB1_post_trigger_count_enable, DB1L6);
+
+--DB1L8 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella3~COUT
+--operation mode is arithmetic
+
+DB1L8 = AMPP_FUNCTION(DB1_counter_cella3, DB1L6);
+
+
+--LB1_safe_q[6] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[6]
+--operation mode is arithmetic
+
+LB1_safe_q[6] = AMPP_FUNCTION(CLK, LB1_safe_q[6], !D1_reset_all, Q1L1, LB1L21);
+
+--LB1L41 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella6~COUT
+--operation mode is arithmetic
+
+LB1L41 = AMPP_FUNCTION(LB1_safe_q[6], LB1L21);
+
+
+--K2_dffs[7] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[7]
+--operation mode is normal
+
+K2_dffs[7] = AMPP_FUNCTION(A1L5, K2_dffs[8], LB1_safe_q[6], L1_state[4], D1L63, !D1_reset_all);
+
+
+--LB1_safe_q[5] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|safe_q[5]
+--operation mode is arithmetic
+
+LB1_safe_q[5] = AMPP_FUNCTION(CLK, LB1_safe_q[5], !D1_reset_all, Q1L1, LB1L01);
+
+--LB1L21 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_counter:\write_address_non_zero_gen:write_pointer_counter|cntr_vt9:auto_generated|counter_cella5~COUT
+--operation mode is arithmetic
+
+LB1L21 = AMPP_FUNCTION(LB1_safe_q[5], LB1L01);
+
+
+--DB1_counter_cella2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella2
+--operation mode is arithmetic
+
+DB1_counter_cella2 = AMPP_FUNCTION(CLK, DB1_counter_cella2, !D1_reset_all, AB1_post_trigger_count_enable, DB1L4);
+
+--DB1L6 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella2~COUT
+--operation mode is arithmetic
+
+DB1L6 = AMPP_FUNCTION(DB1_counter_cella2, DB1L4);
+
+
+--K2_dffs[8] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[8]
+--operation mode is normal
+
+K2_dffs[8] = AMPP_FUNCTION(A1L5, K2_dffs[9], LB1_safe_q[7], L1_state[4], D1L63, !D1_reset_all);
+
+
+--DB1_counter_cella1 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella1
+--operation mode is arithmetic
+
+DB1_counter_cella1 = AMPP_FUNCTION(CLK, DB1_counter_cella1, !D1_reset_all, AB1_post_trigger_count_enable, DB1L2);
+
+--DB1L4 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella1~COUT
+--operation mode is arithmetic
+
+DB1L4 = AMPP_FUNCTION(DB1_counter_cella1, DB1L2);
+
+
+--K2_dffs[9] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[9]
+--operation mode is normal
+
+K2_dffs[9] = AMPP_FUNCTION(A1L5, K2_dffs[10], LB1_safe_q[8], L1_state[4], D1L63, !D1_reset_all);
+
+
+--DB1_counter_cella0 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella0
+--operation mode is arithmetic
+
+DB1_counter_cella0 = AMPP_FUNCTION(CLK, DB1_counter_cella0, !D1_reset_all, AB1_post_trigger_count_enable);
+
+--DB1L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_post_trigger_counter:\gen_non_zero_sample_depth:tc1|lpm_counter:post_trigger_counter|cntr_no8:auto_generated|counter_cella0~COUT
+--operation mode is arithmetic
+
+DB1L2 = AMPP_FUNCTION(DB1_counter_cella0);
+
+
+--K2_dffs[10] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[10]
+--operation mode is normal
+
+K2_dffs[10] = AMPP_FUNCTION(A1L5, K2_dffs[11], LB1_safe_q[9], L1_state[4], D1L63, !D1_reset_all);
+
+
+--K2_dffs[11] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[11]
+--operation mode is normal
+
+K2_dffs[11] = AMPP_FUNCTION(A1L5, K2_dffs[12], LB1_safe_q[10], L1_state[4], D1L63, !D1_reset_all);
+
+
+--K2_dffs[12] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[12]
+--operation mode is normal
+
+K2_dffs[12] = AMPP_FUNCTION(A1L5, K2_dffs[13], KB1_dffs[0], L1_state[4], D1L63, !D1_reset_all);
+
+
+--K2_dffs[13] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[13]
+--operation mode is normal
+
+K2_dffs[13] = AMPP_FUNCTION(A1L5, K2_dffs[14], KB1_dffs[1], L1_state[4], D1L63, !D1_reset_all);
+
+
+--KB1_dffs[0] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[0]
+--operation mode is normal
+
+KB1_dffs[0] = AMPP_FUNCTION(CLK, LB1_safe_q[0], !D1_reset_all, R1L3);
+
+
+--K2_dffs[14] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[14]
+--operation mode is normal
+
+K2_dffs[14] = AMPP_FUNCTION(A1L5, K2_dffs[15], KB1_dffs[2], L1_state[4], D1L63, !D1_reset_all);
+
+
+--KB1_dffs[1] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[1]
+--operation mode is normal
+
+KB1_dffs[1] = AMPP_FUNCTION(CLK, LB1_safe_q[1], !D1_reset_all, R1L3);
+
+
+--K2_dffs[15] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[15]
+--operation mode is normal
+
+K2_dffs[15] = AMPP_FUNCTION(A1L5, K2_dffs[16], KB1_dffs[3], L1_state[4], D1L63, !D1_reset_all);
+
+
+--KB1_dffs[2] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[2]
+--operation mode is normal
+
+KB1_dffs[2] = AMPP_FUNCTION(CLK, LB1_safe_q[2], !D1_reset_all, R1L3);
+
+
+--K2_dffs[16] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[16]
+--operation mode is normal
+
+K2_dffs[16] = AMPP_FUNCTION(A1L5, K2_dffs[17], KB1_dffs[4], L1_state[4], D1L63, !D1_reset_all);
+
+
+--KB1_dffs[3] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[3]
+--operation mode is normal
+
+KB1_dffs[3] = AMPP_FUNCTION(CLK, LB1_safe_q[3], !D1_reset_all, R1L3);
+
+
+--K2_dffs[17] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[17]
+--operation mode is normal
+
+K2_dffs[17] = AMPP_FUNCTION(A1L5, K2_dffs[18], KB1_dffs[5], L1_state[4], D1L63, !D1_reset_all);
+
+
+--KB1_dffs[4] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[4]
+--operation mode is normal
+
+KB1_dffs[4] = AMPP_FUNCTION(CLK, LB1_safe_q[4], !D1_reset_all, R1L3);
+
+
+--K2_dffs[18] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[18]
+--operation mode is normal
+
+K2_dffs[18] = AMPP_FUNCTION(A1L5, K2_dffs[19], KB1_dffs[6], L1_state[4], D1L63, !D1_reset_all);
+
+
+--KB1_dffs[5] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[5]
+--operation mode is normal
+
+KB1_dffs[5] = AMPP_FUNCTION(CLK, LB1_safe_q[5], !D1_reset_all, R1L3);
+
+
+--K2_dffs[19] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[19]
+--operation mode is normal
+
+K2_dffs[19] = AMPP_FUNCTION(A1L5, K2_dffs[20], KB1_dffs[7], L1_state[4], D1L63, !D1_reset_all);
+
+
+--KB1_dffs[6] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[6]
+--operation mode is normal
+
+KB1_dffs[6] = AMPP_FUNCTION(CLK, LB1_safe_q[6], !D1_reset_all, R1L3);
+
+
+--K2_dffs[20] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[20]
+--operation mode is normal
+
+K2_dffs[20] = AMPP_FUNCTION(A1L5, K2_dffs[21], KB1_dffs[8], L1_state[4], D1L63, !D1_reset_all);
+
+
+--KB1_dffs[7] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[7]
+--operation mode is normal
+
+KB1_dffs[7] = AMPP_FUNCTION(CLK, LB1_safe_q[7], !D1_reset_all, R1L3);
+
+
+--K2_dffs[21] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[21]
+--operation mode is normal
+
+K2_dffs[21] = AMPP_FUNCTION(A1L5, K2_dffs[22], KB1_dffs[9], L1_state[4], D1L63, !D1_reset_all);
+
+
+--KB1_dffs[8] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[8]
+--operation mode is normal
+
+KB1_dffs[8] = AMPP_FUNCTION(CLK, LB1_safe_q[8], !D1_reset_all, R1L3);
+
+
+--K2_dffs[22] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:info_data_shift_out|dffs[22]
+--operation mode is normal
+
+K2_dffs[22] = AMPP_FUNCTION(A1L5, K3_dffs[0], KB1_dffs[10], L1_state[4], D1L63, !D1_reset_all);
+
+
+--KB1_dffs[9] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[9]
+--operation mode is normal
+
+KB1_dffs[9] = AMPP_FUNCTION(CLK, LB1_safe_q[9], !D1_reset_all, R1L3);
+
+
+--K3_dffs[0] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[0]
+--operation mode is normal
+
+K3_dffs[0] = AMPP_FUNCTION(A1L5, K3_dffs[1], U1_q_b[0], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--KB1_dffs[10] is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|lpm_ff:\gen_non_zero_sample_depth:trigger_address_register|dffs[10]
+--operation mode is normal
+
+KB1_dffs[10] = AMPP_FUNCTION(CLK, LB1_safe_q[10], !D1_reset_all, R1L3);
+
+
+--K3_dffs[1] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[1]
+--operation mode is normal
+
+K3_dffs[1] = AMPP_FUNCTION(A1L5, K3_dffs[2], U1_q_b[1], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[0] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[0]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[0] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][0], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--N1_offload_shift_ena is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|offload_shift_ena
+--operation mode is normal
+
+N1_offload_shift_ena = AMPP_FUNCTION(L1_state[4], G2_Q[4], D1L63);
+
+
+--S1_safe_q[0] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:\adv_point_3_and_more:advance_pointer_counter|cntr_cv7:auto_generated|safe_q[0]
+--operation mode is arithmetic
+
+S1_safe_q[0] = AMPP_FUNCTION(A1L5, S1_safe_q[0], ~GND, !N1_offload_shift_ena, S1_modulus_trigger);
+
+--S1L2 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:\adv_point_3_and_more:advance_pointer_counter|cntr_cv7:auto_generated|counter_cella0~COUT
+--operation mode is arithmetic
+
+S1L2 = AMPP_FUNCTION(S1_safe_q[0]);
+
+
+--S1_safe_q[2] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:\adv_point_3_and_more:advance_pointer_counter|cntr_cv7:auto_generated|safe_q[2]
+--operation mode is arithmetic
+
+S1_safe_q[2] = AMPP_FUNCTION(A1L5, S1_safe_q[2], ~GND, !N1_offload_shift_ena, S1_modulus_trigger, S1L4);
+
+--S1L6 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:\adv_point_3_and_more:advance_pointer_counter|cntr_cv7:auto_generated|counter_cella2~COUT
+--operation mode is arithmetic
+
+S1L6 = AMPP_FUNCTION(S1_safe_q[2], S1L4);
+
+
+--S1_safe_q[3] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:\adv_point_3_and_more:advance_pointer_counter|cntr_cv7:auto_generated|safe_q[3]
+--operation mode is arithmetic
+
+S1_safe_q[3] = AMPP_FUNCTION(A1L5, S1_safe_q[3], ~GND, !N1_offload_shift_ena, S1_modulus_trigger, S1L6);
+
+--S1L8 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:\adv_point_3_and_more:advance_pointer_counter|cntr_cv7:auto_generated|counter_cella3~COUT
+--operation mode is arithmetic
+
+S1L8 = AMPP_FUNCTION(S1_safe_q[3], S1L6);
+
+
+--S1_safe_q[1] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:\adv_point_3_and_more:advance_pointer_counter|cntr_cv7:auto_generated|safe_q[1]
+--operation mode is arithmetic
+
+S1_safe_q[1] = AMPP_FUNCTION(A1L5, S1_safe_q[1], ~GND, !N1_offload_shift_ena, S1_modulus_trigger, S1L2);
+
+--S1L4 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:\adv_point_3_and_more:advance_pointer_counter|cntr_cv7:auto_generated|counter_cella1~COUT
+--operation mode is arithmetic
+
+S1L4 = AMPP_FUNCTION(S1_safe_q[1], S1L2);
+
+
+--N1L3 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|do_load_read_data~18
+--operation mode is normal
+
+N1L3 = AMPP_FUNCTION(S1_safe_q[0], S1_safe_q[2], S1_safe_q[3], S1_safe_q[1]);
+
+
+--K3_dffs[2] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[2]
+--operation mode is normal
+
+K3_dffs[2] = AMPP_FUNCTION(A1L5, K3_dffs[3], U1_q_b[2], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[1] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[1]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[1] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][1], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--Q1L2 is sld_signaltap:snt|sld_ela_control:ela_control|buffer_write_ena_int~40
+--operation mode is normal
+
+Q1L2 = AMPP_FUNCTION(X1L1, AB1_buffer_write_enable, K4_dffs[5]);
+
+
+--D1_acq_data_in_pipe_reg[2][0] is sld_signaltap:snt|acq_data_in_pipe_reg[2][0]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][0] = AMPP_FUNCTION(CLK, CB1_holdff, VCC);
+
+
+--T1_safe_q[0] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[0]
+--operation mode is arithmetic
+
+T1_safe_q[0] = AMPP_FUNCTION(A1L5, T1_safe_q[0], !N1L1, N1L2);
+
+--T1L2 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|counter_cella0~COUT
+--operation mode is arithmetic
+
+T1L2 = AMPP_FUNCTION(T1_safe_q[0]);
+
+
+--T1_safe_q[1] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[1]
+--operation mode is arithmetic
+
+T1_safe_q[1] = AMPP_FUNCTION(A1L5, T1_safe_q[1], !N1L1, N1L2, T1L2);
+
+--T1L4 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|counter_cella1~COUT
+--operation mode is arithmetic
+
+T1L4 = AMPP_FUNCTION(T1_safe_q[1], T1L2);
+
+
+--T1_safe_q[2] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[2]
+--operation mode is arithmetic
+
+T1_safe_q[2] = AMPP_FUNCTION(A1L5, T1_safe_q[2], !N1L1, N1L2, T1L4);
+
+--T1L6 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|counter_cella2~COUT
+--operation mode is arithmetic
+
+T1L6 = AMPP_FUNCTION(T1_safe_q[2], T1L4);
+
+
+--T1_safe_q[3] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[3]
+--operation mode is arithmetic
+
+T1_safe_q[3] = AMPP_FUNCTION(A1L5, T1_safe_q[3], !N1L1, N1L2, T1L6);
+
+--T1L8 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|counter_cella3~COUT
+--operation mode is arithmetic
+
+T1L8 = AMPP_FUNCTION(T1_safe_q[3], T1L6);
+
+
+--T1_safe_q[4] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[4]
+--operation mode is arithmetic
+
+T1_safe_q[4] = AMPP_FUNCTION(A1L5, T1_safe_q[4], !N1L1, N1L2, T1L8);
+
+--T1L01 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|counter_cella4~COUT
+--operation mode is arithmetic
+
+T1L01 = AMPP_FUNCTION(T1_safe_q[4], T1L8);
+
+
+--T1_safe_q[5] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[5]
+--operation mode is arithmetic
+
+T1_safe_q[5] = AMPP_FUNCTION(A1L5, T1_safe_q[5], !N1L1, N1L2, T1L01);
+
+--T1L21 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|counter_cella5~COUT
+--operation mode is arithmetic
+
+T1L21 = AMPP_FUNCTION(T1_safe_q[5], T1L01);
+
+
+--T1_safe_q[6] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[6]
+--operation mode is arithmetic
+
+T1_safe_q[6] = AMPP_FUNCTION(A1L5, T1_safe_q[6], !N1L1, N1L2, T1L21);
+
+--T1L41 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|counter_cella6~COUT
+--operation mode is arithmetic
+
+T1L41 = AMPP_FUNCTION(T1_safe_q[6], T1L21);
+
+
+--T1_safe_q[7] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[7]
+--operation mode is arithmetic
+
+T1_safe_q[7] = AMPP_FUNCTION(A1L5, T1_safe_q[7], !N1L1, N1L2, T1L41);
+
+--T1L61 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|counter_cella7~COUT
+--operation mode is arithmetic
+
+T1L61 = AMPP_FUNCTION(T1_safe_q[7], T1L41);
+
+
+--T1_safe_q[8] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[8]
+--operation mode is arithmetic
+
+T1_safe_q[8] = AMPP_FUNCTION(A1L5, T1_safe_q[8], !N1L1, N1L2, T1L61);
+
+--T1L81 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|counter_cella8~COUT
+--operation mode is arithmetic
+
+T1L81 = AMPP_FUNCTION(T1_safe_q[8], T1L61);
+
+
+--T1_safe_q[9] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[9]
+--operation mode is arithmetic
+
+T1_safe_q[9] = AMPP_FUNCTION(A1L5, T1_safe_q[9], !N1L1, N1L2, T1L81);
+
+--T1L02 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|counter_cella9~COUT
+--operation mode is arithmetic
+
+T1L02 = AMPP_FUNCTION(T1_safe_q[9], T1L81);
+
+
+--T1_safe_q[10] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:read_pointer_counter|cntr_ln7:auto_generated|safe_q[10]
+--operation mode is normal
+
+T1_safe_q[10] = AMPP_FUNCTION(A1L5, T1_safe_q[10], !N1L1, N1L2, T1L02);
+
+
+--S1_modulus_trigger is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_counter:\adv_point_3_and_more:advance_pointer_counter|cntr_cv7:auto_generated|modulus_trigger
+--operation mode is normal
+
+S1_modulus_trigger = AMPP_FUNCTION(N1L3, S1L8);
+
+
+--K3_dffs[3] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[3]
+--operation mode is normal
+
+K3_dffs[3] = AMPP_FUNCTION(A1L5, K3_dffs[4], U1_q_b[3], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[2] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[2]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[2] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][2], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][1] is sld_signaltap:snt|acq_data_in_pipe_reg[2][1]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][1] = AMPP_FUNCTION(CLK, CB2_holdff, VCC);
+
+
+--N1L1 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|acq_buf_read_reset~29
+--operation mode is normal
+
+N1L1 = AMPP_FUNCTION(G2_Q[1], D1_reset_all, G2_Q[4], D1L43);
+
+
+--N1L2 is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|do_advance_read_pointer~12
+--operation mode is normal
+
+N1L2 = AMPP_FUNCTION(S1_safe_q[1], S1_safe_q[2], S1_safe_q[3], S1_safe_q[0]);
+
+
+--K3_dffs[4] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[4]
+--operation mode is normal
+
+K3_dffs[4] = AMPP_FUNCTION(A1L5, K3_dffs[5], U1_q_b[4], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[3] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[3]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[3] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][3], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][2] is sld_signaltap:snt|acq_data_in_pipe_reg[2][2]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][2] = AMPP_FUNCTION(CLK, CB3_holdff, VCC);
+
+
+--K3_dffs[5] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[5]
+--operation mode is normal
+
+K3_dffs[5] = AMPP_FUNCTION(A1L5, K3_dffs[6], U1_q_b[5], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[4] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[4]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[4] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][4], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][3] is sld_signaltap:snt|acq_data_in_pipe_reg[2][3]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][3] = AMPP_FUNCTION(CLK, CB4_holdff, VCC);
+
+
+--K3_dffs[6] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[6]
+--operation mode is normal
+
+K3_dffs[6] = AMPP_FUNCTION(A1L5, K3_dffs[7], U1_q_b[6], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[5] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[5]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[5] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][5], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][4] is sld_signaltap:snt|acq_data_in_pipe_reg[2][4]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][4] = AMPP_FUNCTION(CLK, CB5_holdff, VCC);
+
+
+--K3_dffs[7] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[7]
+--operation mode is normal
+
+K3_dffs[7] = AMPP_FUNCTION(A1L5, K3_dffs[8], U1_q_b[7], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[6] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[6]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[6] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][6], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][5] is sld_signaltap:snt|acq_data_in_pipe_reg[2][5]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][5] = AMPP_FUNCTION(CLK, CB6_holdff, VCC);
+
+
+--K3_dffs[8] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[8]
+--operation mode is normal
+
+K3_dffs[8] = AMPP_FUNCTION(A1L5, K3_dffs[9], U1_q_b[8], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[7] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[7]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[7] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][7], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][6] is sld_signaltap:snt|acq_data_in_pipe_reg[2][6]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][6] = AMPP_FUNCTION(CLK, CB7_holdff, VCC);
+
+
+--K3_dffs[9] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[9]
+--operation mode is normal
+
+K3_dffs[9] = AMPP_FUNCTION(A1L5, K3_dffs[10], U1_q_b[9], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[8] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[8]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[8] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][8], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][7] is sld_signaltap:snt|acq_data_in_pipe_reg[2][7]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][7] = AMPP_FUNCTION(CLK, CB8_holdff, VCC);
+
+
+--K3_dffs[10] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[10]
+--operation mode is normal
+
+K3_dffs[10] = AMPP_FUNCTION(A1L5, K3_dffs[11], U1_q_b[10], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[9] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[9]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[9] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][9], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][8] is sld_signaltap:snt|acq_data_in_pipe_reg[2][8]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][8] = AMPP_FUNCTION(CLK, CB9_holdff, VCC);
+
+
+--K3_dffs[11] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[11]
+--operation mode is normal
+
+K3_dffs[11] = AMPP_FUNCTION(A1L5, K3_dffs[12], U1_q_b[11], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[10] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[10]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[10] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][10], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][9] is sld_signaltap:snt|acq_data_in_pipe_reg[2][9]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][9] = AMPP_FUNCTION(CLK, CB01_holdff, VCC);
+
+
+--K3_dffs[12] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[12]
+--operation mode is normal
+
+K3_dffs[12] = AMPP_FUNCTION(A1L5, K3_dffs[13], U1_q_b[12], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[11] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[11]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[11] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][11], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][10] is sld_signaltap:snt|acq_data_in_pipe_reg[2][10]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][10] = AMPP_FUNCTION(CLK, CB11_holdff, VCC);
+
+
+--K3_dffs[13] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[13]
+--operation mode is normal
+
+K3_dffs[13] = AMPP_FUNCTION(A1L5, K3_dffs[14], U1_q_b[13], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[12] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[12]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[12] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][12], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][11] is sld_signaltap:snt|acq_data_in_pipe_reg[2][11]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][11] = AMPP_FUNCTION(CLK, CB21_holdff, VCC);
+
+
+--K3_dffs[14] is sld_signaltap:snt|sld_offload_buffer_mgr:\stp_non_zero_depth_offload_gen:stp_offload_buff_mgr_inst|lpm_shiftreg:ram_data_shift_out|dffs[14]
+--operation mode is normal
+
+K3_dffs[14] = AMPP_FUNCTION(A1L5, U1_q_b[14], N1_offload_shift_ena, N1L3, !D1_reset_all);
+
+
+--U1_q_b[13] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[13]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[13] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][13], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][12] is sld_signaltap:snt|acq_data_in_pipe_reg[2][12]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][12] = AMPP_FUNCTION(CLK, CB31_holdff, VCC);
+
+
+--U1_q_b[14] is sld_signaltap:snt|altsyncram:\stp_non_zero_ram_gen:stp_buffer_ram|altsyncram_4j82:auto_generated|q_b[14]
+--RAM Block Operation Mode: Simple Dual-Port
+--Port A Depth: 2048, Port A Width: 1, Port B Depth: 2048, Port B Width: 1
+--Port A Logical Depth: 2048, Port A Logical Width: 15, Port B Logical Depth: 2048, Port B Logical Width: 15
+--Port A Input: Registered, Port B Input: Registered, Port B Output: Un-registered
+U1_q_b[14] = AMPP_FUNCTION(Q1L2, GND, CLK, A1L5, D1_acq_data_in_pipe_reg[2][14], LB1_safe_q[0], LB1_safe_q[1], LB1_safe_q[2], LB1_safe_q[3], LB1_safe_q[4], LB1_safe_q[5], LB1_safe_q[6], LB1_safe_q[7], LB1_safe_q[8], LB1_safe_q[9], LB1_safe_q[10], T1_safe_q[0], T1_safe_q[1], T1_safe_q[2], T1_safe_q[3], T1_safe_q[4], T1_safe_q[5], T1_safe_q[6], T1_safe_q[7], T1_safe_q[8], T1_safe_q[9], T1_safe_q[10]);
+
+
+--D1_acq_data_in_pipe_reg[2][13] is sld_signaltap:snt|acq_data_in_pipe_reg[2][13]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][13] = AMPP_FUNCTION(CLK, CB41_holdff, VCC);
+
+
+--D1_acq_data_in_pipe_reg[2][14] is sld_signaltap:snt|acq_data_in_pipe_reg[2][14]
+--operation mode is normal
+
+D1_acq_data_in_pipe_reg[2][14] = AMPP_FUNCTION(CLK, CB51_holdff, VCC);
+
+
+--C1L91 is sld_hub:sld_hub_inst|HUB_TDO~526
+--operation mode is normal
+
+C1L91 = AMPP_FUNCTION(G1_Q[2], G1_Q[1], PB1_bypass_reg_out, PB1_ram_rom_data_reg[0]);
+
+
+--PB1L8 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|name_gen~27
+--operation mode is normal
+
+PB1L8 = AMPP_FUNCTION(L1_state[4], L1_state[3], C1L54, C1_jtag_debug_mode_usr1);
+
+
+--C1L03 is sld_hub:sld_hub_inst|IR_MUX_OUT[4]~544
+--operation mode is normal
+
+C1L03 = AMPP_FUNCTION(G8_Q[4], G8_Q[8], M1_dffe1a[3], Z1L4);
+
+
+--H3L12 is sin_rom:u1|altsyncram:altsyncram_component|altsyncram_6as:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[4]~124
+--operation mode is normal
+
+H3L12 = AMPP_FUNCTION(L1_state[4], L1_state[3], C1L54, C1_jtag_debug_mode_usr1);
+
+
+--R1L3 is sld_signaltap:snt|sld_acquisition_buffer:sld_acquisition_buffer_inst|trigger_write_addr_latch_ena~47
+--operation mode is normal
+
+R1L3 = AMPP_FUNCTION(BB1_status_out[1], AB1_buffer_write_enable, K4_dffs[5], Q1L3);
+
+
+--CB61L1 is sld_signaltap:snt|sld_ela_control:ela_control|sld_mbpmg:\trigger_in_trigger_module_enabled_gen:trigger_in_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:0:sm1|p_match_out~171
+--operation mode is normal
+
+CB61L1 = AMPP_FUNCTION(D1_acq_trigger_in_reg[9], K4_dffs[19], K4_dffs[18], K4_dffs[17]);
+
+
+--CB31L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:12:sm1|p_match_out~206
+--operation mode is normal
+
+CB31L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[12], K5_dffs[38], K5_dffs[37], K5_dffs[36]);
+
+
+--CB41L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:13:sm1|p_match_out~206
+--operation mode is normal
+
+CB41L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[13], K5_dffs[41], K5_dffs[40], K5_dffs[39]);
+
+
+--CB21L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:11:sm1|p_match_out~206
+--operation mode is normal
+
+CB21L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[11], K5_dffs[35], K5_dffs[34], K5_dffs[33]);
+
+
+--CB11L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:10:sm1|p_match_out~206
+--operation mode is normal
+
+CB11L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[10], K5_dffs[32], K5_dffs[31], K5_dffs[30]);
+
+
+--CB01L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:9:sm1|p_match_out~173
+--operation mode is normal
+
+CB01L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[9], K5_dffs[29], K5_dffs[28], K5_dffs[27]);
+
+
+--CB9L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:8:sm1|p_match_out~206
+--operation mode is normal
+
+CB9L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[8], K5_dffs[26], K5_dffs[25], K5_dffs[24]);
+
+
+--CB8L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:7:sm1|p_match_out~206
+--operation mode is normal
+
+CB8L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[7], K5_dffs[23], K5_dffs[22], K5_dffs[21]);
+
+
+--CB7L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:6:sm1|p_match_out~206
+--operation mode is normal
+
+CB7L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[6], K5_dffs[20], K5_dffs[19], K5_dffs[18]);
+
+
+--CB6L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:5:sm1|p_match_out~206
+--operation mode is normal
+
+CB6L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[5], K5_dffs[17], K5_dffs[16], K5_dffs[15]);
+
+
+--CB5L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:4:sm1|p_match_out~206
+--operation mode is normal
+
+CB5L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[4], K5_dffs[14], K5_dffs[13], K5_dffs[12]);
+
+
+--CB4L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:3:sm1|p_match_out~206
+--operation mode is normal
+
+CB4L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[3], K5_dffs[11], K5_dffs[10], K5_dffs[9]);
+
+
+--CB3L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:2:sm1|p_match_out~206
+--operation mode is normal
+
+CB3L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[2], K5_dffs[8], K5_dffs[7], K5_dffs[6]);
+
+
+--CB2L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:1:sm1|p_match_out~206
+--operation mode is normal
+
+CB2L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[1], K5_dffs[5], K5_dffs[4], K5_dffs[3]);
+
+
+--CB1L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:0:sm1|p_match_out~206
+--operation mode is normal
+
+CB1L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[0], K5_dffs[2], K5_dffs[1], K5_dffs[0]);
+
+
+--CB51L2 is sld_signaltap:snt|sld_ela_control:ela_control|sld_ela_basic_multi_level_trigger:\basic_multi_level_mbpm_trigger_gen:multi_level_mbpm|sld_mbpmg:\trigger_modules_gen:0:trigger_match|sld_sbpmg:\gen_sbpmg_pipeline_less_than_two:sm0:14:sm1|p_match_out~209
+--operation mode is normal
+
+CB51L2 = AMPP_FUNCTION(D1_acq_trigger_in_reg[14], K5_dffs[44], K5_dffs[43], K5_dffs[42]);
+
+
+--C1L22 is sld_hub:sld_hub_inst|HUB_TDO~531
+--operation mode is normal
+
+C1L22 = AMPP_FUNCTION(C1L61, C1L51, C1L12, G6_Q[1]);
+
+
+--~GND is ~GND
+--operation mode is normal
+
+~GND = GND;
+
+
+--CLK is CLK
+--operation mode is input
+
+CLK = INPUT();
+
+
+
+
+
+--STP is STP
+--operation mode is output
+
+STP = OUTPUT(CLK);
+
+
+--DOUT[7] is DOUT[7]
+--operation mode is output
+
+DOUT[7] = OUTPUT(NB1_q_a[7]);
+
+
+--DOUT[6] is DOUT[6]
+--operation mode is output
+
+DOUT[6] = OUTPUT(NB1_q_a[6]);
+
+
+--DOUT[5] is DOUT[5]
+--operation mode is output
+
+DOUT[5] = OUTPUT(NB1_q_a[5]);
+
+
+--DOUT[4] is DOUT[4]
+--operation mode is output
+
+DOUT[4] = OUTPUT(NB1_q_a[4]);
+
+
+--DOUT[3] is DOUT[3]
+--operation mode is output
+
+DOUT[3] = OUTPUT(NB1_q_a[3]);
+
+
+--DOUT[2] is DOUT[2]
+--operation mode is output
+
+DOUT[2] = OUTPUT(NB1_q_a[2]);
+
+
+--DOUT[1] is DOUT[1]
+--operation mode is output
+
+DOUT[1] = OUTPUT(NB1_q_a[1]);
+
+
+--DOUT[0] is DOUT[0]
+--operation mode is output
+
+DOUT[0] = OUTPUT(NB1_q_a[0]);
+
+
+

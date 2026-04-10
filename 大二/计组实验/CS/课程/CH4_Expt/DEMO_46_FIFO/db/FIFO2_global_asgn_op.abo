@@ -1,0 +1,3640 @@
+Version:
+	9.0 Build 132 02/25/2009 SJ Full Version
+
+Chip Device Options:
+	Device Name:	EP3C40Q240C8
+	Device JTAG code:	ffffffff
+	Programming_mode:	Active Serial Configuration
+	NWS_NRS_NCS:	UNRESERVED
+	RDYNBUSY:	UNRESERVED
+	DATA 7 to 1:	UNRESERVED
+	nCEO:	RESERVED_GND
+	UNUSED PINS:	RESERVED_WEAK_PULL_UP
+	Default IO Standard::	2.5 V
+	User Start-up Clock:	0
+	Auto Restart on Error:	0
+	Release Clears Before Tristates:	0
+	Device Clear:	0
+	Test And Scan:	0
+	Device OE:	0
+	Enable Lock Output:	0
+	Enable Init Done:	0
+	Enable JTAG BST:	0
+	Enable Vref A:	0
+	Enable Vref B:	0
+
+
+
+****************************
+******Individual Atoms******
+****************************
+
+- ATOM ------------------------
+	ATOM_NAME: Q[7]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 1
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[7]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	Q[7]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: Q[6]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 3
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[6]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	Q[6]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: Q[5]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 5
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[5]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	Q[5]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: Q[4]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 7
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[4]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	Q[4]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: Q[3]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 9
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[3]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	Q[3]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: Q[2]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 11
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[2]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	Q[2]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: Q[1]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 13
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[1]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	Q[1]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: Q[0]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 15
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	Q[0]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: U[7]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 17
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	U[7]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: U[6]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 19
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	U[6]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: U[5]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 21
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	U[5]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: U[4]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 23
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	U[4]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: U[3]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 25
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	U[3]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: U[2]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 27
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	U[2]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: U[1]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 29
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	U[1]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: U[0]~output -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 31
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	U[0]~output	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7 -- UNIQUE
+	Atom Hier Name: 
+	Atom Id: 32
+	Atom Type: cycloneiii_ram_block (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [PORTAWE]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [PORTBRE]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		5: NO ITERM
+		6: [CLK0]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		7: [CLK1]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		8: [ENA0]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		9: [ENA1]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		10: NO ITERM
+		11: NO ITERM
+		12: NO ITERM
+		13: NO ITERM
+		14: [PORTADATAIN]	  D[7]~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		15: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		16: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		17: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		18: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		19: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		20: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		21: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		22: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		23: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		24: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		25: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		26: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		27: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		28: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		29: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		30: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PORTADATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~PORTADATAOUT0	LIT INDEX 0 FANOUTS 0
+		1: [PORTBDATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[7]	LIT INDEX 0 FANOUTS 1
+		2: [OBSERVABLEPORTAWEREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_we_reg	LIT INDEX 0 FANOUTS 0
+		3: [OBSERVABLEPORTBREREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~portb_re_reg	LIT INDEX 0 FANOUTS 0
+		4: [OBSERVABLEPORTADATAINREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_datain_reg0	LIT INDEX 0 FANOUTS 0
+		5: [OBSERVABLEPORTAMEMORYREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_memory_reg0	LIT INDEX 0 FANOUTS 0
+		6: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_address_reg0	LIT INDEX 0 FANOUTS 0
+		7: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_address_reg1	LIT INDEX 1 FANOUTS 0
+		8: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_address_reg2	LIT INDEX 2 FANOUTS 0
+		9: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_address_reg3	LIT INDEX 3 FANOUTS 0
+		10: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_address_reg4	LIT INDEX 4 FANOUTS 0
+		11: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_address_reg5	LIT INDEX 5 FANOUTS 0
+		12: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_address_reg6	LIT INDEX 6 FANOUTS 0
+		13: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~porta_address_reg7	LIT INDEX 7 FANOUTS 0
+		14: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~portb_address_reg0	LIT INDEX 0 FANOUTS 0
+		15: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~portb_address_reg1	LIT INDEX 1 FANOUTS 0
+		16: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~portb_address_reg2	LIT INDEX 2 FANOUTS 0
+		17: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~portb_address_reg3	LIT INDEX 3 FANOUTS 0
+		18: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~portb_address_reg4	LIT INDEX 4 FANOUTS 0
+		19: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~portb_address_reg5	LIT INDEX 5 FANOUTS 0
+		20: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~portb_address_reg6	LIT INDEX 6 FANOUTS 0
+		21: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a7~portb_address_reg7	LIT INDEX 7 FANOUTS 0
+
+	PARAMETER LIST:
+		operation_mode                 = dual_port
+		ram_block_type                 = auto
+		mixed_port_feed_through_mode   = dont_care
+		logical_ram_name               = fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ALTSYNCRAM
+		data_interleave_width_in_bits  = 1
+		data_interleave_offset_in_bits = 1
+		port_a_logical_ram_depth       = 256
+		port_a_logical_ram_width       = 8
+		port_a_address_clear           = none
+		port_a_data_out_clock          = none
+		port_a_data_out_clear          = none
+		port_a_first_address           = 0
+		port_a_last_address            = 255
+		port_a_first_bit_number        = 7
+		port_a_data_width              = 1
+		port_a_address_width           = 8
+		port_a_read_during_write_mode  = new_data_with_nbe_read
+		port_b_logical_ram_depth       = 256
+		port_b_logical_ram_width       = 8
+		port_b_address_clock           = clock1
+		port_b_address_clear           = none
+		port_b_read_enable_clock       = clock1
+		port_b_data_out_clock          = none
+		port_b_data_out_clear          = none
+		port_b_first_address           = 0
+		port_b_last_address            = 255
+		port_b_first_bit_number        = 7
+		port_b_data_width              = 1
+		port_b_address_width           = 8
+		port_b_read_during_write_mode  = new_data_with_nbe_read
+		clk0_core_clock_enable         = ena0
+		clk1_input_clock_enable        = ena1
+		clk1_core_clock_enable         = ena1
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6 -- UNIQUE
+	Atom Hier Name: 
+	Atom Id: 33
+	Atom Type: cycloneiii_ram_block (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [PORTAWE]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [PORTBRE]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		5: NO ITERM
+		6: [CLK0]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		7: [CLK1]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		8: [ENA0]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		9: [ENA1]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		10: NO ITERM
+		11: NO ITERM
+		12: NO ITERM
+		13: NO ITERM
+		14: [PORTADATAIN]	  D[6]~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		15: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		16: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		17: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		18: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		19: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		20: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		21: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		22: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		23: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		24: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		25: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		26: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		27: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		28: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		29: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		30: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PORTADATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~PORTADATAOUT0	LIT INDEX 0 FANOUTS 0
+		1: [PORTBDATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[6]	LIT INDEX 0 FANOUTS 1
+		2: [OBSERVABLEPORTAWEREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_we_reg	LIT INDEX 0 FANOUTS 0
+		3: [OBSERVABLEPORTBREREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~portb_re_reg	LIT INDEX 0 FANOUTS 0
+		4: [OBSERVABLEPORTADATAINREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_datain_reg0	LIT INDEX 0 FANOUTS 0
+		5: [OBSERVABLEPORTAMEMORYREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_memory_reg0	LIT INDEX 0 FANOUTS 0
+		6: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_address_reg0	LIT INDEX 0 FANOUTS 0
+		7: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_address_reg1	LIT INDEX 1 FANOUTS 0
+		8: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_address_reg2	LIT INDEX 2 FANOUTS 0
+		9: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_address_reg3	LIT INDEX 3 FANOUTS 0
+		10: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_address_reg4	LIT INDEX 4 FANOUTS 0
+		11: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_address_reg5	LIT INDEX 5 FANOUTS 0
+		12: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_address_reg6	LIT INDEX 6 FANOUTS 0
+		13: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~porta_address_reg7	LIT INDEX 7 FANOUTS 0
+		14: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~portb_address_reg0	LIT INDEX 0 FANOUTS 0
+		15: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~portb_address_reg1	LIT INDEX 1 FANOUTS 0
+		16: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~portb_address_reg2	LIT INDEX 2 FANOUTS 0
+		17: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~portb_address_reg3	LIT INDEX 3 FANOUTS 0
+		18: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~portb_address_reg4	LIT INDEX 4 FANOUTS 0
+		19: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~portb_address_reg5	LIT INDEX 5 FANOUTS 0
+		20: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~portb_address_reg6	LIT INDEX 6 FANOUTS 0
+		21: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a6~portb_address_reg7	LIT INDEX 7 FANOUTS 0
+
+	PARAMETER LIST:
+		operation_mode                 = dual_port
+		ram_block_type                 = auto
+		mixed_port_feed_through_mode   = dont_care
+		logical_ram_name               = fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ALTSYNCRAM
+		data_interleave_width_in_bits  = 1
+		data_interleave_offset_in_bits = 1
+		port_a_logical_ram_depth       = 256
+		port_a_logical_ram_width       = 8
+		port_a_address_clear           = none
+		port_a_data_out_clock          = none
+		port_a_data_out_clear          = none
+		port_a_first_address           = 0
+		port_a_last_address            = 255
+		port_a_first_bit_number        = 6
+		port_a_data_width              = 1
+		port_a_address_width           = 8
+		port_a_read_during_write_mode  = new_data_with_nbe_read
+		port_b_logical_ram_depth       = 256
+		port_b_logical_ram_width       = 8
+		port_b_address_clock           = clock1
+		port_b_address_clear           = none
+		port_b_read_enable_clock       = clock1
+		port_b_data_out_clock          = none
+		port_b_data_out_clear          = none
+		port_b_first_address           = 0
+		port_b_last_address            = 255
+		port_b_first_bit_number        = 6
+		port_b_data_width              = 1
+		port_b_address_width           = 8
+		port_b_read_during_write_mode  = new_data_with_nbe_read
+		clk0_core_clock_enable         = ena0
+		clk1_input_clock_enable        = ena1
+		clk1_core_clock_enable         = ena1
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5 -- UNIQUE
+	Atom Hier Name: 
+	Atom Id: 34
+	Atom Type: cycloneiii_ram_block (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [PORTAWE]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [PORTBRE]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		5: NO ITERM
+		6: [CLK0]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		7: [CLK1]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		8: [ENA0]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		9: [ENA1]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		10: NO ITERM
+		11: NO ITERM
+		12: NO ITERM
+		13: NO ITERM
+		14: [PORTADATAIN]	  D[5]~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		15: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		16: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		17: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		18: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		19: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		20: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		21: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		22: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		23: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		24: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		25: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		26: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		27: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		28: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		29: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		30: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PORTADATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~PORTADATAOUT0	LIT INDEX 0 FANOUTS 0
+		1: [PORTBDATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[5]	LIT INDEX 0 FANOUTS 1
+		2: [OBSERVABLEPORTAWEREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_we_reg	LIT INDEX 0 FANOUTS 0
+		3: [OBSERVABLEPORTBREREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~portb_re_reg	LIT INDEX 0 FANOUTS 0
+		4: [OBSERVABLEPORTADATAINREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_datain_reg0	LIT INDEX 0 FANOUTS 0
+		5: [OBSERVABLEPORTAMEMORYREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_memory_reg0	LIT INDEX 0 FANOUTS 0
+		6: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_address_reg0	LIT INDEX 0 FANOUTS 0
+		7: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_address_reg1	LIT INDEX 1 FANOUTS 0
+		8: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_address_reg2	LIT INDEX 2 FANOUTS 0
+		9: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_address_reg3	LIT INDEX 3 FANOUTS 0
+		10: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_address_reg4	LIT INDEX 4 FANOUTS 0
+		11: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_address_reg5	LIT INDEX 5 FANOUTS 0
+		12: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_address_reg6	LIT INDEX 6 FANOUTS 0
+		13: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~porta_address_reg7	LIT INDEX 7 FANOUTS 0
+		14: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~portb_address_reg0	LIT INDEX 0 FANOUTS 0
+		15: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~portb_address_reg1	LIT INDEX 1 FANOUTS 0
+		16: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~portb_address_reg2	LIT INDEX 2 FANOUTS 0
+		17: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~portb_address_reg3	LIT INDEX 3 FANOUTS 0
+		18: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~portb_address_reg4	LIT INDEX 4 FANOUTS 0
+		19: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~portb_address_reg5	LIT INDEX 5 FANOUTS 0
+		20: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~portb_address_reg6	LIT INDEX 6 FANOUTS 0
+		21: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a5~portb_address_reg7	LIT INDEX 7 FANOUTS 0
+
+	PARAMETER LIST:
+		operation_mode                 = dual_port
+		ram_block_type                 = auto
+		mixed_port_feed_through_mode   = dont_care
+		logical_ram_name               = fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ALTSYNCRAM
+		data_interleave_width_in_bits  = 1
+		data_interleave_offset_in_bits = 1
+		port_a_logical_ram_depth       = 256
+		port_a_logical_ram_width       = 8
+		port_a_address_clear           = none
+		port_a_data_out_clock          = none
+		port_a_data_out_clear          = none
+		port_a_first_address           = 0
+		port_a_last_address            = 255
+		port_a_first_bit_number        = 5
+		port_a_data_width              = 1
+		port_a_address_width           = 8
+		port_a_read_during_write_mode  = new_data_with_nbe_read
+		port_b_logical_ram_depth       = 256
+		port_b_logical_ram_width       = 8
+		port_b_address_clock           = clock1
+		port_b_address_clear           = none
+		port_b_read_enable_clock       = clock1
+		port_b_data_out_clock          = none
+		port_b_data_out_clear          = none
+		port_b_first_address           = 0
+		port_b_last_address            = 255
+		port_b_first_bit_number        = 5
+		port_b_data_width              = 1
+		port_b_address_width           = 8
+		port_b_read_during_write_mode  = new_data_with_nbe_read
+		clk0_core_clock_enable         = ena0
+		clk1_input_clock_enable        = ena1
+		clk1_core_clock_enable         = ena1
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4 -- UNIQUE
+	Atom Hier Name: 
+	Atom Id: 35
+	Atom Type: cycloneiii_ram_block (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [PORTAWE]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [PORTBRE]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		5: NO ITERM
+		6: [CLK0]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		7: [CLK1]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		8: [ENA0]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		9: [ENA1]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		10: NO ITERM
+		11: NO ITERM
+		12: NO ITERM
+		13: NO ITERM
+		14: [PORTADATAIN]	  D[4]~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		15: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		16: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		17: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		18: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		19: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		20: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		21: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		22: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		23: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		24: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		25: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		26: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		27: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		28: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		29: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		30: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PORTADATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~PORTADATAOUT0	LIT INDEX 0 FANOUTS 0
+		1: [PORTBDATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[4]	LIT INDEX 0 FANOUTS 1
+		2: [OBSERVABLEPORTAWEREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_we_reg	LIT INDEX 0 FANOUTS 0
+		3: [OBSERVABLEPORTBREREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~portb_re_reg	LIT INDEX 0 FANOUTS 0
+		4: [OBSERVABLEPORTADATAINREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_datain_reg0	LIT INDEX 0 FANOUTS 0
+		5: [OBSERVABLEPORTAMEMORYREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_memory_reg0	LIT INDEX 0 FANOUTS 0
+		6: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_address_reg0	LIT INDEX 0 FANOUTS 0
+		7: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_address_reg1	LIT INDEX 1 FANOUTS 0
+		8: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_address_reg2	LIT INDEX 2 FANOUTS 0
+		9: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_address_reg3	LIT INDEX 3 FANOUTS 0
+		10: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_address_reg4	LIT INDEX 4 FANOUTS 0
+		11: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_address_reg5	LIT INDEX 5 FANOUTS 0
+		12: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_address_reg6	LIT INDEX 6 FANOUTS 0
+		13: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~porta_address_reg7	LIT INDEX 7 FANOUTS 0
+		14: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~portb_address_reg0	LIT INDEX 0 FANOUTS 0
+		15: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~portb_address_reg1	LIT INDEX 1 FANOUTS 0
+		16: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~portb_address_reg2	LIT INDEX 2 FANOUTS 0
+		17: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~portb_address_reg3	LIT INDEX 3 FANOUTS 0
+		18: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~portb_address_reg4	LIT INDEX 4 FANOUTS 0
+		19: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~portb_address_reg5	LIT INDEX 5 FANOUTS 0
+		20: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~portb_address_reg6	LIT INDEX 6 FANOUTS 0
+		21: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a4~portb_address_reg7	LIT INDEX 7 FANOUTS 0
+
+	PARAMETER LIST:
+		operation_mode                 = dual_port
+		ram_block_type                 = auto
+		mixed_port_feed_through_mode   = dont_care
+		logical_ram_name               = fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ALTSYNCRAM
+		data_interleave_width_in_bits  = 1
+		data_interleave_offset_in_bits = 1
+		port_a_logical_ram_depth       = 256
+		port_a_logical_ram_width       = 8
+		port_a_address_clear           = none
+		port_a_data_out_clock          = none
+		port_a_data_out_clear          = none
+		port_a_first_address           = 0
+		port_a_last_address            = 255
+		port_a_first_bit_number        = 4
+		port_a_data_width              = 1
+		port_a_address_width           = 8
+		port_a_read_during_write_mode  = new_data_with_nbe_read
+		port_b_logical_ram_depth       = 256
+		port_b_logical_ram_width       = 8
+		port_b_address_clock           = clock1
+		port_b_address_clear           = none
+		port_b_read_enable_clock       = clock1
+		port_b_data_out_clock          = none
+		port_b_data_out_clear          = none
+		port_b_first_address           = 0
+		port_b_last_address            = 255
+		port_b_first_bit_number        = 4
+		port_b_data_width              = 1
+		port_b_address_width           = 8
+		port_b_read_during_write_mode  = new_data_with_nbe_read
+		clk0_core_clock_enable         = ena0
+		clk1_input_clock_enable        = ena1
+		clk1_core_clock_enable         = ena1
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3 -- UNIQUE
+	Atom Hier Name: 
+	Atom Id: 36
+	Atom Type: cycloneiii_ram_block (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [PORTAWE]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [PORTBRE]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		5: NO ITERM
+		6: [CLK0]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		7: [CLK1]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		8: [ENA0]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		9: [ENA1]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		10: NO ITERM
+		11: NO ITERM
+		12: NO ITERM
+		13: NO ITERM
+		14: [PORTADATAIN]	  D[3]~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		15: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		16: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		17: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		18: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		19: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		20: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		21: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		22: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		23: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		24: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		25: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		26: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		27: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		28: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		29: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		30: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PORTADATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~PORTADATAOUT0	LIT INDEX 0 FANOUTS 0
+		1: [PORTBDATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[3]	LIT INDEX 0 FANOUTS 1
+		2: [OBSERVABLEPORTAWEREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_we_reg	LIT INDEX 0 FANOUTS 0
+		3: [OBSERVABLEPORTBREREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~portb_re_reg	LIT INDEX 0 FANOUTS 0
+		4: [OBSERVABLEPORTADATAINREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_datain_reg0	LIT INDEX 0 FANOUTS 0
+		5: [OBSERVABLEPORTAMEMORYREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_memory_reg0	LIT INDEX 0 FANOUTS 0
+		6: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_address_reg0	LIT INDEX 0 FANOUTS 0
+		7: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_address_reg1	LIT INDEX 1 FANOUTS 0
+		8: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_address_reg2	LIT INDEX 2 FANOUTS 0
+		9: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_address_reg3	LIT INDEX 3 FANOUTS 0
+		10: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_address_reg4	LIT INDEX 4 FANOUTS 0
+		11: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_address_reg5	LIT INDEX 5 FANOUTS 0
+		12: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_address_reg6	LIT INDEX 6 FANOUTS 0
+		13: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~porta_address_reg7	LIT INDEX 7 FANOUTS 0
+		14: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~portb_address_reg0	LIT INDEX 0 FANOUTS 0
+		15: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~portb_address_reg1	LIT INDEX 1 FANOUTS 0
+		16: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~portb_address_reg2	LIT INDEX 2 FANOUTS 0
+		17: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~portb_address_reg3	LIT INDEX 3 FANOUTS 0
+		18: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~portb_address_reg4	LIT INDEX 4 FANOUTS 0
+		19: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~portb_address_reg5	LIT INDEX 5 FANOUTS 0
+		20: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~portb_address_reg6	LIT INDEX 6 FANOUTS 0
+		21: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a3~portb_address_reg7	LIT INDEX 7 FANOUTS 0
+
+	PARAMETER LIST:
+		operation_mode                 = dual_port
+		ram_block_type                 = auto
+		mixed_port_feed_through_mode   = dont_care
+		logical_ram_name               = fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ALTSYNCRAM
+		data_interleave_width_in_bits  = 1
+		data_interleave_offset_in_bits = 1
+		port_a_logical_ram_depth       = 256
+		port_a_logical_ram_width       = 8
+		port_a_address_clear           = none
+		port_a_data_out_clock          = none
+		port_a_data_out_clear          = none
+		port_a_first_address           = 0
+		port_a_last_address            = 255
+		port_a_first_bit_number        = 3
+		port_a_data_width              = 1
+		port_a_address_width           = 8
+		port_a_read_during_write_mode  = new_data_with_nbe_read
+		port_b_logical_ram_depth       = 256
+		port_b_logical_ram_width       = 8
+		port_b_address_clock           = clock1
+		port_b_address_clear           = none
+		port_b_read_enable_clock       = clock1
+		port_b_data_out_clock          = none
+		port_b_data_out_clear          = none
+		port_b_first_address           = 0
+		port_b_last_address            = 255
+		port_b_first_bit_number        = 3
+		port_b_data_width              = 1
+		port_b_address_width           = 8
+		port_b_read_during_write_mode  = new_data_with_nbe_read
+		clk0_core_clock_enable         = ena0
+		clk1_input_clock_enable        = ena1
+		clk1_core_clock_enable         = ena1
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2 -- UNIQUE
+	Atom Hier Name: 
+	Atom Id: 37
+	Atom Type: cycloneiii_ram_block (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [PORTAWE]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [PORTBRE]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		5: NO ITERM
+		6: [CLK0]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		7: [CLK1]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		8: [ENA0]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		9: [ENA1]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		10: NO ITERM
+		11: NO ITERM
+		12: NO ITERM
+		13: NO ITERM
+		14: [PORTADATAIN]	  D[2]~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		15: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		16: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		17: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		18: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		19: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		20: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		21: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		22: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		23: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		24: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		25: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		26: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		27: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		28: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		29: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		30: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PORTADATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~PORTADATAOUT0	LIT INDEX 0 FANOUTS 0
+		1: [PORTBDATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[2]	LIT INDEX 0 FANOUTS 1
+		2: [OBSERVABLEPORTAWEREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_we_reg	LIT INDEX 0 FANOUTS 0
+		3: [OBSERVABLEPORTBREREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~portb_re_reg	LIT INDEX 0 FANOUTS 0
+		4: [OBSERVABLEPORTADATAINREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_datain_reg0	LIT INDEX 0 FANOUTS 0
+		5: [OBSERVABLEPORTAMEMORYREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_memory_reg0	LIT INDEX 0 FANOUTS 0
+		6: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_address_reg0	LIT INDEX 0 FANOUTS 0
+		7: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_address_reg1	LIT INDEX 1 FANOUTS 0
+		8: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_address_reg2	LIT INDEX 2 FANOUTS 0
+		9: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_address_reg3	LIT INDEX 3 FANOUTS 0
+		10: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_address_reg4	LIT INDEX 4 FANOUTS 0
+		11: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_address_reg5	LIT INDEX 5 FANOUTS 0
+		12: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_address_reg6	LIT INDEX 6 FANOUTS 0
+		13: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~porta_address_reg7	LIT INDEX 7 FANOUTS 0
+		14: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~portb_address_reg0	LIT INDEX 0 FANOUTS 0
+		15: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~portb_address_reg1	LIT INDEX 1 FANOUTS 0
+		16: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~portb_address_reg2	LIT INDEX 2 FANOUTS 0
+		17: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~portb_address_reg3	LIT INDEX 3 FANOUTS 0
+		18: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~portb_address_reg4	LIT INDEX 4 FANOUTS 0
+		19: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~portb_address_reg5	LIT INDEX 5 FANOUTS 0
+		20: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~portb_address_reg6	LIT INDEX 6 FANOUTS 0
+		21: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a2~portb_address_reg7	LIT INDEX 7 FANOUTS 0
+
+	PARAMETER LIST:
+		operation_mode                 = dual_port
+		ram_block_type                 = auto
+		mixed_port_feed_through_mode   = dont_care
+		logical_ram_name               = fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ALTSYNCRAM
+		data_interleave_width_in_bits  = 1
+		data_interleave_offset_in_bits = 1
+		port_a_logical_ram_depth       = 256
+		port_a_logical_ram_width       = 8
+		port_a_address_clear           = none
+		port_a_data_out_clock          = none
+		port_a_data_out_clear          = none
+		port_a_first_address           = 0
+		port_a_last_address            = 255
+		port_a_first_bit_number        = 2
+		port_a_data_width              = 1
+		port_a_address_width           = 8
+		port_a_read_during_write_mode  = new_data_with_nbe_read
+		port_b_logical_ram_depth       = 256
+		port_b_logical_ram_width       = 8
+		port_b_address_clock           = clock1
+		port_b_address_clear           = none
+		port_b_read_enable_clock       = clock1
+		port_b_data_out_clock          = none
+		port_b_data_out_clear          = none
+		port_b_first_address           = 0
+		port_b_last_address            = 255
+		port_b_first_bit_number        = 2
+		port_b_data_width              = 1
+		port_b_address_width           = 8
+		port_b_read_during_write_mode  = new_data_with_nbe_read
+		clk0_core_clock_enable         = ena0
+		clk1_input_clock_enable        = ena1
+		clk1_core_clock_enable         = ena1
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1 -- UNIQUE
+	Atom Hier Name: 
+	Atom Id: 38
+	Atom Type: cycloneiii_ram_block (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [PORTAWE]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [PORTBRE]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		5: NO ITERM
+		6: [CLK0]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		7: [CLK1]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		8: [ENA0]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		9: [ENA1]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		10: NO ITERM
+		11: NO ITERM
+		12: NO ITERM
+		13: NO ITERM
+		14: [PORTADATAIN]	  D[1]~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		15: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		16: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		17: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		18: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		19: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		20: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		21: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		22: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		23: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		24: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		25: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		26: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		27: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		28: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		29: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		30: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PORTADATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~PORTADATAOUT0	LIT INDEX 0 FANOUTS 0
+		1: [PORTBDATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[1]	LIT INDEX 0 FANOUTS 1
+		2: [OBSERVABLEPORTAWEREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_we_reg	LIT INDEX 0 FANOUTS 0
+		3: [OBSERVABLEPORTBREREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~portb_re_reg	LIT INDEX 0 FANOUTS 0
+		4: [OBSERVABLEPORTADATAINREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_datain_reg0	LIT INDEX 0 FANOUTS 0
+		5: [OBSERVABLEPORTAMEMORYREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_memory_reg0	LIT INDEX 0 FANOUTS 0
+		6: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_address_reg0	LIT INDEX 0 FANOUTS 0
+		7: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_address_reg1	LIT INDEX 1 FANOUTS 0
+		8: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_address_reg2	LIT INDEX 2 FANOUTS 0
+		9: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_address_reg3	LIT INDEX 3 FANOUTS 0
+		10: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_address_reg4	LIT INDEX 4 FANOUTS 0
+		11: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_address_reg5	LIT INDEX 5 FANOUTS 0
+		12: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_address_reg6	LIT INDEX 6 FANOUTS 0
+		13: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~porta_address_reg7	LIT INDEX 7 FANOUTS 0
+		14: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~portb_address_reg0	LIT INDEX 0 FANOUTS 0
+		15: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~portb_address_reg1	LIT INDEX 1 FANOUTS 0
+		16: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~portb_address_reg2	LIT INDEX 2 FANOUTS 0
+		17: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~portb_address_reg3	LIT INDEX 3 FANOUTS 0
+		18: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~portb_address_reg4	LIT INDEX 4 FANOUTS 0
+		19: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~portb_address_reg5	LIT INDEX 5 FANOUTS 0
+		20: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~portb_address_reg6	LIT INDEX 6 FANOUTS 0
+		21: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a1~portb_address_reg7	LIT INDEX 7 FANOUTS 0
+
+	PARAMETER LIST:
+		operation_mode                 = dual_port
+		ram_block_type                 = auto
+		mixed_port_feed_through_mode   = dont_care
+		logical_ram_name               = fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ALTSYNCRAM
+		data_interleave_width_in_bits  = 1
+		data_interleave_offset_in_bits = 1
+		port_a_logical_ram_depth       = 256
+		port_a_logical_ram_width       = 8
+		port_a_address_clear           = none
+		port_a_data_out_clock          = none
+		port_a_data_out_clear          = none
+		port_a_first_address           = 0
+		port_a_last_address            = 255
+		port_a_first_bit_number        = 1
+		port_a_data_width              = 1
+		port_a_address_width           = 8
+		port_a_read_during_write_mode  = new_data_with_nbe_read
+		port_b_logical_ram_depth       = 256
+		port_b_logical_ram_width       = 8
+		port_b_address_clock           = clock1
+		port_b_address_clear           = none
+		port_b_read_enable_clock       = clock1
+		port_b_data_out_clock          = none
+		port_b_data_out_clear          = none
+		port_b_first_address           = 0
+		port_b_last_address            = 255
+		port_b_first_bit_number        = 1
+		port_b_data_width              = 1
+		port_b_address_width           = 8
+		port_b_read_during_write_mode  = new_data_with_nbe_read
+		clk0_core_clock_enable         = ena0
+		clk1_input_clock_enable        = ena1
+		clk1_core_clock_enable         = ena1
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0 -- UNIQUE
+	Atom Hier Name: 
+	Atom Id: 39
+	Atom Type: cycloneiii_ram_block (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [PORTAWE]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [PORTBRE]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		5: NO ITERM
+		6: [CLK0]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		7: [CLK1]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		8: [ENA0]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		9: [ENA1]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		10: NO ITERM
+		11: NO ITERM
+		12: NO ITERM
+		13: NO ITERM
+		14: [PORTADATAIN]	  D[0]~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		15: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		16: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		17: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		18: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		19: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		20: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		21: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		22: [PORTAADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		23: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		24: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]	LIT INDEX 1	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		25: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]	LIT INDEX 2	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		26: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]	LIT INDEX 3	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		27: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]	LIT INDEX 4	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		28: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]	LIT INDEX 5	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		29: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]	LIT INDEX 6	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		30: [PORTBADDR]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]	LIT INDEX 7	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PORTADATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~PORTADATAOUT0	LIT INDEX 0 FANOUTS 0
+		1: [PORTBDATAOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|q_b[0]	LIT INDEX 0 FANOUTS 1
+		2: [OBSERVABLEPORTAWEREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_we_reg	LIT INDEX 0 FANOUTS 0
+		3: [OBSERVABLEPORTBREREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_re_reg	LIT INDEX 0 FANOUTS 0
+		4: [OBSERVABLEPORTADATAINREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_datain_reg0	LIT INDEX 0 FANOUTS 0
+		5: [OBSERVABLEPORTAMEMORYREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_memory_reg0	LIT INDEX 0 FANOUTS 0
+		6: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg0	LIT INDEX 0 FANOUTS 0
+		7: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg1	LIT INDEX 1 FANOUTS 0
+		8: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg2	LIT INDEX 2 FANOUTS 0
+		9: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg3	LIT INDEX 3 FANOUTS 0
+		10: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg4	LIT INDEX 4 FANOUTS 0
+		11: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg5	LIT INDEX 5 FANOUTS 0
+		12: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg6	LIT INDEX 6 FANOUTS 0
+		13: [OBSERVABLEPORTAADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg7	LIT INDEX 7 FANOUTS 0
+		14: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg0	LIT INDEX 0 FANOUTS 0
+		15: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg1	LIT INDEX 1 FANOUTS 0
+		16: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg2	LIT INDEX 2 FANOUTS 0
+		17: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg3	LIT INDEX 3 FANOUTS 0
+		18: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg4	LIT INDEX 4 FANOUTS 0
+		19: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg5	LIT INDEX 5 FANOUTS 0
+		20: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg6	LIT INDEX 6 FANOUTS 0
+		21: [OBSERVABLEPORTBADDRESSREGOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg7	LIT INDEX 7 FANOUTS 0
+
+	PARAMETER LIST:
+		operation_mode                 = dual_port
+		ram_block_type                 = auto
+		mixed_port_feed_through_mode   = dont_care
+		logical_ram_name               = fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ALTSYNCRAM
+		data_interleave_width_in_bits  = 1
+		data_interleave_offset_in_bits = 1
+		port_a_logical_ram_depth       = 256
+		port_a_logical_ram_width       = 8
+		port_a_address_clear           = none
+		port_a_data_out_clock          = none
+		port_a_data_out_clear          = none
+		port_a_first_address           = 0
+		port_a_last_address            = 255
+		port_a_first_bit_number        = 0
+		port_a_data_width              = 1
+		port_a_address_width           = 8
+		port_a_read_during_write_mode  = new_data_with_nbe_read
+		port_b_logical_ram_depth       = 256
+		port_b_logical_ram_width       = 8
+		port_b_address_clock           = clock1
+		port_b_address_clear           = none
+		port_b_read_enable_clock       = clock1
+		port_b_data_out_clock          = none
+		port_b_data_out_clear          = none
+		port_b_first_address           = 0
+		port_b_last_address            = 255
+		port_b_first_bit_number        = 0
+		port_b_data_width              = 1
+		port_b_address_width           = 8
+		port_b_read_during_write_mode  = new_data_with_nbe_read
+		clk0_core_clock_enable         = ena0
+		clk1_input_clock_enable        = ena1
+		clk1_core_clock_enable         = ena1
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 40
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita7	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|_~29	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]	LIT INDEX 0 FANOUTS 4 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 41
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita6	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|_~29	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]	LIT INDEX 0 FANOUTS 4 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 42
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita5	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|_~29	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]	LIT INDEX 0 FANOUTS 4 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 43
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita4	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|_~29	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]	LIT INDEX 0 FANOUTS 4 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 44
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita3	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|_~29	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]	LIT INDEX 0 FANOUTS 4 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 45
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita2	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|_~29	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]	LIT INDEX 0 FANOUTS 4 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 46
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita1	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|_~29	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]	LIT INDEX 0 FANOUTS 4 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 47
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita0	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|_~29	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]	LIT INDEX 0 FANOUTS 4 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: WR~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 49
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  WR	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	WR~input	LIT INDEX 0 FANOUTS 6
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 50
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~5	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full	LIT INDEX 0 FANOUTS 4 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 51
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  WR~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0 FANOUTS 31
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = 00aa
+
+
+- ATOM ------------------------
+	ATOM_NAME: CLK~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 53
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  CLK	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	CLK~input	LIT INDEX 0 FANOUTS 42
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 54
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~5	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty	LIT INDEX 0 FANOUTS 4 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 55
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  WR~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0 FANOUTS 16
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = 00aa
+
+
+- ATOM ------------------------
+	ATOM_NAME: D[7]~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 57
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  D[7]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	D[7]~input	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 58
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita0	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 59
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita1	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 60
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita2	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 61
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita3	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 62
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita4	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 63
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita5	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 64
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita6	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 65
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita7	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 66
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita0	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 67
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita1	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 68
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita2	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 69
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita3	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 70
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita4	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 71
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita5	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 72
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita6	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 73
+	Atom Type: cycloneiii_ff (LAB_FF)
+
+	power up = low
+	power up dont_care = true
+
+	INPUTS (Driven By):
+		0: [CLK]	  CLK~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [D]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita7	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [CLRN]	~ !(CLR~input)	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+		5: NO ITERM
+		6: NO ITERM
+		7: [ENA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_rreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [Q]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]	LIT INDEX 0 FANOUTS 9 REGED POS
+
+	PARAMETER LIST:
+		power_up                       = low
+		is_wysiwyg                     = true
+
+
+- ATOM ------------------------
+	ATOM_NAME: D[6]~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 75
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  D[6]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	D[6]~input	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: D[5]~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 77
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  D[5]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	D[5]~input	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: D[4]~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 79
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  D[4]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	D[4]~input	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: D[3]~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 81
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  D[3]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	D[3]~input	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: D[2]~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 83
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  D[2]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	D[2]~input	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: D[1]~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 85
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  D[1]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	D[1]~input	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: D[0]~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 87
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  D[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	D[0]~input	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita0 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 88
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita0	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita0~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5599
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita1 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 89
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita0~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita1	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita1~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a6f
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita2 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 90
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita1~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita2	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita2~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = a509
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita3 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 91
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita2~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita3	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita3~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a6f
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita4 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 92
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita3~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita4	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita4~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = a509
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita5 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 93
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita4~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita5	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita5~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a6f
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita6 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 94
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|valid_wreq	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita5~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita6	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita6~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = a509
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita7 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 95
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita6~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita7	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_comb_bita7~COUT	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a5a
+
+
+- ATOM ------------------------
+	ATOM_NAME: CLR~input -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 97
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  CLR	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	CLR~input	LIT INDEX 0 FANOUTS 26
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|_~29 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 98
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: [DATAC]	  WR~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		3: [DATAD]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|_~29	LIT INDEX 0 FANOUTS 8
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = 0afa
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~2 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 99
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: [DATAC]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		3: [DATAD]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~2	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = 8000
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~3 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 100
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: [DATAC]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		3: [DATAD]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~3	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = 8000
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~4 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 101
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  WR~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: [DATAC]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~3	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		3: NO ITERM
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~4	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = 8080
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~5 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 102
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~2	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: [DATAC]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~4	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		3: [DATAD]	  WR~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full~5	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = eac0
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~2 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 103
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  WR~input	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:CONNECTED,NONE
+		2: NO ITERM
+		3: NO ITERM
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~2	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = eeee
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~3 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 104
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: [DATAC]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		3: [DATAD]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~3	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = fffe
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~4 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 105
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: [DATAC]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		3: [DATAD]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~4	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = feff
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~5 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 106
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~2	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: [DATAB]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		2: [DATAC]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~3	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		3: [DATAD]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~4	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty~5	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		sum_lutc_input                 = datac
+		lut_mask                       = eeea
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita0 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 107
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita0	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita0~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 55aa
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita1 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 108
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita0~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita1	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita1~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a5f
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita2 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 109
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita1~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita2	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita2~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = a50a
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita3 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 110
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita2~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita3	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita3~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a5f
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita4 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 111
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita3~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita4	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita4~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = a50a
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita5 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 112
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita4~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita5	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita5~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a5f
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita6 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 113
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita5~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita6	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita6~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = a50a
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita7 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 114
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita6~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita7	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_comb_bita7~COUT	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a5a
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita0 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 115
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita0	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita0~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 55aa
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita1 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 116
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita0~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita1	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita1~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a5f
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita2 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 117
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita1~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita2	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita2~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = a50a
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita3 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 118
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita2~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita3	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita3~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a5f
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita4 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 119
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita3~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita4	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita4~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = a50a
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita5 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 120
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita4~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita5	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita5~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a5f
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita6 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 121
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: [DATAD]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita5~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita6	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita6~COUT	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = a50a
+
+
+- ATOM ------------------------
+	ATOM_NAME: fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita7 -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 122
+	Atom Type: cycloneiii_lcell_comb (WYSIWYG)
+
+	INPUTS (Driven By):
+		0: [DATAA]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: [CIN]	  fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita6~COUT	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita7	LIT INDEX 0 FANOUTS 1
+		1: [COUT]	fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_comb_bita7~COUT	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		sum_lutc_input                 = cin
+		lut_mask                       = 5a5a
+
+
+- ATOM ------------------------
+	ATOM_NAME: WR -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 48
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	WR	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: CLK -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 52
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	CLK	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: D[7] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 56
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	D[7]	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: D[6] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 74
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	D[6]	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: D[5] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 76
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	D[5]	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: D[4] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 78
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	D[4]	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: D[3] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 80
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	D[3]	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: D[2] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 82
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	D[2]	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: D[1] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 84
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	D[1]	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: D[0] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 86
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	D[0]	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: CLR -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 96
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	CLR	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		ON
+
+- ATOM ------------------------
+	ATOM_NAME: Q[7] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 0
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  Q[7]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	Q[7]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: Q[6] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 2
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  Q[6]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	Q[6]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: Q[5] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 4
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  Q[5]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	Q[5]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: Q[4] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 6
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  Q[4]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	Q[4]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: Q[3] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 8
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  Q[3]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	Q[3]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: Q[2] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 10
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  Q[2]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	Q[2]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: Q[1] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 12
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  Q[1]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	Q[1]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: Q[0] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 14
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  Q[0]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	Q[0]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: U[7] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 16
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  U[7]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	U[7]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: U[6] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 18
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  U[6]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	U[6]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: U[5] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 20
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  U[5]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	U[5]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: U[4] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 22
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  U[4]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	U[4]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: U[3] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 24
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  U[3]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	U[3]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: U[2] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 26
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  U[2]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	U[2]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: U[1] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 28
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  U[1]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	U[1]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: U[0] -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 30
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  U[0]~output	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	U[0]	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: ~QUARTUS_CREATED_GND~I -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 123
+	Atom Type: cycloneiii_lcell_comb
+
+	INPUTS (Driven By):
+		0: NO ITERM
+		1: NO ITERM
+		2: NO ITERM
+		3: NO ITERM
+		4: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [COMBOUT]	~QUARTUS_CREATED_GND~I	LIT INDEX 0 FANOUTS 0
+		1: NONE
+
+	PARAMETER LIST:
+		(Skipping parameters for lcell or lcell comb with no fanout)
+
+
+- ATOM ------------------------
+	ATOM_NAME: ~ALTERA_ASDO_DATA1~~ibuf -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 125
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  ~ALTERA_ASDO_DATA1~	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	~ALTERA_ASDO_DATA1~~ibuf	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: ~ALTERA_ASDO_DATA1~ -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 124
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	DISCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	~ALTERA_ASDO_DATA1~	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: ~ALTERA_FLASH_nCE_nCSO~~ibuf -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 127
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  ~ALTERA_FLASH_nCE_nCSO~	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	~ALTERA_FLASH_nCE_nCSO~~ibuf	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: ~ALTERA_FLASH_nCE_nCSO~ -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 126
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	DISCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	~ALTERA_FLASH_nCE_nCSO~	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: ~ALTERA_DCLK~~obuf -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 129
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  GND	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	~ALTERA_DCLK~~obuf	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = false
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: ~ALTERA_DCLK~ -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 128
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  ~ALTERA_DCLK~~obuf	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	~ALTERA_DCLK~	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: ~ALTERA_DATA0~~ibuf -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 131
+	Atom Type: cycloneiii_io_ibuf
+
+	INPUTS (Driven By):
+		0: [I]	  ~ALTERA_DATA0~	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	~ALTERA_DATA0~~ibuf	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		bus_hold                       = false
+		simulate_z_as                  = z
+
+
+- ATOM ------------------------
+	ATOM_NAME: ~ALTERA_DATA0~ -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 130
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	DISCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	~ALTERA_DATA0~	LIT INDEX 0 FANOUTS 1
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+
+- ATOM ------------------------
+	ATOM_NAME: ~ALTERA_nCEO~~obuf -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 133
+	Atom Type: cycloneiii_io_obuf
+
+	INPUTS (Driven By):
+		0: [I]	  VCC	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+		1: NO ITERM
+	OUTPUTS (Int. Connections):
+		0: [O]	~ALTERA_nCEO~~obuf	LIT INDEX 0 FANOUTS 1
+		1: NONE
+
+	PARAMETER LIST:
+		open_drain_output              = true
+		bus_hold                       = false
+
+
+- ATOM ------------------------
+	ATOM_NAME: ~ALTERA_nCEO~ -- NON-UNIQUE
+	Atom Hier Name: 
+	Atom Id: 132
+	Atom Type: cycloneiii_io_pad
+
+	INPUTS (Driven By):
+		0: [PADIN]	  ~ALTERA_nCEO~~obuf	LIT INDEX 0	GLOBAL:DONT_CARE	DELAY_CHAIN:UNCONNECTED
+	OUTPUTS (Int. Connections):
+		0: [PADOUT]	~ALTERA_nCEO~	LIT INDEX 0 FANOUTS 0
+
+	PARAMETER LIST:
+		EMPTY!!
+
+	DELAY CHAINS:
+		Input Pin to Logic Array Delay 0:	0
+		Input Pin to Logic Array Delay 1:	0
+		Output Pin Delay:	0
+		Output Enable Register Tco Delay:	0
+		Input Pin to Input Register Delay:	0
+		PCI Clock Delay Chain:	0
+
+	IO STANDARD:			2.5 V
+	CURRENT STRENGTH:		DEFAULT
+	PCI DIODE:       		OFF
+

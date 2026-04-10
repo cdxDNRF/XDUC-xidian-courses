@@ -1,0 +1,16 @@
+Fitter Status : Successful - Sat Nov 18 15:17:28 2017
+Quartus II Version : 9.0 Build 132 02/25/2009 SJ Full Version
+Revision Name : MCU8951
+Top-level Entity Name : MCU8951
+Family : Cyclone III
+Device : EP3C40Q240C8
+Timing Models : Final
+Total logic elements : 2,260 / 39,600 ( 6 % )
+    Total combinational functions : 2,195 / 39,600 ( 6 % )
+    Dedicated logic registers : 893 / 39,600 ( 2 % )
+Total registers : 893
+Total pins : 58 / 129 ( 45 % )
+Total virtual pins : 0
+Total memory bits : 55,296 / 1,161,216 ( 5 % )
+Embedded Multiplier 9-bit elements : 0 / 252 ( 0 % )
+Total PLLs : 1 / 4 ( 25 % )

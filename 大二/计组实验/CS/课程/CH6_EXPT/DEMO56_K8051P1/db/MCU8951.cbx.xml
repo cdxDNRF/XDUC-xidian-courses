@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="MCU8951">
+		<CBX_INST_ENTRY INSTANCE_NAME="|MCU8951|DDS2:inst13|SIN_ROM:u3|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_to61.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|MCU8951|rom4kb:inst5|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_c861.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|MCU8951|DDS2:inst13|SIN_ROM:u6|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_to61.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|MCU8951|pll50:inst17|altpll:altpll_component" CBX_FILE_NAME="altpll_dbv1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|MCU8951|ram256:inst6|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_d8a1.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

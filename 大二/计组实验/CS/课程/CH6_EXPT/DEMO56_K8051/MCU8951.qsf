@@ -1,0 +1,80 @@
+# Copyright (C) 1991-2008 Altera Corporation
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, Altera MegaCore Function License 
+# Agreement, or other applicable license agreement, including, 
+# without limitation, that your use is for the sole purpose of 
+# programming logic devices manufactured by Altera and sold by 
+# Altera or its authorized distributors.  Please refer to the 
+# applicable agreement for further details.
+
+
+# The default values for assignments are stored in the file
+#		MCU8951_assignment_defaults.qdf
+# If this file doesn't exist, and for assignments not listed, see file
+#		assignment_defaults.qdf
+
+# Altera recommends that you do not modify this file. This
+# file is updated automatically by the Quartus II software
+# and any changes you make may be lost or overwritten.
+
+
+set_global_assignment -name FAMILY "Cyclone III"
+set_global_assignment -name DEVICE EP3C40Q240C8
+set_global_assignment -name TOP_LEVEL_ENTITY MCU8951
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 8.1
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "06:28:33  DECEMBER 14, 2008"
+set_global_assignment -name LAST_QUARTUS_VERSION 9.0
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE 1.2V
+set_global_assignment -name DEVICE_FILTER_PACKAGE PQFP
+set_global_assignment -name DEVICE_FILTER_PIN_COUNT 240
+set_global_assignment -name DEVICE_FILTER_SPEED_GRADE 8
+set_global_assignment -name USE_CONFIGURATION_DEVICE ON
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name LL_ROOT_REGION ON -section_id "Root Region"
+set_global_assignment -name LL_MEMBER_STATE LOCKED -section_id "Root Region"
+set_location_assignment PIN_31 -to CLK
+set_location_assignment PIN_18 -to RST
+set_location_assignment PIN_212 -to MT
+set_location_assignment PIN_211 -to NO
+set_location_assignment PIN_216 -to POE[0]
+set_location_assignment PIN_217 -to POE[2]
+set_location_assignment PIN_214 -to POE[3]
+set_location_assignment PIN_218 -to POE[4]
+set_location_assignment PIN_162 -to P1[0]
+set_location_assignment PIN_160 -to P1[1]
+set_location_assignment PIN_146 -to P1[2]
+set_location_assignment PIN_144 -to P1[3]
+set_location_assignment PIN_142 -to P1[4]
+set_location_assignment PIN_137 -to P1[5]
+set_location_assignment PIN_134 -to P1[6]
+set_location_assignment PIN_135 -to P1[7]
+set_location_assignment PIN_139 -to P3O[0]
+set_location_assignment PIN_143 -to P3O[1]
+set_location_assignment PIN_145 -to P3O[2]
+set_location_assignment PIN_210 -to RXD
+set_location_assignment PIN_89 -to S90
+set_location_assignment PIN_152 -to TCLK
+set_global_assignment -name QIP_FILE RAM7.qip
+set_global_assignment -name QIP_FILE ROM8.qip
+set_global_assignment -name MIF_FILE ../../../moto/KXGPS.mif
+set_global_assignment -name MIF_FILE ../../../moto/KXGPS1.mif
+set_global_assignment -name TIMEQUEST_MULTICORNER_ANALYSIS ON
+set_global_assignment -name TIMEQUEST_DO_CCPP_REMOVAL ON
+set_global_assignment -name CYCLONEII_RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name VHDL_FILE ETESTER.VHD
+set_global_assignment -name VHDL_FILE "C:/FTEST.VHD"
+set_global_assignment -name VERILOG_FILE FTEST.v
+set_location_assignment PIN_21 -to PN[0]
+set_location_assignment PIN_22 -to PN[1]
+set_location_assignment PIN_37 -to PN[2]
+set_location_assignment PIN_38 -to PN[3]
+set_global_assignment -name MISC_FILE "E:/PK2__4+3C40/EDA_BOOK3_FOR_3C40/3_8051_8088_SOC_DESN/EP10_8051Core_FTEST/MCU8951.dpf"

@@ -1,0 +1,56 @@
+-- MAX+plus II Compiler Fit File      
+-- Version 10.2 07/10/2002            
+-- Compiled: 08/09/2004 20:53:59      
+
+-- Copyright (C) 1988-2002 Altera Corporation
+-- Any megafunction design, and related net list (encrypted or decrypted),
+-- support information, device programming or simulation file, and any other
+-- associated documentation or information provided by Altera or a partner
+-- under Altera's Megafunction Partnership Program may be used only to
+-- program PLD devices (but not masked PLD devices) from Altera.  Any other
+-- use of such megafunction design, net list, support information, device
+-- programming or simulation file, or any other related documentation or
+-- information is prohibited for any other purpose, including, but not
+-- limited to modification, reverse engineering, de-compiling, or use with
+-- any other silicon devices, unless such use is explicitly licensed under
+-- a separate agreement with Altera or a megafunction partner.  Title to
+-- the intellectual property, including patents, copyrights, trademarks,
+-- trade secrets, or maskworks, embodied in any such megafunction design,
+-- net list, support information, device programming or simulation file, or
+-- any other related documentation or information provided by Altera or a
+-- megafunction partner, remains with Altera, the megafunction partner, or
+-- their respective licensors.  No other licenses, including any licenses
+-- needed under any third party's intellectual property, are provided herein.
+
+CHIP "t4"
+BEGIN
+
+    DEVICE = "EP1K100QC208-1";
+
+    "CLK1"                         : INPUT_PIN  = 182    ;
+    "RST1"                         : INPUT_PIN  = 144    ;
+    "T1"                           : OUTPUT_PIN = 121    ;
+    "T2"                           : OUTPUT_PIN = 122    ;
+    "T3"                           : OUTPUT_PIN = 125    ;
+    "T4"                           : OUTPUT_PIN = 126    ;
+    ":1"                           : LOCATION   = LC1_G2 ;
+    ":3"                           : LOCATION   = LC5_G2 ;
+    ":4"                           : LOCATION   = LC7_F1 ;
+    ":5"                           : LOCATION   = LC5_F1 ;
+
+END;
+
+INTERNAL_INFO "t4"
+BEGIN
+	DEVICE = EP1K100QC208-1;
+    OD1P182 : LORAX = "1:FB1->LC1_G2,->LC5_G2,->LC7_F1,->LC5_F1|";
+    OH11R1P144 : LORAX = "1:G86R1,V5C19|2:HHL28R5,PA21R5C0->LC7_F1,->LC5_F1|,2:HHL28R6,PA21R6C1->LC1_G2,->LC5_G2||";
+    LC1_G2  : LORAX = "1:MSW0R6C1|2:V0C1,HHL42R5,PA17R5C0->LC7_F1|,2:HHL42R6->OH8R6P122||";
+    LC5_G2  : LORAX = "1:MSW4R6C1,HHL72R6->OH12R6P121|";
+    LC7_F1  : LORAX = "1:MSW6R5C0,HHL65R5->OH14R5P125|";
+    LC5_F1  : LORAX = "1:MSW4R5C0|2:V13C0,HHL96R6,PA19R6C1->LC5_G2|,2:HHL96R5->OH12R5P126||";
+	LC1_G2  : LORAX2 = "X, X, X, LC5_G2";
+	LC5_G2  : LORAX2 = "X, X, X, LC5_F1";
+	LC7_F1  : LORAX2 = "X, X, X, LC1_G2";
+	LC5_F1  : LORAX2 = "X, X, X, LC7_F1";
+END;

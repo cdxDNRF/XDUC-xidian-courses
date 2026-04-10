@@ -1,0 +1,121 @@
+Flow report for MCU8951
+Sat Nov 18 15:17:47 2017
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Flow Summary
+  3. Flow Settings
+  4. Flow Non-Default Global Settings
+  5. Flow Elapsed Time
+  6. Flow OS Summary
+  7. Flow Log
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------------+
+; Flow Summary                                                                  ;
++------------------------------------+------------------------------------------+
+; Flow Status                        ; Successful - Sat Nov 18 15:17:37 2017    ;
+; Quartus II Version                 ; 9.0 Build 132 02/25/2009 SJ Full Version ;
+; Revision Name                      ; MCU8951                                  ;
+; Top-level Entity Name              ; MCU8951                                  ;
+; Family                             ; Cyclone III                              ;
+; Device                             ; EP3C40Q240C8                             ;
+; Timing Models                      ; Final                                    ;
+; Met timing requirements            ; N/A                                      ;
+; Total logic elements               ; 2,260 / 39,600 ( 6 % )                   ;
+;     Total combinational functions  ; 2,195 / 39,600 ( 6 % )                   ;
+;     Dedicated logic registers      ; 893 / 39,600 ( 2 % )                     ;
+; Total registers                    ; 893                                      ;
+; Total pins                         ; 58 / 129 ( 45 % )                        ;
+; Total virtual pins                 ; 0                                        ;
+; Total memory bits                  ; 55,296 / 1,161,216 ( 5 % )               ;
+; Embedded Multiplier 9-bit elements ; 0 / 252 ( 0 % )                          ;
+; Total PLLs                         ; 1 / 4 ( 25 % )                           ;
++------------------------------------+------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 11/18/2017 15:16:39 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; MCU8951             ;
++-------------------+---------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                      ;
++-----------------------------+------------------------------+---------------+-------------+------------+
+; Assignment Name             ; Value                        ; Default Value ; Entity Name ; Section Id ;
++-----------------------------+------------------------------+---------------+-------------+------------+
+; AUTO_ENABLE_SMART_COMPILE   ; On                           ; --            ; --          ; --         ;
+; COMPILER_SIGNATURE_ID       ; 136640653961.151098939901800 ; --            ; --          ; --         ;
+; ENABLE_SIGNALTAP            ; Off                          ; --            ; --          ; --         ;
+; FITTER_EFFORT               ; Standard Fit                 ; Auto Fit      ; --          ; --         ;
+; MAX_CORE_JUNCTION_TEMP      ; 85                           ; --            ; --          ; --         ;
+; MIN_CORE_JUNCTION_TEMP      ; 0                            ; --            ; --          ; --         ;
+; NOMINAL_CORE_SUPPLY_VOLTAGE ; 1.2V                         ; --            ; --          ; --         ;
++-----------------------------+------------------------------+---------------+-------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Flow Elapsed Time                                                                                                             ;
++---------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Module Name               ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
++---------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Analysis & Synthesis      ; 00:00:11     ; 1.0                     ; 234 MB              ; 00:00:11                           ;
+; Fitter                    ; 00:00:36     ; 1.0                     ; 370 MB              ; 00:00:35                           ;
+; Assembler                 ; 00:00:06     ; 1.0                     ; 262 MB              ; 00:00:06                           ;
+; TimeQuest Timing Analyzer ; 00:00:08     ; 1.0                     ; 253 MB              ; 00:00:07                           ;
+; Total                     ; 00:01:01     ; --                      ; --                  ; 00:00:59                           ;
++---------------------------+--------------+-------------------------+---------------------+------------------------------------+
+
+
++--------------------------------------------------------------------------------------------+
+; Flow OS Summary                                                                            ;
++---------------------------+------------------+---------------+------------+----------------+
+; Module Name               ; Machine Hostname ; OS Name       ; OS Version ; Processor type ;
++---------------------------+------------------+---------------+------------+----------------+
+; Analysis & Synthesis      ; 68MFSW0EEI5II0Y  ; Windows Vista ; 6.1        ; i686           ;
+; Fitter                    ; 68MFSW0EEI5II0Y  ; Windows Vista ; 6.1        ; i686           ;
+; Assembler                 ; 68MFSW0EEI5II0Y  ; Windows Vista ; 6.1        ; i686           ;
+; TimeQuest Timing Analyzer ; 68MFSW0EEI5II0Y  ; Windows Vista ; 6.1        ; i686           ;
++---------------------------+------------------+---------------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_map --read_settings_files=on --write_settings_files=off MCU8951 -c MCU8951
+quartus_fit --read_settings_files=off --write_settings_files=off MCU8951 -c MCU8951
+quartus_asm --read_settings_files=off --write_settings_files=off MCU8951 -c MCU8951
+quartus_sta MCU8951 -c MCU8951
+
+
+

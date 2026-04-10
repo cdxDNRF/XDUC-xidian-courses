@@ -1,0 +1,798 @@
+-- ============================================
+-- 竞赛管理系统 - 完整建表脚本 + 样例数据（修正版）
+-- 达梦数据库兼容版
+-- ============================================
+
+-- 删除所有表（按依赖关系的逆序）
+DROP TABLE IF EXISTS certificate;
+DROP TABLE IF EXISTS team_score;
+DROP TABLE IF EXISTS final_review;
+DROP TABLE IF EXISTS preliminary_review;
+DROP TABLE IF EXISTS team_instructor;
+DROP TABLE IF EXISTS team_member;
+DROP TABLE IF EXISTS instructor;
+DROP TABLE IF EXISTS expert;
+DROP TABLE IF EXISTS topic_a;
+DROP TABLE IF EXISTS system_user;
+-- 1.1 查询依赖的外键约束
+SELECT '外键约束' AS 依赖类型, 
+       TABLE_NAME AS 依赖对象名, 
+       CONSTRAINT_NAME AS 依赖标识
+FROM ALL_CONSTRAINTS 
+WHERE CONSTRAINT_TYPE = 'R' 
+  AND R_CONSTRAINT_NAME IN (
+      SELECT CONSTRAINT_NAME 
+      FROM ALL_CONSTRAINTS 
+      WHERE TABLE_NAME = 'TEAM' AND CONSTRAINT_TYPE = 'P'
+  );
+-- 解除TRACK_PROBLEM表的外键约束
+ALTER TABLE TRACK_PROBLEM DROP CONSTRAINT CONS134219139;
+
+-- 解除B_TRACK表的外键约束
+ALTER TABLE B_TRACK DROP CONSTRAINT CONS134219137;
+
+-- 解除TEAM_TOPIC表的外键约束
+ALTER TABLE TEAM_TOPIC DROP CONSTRAINT CONS134219148;
+
+-- 解除B_TOPIC表的外键约束
+ALTER TABLE B_TOPIC DROP CONSTRAINT CONS134219145;
+
+DROP TABLE IF EXISTS team;
+
+-- 1. 团队表
+CREATE TABLE team (
+    team_id VARCHAR(8) PRIMARY KEY,
+    team_name VARCHAR(100) NOT NULL,
+    school VARCHAR(100) NOT NULL,
+    contact_person VARCHAR(50) NOT NULL,
+    contact_phone VARCHAR(20) NOT NULL,
+    contact_email VARCHAR(100) NOT NULL,
+    track_type CHAR(1) CHECK (track_type IN ('A', 'B')),
+    topic_a_id VARCHAR(20),
+    topic_b_name VARCHAR(200),
+    create_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT chk_track CHECK (
+        (track_type = 'A' AND topic_a_id IS NOT NULL AND topic_b_name IS NULL) OR
+        (track_type = 'B' AND topic_a_id IS NULL AND topic_b_name IS NOT NULL)
+    )
+);
+
+-- 2. 团队成员表
+CREATE TABLE team_member (
+    member_id INT IDENTITY(1,1) PRIMARY KEY,
+    team_id VARCHAR(8) NOT NULL,
+    name VARCHAR(50) NOT NULL,
+    gender VARCHAR(10) CHECK (gender IN ('男', '女')),
+    phone VARCHAR(20) NOT NULL,
+    university VARCHAR(100) NOT NULL,
+    role VARCHAR(10) CHECK (role IN ('队长', '副队长', '队员')),
+    join_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (team_id) REFERENCES team(team_id) ON DELETE CASCADE
+);
+
+-- 3. A类赛题表
+CREATE TABLE topic_a (
+    topic_id VARCHAR(20) PRIMARY KEY,
+    topic_name VARCHAR(200) NOT NULL,
+    company VARCHAR(100) NOT NULL,
+    description TEXT,
+    year INT NOT NULL,
+    create_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 4. 指导教师表
+CREATE TABLE instructor (
+    instructor_id INT IDENTITY(1,1) PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    university VARCHAR(100) NOT NULL,
+    title VARCHAR(50),
+    create_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 5. 团队-指导教师关系表
+CREATE TABLE team_instructor (
+    team_id VARCHAR(8) NOT NULL,
+    instructor_id INT NOT NULL,
+    PRIMARY KEY (team_id, instructor_id),
+    FOREIGN KEY (team_id) REFERENCES team(team_id) ON DELETE CASCADE,
+    FOREIGN KEY (instructor_id) REFERENCES instructor(instructor_id) ON DELETE CASCADE
+);
+
+-- 6. 评审专家表
+CREATE TABLE expert (
+    expert_id INT IDENTITY(1,1) PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    unit VARCHAR(100) NOT NULL,
+    title VARCHAR(50) NOT NULL,
+    research_area VARCHAR(200),
+    create_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 7. 初赛评审表
+CREATE TABLE preliminary_review (
+    review_id INT IDENTITY(1,1) PRIMARY KEY,
+    team_id VARCHAR(8) NOT NULL,
+    expert_id INT NOT NULL,
+    score DECIMAL(5,2) CHECK (score >= 0 AND score <= 100),
+    review_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    comments TEXT,
+    FOREIGN KEY (team_id) REFERENCES team(team_id) ON DELETE CASCADE,
+    FOREIGN KEY (expert_id) REFERENCES expert(expert_id) ON DELETE CASCADE
+);
+
+-- 8. 决赛评审表
+CREATE TABLE final_review (
+    review_id INT IDENTITY(1,1) PRIMARY KEY,
+    team_id VARCHAR(8) NOT NULL,
+    expert_id INT NOT NULL,
+    score DECIMAL(5,2) CHECK (score >= 0 AND score <= 100),
+    review_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    comments TEXT,
+    FOREIGN KEY (team_id) REFERENCES team(team_id) ON DELETE CASCADE,
+    FOREIGN KEY (expert_id) REFERENCES expert(expert_id) ON DELETE CASCADE
+);
+
+-- 9. 获奖证书表
+CREATE TABLE certificate (
+    certificate_id VARCHAR(20) PRIMARY KEY,
+    region CHAR(1) CHECK (region IN ('W', 'E', 'N', 'M', 'A')),
+    team_id VARCHAR(8) NOT NULL,
+    track_type CHAR(1) CHECK (track_type IN ('A', 'B')),
+    award_level INT CHECK (award_level IN (1, 2, 3)),
+    award_serial_number INT,
+    school VARCHAR(100) NOT NULL,
+    student_names TEXT NOT NULL,
+    student_schools TEXT NOT NULL,
+    instructor_names TEXT NOT NULL,
+    instructor_units TEXT NOT NULL,
+    issue_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (team_id) REFERENCES team(team_id) ON DELETE CASCADE
+);
+
+-- 10. 用户表（用于系统权限管理）
+CREATE TABLE system_user (
+    user_id INT IDENTITY(1,1) PRIMARY KEY,
+    username VARCHAR(50) UNIQUE NOT NULL,
+    password VARCHAR(100) NOT NULL,
+    user_type VARCHAR(20) CHECK (user_type IN ('高级管理员', '普通管理员', '普通用户', '学生用户')),
+    real_name VARCHAR(50),
+    phone VARCHAR(20),
+    email VARCHAR(100),
+    status CHAR(1) DEFAULT '1' CHECK (status IN ('0', '1')),
+    create_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    last_login_time TIMESTAMP
+);
+
+-- 11. 团队成绩汇总表（用于查询优化）
+CREATE TABLE team_score (
+    team_id VARCHAR(8) PRIMARY KEY,
+    track_type CHAR(1),
+    topic_name VARCHAR(200),
+    preliminary_score DECIMAL(5,2),
+    final_score DECIMAL(5,2),
+    award_level INT,
+    update_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (team_id) REFERENCES team(team_id) ON DELETE CASCADE
+);
+
+-- ============================================
+-- 插入样例数据
+-- ============================================
+
+-- 1. 插入A类赛题（企业命题）
+INSERT INTO topic_a (topic_id, topic_name, company, description, year) VALUES
+('A2023001', '基于人工智能的智能客服系统', '阿里巴巴集团', '设计并实现一个基于自然语言处理的智能客服系统，能够自动回答用户问题，提升客户服务效率。', 2023),
+('A2023002', '区块链技术在供应链金融中的应用', '腾讯科技有限公司', '研究区块链技术在供应链金融中的应用，提高交易透明度和安全性。', 2023),
+('A2023003', '5G网络下的边缘计算解决方案', '华为技术有限公司', '开发5G网络环境下的边缘计算解决方案，降低延迟，提高数据处理效率。', 2023),
+('A2023004', '大数据分析在电商推荐系统的应用', '京东集团', '利用大数据分析技术优化电商推荐算法，提高用户购买转化率。', 2023),
+('A2023005', '智慧城市中的物联网安全研究', '百度公司', '研究智慧城市中物联网设备的安全防护机制，保障城市基础设施安全。', 2023),
+('A2023006', '基于机器学习的医疗影像诊断系统', '平安科技', '开发基于深度学习的医疗影像诊断系统，辅助医生进行疾病诊断。', 2023),
+('A2023007', '新能源汽车电池管理系统', '比亚迪股份有限公司', '设计新能源汽车电池管理系统，提高电池使用效率和安全性。', 2023),
+('A2023008', '云计算环境下的数据隐私保护', '金山云', '研究云计算环境下的数据隐私保护技术，确保用户数据安全。', 2023);
+
+-- 2. 插入指导教师
+INSERT INTO instructor (name, phone, university, title) VALUES
+('张明', '13800138001', '清华大学', '教授'),
+('李芳', '13800138002', '北京大学', '教授'),
+('王强', '13800138003', '浙江大学', '副教授'),
+('赵敏', '13800138004', '复旦大学', '教授'),
+('刘伟', '13800138005', '上海交通大学', '副教授'),
+('陈静', '13800138006', '南京大学', '教授'),
+('杨勇', '13800138007', '中国科学技术大学', '副教授'),
+('周婷', '13800138008', '哈尔滨工业大学', '教授'),
+('吴刚', '13800138009', '武汉大学', '副教授'),
+('郑丽', '13800138010', '中山大学', '教授');
+
+-- 3. 插入评审专家
+INSERT INTO expert (name, phone, email, unit, title, research_area) VALUES
+('王志远', '13900139001', 'wangzy@example.com', '中国科学院', '研究员', '人工智能、机器学习'),
+('李建国', '13900139002', 'lijg@example.com', '清华大学', '教授', '计算机科学、数据库'),
+('张海洋', '13900139003', 'zhanghy@example.com', '北京大学', '教授', '网络安全、密码学'),
+('刘婷婷', '13900139004', 'liutt@example.com', '浙江大学', '副教授', '软件工程、云计算'),
+('陈志强', '13900139005', 'chenzq@example.com', '复旦大学', '教授', '大数据分析、数据挖掘'),
+('杨晓明', '13900139006', 'yangxm@example.com', '上海交通大学', '教授', '物联网、嵌入式系统'),
+('赵欣然', '13900139007', 'zhaoxr@example.com', '南京大学', '副教授', '区块链、金融科技'),
+('周伟杰', '13900139008', 'zhouwj@example.com', '中国科学技术大学', '研究员', '高性能计算、并行处理'),
+('吴梦瑶', '13900139009', 'wumy@example.com', '哈尔滨工业大学', '教授', '机器人技术、自动化'),
+('郑天宇', '13900139010', 'zhengty@example.com', '武汉大学', '副教授', '计算机视觉、图像处理');
+
+-- 4. 插入团队（A类赛道和B类赛道）
+-- A类赛道团队
+INSERT INTO team (team_id, team_name, school, contact_person, contact_phone, contact_email, track_type, topic_a_id) VALUES
+('T2023001', '清华智创队', '清华大学', '张三', '13800138101', 'tsinghua@example.com', 'A', 'A2023001'),
+('T2023002', '北大未名队', '北京大学', '李四', '13800138102', 'pku@example.com', 'A', 'A2023002'),
+('T2023003', '浙大求是队', '浙江大学', '王五', '13800138103', 'zju@example.com', 'A', 'A2023003'),
+('T2023004', '复旦星空队', '复旦大学', '赵六', '13800138104', 'fudan@example.com', 'A', 'A2023004'),
+('T2023005', '交大致远队', '上海交通大学', '钱七', '13800138105', 'sjtu@example.com', 'A', 'A2023005'),
+('T2023006', '南大天健队', '南京大学', '孙八', '13800138106', 'nju@example.com', 'A', 'A2023006'),
+('T2023007', '中科大量子队', '中国科学技术大学', '周九', '13800138107', 'ustc@example.com', 'A', 'A2023007'),
+('T2023008', '哈工大航天队', '哈尔滨工业大学', '吴十', '13800138108', 'hit@example.com', 'A', 'A2023008');
+
+-- B类赛道团队
+INSERT INTO team (team_id, team_name, school, contact_person, contact_phone, contact_email, track_type, topic_b_name) VALUES
+('T2023009', '武大珞珈队', '武汉大学', '郑一', '13800138109', 'whu@example.com', 'B', '基于AR技术的文化旅游导览平台'),
+('T2023010', '中大博学队', '中山大学', '冯二', '13800138110', 'sysu@example.com', 'B', '智能农业物联网监控系统'),
+('T2023011', '川大华西队', '四川大学', '陈三', '13800138111', 'scu@example.com', 'B', '老年人健康监测智能手环'),
+('T2023012', '天大北洋队', '天津大学', '褚四', '13800138112', 'tju@example.com', 'B', '校园垃圾分类智能回收系统'),
+('T2023013', '南开公能队', '南开大学', '卫五', '13800138113', 'nankai@example.com', 'B', '在线教育智能互动平台'),
+('T2023014', '西交大创新队', '西安交通大学', '蒋六', '13800138114', 'xjtu@example.com', 'B', '智能停车位预约管理系统'),
+('T2023015', '华科启明队', '华中科技大学', '沈七', '13800138115', 'hust@example.com', 'B', '基于区块链的学历认证系统'),
+('T2023016', '吉大白山队', '吉林大学', '韩八', '13800138116', 'jlu@example.com', 'B', '大学生心理健康监测APP');
+
+-- 5. 插入团队成员
+-- 团队T2023001成员（5人）
+INSERT INTO team_member (team_id, name, gender, phone, university, role) VALUES
+('T2023001', '张三', '男', '13800138201', '清华大学', '队长'),
+('T2023001', '李丽', '女', '13800138202', '清华大学', '副队长'),
+('T2023001', '王刚', '男', '13800138203', '清华大学', '队员'),
+('T2023001', '赵敏', '女', '13800138204', '清华大学', '队员'),
+('T2023001', '刘涛', '男', '13800138205', '清华大学', '队员');
+
+-- 团队T2023002成员（4人）
+INSERT INTO team_member (team_id, name, gender, phone, university, role) VALUES
+('T2023002', '李四', '男', '13800138206', '北京大学', '队长'),
+('T2023002', '王芳', '女', '13800138207', '北京大学', '副队长'),
+('T2023002', '张伟', '男', '13800138208', '北京大学', '队员'),
+('T2023002', '陈静', '女', '13800138209', '北京大学', '队员');
+
+-- 团队T2023003成员（5人）
+INSERT INTO team_member (team_id, name, gender, phone, university, role) VALUES
+('T2023003', '王五', '男', '13800138210', '浙江大学', '队长'),
+('T2023003', '孙丽', '女', '13800138211', '浙江大学', '副队长'),
+('T2023003', '周涛', '男', '13800138212', '浙江大学', '队员'),
+('T2023003', '吴敏', '女', '13800138213', '浙江大学', '队员'),
+('T2023003', '郑强', '男', '13800138214', '浙江大学', '队员');
+
+-- 团队T2023004成员（3人）
+INSERT INTO team_member (team_id, name, gender, phone, university, role) VALUES
+('T2023004', '赵六', '男', '13800138215', '复旦大学', '队长'),
+('T2023004', '钱芳', '女', '13800138216', '复旦大学', '队员'),
+('T2023004', '孙伟', '男', '13800138217', '复旦大学', '队员');
+
+-- 团队T2023009成员（5人）
+INSERT INTO team_member (team_id, name, gender, phone, university, role) VALUES
+('T2023009', '郑一', '男', '13800138218', '武汉大学', '队长'),
+('T2023009', '冯丽', '女', '13800138219', '武汉大学', '副队长'),
+('T2023009', '陈刚', '男', '13800138220', '武汉大学', '队员'),
+('T2023009', '褚芳', '女', '13800138221', '武汉大学', '队员'),
+('T2023009', '卫涛', '男', '13800138222', '武汉大学', '队员');
+
+-- 团队T2023010成员（4人）
+INSERT INTO team_member (team_id, name, gender, phone, university, role) VALUES
+('T2023010', '冯二', '男', '13800138223', '中山大学', '队长'),
+('T2023010', '陈敏', '女', '13800138224', '中山大学', '副队长'),
+('T2023010', '褚伟', '男', '13800138225', '中山大学', '队员'),
+('T2023010', '卫静', '女', '13800138226', '中山大学', '队员');
+
+-- 6. 插入团队-指导教师关系
+INSERT INTO team_instructor (team_id, instructor_id) VALUES
+('T2023001', 1), ('T2023001', 2),  -- 团队1有2名指导教师
+('T2023002', 3),                    -- 团队2有1名指导教师
+('T2023003', 4), ('T2023003', 5),  -- 团队3有2名指导教师
+('T2023004', 6),                    -- 团队4有1名指导教师
+('T2023005', 7),                    -- 团队5有1名指导教师
+('T2023006', 8),                    -- 团队6有1名指导教师
+('T2023007', 9), ('T2023007', 10), -- 团队7有2名指导教师
+('T2023008', 1),                    -- 团队8有1名指导教师
+('T2023009', 2), ('T2023009', 3),  -- 团队9有2名指导教师
+('T2023010', 4),                    -- 团队10有1名指导教师
+('T2023011', 5),                    -- 团队11有1名指导教师
+('T2023012', 6),                    -- 团队12有1名指导教师
+('T2023013', 7), ('T2023013', 8),  -- 团队13有2名指导教师
+('T2023014', 9),                    -- 团队14有1名指导教师
+('T2023015', 10),                   -- 团队15有1名指导教师
+('T2023016', 1);                    -- 团队16有1名指导教师
+
+-- 7. 插入系统用户
+-- 密码都是123456的MD5值：e10adc3949ba59abbe56e057f20f883e
+INSERT INTO system_user (username, password, user_type, real_name, phone, email, status) VALUES
+('superadmin', 'e10adc3949ba59abbe56e057f20f883e', '高级管理员', '系统管理员', '13800138888', 'admin@example.com', '1'),
+('admin1', 'e10adc3949ba59abbe56e057f20f883e', '普通管理员', '李管理员', '13800138889', 'admin1@example.com', '1'),
+('admin2', 'e10adc3949ba59abbe56e057f20f883e', '普通管理员', '王管理员', '13800138890', 'admin2@example.com', '1'),
+('user1', 'e10adc3949ba59abbe56e057f20f883e', '普通用户', '张普通', '13800138891', 'user1@example.com', '1'),
+('user2', 'e10adc3949ba59abbe56e057f20f883e', '普通用户', '李普通', '13800138892', 'user2@example.com', '1'),
+('student1', 'e10adc3949ba59abbe56e057f20f883e', '学生用户', '王学生', '13800138893', 'student1@example.com', '1'),
+('student2', 'e10adc3949ba59abbe56e057f20f883e', '学生用户', '赵学生', '13800138894', 'student2@example.com', '1'),
+('student3', 'e10adc3949ba59abbe56e057f20f883e', '学生用户', '钱学生', '13800138895', 'student3@example.com', '1');
+
+-- 8. 插入初赛评审记录（每个团队3位专家评审）
+-- 团队T2023001初赛评审
+INSERT INTO preliminary_review (team_id, expert_id, score, comments) VALUES
+('T2023001', 1, 88.5, '方案设计合理，技术路线清晰'),
+('T2023001', 2, 92.0, '创新性较强，具有应用价值'),
+('T2023001', 3, 90.5, '实现效果良好，文档齐全');
+
+-- 团队T2023002初赛评审
+INSERT INTO preliminary_review (team_id, expert_id, score, comments) VALUES
+('T2023002', 2, 85.0, '技术方案可行，但创新性一般'),
+('T2023002', 3, 82.5, '实现效果尚可，有待完善'),
+('T2023002', 4, 84.0, '文档规范，技术路线清晰');
+
+-- 团队T2023003初赛评审
+INSERT INTO preliminary_review (team_id, expert_id, score, comments) VALUES
+('T2023003', 3, 91.0, '技术先进，应用前景好'),
+('T2023003', 4, 93.5, '创新性强，实现效果好'),
+('T2023003', 5, 92.0, '团队配合默契，答辩表现优秀');
+
+-- 团队T2023004初赛评审
+INSERT INTO preliminary_review (team_id, expert_id, score, comments) VALUES
+('T2023004', 4, 78.5, '方案基本可行，但深度不足'),
+('T2023004', 5, 80.0, '技术实现有待加强'),
+('T2023004', 6, 79.0, '文档完整，但创新性一般');
+
+-- 团队T2023009初赛评审
+INSERT INTO preliminary_review (team_id, expert_id, score, comments) VALUES
+('T2023009', 5, 87.0, '创业方案可行，市场前景好'),
+('T2023009', 6, 89.5, '团队构成合理，商业计划完整'),
+('T2023009', 7, 88.0, '创新性强，具有社会价值');
+
+-- 团队T2023010初赛评审
+INSERT INTO preliminary_review (team_id, expert_id, score, comments) VALUES
+('T2023010', 6, 82.0, '方案设计合理，但实施难度大'),
+('T2023010', 7, 84.5, '具有一定的创新性'),
+('T2023010', 8, 83.0, '市场分析透彻，但技术实现有待验证');
+
+-- 9. 插入决赛评审记录（晋级团队有5位专家评审）
+-- 团队T2023001决赛评审
+INSERT INTO final_review (team_id, expert_id, score, comments) VALUES
+('T2023001', 1, 92.0, '决赛表现优秀，技术实现完整'),
+('T2023001', 2, 94.5, '创新性强，答辩表现突出'),
+('T2023001', 3, 93.0, '应用价值高，市场前景好'),
+('T2023001', 4, 91.5, '团队配合默契，文档齐全'),
+('T2023001', 5, 93.5, '技术先进，实现效果好');
+
+-- 团队T2023003决赛评审
+INSERT INTO final_review (team_id, expert_id, score, comments) VALUES
+('T2023003', 3, 90.5, '技术方案先进，但细节有待完善'),
+('T2023003', 4, 92.0, '创新性较强，应用场景明确'),
+('T2023003', 5, 91.0, '实现效果良好，团队表现优秀'),
+('T2023003', 6, 89.5, '文档规范，技术路线清晰'),
+('T2023003', 7, 90.0, '具有较好的推广价值');
+
+-- 团队T2023009决赛评审
+INSERT INTO final_review (team_id, expert_id, score, comments) VALUES
+('T2023009', 5, 88.0, '创业计划可行，市场分析透彻'),
+('T2023009', 6, 90.5, '团队构成合理，执行力强'),
+('T2023009', 7, 89.0, '创新性强，具有社会价值'),
+('T2023009', 8, 87.5, '商业模式清晰，但风险控制需加强'),
+('T2023009', 9, 88.5, '答辩表现优秀，回答问题准确');
+
+-- 10. 插入获奖证书
+-- 一等奖：团队T2023001
+INSERT INTO certificate (certificate_id, region, team_id, track_type, award_level, award_serial_number, school, student_names, student_schools, instructor_names, instructor_units) VALUES
+('WT2023001A1001', 'W', 'T2023001', 'A', 1, 1, '清华大学', '张三,李丽,王刚,赵敏,刘涛', '清华大学,清华大学,清华大学,清华大学,清华大学', '张明,李芳', '清华大学,北京大学');
+
+-- 二等奖：团队T2023003
+INSERT INTO certificate (certificate_id, region, team_id, track_type, award_level, award_serial_number, school, student_names, student_schools, instructor_names, instructor_units) VALUES
+('WT2023003A2001', 'W', 'T2023003', 'A', 2, 1, '浙江大学', '王五,孙丽,周涛,吴敏,郑强', '浙江大学,浙江大学,浙江大学,浙江大学,浙江大学', '赵敏,刘伟', '复旦大学,上海交通大学');
+
+-- 二等奖：团队T2023009
+INSERT INTO certificate (certificate_id, region, team_id, track_type, award_level, award_serial_number, school, student_names, student_schools, instructor_names, instructor_units) VALUES
+('WT2023009B2001', 'W', 'T2023009', 'B', 2, 1, '武汉大学', '郑一,冯丽,陈刚,褚芳,卫涛', '武汉大学,武汉大学,武汉大学,武汉大学,武汉大学', '李芳,王强', '北京大学,浙江大学');
+
+-- 三等奖：团队T2023002
+INSERT INTO certificate (certificate_id, region, team_id, track_type, award_level, award_serial_number, school, student_names, student_schools, instructor_names, instructor_units) VALUES
+('WT2023002A3001', 'W', 'T2023002', 'A', 3, 1, '北京大学', '李四,王芳,张伟,陈静', '北京大学,北京大学,北京大学,北京大学', '王强', '浙江大学');
+
+-- 三等奖：团队T2023010
+INSERT INTO certificate (certificate_id, region, team_id, track_type, award_level, award_serial_number, school, student_names, student_schools, instructor_names, instructor_units) VALUES
+('WT2023010B3001', 'W', 'T2023010', 'B', 3, 1, '中山大学', '冯二,陈敏,褚伟,卫静', '中山大学,中山大学,中山大学,中山大学', '赵敏', '复旦大学');
+
+-- 11. 插入团队成绩汇总表（自动计算的结果）
+-- 团队T2023001成绩（初赛平均90.33，决赛去掉最高最低后平均92.67）
+INSERT INTO team_score (team_id, track_type, topic_name, preliminary_score, final_score, award_level) VALUES
+('T2023001', 'A', '基于人工智能的智能客服系统', 90.33, 92.67, 1);
+
+-- 团队T2023002成绩（初赛平均83.83）
+INSERT INTO team_score (team_id, track_type, topic_name, preliminary_score, final_score, award_level) VALUES
+('T2023002', 'A', '区块链技术在供应链金融中的应用', 83.83, NULL, 3);
+
+-- 团队T2023003成绩（初赛平均92.17，决赛去掉最高最低后平均90.83）
+INSERT INTO team_score (team_id, track_type, topic_name, preliminary_score, final_score, award_level) VALUES
+('T2023003', 'A', '5G网络下的边缘计算解决方案', 92.17, 90.83, 2);
+
+-- 团队T2023004成绩（初赛平均79.17）
+INSERT INTO team_score (team_id, track_type, topic_name, preliminary_score, final_score, award_level) VALUES
+('T2023004', 'A', '大数据分析在电商推荐系统的应用', 79.17, NULL, NULL);
+
+-- 团队T2023009成绩（初赛平均88.17，决赛去掉最高最低后平均88.67）
+INSERT INTO team_score (team_id, track_type, topic_name, preliminary_score, final_score, award_level) VALUES
+('T2023009', 'B', '基于AR技术的文化旅游导览平台', 88.17, 88.67, 2);
+
+-- 团队T2023010成绩（初赛平均83.17）
+INSERT INTO team_score (team_id, track_type, topic_name, preliminary_score, final_score, award_level) VALUES
+('T2023010', 'B', '智能农业物联网监控系统', 83.17, NULL, 3);
+
+-- ============================================
+-- 创建索引以提高查询性能
+-- ============================================
+CREATE INDEX idx_team_track ON team(track_type);
+CREATE INDEX idx_team_school ON team(school);
+CREATE INDEX idx_member_team ON team_member(team_id);
+CREATE INDEX idx_member_university ON team_member(university);
+CREATE INDEX idx_review_team ON preliminary_review(team_id);
+CREATE INDEX idx_review_expert ON preliminary_review(expert_id);
+CREATE INDEX idx_final_team ON final_review(team_id);
+CREATE INDEX idx_certificate_team ON certificate(team_id);
+CREATE INDEX idx_user_type ON system_user(user_type);
+
+-- ============================================
+-- 创建视图简化查询（达梦数据库兼容版）
+-- ============================================
+
+-- 视图1: 团队详细信息视图（简化版）
+CREATE OR REPLACE VIEW v_team_detail AS
+SELECT 
+    t.team_id,
+    t.team_name,
+    t.school,
+    t.track_type,
+    CASE 
+        WHEN t.track_type = 'A' THEN ta.topic_name
+        ELSE t.topic_b_name
+    END AS topic_name,
+    CASE 
+        WHEN t.track_type = 'A' THEN ta.company
+        ELSE '自命题'
+    END AS proposer,
+    (SELECT LISTAGG(name, ',') FROM team_member tm WHERE tm.team_id = t.team_id) AS member_names,
+    (SELECT LISTAGG(i.name, ',') FROM team_instructor ti 
+     JOIN instructor i ON ti.instructor_id = i.instructor_id 
+     WHERE ti.team_id = t.team_id) AS instructor_names
+FROM team t
+LEFT JOIN topic_a ta ON t.topic_a_id = ta.topic_id;
+
+-- 视图2: 团队最终得分视图（简化版）
+CREATE OR REPLACE VIEW v_team_final_score AS
+SELECT 
+    t.team_id,
+    t.team_name,
+    CASE 
+        WHEN t.track_type = 'A' THEN ta.topic_name
+        ELSE t.topic_b_name
+    END AS topic_name,
+    ts.final_score AS team_final_score,
+    ts.award_level
+FROM team t
+LEFT JOIN topic_a ta ON t.topic_a_id = ta.topic_id
+LEFT JOIN team_score ts ON t.team_id = ts.team_id
+WHERE ts.final_score IS NOT NULL;
+
+-- 视图3: 获奖团队详情视图（修正版，不包含复杂的子查询）
+CREATE OR REPLACE VIEW v_award_team_detail AS
+SELECT 
+    c.certificate_id,
+    c.team_id,
+    c.track_type,
+    c.award_level,
+    CASE 
+        WHEN c.award_level = 1 THEN '一等奖'
+        WHEN c.award_level = 2 THEN '二等奖'
+        WHEN c.award_level = 3 THEN '三等奖'
+        ELSE '未知'
+    END AS award_name,
+    t.team_name,
+    CASE 
+        WHEN c.track_type = 'A' THEN ta.topic_name
+        ELSE t.topic_b_name
+    END AS topic_name,
+    c.school,
+    c.student_names,
+    c.instructor_names,
+    c.instructor_units,
+    c.issue_time
+FROM certificate c
+JOIN team t ON c.team_id = t.team_id
+LEFT JOIN topic_a ta ON t.topic_a_id = ta.topic_id;
+
+-- ============================================
+-- 创建触发器（简化版）
+-- ============================================
+
+-- 触发器1: 确保每个团队最多5名成员
+CREATE OR REPLACE TRIGGER trg_check_team_member_count
+BEFORE INSERT ON team_member
+FOR EACH ROW
+DECLARE
+    member_count INT;
+BEGIN
+    SELECT COUNT(*) INTO member_count 
+    FROM team_member 
+    WHERE team_id = :NEW.team_id;
+    
+    IF member_count >= 5 THEN
+        RAISE_APPLICATION_ERROR(-20001, '每个团队最多只能有5名成员');
+    END IF;
+END;
+/
+
+-- 触发器2: 确保每个团队最多2名指导教师
+CREATE OR REPLACE TRIGGER trg_check_instructor_count
+BEFORE INSERT ON team_instructor
+FOR EACH ROW
+DECLARE
+    instructor_count INT;
+BEGIN
+    SELECT COUNT(*) INTO instructor_count 
+    FROM team_instructor 
+    WHERE team_id = :NEW.team_id;
+    
+    IF instructor_count >= 2 THEN
+        RAISE_APPLICATION_ERROR(-20002, '每个团队最多只能有2名指导教师');
+    END IF;
+END;
+/
+
+-- ============================================
+-- 提交事务
+-- ============================================
+COMMIT;
+
+-- ============================================
+-- 数据验证查询（修正版）
+-- ============================================
+SELECT '✅ 数据库创建完成！' AS 状态 FROM dual;
+
+SELECT '团队数量: ' || COUNT(*) AS 统计信息 FROM team
+UNION ALL
+SELECT '团队成员数量: ' || COUNT(*) FROM team_member
+UNION ALL
+SELECT '指导教师数量: ' || COUNT(*) FROM instructor
+UNION ALL
+SELECT 'A类赛题数量: ' || COUNT(*) FROM topic_a
+UNION ALL
+SELECT '评审专家数量: ' || COUNT(*) FROM expert
+UNION ALL
+SELECT '系统用户数量: ' || COUNT(*) FROM system_user
+UNION ALL
+SELECT '获奖证书数量: ' || COUNT(*) FROM certificate;
+
+-- 查看获奖团队信息（修正版查询）
+SELECT '🏆 获奖团队列表:' AS 标题 FROM dual;
+SELECT 
+    ROWNUM AS 序号,
+    CASE a.track_type WHEN 'A' THEN 'A类' ELSE 'B类' END AS 赛道类型,
+    a.award_name AS 奖项,
+    a.team_id AS 团队编号,
+    a.team_name AS 团队名称,
+    a.topic_name AS 赛题名称,
+    a.school AS 所属院校
+FROM (
+    SELECT * FROM v_award_team_detail 
+    ORDER BY award_level, team_id
+) a;
+
+-- 查看用户信息
+SELECT '👤 系统用户列表:' AS 标题 FROM dual;
+SELECT 
+    user_id AS 用户ID,
+    username AS 用户名,
+    user_type AS 用户类型,
+    real_name AS 真实姓名,
+    CASE status WHEN '1' THEN '启用' ELSE '禁用' END AS 状态
+FROM system_user
+ORDER BY user_type, user_id;
+
+-- 查看团队成绩排名（修正版）
+SELECT '📊 团队成绩排名:' AS 标题 FROM dual;
+SELECT 
+    ROWNUM AS 排名,
+    team_id AS 团队编号,
+    team_name AS 团队名称,
+    topic_name AS 赛题名称,
+    preliminary_score AS 初赛得分,
+    final_score AS 决赛得分,
+    CASE 
+        WHEN final_score IS NOT NULL THEN final_score
+        ELSE preliminary_score
+    END AS 最终得分,
+    CASE award_level
+        WHEN 1 THEN '一等奖'
+        WHEN 2 THEN '二等奖'
+        WHEN 3 THEN '三等奖'
+        ELSE '未获奖'
+    END AS 获奖等级
+FROM (
+    SELECT 
+        t.team_id,
+        t.team_name,
+        CASE 
+            WHEN t.track_type = 'A' THEN ta.topic_name
+            ELSE t.topic_b_name
+        END AS topic_name,
+        ts.preliminary_score,
+        ts.final_score,
+        ts.award_level
+    FROM team t
+    LEFT JOIN topic_a ta ON t.topic_a_id = ta.topic_id
+    LEFT JOIN team_score ts ON t.team_id = ts.team_id
+    WHERE ts.preliminary_score IS NOT NULL OR ts.final_score IS NOT NULL
+    ORDER BY COALESCE(ts.final_score, ts.preliminary_score, 0) DESC
+) ranked_teams;
+
+-- 查看A类赛题被选情况
+SELECT '🎯 A类赛题选择情况:' AS 标题 FROM dual;
+SELECT 
+    ta.topic_id AS 赛题编号,
+    ta.topic_name AS 赛题名称,
+    ta.company AS 出题企业,
+    COUNT(t.team_id) AS 选择团队数,
+    LISTAGG(t.team_name, ', ') AS 选择团队
+FROM topic_a ta
+LEFT JOIN team t ON ta.topic_id = t.topic_a_id
+GROUP BY ta.topic_id, ta.topic_name, ta.company
+ORDER BY ta.topic_id;
+
+-- 查看团队成员角色分布
+SELECT '👥 团队成员角色分布:' AS 标题 FROM dual;
+SELECT 
+    role AS 角色,
+    COUNT(*) AS 人数,
+    ROUND(COUNT(*) * 100.0 / (SELECT COUNT(*) FROM team_member), 2) AS 百分比
+FROM team_member
+GROUP BY role
+ORDER BY 
+    CASE role
+        WHEN '队长' THEN 1
+        WHEN '副队长' THEN 2
+        ELSE 3
+    END;
+
+-- 查看各学校参赛情况（修正版，明确指定表别名）
+SELECT '🏫 各学校参赛情况:' AS 标题 FROM dual;
+SELECT 
+    t.school AS 学校,
+    COUNT(*) AS 参赛团队数,
+    SUM(CASE WHEN t.track_type = 'A' THEN 1 ELSE 0 END) AS A类团队,
+    SUM(CASE WHEN t.track_type = 'B' THEN 1 ELSE 0 END) AS B类团队,
+    COUNT(DISTINCT CASE WHEN c.team_id IS NOT NULL THEN c.team_id END) AS 获奖团队数
+FROM team t
+LEFT JOIN certificate c ON t.team_id = c.team_id
+GROUP BY t.school
+ORDER BY 参赛团队数 DESC;
+
+-- ============================================
+-- 数据库对象统计（达梦数据库兼容版）
+-- ============================================
+SELECT '📋 数据库对象统计:' AS 标题 FROM dual;
+
+-- 使用达梦数据库的系统表查询表数量
+SELECT '表' AS 对象类型, COUNT(*) AS 数量 FROM USER_TABLES
+UNION ALL
+SELECT '视图', COUNT(*) FROM USER_VIEWS
+UNION ALL
+SELECT '索引', COUNT(*) FROM USER_INDEXES WHERE TABLE_NAME NOT LIKE 'SYS%'
+UNION ALL
+SELECT '触发器', COUNT(*) FROM USER_TRIGGERS;
+
+-- 查看触发器信息（达梦数据库兼容版）
+SELECT '🔧 触发器信息:' AS 标题 FROM dual;
+
+-- 在达梦数据库中，使用USER_OBJECTS表查询触发器信息
+SELECT 
+    OBJECT_NAME AS 触发器名称,
+    OBJECT_TYPE AS 对象类型,
+    STATUS AS 状态,
+    CREATED AS 创建时间
+FROM USER_OBJECTS
+WHERE OBJECT_TYPE = 'TRIGGER'
+ORDER BY OBJECT_NAME;
+
+-- 查看索引信息（达梦数据库兼容版）
+SELECT '🔍 索引信息:' AS 标题 FROM dual;
+SELECT 
+    TABLE_NAME AS 表名,
+    INDEX_NAME AS 索引名,
+    INDEX_TYPE AS 索引类型,
+    UNIQUENESS AS 唯一性
+FROM USER_INDEXES
+WHERE TABLE_NAME NOT LIKE 'SYS%' AND TABLE_NAME NOT LIKE 'BIN$%'
+ORDER BY TABLE_NAME, INDEX_NAME;
+
+-- 查看数据完整性检查
+SELECT '🔍 数据完整性检查:' AS 标题 FROM dual;
+SELECT 
+    '团队成员平均人数: ' || ROUND(AVG(member_count), 2) AS 检查结果
+FROM (
+    SELECT team_id, COUNT(*) as member_count 
+    FROM team_member 
+    GROUP BY team_id
+) member_counts
+UNION ALL
+SELECT 
+    '有指导教师的团队比例: ' || 
+    ROUND(COUNT(DISTINCT team_id) * 100.0 / (SELECT COUNT(*) FROM team), 2) || '%'
+FROM team_instructor
+UNION ALL
+SELECT 
+    '有初赛评审的团队比例: ' || 
+    ROUND(COUNT(DISTINCT team_id) * 100.0 / (SELECT COUNT(*) FROM team), 2) || '%'
+FROM preliminary_review;
+
+-- 查看视图数据示例
+SELECT '👁️ 视图数据示例:' AS 标题 FROM dual;
+SELECT '团队详细信息视图前5条:' AS 视图名称 FROM dual
+UNION ALL
+SELECT '----------------------------------------' FROM dual;
+SELECT * FROM v_team_detail WHERE ROWNUM <= 5;
+
+SELECT '团队最终得分视图:' AS 视图名称 FROM dual
+UNION ALL
+SELECT '----------------------------------------' FROM dual;
+SELECT * FROM v_team_final_score;
+
+SELECT '获奖团队详情视图:' AS 视图名称 FROM dual
+UNION ALL
+SELECT '----------------------------------------' FROM dual;
+SELECT certificate_id, team_id, award_name, team_name, topic_name, school FROM v_award_team_detail;
+
+-- ============================================
+-- 完成提示
+-- ============================================
+SELECT '✨ 所有脚本执行完成！' AS 完成信息 FROM dual;
+SELECT '📊 数据统计汇总:' AS 汇总信息 FROM dual;
+SELECT 
+    '总记录数: ' || 
+    (SELECT COUNT(*) FROM team) + 
+    (SELECT COUNT(*) FROM team_member) + 
+    (SELECT COUNT(*) FROM instructor) + 
+    (SELECT COUNT(*) FROM expert) + 
+    (SELECT COUNT(*) FROM system_user) + 
+    (SELECT COUNT(*) FROM preliminary_review) + 
+    (SELECT COUNT(*) FROM final_review) + 
+    (SELECT COUNT(*) FROM certificate) + 
+    (SELECT COUNT(*) FROM team_score) AS 总记录数
+FROM dual;
+
+-- ============================================
+-- 查看关键数据统计
+-- ============================================
+SELECT '📈 关键数据统计:' AS 标题 FROM dual;
+
+SELECT 
+    '团队总数: ' || COUNT(*) AS 统计项,
+    '其中A类: ' || SUM(CASE WHEN track_type = 'A' THEN 1 ELSE 0 END) || 
+    ', B类: ' || SUM(CASE WHEN track_type = 'B' THEN 1 ELSE 0 END) AS 详细说明
+FROM team
+UNION ALL
+SELECT 
+    '团队成员总数: ' || COUNT(*) AS 统计项,
+    '平均每个团队: ' || ROUND(COUNT(*) * 1.0 / (SELECT COUNT(*) FROM team), 2) || '人' AS 详细说明
+FROM team_member
+UNION ALL
+SELECT 
+    '评审总数: ' || (SELECT COUNT(*) FROM preliminary_review) + 
+    (SELECT COUNT(*) FROM final_review) AS 统计项,
+    '初赛: ' || (SELECT COUNT(*) FROM preliminary_review) || 
+    ', 决赛: ' || (SELECT COUNT(*) FROM final_review) AS 详细说明
+FROM dual
+UNION ALL
+SELECT 
+    '获奖团队数: ' || COUNT(DISTINCT team_id) AS 统计项,
+    '一等奖: ' || SUM(CASE WHEN award_level = 1 THEN 1 ELSE 0 END) || 
+    ', 二等奖: ' || SUM(CASE WHEN award_level = 2 THEN 1 ELSE 0 END) || 
+    ', 三等奖: ' || SUM(CASE WHEN award_level = 3 THEN 1 ELSE 0 END) AS 详细说明
+FROM certificate;

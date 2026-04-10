@@ -1,0 +1,60 @@
+ -- Copyright (C) 1991-2004 Altera Corporation
+ -- Any  megafunction  design,  and related netlist (encrypted  or  decrypted),
+ -- support information,  device programming or simulation file,  and any other
+ -- associated  documentation or information  provided by  Altera  or a partner
+ -- under  Altera's   Megafunction   Partnership   Program  may  be  used  only
+ -- to program  PLD  devices (but not masked  PLD  devices) from  Altera.   Any
+ -- other  use  of such  megafunction  design,  netlist,  support  information,
+ -- device programming or simulation file,  or any other  related documentation
+ -- or information  is prohibited  for  any  other purpose,  including, but not
+ -- limited to  modification,  reverse engineering,  de-compiling, or use  with
+ -- any other  silicon devices,  unless such use is  explicitly  licensed under
+ -- a separate agreement with  Altera  or a megafunction partner.  Title to the
+ -- intellectual property,  including patents,  copyrights,  trademarks,  trade
+ -- secrets,  or maskworks,  embodied in any such megafunction design, netlist,
+ -- support  information,  device programming or simulation file,  or any other
+ -- related documentation or information provided by  Altera  or a megafunction
+ -- partner, remains with Altera, the megafunction partner, or their respective
+ -- licensors. No other licenses, including any licenses needed under any third
+ -- party's intellectual property, are provided herein.
+
+ -- VERSION "Version 4.1 Build 181 06/29/2004 SJ Full Version"
+ -- DATE "12/10/2004 08:11:32"
+
+Conversion results for 2lpm_rom
++-----------------------+----------------------+
+| MAX+PLUS II node name | Quartus II node name |
++-----------------------+----------------------+
+| |A0                   | A[0]                 |
+| |A1                   | A[1]                 |
+| |A2                   | A[2]                 |
+| |A3                   | A[3]                 |
+| |A4                   | A[4]                 |
+| |A5                   | A[5]                 |
+| |Q0                   | Q[0]                 |
+| |Q1                   | Q[1]                 |
+| |Q2                   | Q[2]                 |
+| |Q3                   | Q[3]                 |
+| |Q4                   | Q[4]                 |
+| |Q5                   | Q[5]                 |
+| |Q6                   | Q[6]                 |
+| |Q7                   | Q[7]                 |
+| |Q8                   | Q[8]                 |
+| |Q9                   | Q[9]                 |
+| |Q10                  | Q[10]                |
+| |Q11                  | Q[11]                |
+| |Q12                  | Q[12]                |
+| |Q13                  | Q[13]                |
+| |Q14                  | Q[14]                |
+| |Q15                  | Q[15]                |
+| |Q16                  | Q[16]                |
+| |Q17                  | Q[17]                |
+| |Q18                  | Q[18]                |
+| |Q19                  | Q[19]                |
+| |Q20                  | Q[20]                |
+| |Q21                  | Q[21]                |
+| |Q22                  | Q[22]                |
+| |Q23                  | Q[23]                |
++-----------------------+----------------------+
+
+

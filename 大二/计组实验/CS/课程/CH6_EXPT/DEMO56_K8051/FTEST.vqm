@@ -1,0 +1,1839 @@
+// Copyright (C) 1991-2005 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus II"
+// VERSION "Version 5.1 Build 176 10/26/2005 Service Pack 0.15 SJ Full Version"
+
+// DATE "12/01/2008 03:44:36"
+
+module 	FTEST (
+	DC,
+	BCLK,
+	TCLK,
+	CLR,
+	CL,
+	SPUL,
+	SEL,
+	RST,
+	
+	START,
+	EEND,
+	DATA);
+output 	START;
+input 	BCLK;
+input 	TCLK;
+input 	CLR;
+input 	CL;
+input 	DC;
+input 	SPUL;
+input 	RST;
+input 	[2:0] SEL;
+output 	EEND;
+output 	[7:0] DATA;
+wire \etester:inst|TSQ[31] ;
+wire \etester:inst|DATA[7]~644 ;
+wire \etester:inst|DATA[7]~645 ;
+wire \etester:inst|TSQ[22] ;
+wire \etester:inst|TSQ[30] ;
+wire \etester:inst|DATA[6]~649 ;
+wire \etester:inst|TSQ[6] ;
+wire \etester:inst|DATA[6]~650 ;
+wire \etester:inst|DATA[6]~651 ;
+wire \etester:inst|TSQ[21] ;
+wire \etester:inst|TSQ[29] ;
+wire \etester:inst|DATA[5]~654 ;
+wire \etester:inst|TSQ[5] ;
+wire \etester:inst|DATA[5]~655 ;
+wire \etester:inst|BZQ[28] ;
+wire \etester:inst|TSQ[19] ;
+wire \etester:inst|DATA[3]~664 ;
+wire \etester:inst|TSQ[3] ;
+wire \etester:inst|DATA[3]~665 ;
+wire \etester:inst|TSQ[10] ;
+wire \etester:inst|TSQ[26] ;
+wire \etester:inst|DATA[2]~669 ;
+wire \etester:inst|DATA[2]~670 ;
+wire \etester:inst|TSQ[24] ;
+wire \etester:inst|DATA[0]~679 ;
+wire \etester:inst|Q1 ;
+wire \etester:inst|CLK2 ;
+wire \etester:inst|BZQ[28]~344 ;
+wire \etester:inst|TSQ[3]~294 ;
+wire \etester:inst|TSQ[5]~298 ;
+wire \etester:inst|TSQ[6]~300 ;
+wire \etester:inst|TSQ[10]~308 ;
+wire \etester:inst|TSQ[19]~326 ;
+wire \etester:inst|TSQ[21]~330 ;
+wire \etester:inst|TSQ[22]~332 ;
+wire \etester:inst|TSQ[24]~336 ;
+wire \etester:inst|TSQ[26]~340 ;
+wire \etester:inst|TSQ[28]~345 ;
+wire \etester:inst|TSQ[29]~347 ;
+wire \etester:inst|TSQ[29]~346 ;
+wire \etester:inst|TSQ[30]~349 ;
+wire \etester:inst|TSQ[30]~348 ;
+wire \etester:inst|TSQ[31]~350 ;
+wire \etester:inst|MA~19 ;
+wire \BCLK~clkctrl ;
+wire \etester:inst|CLK2~clkctrl ;
+wire \etester:inst|Q1~feeder ;
+wire \TCLK~clkctrl ;
+wire inst7;
+wire \CLR~clkctrl ;
+wire \etester:inst|ENA ;
+wire \etester:inst|Q2~feeder ;
+wire \etester:inst|Q2 ;
+wire \etester:inst|Q3~feeder ;
+wire \etester:inst|Q3 ;
+wire \rtl~0 ;
+wire \etester:inst|DATA[7]~641 ;
+wire \etester:inst|BZQ[0]~288 ;
+wire \etester:inst|BENA~23 ;
+wire \etester:inst|BZQ[0] ;
+wire \etester:inst|BZQ[0]~289 ;
+wire \etester:inst|BZQ[1]~290 ;
+wire \etester:inst|BZQ[1] ;
+wire \etester:inst|BZQ[1]~291 ;
+wire \etester:inst|BZQ[2]~292 ;
+wire \etester:inst|BZQ[2] ;
+wire \etester:inst|BZQ[2]~293 ;
+wire \etester:inst|BZQ[3]~295 ;
+wire \etester:inst|BZQ[4]~296 ;
+wire \etester:inst|BZQ[4] ;
+wire \etester:inst|BZQ[4]~297 ;
+wire \etester:inst|BZQ[5]~299 ;
+wire \etester:inst|BZQ[6]~301 ;
+wire \etester:inst|BZQ[7]~302 ;
+wire \etester:inst|BZQ[7] ;
+wire \etester:inst|BZQ[7]~303 ;
+wire \etester:inst|BZQ[8]~305 ;
+wire \etester:inst|BZQ[9]~306 ;
+wire \etester:inst|BZQ[9] ;
+wire \etester:inst|BZQ[9]~307 ;
+wire \etester:inst|BZQ[10]~309 ;
+wire \etester:inst|BZQ[11]~310 ;
+wire \etester:inst|BZQ[11] ;
+wire \etester:inst|BZQ[11]~311 ;
+wire \etester:inst|BZQ[12]~313 ;
+wire \etester:inst|BZQ[13]~314 ;
+wire \etester:inst|BZQ[13] ;
+wire \etester:inst|BZQ[13]~315 ;
+wire \etester:inst|BZQ[14]~316 ;
+wire \etester:inst|BZQ[14] ;
+wire \etester:inst|BZQ[14]~317 ;
+wire \etester:inst|BZQ[15]~318 ;
+wire \etester:inst|BZQ[15] ;
+wire \etester:inst|BZQ[15]~319 ;
+wire \etester:inst|BZQ[16]~320 ;
+wire \etester:inst|BZQ[16] ;
+wire \etester:inst|BZQ[16]~321 ;
+wire \etester:inst|BZQ[17]~322 ;
+wire \etester:inst|BZQ[17] ;
+wire \etester:inst|BZQ[17]~323 ;
+wire \etester:inst|BZQ[18]~324 ;
+wire \etester:inst|BZQ[18] ;
+wire \etester:inst|BZQ[18]~325 ;
+wire \etester:inst|BZQ[19]~327 ;
+wire \etester:inst|BZQ[20]~328 ;
+wire \etester:inst|BZQ[20] ;
+wire \etester:inst|BZQ[20]~329 ;
+wire \etester:inst|BZQ[21]~331 ;
+wire \etester:inst|BZQ[22]~333 ;
+wire \etester:inst|BZQ[23]~334 ;
+wire \etester:inst|BZQ[23] ;
+wire \etester:inst|DATA[7]~640 ;
+wire \etester:inst|DATA[7]~646 ;
+wire \etester:inst|BZQ[23]~335 ;
+wire \etester:inst|BZQ[24]~337 ;
+wire \etester:inst|BZQ[25]~338 ;
+wire \etester:inst|BZQ[25] ;
+wire \etester:inst|BZQ[25]~339 ;
+wire \etester:inst|BZQ[26]~341 ;
+wire \etester:inst|BZQ[27]~342 ;
+wire \etester:inst|BZQ[27] ;
+wire \etester:inst|BZQ[27]~343 ;
+wire \etester:inst|BZQ[28]~345 ;
+wire \etester:inst|BZQ[29]~346 ;
+wire \etester:inst|BZQ[29] ;
+wire \etester:inst|BZQ[29]~347 ;
+wire \etester:inst|BZQ[30]~348 ;
+wire \etester:inst|BZQ[30] ;
+wire \etester:inst|BZQ[30]~349 ;
+wire \etester:inst|BZQ[31]~350 ;
+wire \etester:inst|BZQ[31] ;
+wire \etester:inst|DATA[7]~647 ;
+wire \rtl~60 ;
+wire \etester:inst|DATA[7]~648 ;
+wire \etester:inst|BZQ[22]~332 ;
+wire \etester:inst|BZQ[22] ;
+wire \etester:inst|DATA[6]~652 ;
+wire \etester:inst|BZQ[6]~300 ;
+wire \etester:inst|BZQ[6] ;
+wire \etester:inst|DATA[6]~653 ;
+wire \etester:inst|BZQ[5]~298 ;
+wire \etester:inst|BZQ[5] ;
+wire \etester:inst|BZQ[21]~330 ;
+wire \etester:inst|BZQ[21] ;
+wire \etester:inst|DATA[5]~656 ;
+wire \etester:inst|DATA[5]~657 ;
+wire \etester:inst|DATA[5]~658 ;
+wire \etester:inst|BZQ[12]~312 ;
+wire \etester:inst|BZQ[12] ;
+wire \etester:inst|DATA[7]~642 ;
+wire \etester:inst|TSQ[0]~288 ;
+wire \etester:inst|TSQ[0] ;
+wire \etester:inst|TSQ[0]~289 ;
+wire \etester:inst|TSQ[1]~290 ;
+wire \etester:inst|TSQ[1] ;
+wire \etester:inst|TSQ[1]~291 ;
+wire \etester:inst|TSQ[2]~292 ;
+wire \etester:inst|TSQ[2] ;
+wire \etester:inst|TSQ[2]~293 ;
+wire \etester:inst|TSQ[3]~295 ;
+wire \etester:inst|TSQ[4]~296 ;
+wire \etester:inst|TSQ[4] ;
+wire \etester:inst|TSQ[4]~297 ;
+wire \etester:inst|TSQ[5]~299 ;
+wire \etester:inst|TSQ[6]~301 ;
+wire \etester:inst|TSQ[7]~302 ;
+wire \etester:inst|TSQ[7] ;
+wire \etester:inst|TSQ[7]~303 ;
+wire \etester:inst|TSQ[8]~305 ;
+wire \etester:inst|TSQ[9]~306 ;
+wire \etester:inst|TSQ[9] ;
+wire \etester:inst|TSQ[9]~307 ;
+wire \etester:inst|TSQ[10]~309 ;
+wire \etester:inst|TSQ[11]~310 ;
+wire \etester:inst|TSQ[11] ;
+wire \etester:inst|TSQ[11]~311 ;
+wire \etester:inst|TSQ[12]~313 ;
+wire \etester:inst|TSQ[13]~314 ;
+wire \etester:inst|TSQ[13] ;
+wire \etester:inst|TSQ[13]~315 ;
+wire \etester:inst|TSQ[14]~316 ;
+wire \etester:inst|TSQ[14] ;
+wire \etester:inst|TSQ[14]~317 ;
+wire \etester:inst|TSQ[15]~318 ;
+wire \etester:inst|TSQ[15] ;
+wire \etester:inst|TSQ[15]~319 ;
+wire \etester:inst|TSQ[16]~320 ;
+wire \etester:inst|TSQ[16] ;
+wire \etester:inst|TSQ[16]~321 ;
+wire \etester:inst|TSQ[17]~322 ;
+wire \etester:inst|TSQ[17] ;
+wire \etester:inst|TSQ[17]~323 ;
+wire \etester:inst|TSQ[18]~324 ;
+wire \etester:inst|TSQ[18] ;
+wire \etester:inst|TSQ[18]~325 ;
+wire \etester:inst|TSQ[19]~327 ;
+wire \etester:inst|TSQ[20]~328 ;
+wire \etester:inst|TSQ[20] ;
+wire \etester:inst|TSQ[20]~329 ;
+wire \etester:inst|TSQ[21]~331 ;
+wire \etester:inst|TSQ[22]~333 ;
+wire \etester:inst|TSQ[23]~334 ;
+wire \etester:inst|TSQ[23] ;
+wire \etester:inst|TSQ[23]~335 ;
+wire \etester:inst|TSQ[24]~337 ;
+wire \etester:inst|TSQ[25]~338 ;
+wire \etester:inst|TSQ[25] ;
+wire \etester:inst|TSQ[25]~339 ;
+wire \etester:inst|TSQ[26]~341 ;
+wire \etester:inst|TSQ[27]~342 ;
+wire \etester:inst|TSQ[27] ;
+wire \etester:inst|TSQ[27]~343 ;
+wire \etester:inst|TSQ[28]~344 ;
+wire \etester:inst|TSQ[28] ;
+wire \etester:inst|DATA[7]~643 ;
+wire \etester:inst|DATA[4]~659 ;
+wire \etester:inst|TSQ[12]~312 ;
+wire \etester:inst|TSQ[12] ;
+wire \etester:inst|DATA[4]~660 ;
+wire \etester:inst|DATA[4]~661 ;
+wire \etester:inst|DATA[4]~662 ;
+wire \etester:inst|DATA[4]~663 ;
+wire \etester:inst|BZQ[19]~326 ;
+wire \etester:inst|BZQ[19] ;
+wire \etester:inst|DATA[3]~666 ;
+wire \etester:inst|DATA[3]~667 ;
+wire \etester:inst|BZQ[3]~294 ;
+wire \etester:inst|BZQ[3] ;
+wire \etester:inst|DATA[3]~668 ;
+wire \etester:inst|BZQ[26]~340 ;
+wire \etester:inst|BZQ[26] ;
+wire \etester:inst|DATA[2]~671 ;
+wire \etester:inst|BZQ[10]~308 ;
+wire \etester:inst|BZQ[10] ;
+wire \etester:inst|DATA[2]~672 ;
+wire \etester:inst|DATA[2]~673 ;
+wire \etester:inst|DATA[1]~674 ;
+wire \etester:inst|DATA[1]~675 ;
+wire \etester:inst|DATA[1]~676 ;
+wire \etester:inst|DATA[1]~677 ;
+wire \etester:inst|DATA[1]~678 ;
+wire \etester:inst|BZQ[8]~304 ;
+wire \etester:inst|BZQ[8] ;
+wire \etester:inst|TSQ[8]~304 ;
+wire \etester:inst|TSQ[8] ;
+wire \etester:inst|DATA[0]~680 ;
+wire \etester:inst|BZQ[24]~336 ;
+wire \etester:inst|BZQ[24] ;
+wire \etester:inst|DATA[0]~681 ;
+wire \etester:inst|DATA[0]~682 ;
+wire \etester:inst|DATA[0]~683 ;
+wire [31:0] \etester:inst|BZQ ;
+wire [31:0] \etester:inst|TSQ ;
+
+wire \etester:inst|__ALT_INV__CLK2~clkctrl ;
+
+wire gnd;
+wire vcc;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+
+assign \etester:inst|__ALT_INV__CLK2~clkctrl  = ~ \etester:inst|CLK2~clkctrl ;
+
+cycloneii_lcell_ff \etester:inst|TSQ[31]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[31]~350 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[31] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[7]~644_I (
+	.dataa(\etester:inst|DATA[7]~642 ),
+	.datab(\etester:inst|TSQ[31] ),
+	.datac(\etester:inst|TSQ[15] ),
+	.datad(\etester:inst|DATA[7]~643 ),
+	.combout(\etester:inst|DATA[7]~644 ));
+defparam \etester:inst|DATA[7]~644_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[7]~644_I .lut_mask = "FA44";
+
+cycloneii_lcell_comb \etester:inst|DATA[7]~645_I (
+	.dataa(\etester:inst|DATA[7]~642 ),
+	.datab(\etester:inst|DATA[7]~644 ),
+	.datac(\etester:inst|TSQ[23] ),
+	.datad(\etester:inst|TSQ[7] ),
+	.combout(\etester:inst|DATA[7]~645 ));
+defparam \etester:inst|DATA[7]~645_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[7]~645_I .lut_mask = "EC64";
+
+cycloneii_lcell_ff \etester:inst|TSQ[22]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[22]~332 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[22] ));
+
+cycloneii_lcell_ff \etester:inst|TSQ[30]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[30]~348 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[30] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[6]~649_I (
+	.dataa(\etester:inst|DATA[7]~642 ),
+	.datab(\etester:inst|TSQ[30] ),
+	.datac(\etester:inst|TSQ[22] ),
+	.datad(\etester:inst|DATA[7]~643 ),
+	.combout(\etester:inst|DATA[6]~649 ));
+defparam \etester:inst|DATA[6]~649_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[6]~649_I .lut_mask = "AAE4";
+
+cycloneii_lcell_ff \etester:inst|TSQ[6]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[6]~300 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[6] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[6]~650_I (
+	.dataa(\etester:inst|TSQ[6] ),
+	.datab(\etester:inst|TSQ[14] ),
+	.datac(\etester:inst|DATA[6]~649 ),
+	.datad(\etester:inst|DATA[7]~643 ),
+	.combout(\etester:inst|DATA[6]~650 ));
+defparam \etester:inst|DATA[6]~650_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[6]~650_I .lut_mask = "ACF0";
+
+cycloneii_lcell_comb \etester:inst|DATA[6]~651_I (
+	.dataa(\etester:inst|BZQ[30] ),
+	.datab(\etester:inst|DATA[7]~641 ),
+	.datac(\etester:inst|DATA[6]~650 ),
+	.datad(\etester:inst|DATA[7]~640 ),
+	.combout(\etester:inst|DATA[6]~651 ));
+defparam \etester:inst|DATA[6]~651_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[6]~651_I .lut_mask = "EE30";
+
+cycloneii_lcell_ff \etester:inst|TSQ[21]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[21]~330 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[21] ));
+
+cycloneii_lcell_ff \etester:inst|TSQ[29]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[29]~346 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[29] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[5]~654_I (
+	.dataa(\etester:inst|TSQ[13] ),
+	.datab(\etester:inst|DATA[7]~642 ),
+	.datac(\etester:inst|TSQ[29] ),
+	.datad(\etester:inst|DATA[7]~643 ),
+	.combout(\etester:inst|DATA[5]~654 ));
+defparam \etester:inst|DATA[5]~654_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[5]~654_I .lut_mask = "EE30";
+
+cycloneii_lcell_ff \etester:inst|TSQ[5]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[5]~298 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[5] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[5]~655_I (
+	.dataa(\etester:inst|TSQ[5] ),
+	.datab(\etester:inst|DATA[7]~642 ),
+	.datac(\etester:inst|TSQ[21] ),
+	.datad(\etester:inst|DATA[5]~654 ),
+	.combout(\etester:inst|DATA[5]~655 ));
+defparam \etester:inst|DATA[5]~655_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[5]~655_I .lut_mask = "BBC0";
+
+cycloneii_lcell_ff \etester:inst|BZQ[28]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[28]~344 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[28] ));
+
+cycloneii_lcell_ff \etester:inst|TSQ[19]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[19]~326 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[19] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[3]~664_I (
+	.dataa(\etester:inst|DATA[7]~642 ),
+	.datab(\etester:inst|TSQ[11] ),
+	.datac(\etester:inst|TSQ[27] ),
+	.datad(\etester:inst|DATA[7]~643 ),
+	.combout(\etester:inst|DATA[3]~664 ));
+defparam \etester:inst|DATA[3]~664_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[3]~664_I .lut_mask = "EE50";
+
+cycloneii_lcell_ff \etester:inst|TSQ[3]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[3]~294 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[3] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[3]~665_I (
+	.dataa(\etester:inst|DATA[3]~664 ),
+	.datab(\etester:inst|TSQ[3] ),
+	.datac(\etester:inst|TSQ[19] ),
+	.datad(\etester:inst|DATA[7]~642 ),
+	.combout(\etester:inst|DATA[3]~665 ));
+defparam \etester:inst|DATA[3]~665_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[3]~665_I .lut_mask = "D8AA";
+
+cycloneii_lcell_ff \etester:inst|TSQ[10]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[10]~308 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[10] ));
+
+cycloneii_lcell_ff \etester:inst|TSQ[26]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[26]~340 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[26] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[2]~669_I (
+	.dataa(\etester:inst|TSQ[18] ),
+	.datab(\etester:inst|DATA[7]~642 ),
+	.datac(\etester:inst|TSQ[26] ),
+	.datad(\etester:inst|DATA[7]~643 ),
+	.combout(\etester:inst|DATA[2]~669 ));
+defparam \etester:inst|DATA[2]~669_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[2]~669_I .lut_mask = "CCB8";
+
+cycloneii_lcell_comb \etester:inst|DATA[2]~670_I (
+	.dataa(\etester:inst|DATA[7]~643 ),
+	.datab(\etester:inst|TSQ[10] ),
+	.datac(\etester:inst|TSQ[2] ),
+	.datad(\etester:inst|DATA[2]~669 ),
+	.combout(\etester:inst|DATA[2]~670 ));
+defparam \etester:inst|DATA[2]~670_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[2]~670_I .lut_mask = "F588";
+
+cycloneii_lcell_ff \etester:inst|TSQ[24]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[24]~336 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[24] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[0]~679_I (
+	.dataa(\etester:inst|DATA[7]~642 ),
+	.datab(\etester:inst|TSQ[24] ),
+	.datac(\etester:inst|TSQ[16] ),
+	.datad(\etester:inst|DATA[7]~643 ),
+	.combout(\etester:inst|DATA[0]~679 ));
+defparam \etester:inst|DATA[0]~679_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[0]~679_I .lut_mask = "AAE4";
+
+cycloneii_lcell_ff \etester:inst|Q1~I (
+	.clk(\etester:inst|MA~19 ),
+	.datain(\etester:inst|Q1~feeder ),
+	.aclr(\CLR~clkctrl ),
+	.regout(\etester:inst|Q1 ));
+
+cycloneii_lcell_comb \etester:inst|CLK2~I (
+	.dataa(\etester:inst|Q1 ),
+	.datab(DC),
+	.datac(TCLK),
+	.datad(CL),
+	.combout(\etester:inst|CLK2 ));
+defparam \etester:inst|CLK2~I .sum_lutc_input = "datac";
+defparam \etester:inst|CLK2~I .lut_mask = "7DF5";
+
+cycloneii_lcell_comb \etester:inst|BZQ[28]~344_I (
+	.dataa(\etester:inst|BZQ[28] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[27]~343 ),
+	.combout(\etester:inst|BZQ[28]~344 ),
+	.cout(\etester:inst|BZQ[28]~345 ));
+defparam \etester:inst|BZQ[28]~344_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[28]~344_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|TSQ[3]~294_I (
+	.dataa(\etester:inst|TSQ[3] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[2]~293 ),
+	.combout(\etester:inst|TSQ[3]~294 ),
+	.cout(\etester:inst|TSQ[3]~295 ));
+defparam \etester:inst|TSQ[3]~294_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[3]~294_I .lut_mask = "5A5F";
+
+cycloneii_lcell_comb \etester:inst|TSQ[5]~298_I (
+	.dataa(\etester:inst|TSQ[5] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[4]~297 ),
+	.combout(\etester:inst|TSQ[5]~298 ),
+	.cout(\etester:inst|TSQ[5]~299 ));
+defparam \etester:inst|TSQ[5]~298_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[5]~298_I .lut_mask = "5A5F";
+
+cycloneii_lcell_comb \etester:inst|TSQ[6]~300_I (
+	.dataa(\etester:inst|TSQ[6] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[5]~299 ),
+	.combout(\etester:inst|TSQ[6]~300 ),
+	.cout(\etester:inst|TSQ[6]~301 ));
+defparam \etester:inst|TSQ[6]~300_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[6]~300_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|TSQ[10]~308_I (
+	.dataa(\etester:inst|TSQ[10] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[9]~307 ),
+	.combout(\etester:inst|TSQ[10]~308 ),
+	.cout(\etester:inst|TSQ[10]~309 ));
+defparam \etester:inst|TSQ[10]~308_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[10]~308_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|TSQ[19]~326_I (
+	.dataa(\etester:inst|TSQ[19] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[18]~325 ),
+	.combout(\etester:inst|TSQ[19]~326 ),
+	.cout(\etester:inst|TSQ[19]~327 ));
+defparam \etester:inst|TSQ[19]~326_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[19]~326_I .lut_mask = "5A5F";
+
+cycloneii_lcell_comb \etester:inst|TSQ[21]~330_I (
+	.dataa(\etester:inst|TSQ[21] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[20]~329 ),
+	.combout(\etester:inst|TSQ[21]~330 ),
+	.cout(\etester:inst|TSQ[21]~331 ));
+defparam \etester:inst|TSQ[21]~330_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[21]~330_I .lut_mask = "5A5F";
+
+cycloneii_lcell_comb \etester:inst|TSQ[22]~332_I (
+	.dataa(\etester:inst|TSQ[22] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[21]~331 ),
+	.combout(\etester:inst|TSQ[22]~332 ),
+	.cout(\etester:inst|TSQ[22]~333 ));
+defparam \etester:inst|TSQ[22]~332_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[22]~332_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|TSQ[24]~336_I (
+	.dataa(\etester:inst|TSQ[24] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[23]~335 ),
+	.combout(\etester:inst|TSQ[24]~336 ),
+	.cout(\etester:inst|TSQ[24]~337 ));
+defparam \etester:inst|TSQ[24]~336_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[24]~336_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|TSQ[26]~340_I (
+	.dataa(\etester:inst|TSQ[26] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[25]~339 ),
+	.combout(\etester:inst|TSQ[26]~340 ),
+	.cout(\etester:inst|TSQ[26]~341 ));
+defparam \etester:inst|TSQ[26]~340_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[26]~340_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|TSQ[28]~344_I (
+	.dataa(\etester:inst|TSQ[28] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[27]~343 ),
+	.combout(\etester:inst|TSQ[28]~344 ),
+	.cout(\etester:inst|TSQ[28]~345 ));
+defparam \etester:inst|TSQ[28]~344_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[28]~344_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|TSQ[29]~346_I (
+	.datab(\etester:inst|TSQ[29] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[28]~345 ),
+	.combout(\etester:inst|TSQ[29]~346 ),
+	.cout(\etester:inst|TSQ[29]~347 ));
+defparam \etester:inst|TSQ[29]~346_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[29]~346_I .lut_mask = "3C3F";
+
+cycloneii_lcell_comb \etester:inst|TSQ[30]~348_I (
+	.datab(\etester:inst|TSQ[30] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[29]~347 ),
+	.combout(\etester:inst|TSQ[30]~348 ),
+	.cout(\etester:inst|TSQ[30]~349 ));
+defparam \etester:inst|TSQ[30]~348_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[30]~348_I .lut_mask = "C30C";
+
+cycloneii_lcell_comb \etester:inst|TSQ[31]~350_I (
+	.datad(\etester:inst|TSQ[31] ),
+	.cin(\etester:inst|TSQ[30]~349 ),
+	.combout(\etester:inst|TSQ[31]~350 ));
+defparam \etester:inst|TSQ[31]~350_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[31]~350_I .lut_mask = "0FF0";
+
+cycloneii_lcell_comb \etester:inst|MA~19_I (
+	.datab(DC),
+	.datac(TCLK),
+	.datad(CL),
+	.combout(\etester:inst|MA~19 ));
+defparam \etester:inst|MA~19_I .sum_lutc_input = "datac";
+defparam \etester:inst|MA~19_I .lut_mask = "3CF0";
+
+cycloneii_clkctrl \BCLK~clkctrl_I (
+	.inclk({inclk_unconnected_wire_0,inclk_unconnected_wire_1,inclk_unconnected_wire_2,BCLK}),
+	.outclk(\BCLK~clkctrl ));
+defparam \BCLK~clkctrl_I .clock_type = "Global Clock";
+defparam \BCLK~clkctrl_I .ena_register_mode = "falling edge";
+
+cycloneii_clkctrl \etester:inst|CLK2~clkctrl_I (
+	.inclk({inclk_unconnected_wire_3,inclk_unconnected_wire_4,inclk_unconnected_wire_5,\etester:inst|CLK2 }),
+	.outclk(\etester:inst|CLK2~clkctrl ));
+defparam \etester:inst|CLK2~clkctrl_I .clock_type = "Global Clock";
+defparam \etester:inst|CLK2~clkctrl_I .ena_register_mode = "falling edge";
+
+cycloneii_lcell_comb \etester:inst|Q1~feeder_I (
+	.combout(\etester:inst|Q1~feeder ));
+defparam \etester:inst|Q1~feeder_I .sum_lutc_input = "datac";
+defparam \etester:inst|Q1~feeder_I .lut_mask = "FFFF";
+
+cycloneii_clkctrl \TCLK~clkctrl_I (
+	.inclk({inclk_unconnected_wire_6,inclk_unconnected_wire_7,inclk_unconnected_wire_8,TCLK}),
+	.outclk(\TCLK~clkctrl ));
+defparam \TCLK~clkctrl_I .clock_type = "Global Clock";
+defparam \TCLK~clkctrl_I .ena_register_mode = "falling edge";
+
+cycloneii_lcell_comb \inst7~I (
+	.dataa(DC),
+	.datad(CL),
+	.combout(inst7));
+defparam \inst7~I .sum_lutc_input = "datac";
+defparam \inst7~I .lut_mask = "AA00";
+
+cycloneii_clkctrl \CLR~clkctrl_I (
+	.inclk({inclk_unconnected_wire_9,inclk_unconnected_wire_10,inclk_unconnected_wire_11,CLR}),
+	.outclk(\CLR~clkctrl ));
+defparam \CLR~clkctrl_I .clock_type = "Global Clock";
+defparam \CLR~clkctrl_I .ena_register_mode = "falling edge";
+
+cycloneii_lcell_ff \etester:inst|ENA~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(inst7),
+	.aclr(\CLR~clkctrl ),
+	.regout(\etester:inst|ENA ));
+
+cycloneii_lcell_comb \etester:inst|Q2~feeder_I (
+	.combout(\etester:inst|Q2~feeder ));
+defparam \etester:inst|Q2~feeder_I .sum_lutc_input = "datac";
+defparam \etester:inst|Q2~feeder_I .lut_mask = "FFFF";
+
+cycloneii_lcell_ff \etester:inst|Q2~I (
+	.clk(\etester:inst|__ALT_INV__CLK2~clkctrl ),
+	.datain(\etester:inst|Q2~feeder ),
+	.aclr(\CLR~clkctrl ),
+	.regout(\etester:inst|Q2 ));
+
+cycloneii_lcell_comb \etester:inst|Q3~feeder_I (
+	.combout(\etester:inst|Q3~feeder ));
+defparam \etester:inst|Q3~feeder_I .sum_lutc_input = "datac";
+defparam \etester:inst|Q3~feeder_I .lut_mask = "FFFF";
+
+cycloneii_lcell_ff \etester:inst|Q3~I (
+	.clk(\etester:inst|CLK2~clkctrl ),
+	.datain(\etester:inst|Q3~feeder ),
+	.aclr(\CLR~clkctrl ),
+	.regout(\etester:inst|Q3 ));
+
+cycloneii_lcell_comb \rtl~0_I (
+	.datac(\etester:inst|Q2 ),
+	.datad(\etester:inst|Q3 ),
+	.combout(\rtl~0 ));
+defparam \rtl~0_I .sum_lutc_input = "datac";
+defparam \rtl~0_I .lut_mask = "F000";
+
+cycloneii_lcell_comb \etester:inst|DATA[7]~641_I (
+	.datab(SEL[2]),
+	.datac(SEL[1]),
+	.datad(SEL[0]),
+	.combout(\etester:inst|DATA[7]~641 ));
+defparam \etester:inst|DATA[7]~641_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[7]~641_I .lut_mask = "0330";
+
+cycloneii_lcell_comb \etester:inst|BZQ[0]~288_I (
+	.datab(\etester:inst|BZQ[0] ),
+	.datad(vcc),
+	.combout(\etester:inst|BZQ[0]~288 ),
+	.cout(\etester:inst|BZQ[0]~289 ));
+defparam \etester:inst|BZQ[0]~288_I .sum_lutc_input = "datac";
+defparam \etester:inst|BZQ[0]~288_I .lut_mask = "33CC";
+
+cycloneii_lcell_comb \etester:inst|BENA~23_I (
+	.dataa(\etester:inst|Q2 ),
+	.datab(\etester:inst|Q3 ),
+	.datac(\etester:inst|ENA ),
+	.datad(SPUL),
+	.combout(\etester:inst|BENA~23 ));
+defparam \etester:inst|BENA~23_I .sum_lutc_input = "datac";
+defparam \etester:inst|BENA~23_I .lut_mask = "F022";
+
+cycloneii_lcell_ff \etester:inst|BZQ[0]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[0]~288 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[0] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[1]~290_I (
+	.datab(\etester:inst|BZQ[1] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[0]~289 ),
+	.combout(\etester:inst|BZQ[1]~290 ),
+	.cout(\etester:inst|BZQ[1]~291 ));
+defparam \etester:inst|BZQ[1]~290_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[1]~290_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[1]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[1]~290 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[1] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[2]~292_I (
+	.datab(\etester:inst|BZQ[2] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[1]~291 ),
+	.combout(\etester:inst|BZQ[2]~292 ),
+	.cout(\etester:inst|BZQ[2]~293 ));
+defparam \etester:inst|BZQ[2]~292_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[2]~292_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|BZQ[2]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[2]~292 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[2] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[3]~294_I (
+	.dataa(\etester:inst|BZQ[3] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[2]~293 ),
+	.combout(\etester:inst|BZQ[3]~294 ),
+	.cout(\etester:inst|BZQ[3]~295 ));
+defparam \etester:inst|BZQ[3]~294_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[3]~294_I .lut_mask = "5A5F";
+
+cycloneii_lcell_comb \etester:inst|BZQ[4]~296_I (
+	.datab(\etester:inst|BZQ[4] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[3]~295 ),
+	.combout(\etester:inst|BZQ[4]~296 ),
+	.cout(\etester:inst|BZQ[4]~297 ));
+defparam \etester:inst|BZQ[4]~296_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[4]~296_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|BZQ[4]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[4]~296 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[4] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[5]~298_I (
+	.dataa(\etester:inst|BZQ[5] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[4]~297 ),
+	.combout(\etester:inst|BZQ[5]~298 ),
+	.cout(\etester:inst|BZQ[5]~299 ));
+defparam \etester:inst|BZQ[5]~298_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[5]~298_I .lut_mask = "5A5F";
+
+cycloneii_lcell_comb \etester:inst|BZQ[6]~300_I (
+	.dataa(\etester:inst|BZQ[6] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[5]~299 ),
+	.combout(\etester:inst|BZQ[6]~300 ),
+	.cout(\etester:inst|BZQ[6]~301 ));
+defparam \etester:inst|BZQ[6]~300_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[6]~300_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|BZQ[7]~302_I (
+	.datab(\etester:inst|BZQ[7] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[6]~301 ),
+	.combout(\etester:inst|BZQ[7]~302 ),
+	.cout(\etester:inst|BZQ[7]~303 ));
+defparam \etester:inst|BZQ[7]~302_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[7]~302_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[7]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[7]~302 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[7] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[8]~304_I (
+	.dataa(\etester:inst|BZQ[8] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[7]~303 ),
+	.combout(\etester:inst|BZQ[8]~304 ),
+	.cout(\etester:inst|BZQ[8]~305 ));
+defparam \etester:inst|BZQ[8]~304_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[8]~304_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|BZQ[9]~306_I (
+	.datab(\etester:inst|BZQ[9] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[8]~305 ),
+	.combout(\etester:inst|BZQ[9]~306 ),
+	.cout(\etester:inst|BZQ[9]~307 ));
+defparam \etester:inst|BZQ[9]~306_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[9]~306_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[9]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[9]~306 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[9] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[10]~308_I (
+	.dataa(\etester:inst|BZQ[10] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[9]~307 ),
+	.combout(\etester:inst|BZQ[10]~308 ),
+	.cout(\etester:inst|BZQ[10]~309 ));
+defparam \etester:inst|BZQ[10]~308_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[10]~308_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|BZQ[11]~310_I (
+	.datab(\etester:inst|BZQ[11] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[10]~309 ),
+	.combout(\etester:inst|BZQ[11]~310 ),
+	.cout(\etester:inst|BZQ[11]~311 ));
+defparam \etester:inst|BZQ[11]~310_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[11]~310_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[11]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[11]~310 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[11] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[12]~312_I (
+	.dataa(\etester:inst|BZQ[12] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[11]~311 ),
+	.combout(\etester:inst|BZQ[12]~312 ),
+	.cout(\etester:inst|BZQ[12]~313 ));
+defparam \etester:inst|BZQ[12]~312_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[12]~312_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|BZQ[13]~314_I (
+	.datab(\etester:inst|BZQ[13] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[12]~313 ),
+	.combout(\etester:inst|BZQ[13]~314 ),
+	.cout(\etester:inst|BZQ[13]~315 ));
+defparam \etester:inst|BZQ[13]~314_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[13]~314_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[13]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[13]~314 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[13] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[14]~316_I (
+	.datab(\etester:inst|BZQ[14] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[13]~315 ),
+	.combout(\etester:inst|BZQ[14]~316 ),
+	.cout(\etester:inst|BZQ[14]~317 ));
+defparam \etester:inst|BZQ[14]~316_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[14]~316_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|BZQ[14]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[14]~316 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[14] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[15]~318_I (
+	.datab(\etester:inst|BZQ[15] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[14]~317 ),
+	.combout(\etester:inst|BZQ[15]~318 ),
+	.cout(\etester:inst|BZQ[15]~319 ));
+defparam \etester:inst|BZQ[15]~318_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[15]~318_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[15]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[15]~318 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[15] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[16]~320_I (
+	.datab(\etester:inst|BZQ[16] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[15]~319 ),
+	.combout(\etester:inst|BZQ[16]~320 ),
+	.cout(\etester:inst|BZQ[16]~321 ));
+defparam \etester:inst|BZQ[16]~320_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[16]~320_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|BZQ[16]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[16]~320 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[16] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[17]~322_I (
+	.datab(\etester:inst|BZQ[17] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[16]~321 ),
+	.combout(\etester:inst|BZQ[17]~322 ),
+	.cout(\etester:inst|BZQ[17]~323 ));
+defparam \etester:inst|BZQ[17]~322_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[17]~322_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[17]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[17]~322 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[17] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[18]~324_I (
+	.datab(\etester:inst|BZQ[18] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[17]~323 ),
+	.combout(\etester:inst|BZQ[18]~324 ),
+	.cout(\etester:inst|BZQ[18]~325 ));
+defparam \etester:inst|BZQ[18]~324_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[18]~324_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|BZQ[18]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[18]~324 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[18] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[19]~326_I (
+	.dataa(\etester:inst|BZQ[19] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[18]~325 ),
+	.combout(\etester:inst|BZQ[19]~326 ),
+	.cout(\etester:inst|BZQ[19]~327 ));
+defparam \etester:inst|BZQ[19]~326_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[19]~326_I .lut_mask = "5A5F";
+
+cycloneii_lcell_comb \etester:inst|BZQ[20]~328_I (
+	.datab(\etester:inst|BZQ[20] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[19]~327 ),
+	.combout(\etester:inst|BZQ[20]~328 ),
+	.cout(\etester:inst|BZQ[20]~329 ));
+defparam \etester:inst|BZQ[20]~328_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[20]~328_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|BZQ[20]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[20]~328 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[20] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[21]~330_I (
+	.dataa(\etester:inst|BZQ[21] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[20]~329 ),
+	.combout(\etester:inst|BZQ[21]~330 ),
+	.cout(\etester:inst|BZQ[21]~331 ));
+defparam \etester:inst|BZQ[21]~330_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[21]~330_I .lut_mask = "5A5F";
+
+cycloneii_lcell_comb \etester:inst|BZQ[22]~332_I (
+	.dataa(\etester:inst|BZQ[22] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[21]~331 ),
+	.combout(\etester:inst|BZQ[22]~332 ),
+	.cout(\etester:inst|BZQ[22]~333 ));
+defparam \etester:inst|BZQ[22]~332_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[22]~332_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|BZQ[23]~334_I (
+	.datab(\etester:inst|BZQ[23] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[22]~333 ),
+	.combout(\etester:inst|BZQ[23]~334 ),
+	.cout(\etester:inst|BZQ[23]~335 ));
+defparam \etester:inst|BZQ[23]~334_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[23]~334_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[23]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[23]~334 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[23] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[7]~640_I (
+	.dataa(SEL[0]),
+	.datac(SEL[2]),
+	.combout(\etester:inst|DATA[7]~640 ));
+defparam \etester:inst|DATA[7]~640_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[7]~640_I .lut_mask = "0A0A";
+
+cycloneii_lcell_comb \etester:inst|DATA[7]~646_I (
+	.dataa(\etester:inst|DATA[7]~645 ),
+	.datab(\etester:inst|DATA[7]~641 ),
+	.datac(\etester:inst|BZQ[23] ),
+	.datad(\etester:inst|DATA[7]~640 ),
+	.combout(\etester:inst|DATA[7]~646 ));
+defparam \etester:inst|DATA[7]~646_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[7]~646_I .lut_mask = "CCE2";
+
+cycloneii_lcell_comb \etester:inst|BZQ[24]~336_I (
+	.dataa(\etester:inst|BZQ[24] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[23]~335 ),
+	.combout(\etester:inst|BZQ[24]~336 ),
+	.cout(\etester:inst|BZQ[24]~337 ));
+defparam \etester:inst|BZQ[24]~336_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[24]~336_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|BZQ[25]~338_I (
+	.datab(\etester:inst|BZQ[25] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[24]~337 ),
+	.combout(\etester:inst|BZQ[25]~338 ),
+	.cout(\etester:inst|BZQ[25]~339 ));
+defparam \etester:inst|BZQ[25]~338_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[25]~338_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[25]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[25]~338 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[25] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[26]~340_I (
+	.dataa(\etester:inst|BZQ[26] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[25]~339 ),
+	.combout(\etester:inst|BZQ[26]~340 ),
+	.cout(\etester:inst|BZQ[26]~341 ));
+defparam \etester:inst|BZQ[26]~340_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[26]~340_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|BZQ[27]~342_I (
+	.datab(\etester:inst|BZQ[27] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[26]~341 ),
+	.combout(\etester:inst|BZQ[27]~342 ),
+	.cout(\etester:inst|BZQ[27]~343 ));
+defparam \etester:inst|BZQ[27]~342_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[27]~342_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[27]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[27]~342 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[27] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[29]~346_I (
+	.datab(\etester:inst|BZQ[29] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[28]~345 ),
+	.combout(\etester:inst|BZQ[29]~346 ),
+	.cout(\etester:inst|BZQ[29]~347 ));
+defparam \etester:inst|BZQ[29]~346_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[29]~346_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|BZQ[29]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[29]~346 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[29] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[30]~348_I (
+	.datab(\etester:inst|BZQ[30] ),
+	.datad(vcc),
+	.cin(\etester:inst|BZQ[29]~347 ),
+	.combout(\etester:inst|BZQ[30]~348 ),
+	.cout(\etester:inst|BZQ[30]~349 ));
+defparam \etester:inst|BZQ[30]~348_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[30]~348_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|BZQ[30]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[30]~348 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[30] ));
+
+cycloneii_lcell_comb \etester:inst|BZQ[31]~350_I (
+	.datad(\etester:inst|BZQ[31] ),
+	.cin(\etester:inst|BZQ[30]~349 ),
+	.combout(\etester:inst|BZQ[31]~350 ));
+defparam \etester:inst|BZQ[31]~350_I .sum_lutc_input = "cin";
+defparam \etester:inst|BZQ[31]~350_I .lut_mask = "0FF0";
+
+cycloneii_lcell_ff \etester:inst|BZQ[31]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[31]~350 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[31] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[7]~647_I (
+	.dataa(\etester:inst|BZQ[15] ),
+	.datab(\etester:inst|DATA[7]~646 ),
+	.datac(\etester:inst|BZQ[31] ),
+	.datad(\etester:inst|DATA[7]~640 ),
+	.combout(\etester:inst|DATA[7]~647 ));
+defparam \etester:inst|DATA[7]~647_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[7]~647_I .lut_mask = "B8CC";
+
+cycloneii_lcell_comb \rtl~60_I (
+	.datab(SEL[2]),
+	.datac(SEL[1]),
+	.datad(SEL[0]),
+	.combout(\rtl~60 ));
+defparam \rtl~60_I .sum_lutc_input = "datac";
+defparam \rtl~60_I .lut_mask = "0003";
+
+cycloneii_lcell_comb \etester:inst|DATA[7]~648_I (
+	.datab(\etester:inst|DATA[7]~647 ),
+	.datac(\rtl~60 ),
+	.datad(\etester:inst|BZQ[7] ),
+	.combout(\etester:inst|DATA[7]~648 ));
+defparam \etester:inst|DATA[7]~648_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[7]~648_I .lut_mask = "FC0C";
+
+cycloneii_lcell_ff \etester:inst|BZQ[22]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[22]~332 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[22] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[6]~652_I (
+	.dataa(\etester:inst|DATA[6]~651 ),
+	.datab(\etester:inst|BZQ[22] ),
+	.datac(\etester:inst|BZQ[14] ),
+	.datad(\etester:inst|DATA[7]~641 ),
+	.combout(\etester:inst|DATA[6]~652 ));
+defparam \etester:inst|DATA[6]~652_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[6]~652_I .lut_mask = "E4AA";
+
+cycloneii_lcell_ff \etester:inst|BZQ[6]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[6]~300 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[6] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[6]~653_I (
+	.dataa(\etester:inst|DATA[6]~652 ),
+	.datab(\etester:inst|BZQ[6] ),
+	.datac(\rtl~60 ),
+	.combout(\etester:inst|DATA[6]~653 ));
+defparam \etester:inst|DATA[6]~653_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[6]~653_I .lut_mask = "CACA";
+
+cycloneii_lcell_ff \etester:inst|BZQ[5]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[5]~298 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[5] ));
+
+cycloneii_lcell_ff \etester:inst|BZQ[21]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[21]~330 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[21] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[5]~656_I (
+	.dataa(\etester:inst|DATA[5]~655 ),
+	.datab(\etester:inst|DATA[7]~640 ),
+	.datac(\etester:inst|BZQ[21] ),
+	.datad(\etester:inst|DATA[7]~641 ),
+	.combout(\etester:inst|DATA[5]~656 ));
+defparam \etester:inst|DATA[5]~656_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[5]~656_I .lut_mask = "FC22";
+
+cycloneii_lcell_comb \etester:inst|DATA[5]~657_I (
+	.dataa(\etester:inst|BZQ[29] ),
+	.datab(\etester:inst|DATA[5]~656 ),
+	.datac(\etester:inst|DATA[7]~640 ),
+	.datad(\etester:inst|BZQ[13] ),
+	.combout(\etester:inst|DATA[5]~657 ));
+defparam \etester:inst|DATA[5]~657_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[5]~657_I .lut_mask = "EC2C";
+
+cycloneii_lcell_comb \etester:inst|DATA[5]~658_I (
+	.datab(\etester:inst|BZQ[5] ),
+	.datac(\rtl~60 ),
+	.datad(\etester:inst|DATA[5]~657 ),
+	.combout(\etester:inst|DATA[5]~658 ));
+defparam \etester:inst|DATA[5]~658_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[5]~658_I .lut_mask = "CFC0";
+
+cycloneii_lcell_ff \etester:inst|BZQ[12]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[12]~312 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[12] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[7]~642_I (
+	.datab(SEL[2]),
+	.datad(SEL[0]),
+	.combout(\etester:inst|DATA[7]~642 ));
+defparam \etester:inst|DATA[7]~642_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[7]~642_I .lut_mask = "00CC";
+
+cycloneii_lcell_comb \etester:inst|TSQ[0]~288_I (
+	.datab(\etester:inst|TSQ[0] ),
+	.datad(vcc),
+	.combout(\etester:inst|TSQ[0]~288 ),
+	.cout(\etester:inst|TSQ[0]~289 ));
+defparam \etester:inst|TSQ[0]~288_I .sum_lutc_input = "datac";
+defparam \etester:inst|TSQ[0]~288_I .lut_mask = "33CC";
+
+cycloneii_lcell_ff \etester:inst|TSQ[0]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[0]~288 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[0] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[1]~290_I (
+	.datab(\etester:inst|TSQ[1] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[0]~289 ),
+	.combout(\etester:inst|TSQ[1]~290 ),
+	.cout(\etester:inst|TSQ[1]~291 ));
+defparam \etester:inst|TSQ[1]~290_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[1]~290_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|TSQ[1]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[1]~290 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[1] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[2]~292_I (
+	.datab(\etester:inst|TSQ[2] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[1]~291 ),
+	.combout(\etester:inst|TSQ[2]~292 ),
+	.cout(\etester:inst|TSQ[2]~293 ));
+defparam \etester:inst|TSQ[2]~292_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[2]~292_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|TSQ[2]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[2]~292 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[2] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[4]~296_I (
+	.datab(\etester:inst|TSQ[4] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[3]~295 ),
+	.combout(\etester:inst|TSQ[4]~296 ),
+	.cout(\etester:inst|TSQ[4]~297 ));
+defparam \etester:inst|TSQ[4]~296_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[4]~296_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|TSQ[4]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[4]~296 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[4] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[7]~302_I (
+	.datab(\etester:inst|TSQ[7] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[6]~301 ),
+	.combout(\etester:inst|TSQ[7]~302 ),
+	.cout(\etester:inst|TSQ[7]~303 ));
+defparam \etester:inst|TSQ[7]~302_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[7]~302_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|TSQ[7]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[7]~302 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[7] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[8]~304_I (
+	.dataa(\etester:inst|TSQ[8] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[7]~303 ),
+	.combout(\etester:inst|TSQ[8]~304 ),
+	.cout(\etester:inst|TSQ[8]~305 ));
+defparam \etester:inst|TSQ[8]~304_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[8]~304_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|TSQ[9]~306_I (
+	.datab(\etester:inst|TSQ[9] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[8]~305 ),
+	.combout(\etester:inst|TSQ[9]~306 ),
+	.cout(\etester:inst|TSQ[9]~307 ));
+defparam \etester:inst|TSQ[9]~306_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[9]~306_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|TSQ[9]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[9]~306 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[9] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[11]~310_I (
+	.datab(\etester:inst|TSQ[11] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[10]~309 ),
+	.combout(\etester:inst|TSQ[11]~310 ),
+	.cout(\etester:inst|TSQ[11]~311 ));
+defparam \etester:inst|TSQ[11]~310_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[11]~310_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|TSQ[11]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[11]~310 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[11] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[12]~312_I (
+	.dataa(\etester:inst|TSQ[12] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[11]~311 ),
+	.combout(\etester:inst|TSQ[12]~312 ),
+	.cout(\etester:inst|TSQ[12]~313 ));
+defparam \etester:inst|TSQ[12]~312_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[12]~312_I .lut_mask = "A50A";
+
+cycloneii_lcell_comb \etester:inst|TSQ[13]~314_I (
+	.datab(\etester:inst|TSQ[13] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[12]~313 ),
+	.combout(\etester:inst|TSQ[13]~314 ),
+	.cout(\etester:inst|TSQ[13]~315 ));
+defparam \etester:inst|TSQ[13]~314_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[13]~314_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|TSQ[13]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[13]~314 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[13] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[14]~316_I (
+	.datab(\etester:inst|TSQ[14] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[13]~315 ),
+	.combout(\etester:inst|TSQ[14]~316 ),
+	.cout(\etester:inst|TSQ[14]~317 ));
+defparam \etester:inst|TSQ[14]~316_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[14]~316_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|TSQ[14]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[14]~316 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[14] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[15]~318_I (
+	.datab(\etester:inst|TSQ[15] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[14]~317 ),
+	.combout(\etester:inst|TSQ[15]~318 ),
+	.cout(\etester:inst|TSQ[15]~319 ));
+defparam \etester:inst|TSQ[15]~318_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[15]~318_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|TSQ[15]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[15]~318 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[15] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[16]~320_I (
+	.datab(\etester:inst|TSQ[16] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[15]~319 ),
+	.combout(\etester:inst|TSQ[16]~320 ),
+	.cout(\etester:inst|TSQ[16]~321 ));
+defparam \etester:inst|TSQ[16]~320_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[16]~320_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|TSQ[16]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[16]~320 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[16] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[17]~322_I (
+	.datab(\etester:inst|TSQ[17] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[16]~321 ),
+	.combout(\etester:inst|TSQ[17]~322 ),
+	.cout(\etester:inst|TSQ[17]~323 ));
+defparam \etester:inst|TSQ[17]~322_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[17]~322_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|TSQ[17]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[17]~322 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[17] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[18]~324_I (
+	.datab(\etester:inst|TSQ[18] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[17]~323 ),
+	.combout(\etester:inst|TSQ[18]~324 ),
+	.cout(\etester:inst|TSQ[18]~325 ));
+defparam \etester:inst|TSQ[18]~324_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[18]~324_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|TSQ[18]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[18]~324 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[18] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[20]~328_I (
+	.datab(\etester:inst|TSQ[20] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[19]~327 ),
+	.combout(\etester:inst|TSQ[20]~328 ),
+	.cout(\etester:inst|TSQ[20]~329 ));
+defparam \etester:inst|TSQ[20]~328_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[20]~328_I .lut_mask = "C30C";
+
+cycloneii_lcell_ff \etester:inst|TSQ[20]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[20]~328 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[20] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[23]~334_I (
+	.datab(\etester:inst|TSQ[23] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[22]~333 ),
+	.combout(\etester:inst|TSQ[23]~334 ),
+	.cout(\etester:inst|TSQ[23]~335 ));
+defparam \etester:inst|TSQ[23]~334_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[23]~334_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|TSQ[23]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[23]~334 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[23] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[25]~338_I (
+	.datab(\etester:inst|TSQ[25] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[24]~337 ),
+	.combout(\etester:inst|TSQ[25]~338 ),
+	.cout(\etester:inst|TSQ[25]~339 ));
+defparam \etester:inst|TSQ[25]~338_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[25]~338_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|TSQ[25]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[25]~338 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[25] ));
+
+cycloneii_lcell_comb \etester:inst|TSQ[27]~342_I (
+	.datab(\etester:inst|TSQ[27] ),
+	.datad(vcc),
+	.cin(\etester:inst|TSQ[26]~341 ),
+	.combout(\etester:inst|TSQ[27]~342 ),
+	.cout(\etester:inst|TSQ[27]~343 ));
+defparam \etester:inst|TSQ[27]~342_I .sum_lutc_input = "cin";
+defparam \etester:inst|TSQ[27]~342_I .lut_mask = "3C3F";
+
+cycloneii_lcell_ff \etester:inst|TSQ[27]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[27]~342 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[27] ));
+
+cycloneii_lcell_ff \etester:inst|TSQ[28]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[28]~344 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[28] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[7]~643_I (
+	.datac(SEL[1]),
+	.datad(SEL[2]),
+	.combout(\etester:inst|DATA[7]~643 ));
+defparam \etester:inst|DATA[7]~643_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[7]~643_I .lut_mask = "0F00";
+
+cycloneii_lcell_comb \etester:inst|DATA[4]~659_I (
+	.dataa(\etester:inst|TSQ[20] ),
+	.datab(\etester:inst|DATA[7]~642 ),
+	.datac(\etester:inst|TSQ[28] ),
+	.datad(\etester:inst|DATA[7]~643 ),
+	.combout(\etester:inst|DATA[4]~659 ));
+defparam \etester:inst|DATA[4]~659_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[4]~659_I .lut_mask = "CCB8";
+
+cycloneii_lcell_ff \etester:inst|TSQ[12]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[12]~312 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[12] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[4]~660_I (
+	.dataa(\etester:inst|DATA[7]~643 ),
+	.datab(\etester:inst|DATA[4]~659 ),
+	.datac(\etester:inst|TSQ[12] ),
+	.datad(\etester:inst|TSQ[4] ),
+	.combout(\etester:inst|DATA[4]~660 ));
+defparam \etester:inst|DATA[4]~660_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[4]~660_I .lut_mask = "EC64";
+
+cycloneii_lcell_comb \etester:inst|DATA[4]~661_I (
+	.dataa(\etester:inst|BZQ[28] ),
+	.datab(\etester:inst|DATA[7]~641 ),
+	.datac(\etester:inst|DATA[7]~640 ),
+	.datad(\etester:inst|DATA[4]~660 ),
+	.combout(\etester:inst|DATA[4]~661 ));
+defparam \etester:inst|DATA[4]~661_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[4]~661_I .lut_mask = "E3E0";
+
+cycloneii_lcell_comb \etester:inst|DATA[4]~662_I (
+	.dataa(\etester:inst|BZQ[20] ),
+	.datab(\etester:inst|BZQ[12] ),
+	.datac(\etester:inst|DATA[4]~661 ),
+	.datad(\etester:inst|DATA[7]~641 ),
+	.combout(\etester:inst|DATA[4]~662 ));
+defparam \etester:inst|DATA[4]~662_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[4]~662_I .lut_mask = "CAF0";
+
+cycloneii_lcell_comb \etester:inst|DATA[4]~663_I (
+	.dataa(\etester:inst|DATA[4]~662 ),
+	.datab(\etester:inst|BZQ[4] ),
+	.datac(\rtl~60 ),
+	.combout(\etester:inst|DATA[4]~663 ));
+defparam \etester:inst|DATA[4]~663_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[4]~663_I .lut_mask = "CACA";
+
+cycloneii_lcell_ff \etester:inst|BZQ[19]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[19]~326 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[19] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[3]~666_I (
+	.dataa(\etester:inst|DATA[3]~665 ),
+	.datab(\etester:inst|DATA[7]~641 ),
+	.datac(\etester:inst|BZQ[19] ),
+	.datad(\etester:inst|DATA[7]~640 ),
+	.combout(\etester:inst|DATA[3]~666 ));
+defparam \etester:inst|DATA[3]~666_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[3]~666_I .lut_mask = "CCE2";
+
+cycloneii_lcell_comb \etester:inst|DATA[3]~667_I (
+	.dataa(\etester:inst|BZQ[27] ),
+	.datab(\etester:inst|DATA[3]~666 ),
+	.datac(\etester:inst|BZQ[11] ),
+	.datad(\etester:inst|DATA[7]~640 ),
+	.combout(\etester:inst|DATA[3]~667 ));
+defparam \etester:inst|DATA[3]~667_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[3]~667_I .lut_mask = "E2CC";
+
+cycloneii_lcell_ff \etester:inst|BZQ[3]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[3]~294 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[3] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[3]~668_I (
+	.datab(\etester:inst|DATA[3]~667 ),
+	.datac(\rtl~60 ),
+	.datad(\etester:inst|BZQ[3] ),
+	.combout(\etester:inst|DATA[3]~668 ));
+defparam \etester:inst|DATA[3]~668_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[3]~668_I .lut_mask = "FC0C";
+
+cycloneii_lcell_ff \etester:inst|BZQ[26]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[26]~340 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[26] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[2]~671_I (
+	.dataa(\etester:inst|DATA[2]~670 ),
+	.datab(\etester:inst|DATA[7]~641 ),
+	.datac(\etester:inst|DATA[7]~640 ),
+	.datad(\etester:inst|BZQ[26] ),
+	.combout(\etester:inst|DATA[2]~671 ));
+defparam \etester:inst|DATA[2]~671_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[2]~671_I .lut_mask = "F2C2";
+
+cycloneii_lcell_ff \etester:inst|BZQ[10]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[10]~308 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[10] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[2]~672_I (
+	.dataa(\etester:inst|BZQ[18] ),
+	.datab(\etester:inst|DATA[2]~671 ),
+	.datac(\etester:inst|BZQ[10] ),
+	.datad(\etester:inst|DATA[7]~641 ),
+	.combout(\etester:inst|DATA[2]~672 ));
+defparam \etester:inst|DATA[2]~672_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[2]~672_I .lut_mask = "E2CC";
+
+cycloneii_lcell_comb \etester:inst|DATA[2]~673_I (
+	.dataa(\etester:inst|DATA[2]~672 ),
+	.datac(\rtl~60 ),
+	.datad(\etester:inst|BZQ[2] ),
+	.combout(\etester:inst|DATA[2]~673 ));
+defparam \etester:inst|DATA[2]~673_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[2]~673_I .lut_mask = "FA0A";
+
+cycloneii_lcell_comb \etester:inst|DATA[1]~674_I (
+	.dataa(\etester:inst|TSQ[9] ),
+	.datab(\etester:inst|TSQ[25] ),
+	.datac(\etester:inst|DATA[7]~642 ),
+	.datad(\etester:inst|DATA[7]~643 ),
+	.combout(\etester:inst|DATA[1]~674 ));
+defparam \etester:inst|DATA[1]~674_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[1]~674_I .lut_mask = "FA0C";
+
+cycloneii_lcell_comb \etester:inst|DATA[1]~675_I (
+	.dataa(\etester:inst|TSQ[17] ),
+	.datab(\etester:inst|DATA[1]~674 ),
+	.datac(\etester:inst|DATA[7]~642 ),
+	.datad(\etester:inst|TSQ[1] ),
+	.combout(\etester:inst|DATA[1]~675 ));
+defparam \etester:inst|DATA[1]~675_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[1]~675_I .lut_mask = "EC2C";
+
+cycloneii_lcell_comb \etester:inst|DATA[1]~676_I (
+	.dataa(\etester:inst|DATA[7]~640 ),
+	.datab(\etester:inst|DATA[7]~641 ),
+	.datac(\etester:inst|BZQ[17] ),
+	.datad(\etester:inst|DATA[1]~675 ),
+	.combout(\etester:inst|DATA[1]~676 ));
+defparam \etester:inst|DATA[1]~676_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[1]~676_I .lut_mask = "D9C8";
+
+cycloneii_lcell_comb \etester:inst|DATA[1]~677_I (
+	.dataa(\etester:inst|BZQ[25] ),
+	.datab(\etester:inst|BZQ[9] ),
+	.datac(\etester:inst|DATA[1]~676 ),
+	.datad(\etester:inst|DATA[7]~640 ),
+	.combout(\etester:inst|DATA[1]~677 ));
+defparam \etester:inst|DATA[1]~677_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[1]~677_I .lut_mask = "CAF0";
+
+cycloneii_lcell_comb \etester:inst|DATA[1]~678_I (
+	.dataa(\rtl~60 ),
+	.datac(\etester:inst|BZQ[1] ),
+	.datad(\etester:inst|DATA[1]~677 ),
+	.combout(\etester:inst|DATA[1]~678 ));
+defparam \etester:inst|DATA[1]~678_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[1]~678_I .lut_mask = "F5A0";
+
+cycloneii_lcell_ff \etester:inst|BZQ[8]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[8]~304 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[8] ));
+
+cycloneii_lcell_ff \etester:inst|TSQ[8]~I (
+	.clk(\TCLK~clkctrl ),
+	.datain(\etester:inst|TSQ[8]~304 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|ENA ),
+	.regout(\etester:inst|TSQ[8] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[0]~680_I (
+	.dataa(\etester:inst|DATA[0]~679 ),
+	.datab(\etester:inst|DATA[7]~643 ),
+	.datac(\etester:inst|TSQ[8] ),
+	.datad(\etester:inst|TSQ[0] ),
+	.combout(\etester:inst|DATA[0]~680 ));
+defparam \etester:inst|DATA[0]~680_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[0]~680_I .lut_mask = "EA62";
+
+cycloneii_lcell_ff \etester:inst|BZQ[24]~I (
+	.clk(\BCLK~clkctrl ),
+	.datain(\etester:inst|BZQ[24]~336 ),
+	.aclr(\CLR~clkctrl ),
+	.ena(\etester:inst|BENA~23 ),
+	.regout(\etester:inst|BZQ[24] ));
+
+cycloneii_lcell_comb \etester:inst|DATA[0]~681_I (
+	.dataa(\etester:inst|DATA[7]~640 ),
+	.datab(\etester:inst|DATA[0]~680 ),
+	.datac(\etester:inst|BZQ[24] ),
+	.datad(\etester:inst|DATA[7]~641 ),
+	.combout(\etester:inst|DATA[0]~681 ));
+defparam \etester:inst|DATA[0]~681_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[0]~681_I .lut_mask = "AAE4";
+
+cycloneii_lcell_comb \etester:inst|DATA[0]~682_I (
+	.dataa(\etester:inst|BZQ[16] ),
+	.datab(\etester:inst|DATA[7]~641 ),
+	.datac(\etester:inst|BZQ[8] ),
+	.datad(\etester:inst|DATA[0]~681 ),
+	.combout(\etester:inst|DATA[0]~682 ));
+defparam \etester:inst|DATA[0]~682_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[0]~682_I .lut_mask = "F388";
+
+cycloneii_lcell_comb \etester:inst|DATA[0]~683_I (
+	.dataa(\rtl~60 ),
+	.datac(\etester:inst|BZQ[0] ),
+	.datad(\etester:inst|DATA[0]~682 ),
+	.combout(\etester:inst|DATA[0]~683 ));
+defparam \etester:inst|DATA[0]~683_I .sum_lutc_input = "datac";
+defparam \etester:inst|DATA[0]~683_I .lut_mask = "F5A0";
+
+assign START = \etester:inst|ENA ;
+
+assign EEND = \rtl~0 ;
+
+assign DATA[7] = \etester:inst|DATA[7]~648 ;
+
+assign DATA[6] = \etester:inst|DATA[6]~653 ;
+
+assign DATA[5] = \etester:inst|DATA[5]~658 ;
+
+assign DATA[4] = \etester:inst|DATA[4]~663 ;
+
+assign DATA[3] = \etester:inst|DATA[3]~668 ;
+
+assign DATA[2] = \etester:inst|DATA[2]~673 ;
+
+assign DATA[1] = \etester:inst|DATA[1]~678 ;
+
+assign DATA[0] = \etester:inst|DATA[0]~683 ;
+
+endmodule

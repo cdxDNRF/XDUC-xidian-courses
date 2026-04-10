@@ -1,0 +1,172 @@
+Classic Timing Analyzer report for LDR0_2
+Wed Apr 04 16:27:01 2007
+Quartus II Version 6.1 Build 201 11/27/2006 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Timing Analyzer Settings
+  4. tpd
+  5. Minimum tpd
+  6. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2006 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                 ;
++------------------------------+-------+---------------+-------------+------+------+------------+----------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time ; From ; To   ; From Clock ; To Clock ; Failed Paths ;
++------------------------------+-------+---------------+-------------+------+------+------------+----------+--------------+
+; Worst-case tpd               ; N/A   ; None          ; 12.019 ns   ; I1   ; R0_B ; --         ; --       ; 0            ;
+; Worst-case Minimum tpd       ; N/A   ; None          ; 10.177 ns   ; LDRI ; LDR1 ; --         ; --       ; 0            ;
+; Total number of failed paths ;       ;               ;             ;      ;      ;            ;          ; 0            ;
++------------------------------+-------+---------------+-------------+------+------+------------+----------+--------------+
+
+
++------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Settings                                                                             ;
++-------------------------------------------------------+--------------------+------+----+-------------+
+; Option                                                ; Setting            ; From ; To ; Entity Name ;
++-------------------------------------------------------+--------------------+------+----+-------------+
+; Device Name                                           ; EP1C6Q240C8        ;      ;    ;             ;
+; Timing Models                                         ; Final              ;      ;    ;             ;
+; Default hold multicycle                               ; Same as Multicycle ;      ;    ;             ;
+; Cut paths between unrelated clock domains             ; On                 ;      ;    ;             ;
+; Cut off read during write signal paths                ; Off                ;      ;    ;             ;
+; Cut off feedback from I/O pins                        ; On                 ;      ;    ;             ;
+; Report Combined Fast/Slow Timing                      ; Off                ;      ;    ;             ;
+; Ignore Clock Settings                                 ; Off                ;      ;    ;             ;
+; Analyze latches as synchronous elements               ; On                 ;      ;    ;             ;
+; Enable Recovery/Removal analysis                      ; Off                ;      ;    ;             ;
+; Enable Clock Latency                                  ; Off                ;      ;    ;             ;
+; Number of source nodes to report per destination node ; 10                 ;      ;    ;             ;
+; Number of destination nodes to report                 ; 10                 ;      ;    ;             ;
+; Number of paths to report                             ; 200                ;      ;    ;             ;
+; Minimum tpd to report                                 ; 0 ns               ;      ;    ;             ;
+; Report Minimum Timing Checks                          ; On                 ;      ;    ;             ;
+; Use Fast Timing Models                                ; Off                ;      ;    ;             ;
+; Report IO Paths Separately                            ; Off                ;      ;    ;             ;
++-------------------------------------------------------+--------------------+------+----+-------------+
+
+
++-----------------------------------------------------------+
+; tpd                                                       ;
++-------+-------------------+-----------------+------+------+
+; Slack ; Required P2P Time ; Actual P2P Time ; From ; To   ;
++-------+-------------------+-----------------+------+------+
+; N/A   ; None              ; 12.019 ns       ; I1   ; R0_B ;
+; N/A   ; None              ; 12.014 ns       ; I1   ; R1_B ;
+; N/A   ; None              ; 11.895 ns       ; I0   ; R0_B ;
+; N/A   ; None              ; 11.890 ns       ; I0   ; R1_B ;
+; N/A   ; None              ; 11.707 ns       ; I3   ; R1_B ;
+; N/A   ; None              ; 11.706 ns       ; I3   ; R0_B ;
+; N/A   ; None              ; 11.683 ns       ; I2   ; R2_B ;
+; N/A   ; None              ; 11.591 ns       ; RS_B ; R1_B ;
+; N/A   ; None              ; 11.590 ns       ; RS_B ; R0_B ;
+; N/A   ; None              ; 11.428 ns       ; I3   ; R2_B ;
+; N/A   ; None              ; 11.315 ns       ; I1   ; R2_B ;
+; N/A   ; None              ; 11.311 ns       ; RS_B ; R2_B ;
+; N/A   ; None              ; 11.271 ns       ; I1   ; LDR2 ;
+; N/A   ; None              ; 11.184 ns       ; I0   ; R2_B ;
+; N/A   ; None              ; 11.154 ns       ; I0   ; LDR2 ;
+; N/A   ; None              ; 11.123 ns       ; RJ_B ; R2_B ;
+; N/A   ; None              ; 11.106 ns       ; I2   ; R1_B ;
+; N/A   ; None              ; 11.106 ns       ; I2   ; R0_B ;
+; N/A   ; None              ; 11.075 ns       ; RD_B ; R2_B ;
+; N/A   ; None              ; 10.848 ns       ; I1   ; LDR0 ;
+; N/A   ; None              ; 10.841 ns       ; I1   ; LDR1 ;
+; N/A   ; None              ; 10.718 ns       ; I0   ; LDR0 ;
+; N/A   ; None              ; 10.717 ns       ; I0   ; LDR1 ;
+; N/A   ; None              ; 10.608 ns       ; LDRI ; LDR2 ;
+; N/A   ; None              ; 10.562 ns       ; RD_B ; R0_B ;
+; N/A   ; None              ; 10.559 ns       ; RD_B ; R1_B ;
+; N/A   ; None              ; 10.182 ns       ; LDRI ; LDR0 ;
+; N/A   ; None              ; 10.177 ns       ; LDRI ; LDR1 ;
++-------+-------------------+-----------------+------+------+
+
+
++-------------------------------------------------------------------+
+; Minimum tpd                                                       ;
++---------------+-------------------+-----------------+------+------+
+; Minimum Slack ; Required P2P Time ; Actual P2P Time ; From ; To   ;
++---------------+-------------------+-----------------+------+------+
+; N/A           ; None              ; 10.177 ns       ; LDRI ; LDR1 ;
+; N/A           ; None              ; 10.182 ns       ; LDRI ; LDR0 ;
+; N/A           ; None              ; 10.559 ns       ; RD_B ; R1_B ;
+; N/A           ; None              ; 10.562 ns       ; RD_B ; R0_B ;
+; N/A           ; None              ; 10.608 ns       ; LDRI ; LDR2 ;
+; N/A           ; None              ; 10.717 ns       ; I0   ; LDR1 ;
+; N/A           ; None              ; 10.718 ns       ; I0   ; LDR0 ;
+; N/A           ; None              ; 10.841 ns       ; I1   ; LDR1 ;
+; N/A           ; None              ; 10.848 ns       ; I1   ; LDR0 ;
+; N/A           ; None              ; 11.075 ns       ; RD_B ; R2_B ;
+; N/A           ; None              ; 11.106 ns       ; I2   ; R0_B ;
+; N/A           ; None              ; 11.106 ns       ; I2   ; R1_B ;
+; N/A           ; None              ; 11.123 ns       ; RJ_B ; R2_B ;
+; N/A           ; None              ; 11.154 ns       ; I0   ; LDR2 ;
+; N/A           ; None              ; 11.184 ns       ; I0   ; R2_B ;
+; N/A           ; None              ; 11.271 ns       ; I1   ; LDR2 ;
+; N/A           ; None              ; 11.311 ns       ; RS_B ; R2_B ;
+; N/A           ; None              ; 11.315 ns       ; I1   ; R2_B ;
+; N/A           ; None              ; 11.428 ns       ; I3   ; R2_B ;
+; N/A           ; None              ; 11.590 ns       ; RS_B ; R0_B ;
+; N/A           ; None              ; 11.591 ns       ; RS_B ; R1_B ;
+; N/A           ; None              ; 11.683 ns       ; I2   ; R2_B ;
+; N/A           ; None              ; 11.706 ns       ; I3   ; R0_B ;
+; N/A           ; None              ; 11.707 ns       ; I3   ; R1_B ;
+; N/A           ; None              ; 11.890 ns       ; I0   ; R1_B ;
+; N/A           ; None              ; 11.895 ns       ; I0   ; R0_B ;
+; N/A           ; None              ; 12.014 ns       ; I1   ; R1_B ;
+; N/A           ; None              ; 12.019 ns       ; I1   ; R0_B ;
++---------------+-------------------+-----------------+------+------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 6.1 Build 201 11/27/2006 SJ Full Version
+    Info: Processing started: Wed Apr 04 16:27:00 2007
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off LDR0_2 -c LDR0_2 --timing_analysis_only
+Info: Longest tpd from source pin "I1" to destination pin "R0_B" is 12.019 ns
+    Info: 1: + IC(0.000 ns) + CELL(1.475 ns) = 1.475 ns; Loc. = PIN_234; Fanout = 6; PIN Node = 'I1'
+    Info: 2: + IC(5.448 ns) + CELL(0.442 ns) = 7.365 ns; Loc. = LC_X2_Y20_N4; Fanout = 1; COMB Node = '74139:5|33~8'
+    Info: 3: + IC(0.443 ns) + CELL(0.292 ns) = 8.100 ns; Loc. = LC_X2_Y20_N2; Fanout = 1; COMB Node = '19'
+    Info: 4: + IC(1.795 ns) + CELL(2.124 ns) = 12.019 ns; Loc. = PIN_7; Fanout = 0; PIN Node = 'R0_B'
+    Info: Total cell delay = 4.333 ns ( 36.05 % )
+    Info: Total interconnect delay = 7.686 ns ( 63.95 % )
+Info: Shortest tpd from source pin "LDRI" to destination pin "LDR1" is 10.177 ns
+    Info: 1: + IC(0.000 ns) + CELL(1.475 ns) = 1.475 ns; Loc. = PIN_237; Fanout = 3; PIN Node = 'LDRI'
+    Info: 2: + IC(5.111 ns) + CELL(0.114 ns) = 6.700 ns; Loc. = LC_X2_Y20_N9; Fanout = 1; COMB Node = '74139:5|34'
+    Info: 3: + IC(1.353 ns) + CELL(2.124 ns) = 10.177 ns; Loc. = PIN_2; Fanout = 0; PIN Node = 'LDR1'
+    Info: Total cell delay = 3.713 ns ( 36.48 % )
+    Info: Total interconnect delay = 6.464 ns ( 63.52 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 0 warnings
+    Info: Allocated 88 megabytes of memory during processing
+    Info: Processing ended: Wed Apr 04 16:27:01 2007
+    Info: Elapsed time: 00:00:01
+
+

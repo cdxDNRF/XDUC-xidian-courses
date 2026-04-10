@@ -1,0 +1,359 @@
+Simulator report for PC_UNIT
+Sat May 20 20:21:29 2023
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. Coverage Summary
+  6. Complete 1/0-Value Coverage
+  7. Missing 1-Value Coverage
+  8. Missing 0-Value Coverage
+  9. Simulator INI Usage
+ 10. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 1.0 us       ;
+; Simulation Netlist Size     ; 165 nodes    ;
+; Simulation Coverage         ;      80.23 % ;
+; Total Number of Transitions ; 4086         ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Cyclone III  ;
++-----------------------------+--------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                      ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Option                                                                                     ; Setting    ; Default Value ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Simulation mode                                                                            ; Functional ; Timing        ;
+; Start time                                                                                 ; 0 ns       ; 0 ns          ;
+; End time                                                                                   ; 1 us       ;               ;
+; Simulation results format                                                                  ; CVWF       ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On         ; On            ;
+; Check outputs                                                                              ; Off        ; Off           ;
+; Report simulation coverage                                                                 ; On         ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On         ; On            ;
+; Display missing 1-value coverage report                                                    ; On         ; On            ;
+; Display missing 0-value coverage report                                                    ; On         ; On            ;
+; Detect setup and hold time violations                                                      ; Off        ; Off           ;
+; Detect glitches                                                                            ; Off        ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off        ; Off           ;
+; Generate Signal Activity File                                                              ; Off        ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off        ; Off           ;
+; Group bus channels in simulation results                                                   ; Off        ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On         ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off        ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; Off        ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto       ; Auto          ;
+; Interconnect Delay Model Type                                                              ; Transport  ; Transport     ;
+; Cell Delay Model Type                                                                      ; Transport  ; Transport     ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II to view the waveform report data.
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;      80.23 % ;
+; Total nodes checked                                 ; 165          ;
+; Total output ports checked                          ; 172          ;
+; Total output ports with complete 1/0-value coverage ; 138          ;
+; Total output ports with no 1/0-value coverage       ; 24           ;
+; Total output ports with no 1-value coverage         ; 29           ;
+; Total output ports with no 0-value coverage         ; 29           ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Complete 1/0-Value Coverage                                                                                                                                                ;
++----------------------------------------------------------------------------+----------------------------------------------------------------------------+------------------+
+; Node Name                                                                  ; Output Port Name                                                           ; Output Port Type ;
++----------------------------------------------------------------------------+----------------------------------------------------------------------------+------------------+
+; |pc_unit|LED[7]                                                            ; |pc_unit|LED[7]                                                            ; pin_out          ;
+; |pc_unit|LED[6]                                                            ; |pc_unit|LED[6]                                                            ; pin_out          ;
+; |pc_unit|LED[5]                                                            ; |pc_unit|LED[5]                                                            ; pin_out          ;
+; |pc_unit|LED[4]                                                            ; |pc_unit|LED[4]                                                            ; pin_out          ;
+; |pc_unit|LED[3]                                                            ; |pc_unit|LED[3]                                                            ; pin_out          ;
+; |pc_unit|LED[2]                                                            ; |pc_unit|LED[2]                                                            ; pin_out          ;
+; |pc_unit|LED[1]                                                            ; |pc_unit|LED[1]                                                            ; pin_out          ;
+; |pc_unit|LED[0]                                                            ; |pc_unit|LED[0]                                                            ; pin_out          ;
+; |pc_unit|21[7]                                                             ; |pc_unit|21[7]                                                             ; out0             ;
+; |pc_unit|21[6]                                                             ; |pc_unit|21[6]                                                             ; out0             ;
+; |pc_unit|21[5]                                                             ; |pc_unit|21[5]                                                             ; out0             ;
+; |pc_unit|21[4]                                                             ; |pc_unit|21[4]                                                             ; out0             ;
+; |pc_unit|21[3]                                                             ; |pc_unit|21[3]                                                             ; out0             ;
+; |pc_unit|21[2]                                                             ; |pc_unit|21[2]                                                             ; out0             ;
+; |pc_unit|21[1]                                                             ; |pc_unit|21[1]                                                             ; out0             ;
+; |pc_unit|21[0]                                                             ; |pc_unit|21[0]                                                             ; out0             ;
+; |pc_unit|B[7]                                                              ; |pc_unit|B[7]                                                              ; out              ;
+; |pc_unit|B[6]                                                              ; |pc_unit|B[6]                                                              ; out              ;
+; |pc_unit|B[5]                                                              ; |pc_unit|B[5]                                                              ; out              ;
+; |pc_unit|B[4]                                                              ; |pc_unit|B[4]                                                              ; out              ;
+; |pc_unit|B[3]                                                              ; |pc_unit|B[3]                                                              ; out              ;
+; |pc_unit|B[2]                                                              ; |pc_unit|B[2]                                                              ; out              ;
+; |pc_unit|B[1]                                                              ; |pc_unit|B[1]                                                              ; out              ;
+; |pc_unit|B[0]                                                              ; |pc_unit|B[0]                                                              ; out              ;
+; |pc_unit|Q[7]                                                              ; |pc_unit|Q[7]                                                              ; pin_out          ;
+; |pc_unit|Q[6]                                                              ; |pc_unit|Q[6]                                                              ; pin_out          ;
+; |pc_unit|Q[5]                                                              ; |pc_unit|Q[5]                                                              ; pin_out          ;
+; |pc_unit|Q[4]                                                              ; |pc_unit|Q[4]                                                              ; pin_out          ;
+; |pc_unit|Q[3]                                                              ; |pc_unit|Q[3]                                                              ; pin_out          ;
+; |pc_unit|Q[2]                                                              ; |pc_unit|Q[2]                                                              ; pin_out          ;
+; |pc_unit|Q[1]                                                              ; |pc_unit|Q[1]                                                              ; pin_out          ;
+; |pc_unit|Q[0]                                                              ; |pc_unit|Q[0]                                                              ; pin_out          ;
+; |pc_unit|T4                                                                ; |pc_unit|T4                                                                ; out              ;
+; |pc_unit|LDAR                                                              ; |pc_unit|LDAR                                                              ; out              ;
+; |pc_unit|LDPC                                                              ; |pc_unit|LDPC                                                              ; out              ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[7]~9       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[7]~9       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[6]~10      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[6]~10      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[5]~11      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[5]~11      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[4]~12      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[4]~12      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[3]~13      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[3]~13      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[2]~14      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[2]~14      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[1]~15      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[1]~15      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[0]~16      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[0]~16      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux211_dataout~0           ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux211_dataout~0           ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux211_dataout~1           ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux211_dataout~1           ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux211_dataout             ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux211_dataout             ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2111_dataout~0          ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2111_dataout~0          ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2111_dataout~1          ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2111_dataout~1          ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2113_dataout~0          ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2113_dataout~0          ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2113_dataout~1          ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2113_dataout~1          ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2115_dataout~0          ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2115_dataout~0          ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2115_dataout~1          ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2115_dataout~1          ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux213_dataout~0           ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux213_dataout~0           ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux213_dataout~1           ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux213_dataout~1           ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux213_dataout             ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux213_dataout             ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux215_dataout~0           ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux215_dataout~0           ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux217_dataout~0           ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux217_dataout~0           ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux217_dataout~1           ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux217_dataout~1           ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux219_dataout~0           ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux219_dataout~0           ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux219_dataout~1           ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux219_dataout~1           ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|aclr_actual                ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|aclr_actual                ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[1]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[1]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[0]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[0]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[5]              ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[5]              ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[4]              ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[4]              ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[3]              ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[3]              ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[2]              ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[2]              ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[1]              ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[1]              ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[0]              ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[0]              ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~100                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~100                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~101                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~101                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~102                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~102                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~114                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~114                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~115                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~115                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~116                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~116                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~117                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~117                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~118                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~118                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~119                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~119                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~122                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~122                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~123                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~123                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~124                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~124                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~125                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~125                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~126                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~126                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~127                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~127                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[5]                  ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[5]                  ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[4]                  ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[4]                  ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[3]                  ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[3]                  ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[2]                  ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[2]                  ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[1]                  ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[1]                  ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[0]                  ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[0]                  ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita0         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita0         ; combout          ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita0         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita0~COUT    ; cout             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita1         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita1         ; combout          ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita1         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita1~COUT    ; cout             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita2         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita2         ; combout          ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita2         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita2~COUT    ; cout             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita3         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita3         ; combout          ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita3         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita3~COUT    ; cout             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita4         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita4         ; combout          ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita4         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita4~COUT    ; cout             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita5         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita5         ; combout          ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita5         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita5~COUT    ; cout             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita6         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita6         ; combout          ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita6         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita6~COUT    ; cout             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita7         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_comb_bita7         ; combout          ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[5]         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[5]         ; regout           ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[4]         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[4]         ; regout           ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[3]         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[3]         ; regout           ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[2]         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[2]         ; regout           ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[1]         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[1]         ; regout           ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[0]         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[0]         ; regout           ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[7]~0  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[7]~0  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[7]    ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[7]    ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[6]~2  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[6]~2  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[6]    ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[6]    ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[5]~5  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[5]~5  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[5]    ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[5]    ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[4]~7  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[4]~7  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[4]    ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[4]    ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[3]~8  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[3]~8  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[3]~9  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[3]~9  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[3]    ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[3]    ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[2]~10 ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[2]~10 ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[2]~11 ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[2]~11 ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[2]    ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[2]    ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[1]~13 ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[1]~13 ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[1]    ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[1]    ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[0]~14 ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[0]~14 ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[0]~15 ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[0]~15 ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[0]    ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[0]    ; out0             ;
+; |pc_unit|273:16|74273:2|19                                                 ; |pc_unit|273:16|74273:2|19                                                 ; regout           ;
+; |pc_unit|273:16|74273:2|18                                                 ; |pc_unit|273:16|74273:2|18                                                 ; regout           ;
+; |pc_unit|273:16|74273:2|17                                                 ; |pc_unit|273:16|74273:2|17                                                 ; regout           ;
+; |pc_unit|273:16|74273:2|16                                                 ; |pc_unit|273:16|74273:2|16                                                 ; regout           ;
+; |pc_unit|273:16|74273:2|15                                                 ; |pc_unit|273:16|74273:2|15                                                 ; regout           ;
+; |pc_unit|273:16|74273:2|14                                                 ; |pc_unit|273:16|74273:2|14                                                 ; regout           ;
+; |pc_unit|273:16|74273:2|13                                                 ; |pc_unit|273:16|74273:2|13                                                 ; regout           ;
+; |pc_unit|273:16|74273:2|12                                                 ; |pc_unit|273:16|74273:2|12                                                 ; regout           ;
++----------------------------------------------------------------------------+----------------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 1-Value Coverage                                                                                                                                                   ;
++----------------------------------------------------------------------------+----------------------------------------------------------------------------+------------------+
+; Node Name                                                                  ; Output Port Name                                                           ; Output Port Type ;
++----------------------------------------------------------------------------+----------------------------------------------------------------------------+------------------+
+; |pc_unit|CLR                                                               ; |pc_unit|CLR                                                               ; out              ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2111_dataout            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2111_dataout            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2113_dataout            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2113_dataout            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2115_dataout            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2115_dataout            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux215_dataout~1           ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux215_dataout~1           ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux215_dataout             ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux215_dataout             ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux217_dataout             ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux217_dataout             ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux219_dataout             ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux219_dataout             ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[7]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[7]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[6]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[6]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[5]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[5]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[4]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[4]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[3]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[3]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[2]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[2]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[7]              ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[7]              ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[6]              ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[6]              ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~95                       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~95                       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~96                       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~96                       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~97                       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~97                       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~98                       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~98                       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~99                       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~99                       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~112                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~112                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~120                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~120                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[7]                  ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[7]                  ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[7]         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[7]         ; regout           ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[7]~1  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[7]~1  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[5]~4  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[5]~4  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[4]~6  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[4]~6  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[1]~12 ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[1]~12 ; out0             ;
++----------------------------------------------------------------------------+----------------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 0-Value Coverage                                                                                                                                                   ;
++----------------------------------------------------------------------------+----------------------------------------------------------------------------+------------------+
+; Node Name                                                                  ; Output Port Name                                                           ; Output Port Type ;
++----------------------------------------------------------------------------+----------------------------------------------------------------------------+------------------+
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2111_dataout            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2111_dataout            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2113_dataout            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2113_dataout            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2115_dataout            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux2115_dataout            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux217_dataout             ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux217_dataout             ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux219_dataout             ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|mux219_dataout             ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[7]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[7]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[6]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[6]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[5]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[5]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[4]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[4]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[3]            ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|latch_signal[3]            ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[7]              ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|pre_hazard[7]              ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~95                       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~95                       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~96                       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~96                       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~97                       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~97                       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~98                       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~98                       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~99                       ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~99                       ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~112                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~112                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~113                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~113                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~120                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~120                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~121                      ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|_~121                      ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[7]                  ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[7]                  ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[6]                  ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|safe_q[6]                  ; out0             ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[7]         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[7]         ; regout           ;
+; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[6]         ; |pc_unit|lpm_counter:14|cntr_25j:auto_generated|counter_reg_bit[6]         ; regout           ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[7]~1  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[7]~1  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[6]~3  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[6]~3  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[5]~4  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[5]~4  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[4]~6  ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[4]~6  ; out0             ;
+; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[1]~12 ; |pc_unit|busmux:18|lpm_mux:$00000|mux_5qc:auto_generated|result_node[1]~12 ; out0             ;
++----------------------------------------------------------------------------+----------------------------------------------------------------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II Simulator
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Sat May 20 20:21:29 2023
+Info: Command: quartus_sim --read_settings_files=on --write_settings_files=off PC_UNIT -c PC_UNIT
+Info: Using vector source file "F:/计算机组成原理实验/DEMO_49_PC_AR/PC_UNIT.vwf"
+Info: Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info: Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info: Simulation partitioned into 1 sub-simulations
+Info: Simulation coverage is      80.23 %
+Info: Number of transitions in simulation is 4086
+Info: Quartus II Simulator was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 136 megabytes
+    Info: Processing ended: Sat May 20 20:21:30 2023
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:00
+
+

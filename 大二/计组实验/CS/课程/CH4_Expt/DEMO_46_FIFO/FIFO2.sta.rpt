@@ -1,0 +1,1142 @@
+TimeQuest Timing Analyzer report for FIFO2
+Mon Nov 20 11:07:17 2017
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow 1200mV 85C Model Fmax Summary
+  6. Slow 1200mV 85C Model Setup Summary
+  7. Slow 1200mV 85C Model Hold Summary
+  8. Slow 1200mV 85C Model Recovery Summary
+  9. Slow 1200mV 85C Model Removal Summary
+ 10. Slow 1200mV 85C Model Minimum Pulse Width
+ 11. Setup Times
+ 12. Hold Times
+ 13. Clock to Output Times
+ 14. Minimum Clock to Output Times
+ 15. Slow 1200mV 0C Model Fmax Summary
+ 16. Slow 1200mV 0C Model Setup Summary
+ 17. Slow 1200mV 0C Model Hold Summary
+ 18. Slow 1200mV 0C Model Recovery Summary
+ 19. Slow 1200mV 0C Model Removal Summary
+ 20. Slow 1200mV 0C Model Minimum Pulse Width
+ 21. Setup Times
+ 22. Hold Times
+ 23. Clock to Output Times
+ 24. Minimum Clock to Output Times
+ 25. Fast 1200mV 0C Model Setup Summary
+ 26. Fast 1200mV 0C Model Hold Summary
+ 27. Fast 1200mV 0C Model Recovery Summary
+ 28. Fast 1200mV 0C Model Removal Summary
+ 29. Fast 1200mV 0C Model Minimum Pulse Width
+ 30. Setup Times
+ 31. Hold Times
+ 32. Clock to Output Times
+ 33. Minimum Clock to Output Times
+ 34. Multicorner Timing Analysis Summary
+ 35. Setup Times
+ 36. Hold Times
+ 37. Clock to Output Times
+ 38. Minimum Clock to Output Times
+ 39. Board Trace Model Assignments
+ 40. Input Transition Times
+ 41. Slow Corner Signal Integrity Metrics
+ 42. Fast Corner Signal Integrity Metrics
+ 43. Setup Transfers
+ 44. Hold Transfers
+ 45. Report TCCS
+ 46. Report RSKM
+ 47. Unconstrained Paths
+ 48. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-----------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                     ;
++--------------------+--------------------------------------------------+
+; Quartus II Version ; Version 9.0 Build 132 02/25/2009 SJ Full Version ;
+; Revision Name      ; FIFO2                                            ;
+; Device Family      ; Cyclone III                                      ;
+; Device Name        ; EP3C40Q240C8                                     ;
+; Timing Models      ; Final                                            ;
+; Delay Model        ; Combined                                         ;
+; Rise/Fall Delays   ; Enabled                                          ;
++--------------------+--------------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 2           ;
+; Maximum allowed            ; 2           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 2           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     1 processor            ; 100.0%      ;
+;     2 processors           ; < 0.1%      ;
++----------------------------+-------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                          ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; Clock Name ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; CLK        ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { CLK } ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+
+
++--------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Fmax Summary                                                         ;
++------------+-----------------+------------+------------------------------------------------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note                                           ;
++------------+-----------------+------------+------------------------------------------------+
+; 338.41 MHz ; 238.04 MHz      ; CLK        ; limit due to minimum period restriction (tmin) ;
++------------+-----------------+------------+------------------------------------------------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++-------------------------------------+
+; Slow 1200mV 85C Model Setup Summary ;
++-------+--------+--------------------+
+; Clock ; Slack  ; End Point TNS      ;
++-------+--------+--------------------+
+; CLK   ; -1.955 ; -36.821            ;
++-------+--------+--------------------+
+
+
++------------------------------------+
+; Slow 1200mV 85C Model Hold Summary ;
++-------+-------+--------------------+
+; Clock ; Slack ; End Point TNS      ;
++-------+-------+--------------------+
+; CLK   ; 0.451 ; 0.000              ;
++-------+-------+--------------------+
+
+
+------------------------------------------
+; Slow 1200mV 85C Model Recovery Summary ;
+------------------------------------------
+No paths to report.
+
+
+-----------------------------------------
+; Slow 1200mV 85C Model Removal Summary ;
+-----------------------------------------
+No paths to report.
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Minimum Pulse Width                                                                                                                                                                                                                  ;
++--------+--------------+----------------+-------+------------------+-------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slack  ; Actual Width ; Required Width ; CCPP  ; Type             ; Clock ; Clock Edge ; Target                                                                                                                                                            ;
++--------+--------------+----------------+-------+------------------+-------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; -3.201 ; 1.000        ; 4.201          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg0 ;
+; -3.201 ; 1.000        ; 4.201          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_datain_reg0  ;
+; -3.201 ; 1.000        ; 4.201          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_we_reg       ;
+; -3.201 ; 1.000        ; 4.201          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg0 ;
+; -3.000 ; 1.000        ; 4.000          ; 0.000 ; Port Rate        ; CLK   ; Rise       ; CLK                                                                                                                                                               ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full                                                 ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty                                            ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]                                             ;
+; 0.111  ; 0.142        ; 0.220          ; 0.189 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]                                             ;
+; 0.111  ; 0.142        ; 0.220          ; 0.189 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]                                             ;
+; 0.111  ; 0.142        ; 0.220          ; 0.189 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]                                             ;
+; 0.111  ; 0.142        ; 0.220          ; 0.189 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]                                             ;
+; 0.111  ; 0.142        ; 0.220          ; 0.189 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]                                             ;
+; 0.131  ; 0.182        ; 0.220          ; 0.169 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full                                                 ;
+; 0.131  ; 0.181        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty                                            ;
+; 0.131  ; 0.182        ; 0.220          ; 0.169 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]                ;
+; 0.131  ; 0.182        ; 0.220          ; 0.169 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]                ;
+; 0.131  ; 0.182        ; 0.220          ; 0.169 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]                ;
+; 0.131  ; 0.182        ; 0.220          ; 0.169 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]                ;
+; 0.131  ; 0.182        ; 0.220          ; 0.169 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]                ;
+; 0.131  ; 0.182        ; 0.220          ; 0.169 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]                ;
+; 0.131  ; 0.182        ; 0.220          ; 0.169 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]                ;
+; 0.131  ; 0.182        ; 0.220          ; 0.169 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]                ;
+; 0.131  ; 0.181        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]                                       ;
+; 0.131  ; 0.181        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]                                       ;
+; 0.131  ; 0.181        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]                                       ;
+; 0.131  ; 0.181        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]                                       ;
+; 0.131  ; 0.181        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]                                       ;
+; 0.131  ; 0.181        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]                                       ;
+; 0.131  ; 0.181        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]                                       ;
+; 0.131  ; 0.181        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]                                       ;
+; 0.132  ; 0.182        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]                                             ;
+; 0.132  ; 0.182        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]                                             ;
+; 0.132  ; 0.182        ; 0.220          ; 0.170 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]                                             ;
+; 0.193  ; 0.260        ; 0.235          ; 0.168 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg0 ;
+; 0.195  ; 0.257        ; 0.235          ; 0.173 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_datain_reg0  ;
+; 0.198  ; 0.260        ; 0.235          ; 0.173 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg0 ;
+; 0.198  ; 0.260        ; 0.235          ; 0.173 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_we_reg       ;
+; 0.319  ; 0.381        ; 0.235          ; 0.173 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg0 ;
+; 0.319  ; 0.381        ; 0.235          ; 0.173 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_we_reg       ;
+; 0.321  ; 0.383        ; 0.235          ; 0.173 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_datain_reg0  ;
+; 0.335  ; 0.402        ; 0.235          ; 0.168 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg0 ;
+; 0.380  ; 0.239        ; 0.000          ; 0.141 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[3]|clk                                                                                         ;
+; 0.380  ; 0.239        ; 0.000          ; 0.141 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[4]|clk                                                                                         ;
+; 0.380  ; 0.239        ; 0.000          ; 0.141 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[5]|clk                                                                                         ;
+; 0.380  ; 0.239        ; 0.000          ; 0.141 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[6]|clk                                                                                         ;
+; 0.380  ; 0.239        ; 0.000          ; 0.141 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[7]|clk                                                                                         ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|FIFOram|altsyncram1|ram_block2a0|clk0                                                                                 ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|FIFOram|altsyncram1|ram_block2a0|clk1                                                                                 ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|b_full|clk                                                                                                 ;
+; 0.400  ; 0.278        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|b_non_empty|clk                                                                                            ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[0]|clk                                                                         ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[1]|clk                                                                         ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[2]|clk                                                                         ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[3]|clk                                                                         ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[4]|clk                                                                         ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[5]|clk                                                                         ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[6]|clk                                                                         ;
+; 0.400  ; 0.279        ; 0.000          ; 0.121 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[7]|clk                                                                         ;
+; 0.400  ; 0.278        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[0]|clk                                                                                   ;
+; 0.400  ; 0.278        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[1]|clk                                                                                   ;
+; 0.400  ; 0.278        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[2]|clk                                                                                   ;
+; 0.400  ; 0.278        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[3]|clk                                                                                   ;
+; 0.400  ; 0.278        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[4]|clk                                                                                   ;
+; 0.400  ; 0.278        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[5]|clk                                                                                   ;
+; 0.400  ; 0.278        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[6]|clk                                                                                   ;
+; 0.400  ; 0.278        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[7]|clk                                                                                   ;
+; 0.401  ; 0.279        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[0]|clk                                                                                         ;
+; 0.401  ; 0.279        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[1]|clk                                                                                         ;
+; 0.401  ; 0.279        ; 0.000          ; 0.122 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[2]|clk                                                                                         ;
+; 0.406  ; 0.339        ; 0.000          ; 0.067 ; High Pulse Width ; CLK   ; Rise       ; CLK~inputclkctrl|inclk[0]                                                                                                                                         ;
+; 0.406  ; 0.339        ; 0.000          ; 0.067 ; High Pulse Width ; CLK   ; Rise       ; CLK~inputclkctrl|outclk                                                                                                                                           ;
+; 0.456  ; 0.475        ; 0.188          ; 0.169 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full                                                 ;
+; 0.456  ; 0.474        ; 0.188          ; 0.170 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty                                            ;
+; 0.456  ; 0.475        ; 0.188          ; 0.169 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]                ;
+; 0.456  ; 0.475        ; 0.188          ; 0.169 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]                ;
+; 0.456  ; 0.475        ; 0.188          ; 0.169 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]                ;
++--------+--------------+----------------+-------+------------------+-------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; D[*]      ; CLK        ; 0.634 ; 0.815 ; Rise       ; CLK             ;
+;  D[0]     ; CLK        ; 0.634 ; 0.803 ; Rise       ; CLK             ;
+;  D[1]     ; CLK        ; 0.331 ; 0.550 ; Rise       ; CLK             ;
+;  D[2]     ; CLK        ; 0.306 ; 0.504 ; Rise       ; CLK             ;
+;  D[3]     ; CLK        ; 0.609 ; 0.815 ; Rise       ; CLK             ;
+;  D[4]     ; CLK        ; 0.207 ; 0.394 ; Rise       ; CLK             ;
+;  D[5]     ; CLK        ; 0.275 ; 0.448 ; Rise       ; CLK             ;
+;  D[6]     ; CLK        ; 0.297 ; 0.455 ; Rise       ; CLK             ;
+;  D[7]     ; CLK        ; 0.250 ; 0.423 ; Rise       ; CLK             ;
+; WR        ; CLK        ; 3.815 ; 4.100 ; Rise       ; CLK             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; D[*]      ; CLK        ; 0.325  ; 0.149  ; Rise       ; CLK             ;
+;  D[0]     ; CLK        ; -0.084 ; -0.244 ; Rise       ; CLK             ;
+;  D[1]     ; CLK        ; 0.206  ; -0.001 ; Rise       ; CLK             ;
+;  D[2]     ; CLK        ; 0.231  ; 0.043  ; Rise       ; CLK             ;
+;  D[3]     ; CLK        ; -0.061 ; -0.255 ; Rise       ; CLK             ;
+;  D[4]     ; CLK        ; 0.325  ; 0.149  ; Rise       ; CLK             ;
+;  D[5]     ; CLK        ; 0.260  ; 0.097  ; Rise       ; CLK             ;
+;  D[6]     ; CLK        ; 0.238  ; 0.090  ; Rise       ; CLK             ;
+;  D[7]     ; CLK        ; 0.283  ; 0.120  ; Rise       ; CLK             ;
+; WR        ; CLK        ; -1.384 ; -1.525 ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Clock to Output Times                                                   ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; Q[*]      ; CLK        ; 15.266 ; 15.005 ; Rise       ; CLK             ;
+;  Q[0]     ; CLK        ; 15.266 ; 15.005 ; Rise       ; CLK             ;
+;  Q[1]     ; CLK        ; 13.755 ; 13.380 ; Rise       ; CLK             ;
+;  Q[2]     ; CLK        ; 14.657 ; 14.441 ; Rise       ; CLK             ;
+;  Q[3]     ; CLK        ; 13.053 ; 12.741 ; Rise       ; CLK             ;
+;  Q[4]     ; CLK        ; 13.272 ; 12.878 ; Rise       ; CLK             ;
+;  Q[5]     ; CLK        ; 13.226 ; 12.821 ; Rise       ; CLK             ;
+;  Q[6]     ; CLK        ; 14.750 ; 14.628 ; Rise       ; CLK             ;
+;  Q[7]     ; CLK        ; 13.914 ; 13.767 ; Rise       ; CLK             ;
+; U[*]      ; CLK        ; 12.073 ; 12.111 ; Rise       ; CLK             ;
+;  U[0]     ; CLK        ; 8.604  ; 8.430  ; Rise       ; CLK             ;
+;  U[1]     ; CLK        ; 8.530  ; 8.369  ; Rise       ; CLK             ;
+;  U[2]     ; CLK        ; 9.893  ; 9.623  ; Rise       ; CLK             ;
+;  U[3]     ; CLK        ; 10.666 ; 10.230 ; Rise       ; CLK             ;
+;  U[4]     ; CLK        ; 12.073 ; 12.111 ; Rise       ; CLK             ;
+;  U[5]     ; CLK        ; 10.216 ; 9.874  ; Rise       ; CLK             ;
+;  U[6]     ; CLK        ; 9.626  ; 9.389  ; Rise       ; CLK             ;
+;  U[7]     ; CLK        ; 10.925 ; 10.512 ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                           ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; Q[*]      ; CLK        ; 12.670 ; 12.368 ; Rise       ; CLK             ;
+;  Q[0]     ; CLK        ; 14.857 ; 14.609 ; Rise       ; CLK             ;
+;  Q[1]     ; CLK        ; 13.347 ; 12.985 ; Rise       ; CLK             ;
+;  Q[2]     ; CLK        ; 14.268 ; 14.064 ; Rise       ; CLK             ;
+;  Q[3]     ; CLK        ; 12.670 ; 12.368 ; Rise       ; CLK             ;
+;  Q[4]     ; CLK        ; 12.880 ; 12.499 ; Rise       ; CLK             ;
+;  Q[5]     ; CLK        ; 12.836 ; 12.444 ; Rise       ; CLK             ;
+;  Q[6]     ; CLK        ; 14.357 ; 14.242 ; Rise       ; CLK             ;
+;  Q[7]     ; CLK        ; 13.554 ; 13.415 ; Rise       ; CLK             ;
+; U[*]      ; CLK        ; 8.312  ; 8.155  ; Rise       ; CLK             ;
+;  U[0]     ; CLK        ; 8.383  ; 8.213  ; Rise       ; CLK             ;
+;  U[1]     ; CLK        ; 8.312  ; 8.155  ; Rise       ; CLK             ;
+;  U[2]     ; CLK        ; 9.621  ; 9.359  ; Rise       ; CLK             ;
+;  U[3]     ; CLK        ; 10.363 ; 9.942  ; Rise       ; CLK             ;
+;  U[4]     ; CLK        ; 11.773 ; 11.811 ; Rise       ; CLK             ;
+;  U[5]     ; CLK        ; 9.932  ; 9.600  ; Rise       ; CLK             ;
+;  U[6]     ; CLK        ; 9.366  ; 9.135  ; Rise       ; CLK             ;
+;  U[7]     ; CLK        ; 10.616 ; 10.217 ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++--------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Fmax Summary                                                          ;
++------------+-----------------+------------+------------------------------------------------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note                                           ;
++------------+-----------------+------------+------------------------------------------------+
+; 374.53 MHz ; 238.04 MHz      ; CLK        ; limit due to minimum period restriction (tmin) ;
++------------+-----------------+------------+------------------------------------------------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++------------------------------------+
+; Slow 1200mV 0C Model Setup Summary ;
++-------+--------+-------------------+
+; Clock ; Slack  ; End Point TNS     ;
++-------+--------+-------------------+
+; CLK   ; -1.670 ; -31.006           ;
++-------+--------+-------------------+
+
+
++-----------------------------------+
+; Slow 1200mV 0C Model Hold Summary ;
++-------+-------+-------------------+
+; Clock ; Slack ; End Point TNS     ;
++-------+-------+-------------------+
+; CLK   ; 0.400 ; 0.000             ;
++-------+-------+-------------------+
+
+
+-----------------------------------------
+; Slow 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Slow 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Minimum Pulse Width                                                                                                                                                                                                                   ;
++--------+--------------+----------------+-------+------------------+-------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slack  ; Actual Width ; Required Width ; CCPP  ; Type             ; Clock ; Clock Edge ; Target                                                                                                                                                            ;
++--------+--------------+----------------+-------+------------------+-------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; -3.201 ; 1.000        ; 4.201          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg0 ;
+; -3.201 ; 1.000        ; 4.201          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_datain_reg0  ;
+; -3.201 ; 1.000        ; 4.201          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_we_reg       ;
+; -3.201 ; 1.000        ; 4.201          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg0 ;
+; -3.000 ; 1.000        ; 4.000          ; 0.000 ; Port Rate        ; CLK   ; Rise       ; CLK                                                                                                                                                               ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full                                                 ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty                                            ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]                ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]                                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]                                             ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]                                             ;
+; 0.024  ; 0.073        ; 0.216          ; 0.167 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]                                             ;
+; 0.024  ; 0.073        ; 0.216          ; 0.167 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]                                             ;
+; 0.024  ; 0.073        ; 0.216          ; 0.167 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]                                             ;
+; 0.024  ; 0.073        ; 0.216          ; 0.167 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]                                             ;
+; 0.024  ; 0.073        ; 0.216          ; 0.167 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]                                             ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full                                                 ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]                ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]                ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]                ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]                ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]                ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]                ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]                ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]                ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]                                             ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]                                             ;
+; 0.076  ; 0.142        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]                                             ;
+; 0.078  ; 0.144        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty                                            ;
+; 0.078  ; 0.144        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]                                       ;
+; 0.078  ; 0.144        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]                                       ;
+; 0.078  ; 0.144        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]                                       ;
+; 0.078  ; 0.144        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]                                       ;
+; 0.078  ; 0.144        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]                                       ;
+; 0.078  ; 0.144        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]                                       ;
+; 0.078  ; 0.144        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]                                       ;
+; 0.078  ; 0.144        ; 0.216          ; 0.150 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]                                       ;
+; 0.154  ; 0.237        ; 0.230          ; 0.147 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg0 ;
+; 0.166  ; 0.239        ; 0.230          ; 0.157 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_datain_reg0  ;
+; 0.167  ; 0.241        ; 0.230          ; 0.156 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg0 ;
+; 0.167  ; 0.241        ; 0.230          ; 0.156 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_we_reg       ;
+; 0.294  ; 0.168        ; 0.000          ; 0.126 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[3]|clk                                                                                         ;
+; 0.294  ; 0.168        ; 0.000          ; 0.126 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[4]|clk                                                                                         ;
+; 0.294  ; 0.168        ; 0.000          ; 0.126 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[5]|clk                                                                                         ;
+; 0.294  ; 0.168        ; 0.000          ; 0.126 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[6]|clk                                                                                         ;
+; 0.294  ; 0.168        ; 0.000          ; 0.126 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[7]|clk                                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|b_full|clk                                                                                                 ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[0]|clk                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[1]|clk                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[2]|clk                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[3]|clk                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[4]|clk                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[5]|clk                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[6]|clk                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[7]|clk                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[0]|clk                                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[1]|clk                                                                                         ;
+; 0.346  ; 0.237        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[2]|clk                                                                                         ;
+; 0.347  ; 0.238        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|FIFOram|altsyncram1|ram_block2a0|clk0                                                                                 ;
+; 0.347  ; 0.238        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|FIFOram|altsyncram1|ram_block2a0|clk1                                                                                 ;
+; 0.348  ; 0.287        ; 0.000          ; 0.061 ; High Pulse Width ; CLK   ; Rise       ; CLK~inputclkctrl|inclk[0]                                                                                                                                         ;
+; 0.348  ; 0.287        ; 0.000          ; 0.061 ; High Pulse Width ; CLK   ; Rise       ; CLK~inputclkctrl|outclk                                                                                                                                           ;
+; 0.348  ; 0.239        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|b_non_empty|clk                                                                                            ;
+; 0.348  ; 0.239        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[0]|clk                                                                                   ;
+; 0.348  ; 0.239        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[1]|clk                                                                                   ;
+; 0.348  ; 0.239        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[2]|clk                                                                                   ;
+; 0.348  ; 0.239        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[3]|clk                                                                                   ;
+; 0.348  ; 0.239        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[4]|clk                                                                                   ;
+; 0.348  ; 0.239        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[5]|clk                                                                                   ;
+; 0.348  ; 0.239        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[6]|clk                                                                                   ;
+; 0.348  ; 0.239        ; 0.000          ; 0.109 ; High Pulse Width ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[7]|clk                                                                                   ;
+; 0.368  ; 0.442        ; 0.230          ; 0.156 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg0 ;
+; 0.368  ; 0.442        ; 0.230          ; 0.156 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_we_reg       ;
+; 0.370  ; 0.443        ; 0.230          ; 0.157 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_datain_reg0  ;
+; 0.381  ; 0.464        ; 0.230          ; 0.147 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg0 ;
+; 0.462  ; 0.462        ; 0.000          ; 0.000 ; Low Pulse Width  ; CLK   ; Rise       ; CLK~input|o                                                                                                                                                       ;
+; 0.500  ; 0.500        ; 0.000          ; 0.000 ; High Pulse Width ; CLK   ; Rise       ; CLK~input|i                                                                                                                                                       ;
+; 0.500  ; 0.500        ; 0.000          ; 0.000 ; Low Pulse Width  ; CLK   ; Rise       ; CLK~input|i                                                                                                                                                       ;
+; 0.513  ; 0.547        ; 0.184          ; 0.150 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty                                            ;
+; 0.513  ; 0.547        ; 0.184          ; 0.150 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]                                       ;
++--------+--------------+----------------+-------+------------------+-------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; D[*]      ; CLK        ; 0.536 ; 0.542 ; Rise       ; CLK             ;
+;  D[0]     ; CLK        ; 0.536 ; 0.531 ; Rise       ; CLK             ;
+;  D[1]     ; CLK        ; 0.235 ; 0.308 ; Rise       ; CLK             ;
+;  D[2]     ; CLK        ; 0.215 ; 0.268 ; Rise       ; CLK             ;
+;  D[3]     ; CLK        ; 0.502 ; 0.542 ; Rise       ; CLK             ;
+;  D[4]     ; CLK        ; 0.122 ; 0.164 ; Rise       ; CLK             ;
+;  D[5]     ; CLK        ; 0.178 ; 0.226 ; Rise       ; CLK             ;
+;  D[6]     ; CLK        ; 0.197 ; 0.234 ; Rise       ; CLK             ;
+;  D[7]     ; CLK        ; 0.145 ; 0.210 ; Rise       ; CLK             ;
+; WR        ; CLK        ; 3.432 ; 3.446 ; Rise       ; CLK             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; D[*]      ; CLK        ; 0.360  ; 0.323  ; Rise       ; CLK             ;
+;  D[0]     ; CLK        ; -0.037 ; -0.029 ; Rise       ; CLK             ;
+;  D[1]     ; CLK        ; 0.252  ; 0.185  ; Rise       ; CLK             ;
+;  D[2]     ; CLK        ; 0.271  ; 0.223  ; Rise       ; CLK             ;
+;  D[3]     ; CLK        ; -0.005 ; -0.040 ; Rise       ; CLK             ;
+;  D[4]     ; CLK        ; 0.360  ; 0.323  ; Rise       ; CLK             ;
+;  D[5]     ; CLK        ; 0.307  ; 0.263  ; Rise       ; CLK             ;
+;  D[6]     ; CLK        ; 0.289  ; 0.255  ; Rise       ; CLK             ;
+;  D[7]     ; CLK        ; 0.338  ; 0.278  ; Rise       ; CLK             ;
+; WR        ; CLK        ; -1.231 ; -1.144 ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Clock to Output Times                                                   ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; Q[*]      ; CLK        ; 14.576 ; 14.094 ; Rise       ; CLK             ;
+;  Q[0]     ; CLK        ; 14.576 ; 14.094 ; Rise       ; CLK             ;
+;  Q[1]     ; CLK        ; 13.070 ; 12.453 ; Rise       ; CLK             ;
+;  Q[2]     ; CLK        ; 13.988 ; 13.558 ; Rise       ; CLK             ;
+;  Q[3]     ; CLK        ; 12.350 ; 11.875 ; Rise       ; CLK             ;
+;  Q[4]     ; CLK        ; 12.589 ; 11.999 ; Rise       ; CLK             ;
+;  Q[5]     ; CLK        ; 12.552 ; 11.940 ; Rise       ; CLK             ;
+;  Q[6]     ; CLK        ; 14.001 ; 13.756 ; Rise       ; CLK             ;
+;  Q[7]     ; CLK        ; 13.201 ; 12.964 ; Rise       ; CLK             ;
+; U[*]      ; CLK        ; 11.641 ; 11.434 ; Rise       ; CLK             ;
+;  U[0]     ; CLK        ; 8.239  ; 7.998  ; Rise       ; CLK             ;
+;  U[1]     ; CLK        ; 8.170  ; 7.938  ; Rise       ; CLK             ;
+;  U[2]     ; CLK        ; 9.495  ; 9.053  ; Rise       ; CLK             ;
+;  U[3]     ; CLK        ; 10.266 ; 9.597  ; Rise       ; CLK             ;
+;  U[4]     ; CLK        ; 11.641 ; 11.434 ; Rise       ; CLK             ;
+;  U[5]     ; CLK        ; 9.805  ; 9.277  ; Rise       ; CLK             ;
+;  U[6]     ; CLK        ; 9.246  ; 8.850  ; Rise       ; CLK             ;
+;  U[7]     ; CLK        ; 10.505 ; 9.856  ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                           ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; Q[*]      ; CLK        ; 11.998 ; 11.538 ; Rise       ; CLK             ;
+;  Q[0]     ; CLK        ; 14.197 ; 13.738 ; Rise       ; CLK             ;
+;  Q[1]     ; CLK        ; 12.692 ; 12.098 ; Rise       ; CLK             ;
+;  Q[2]     ; CLK        ; 13.629 ; 13.218 ; Rise       ; CLK             ;
+;  Q[3]     ; CLK        ; 11.998 ; 11.538 ; Rise       ; CLK             ;
+;  Q[4]     ; CLK        ; 12.226 ; 11.657 ; Rise       ; CLK             ;
+;  Q[5]     ; CLK        ; 12.191 ; 11.601 ; Rise       ; CLK             ;
+;  Q[6]     ; CLK        ; 13.640 ; 13.407 ; Rise       ; CLK             ;
+;  Q[7]     ; CLK        ; 12.872 ; 12.647 ; Rise       ; CLK             ;
+; U[*]      ; CLK        ; 7.968  ; 7.742  ; Rise       ; CLK             ;
+;  U[0]     ; CLK        ; 8.034  ; 7.800  ; Rise       ; CLK             ;
+;  U[1]     ; CLK        ; 7.968  ; 7.742  ; Rise       ; CLK             ;
+;  U[2]     ; CLK        ; 9.240  ; 8.813  ; Rise       ; CLK             ;
+;  U[3]     ; CLK        ; 9.980  ; 9.335  ; Rise       ; CLK             ;
+;  U[4]     ; CLK        ; 11.358 ; 11.163 ; Rise       ; CLK             ;
+;  U[5]     ; CLK        ; 9.538  ; 9.028  ; Rise       ; CLK             ;
+;  U[6]     ; CLK        ; 9.002  ; 8.619  ; Rise       ; CLK             ;
+;  U[7]     ; CLK        ; 10.214 ; 9.589  ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++------------------------------------+
+; Fast 1200mV 0C Model Setup Summary ;
++-------+--------+-------------------+
+; Clock ; Slack  ; End Point TNS     ;
++-------+--------+-------------------+
+; CLK   ; -0.280 ; -1.159            ;
++-------+--------+-------------------+
+
+
++-----------------------------------+
+; Fast 1200mV 0C Model Hold Summary ;
++-------+-------+-------------------+
+; Clock ; Slack ; End Point TNS     ;
++-------+-------+-------------------+
+; CLK   ; 0.186 ; 0.000             ;
++-------+-------+-------------------+
+
+
+-----------------------------------------
+; Fast 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Fast 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Minimum Pulse Width                                                                                                                                                                                                                   ;
++--------+--------------+----------------+-------+------------------+-------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slack  ; Actual Width ; Required Width ; CCPP  ; Type             ; Clock ; Clock Edge ; Target                                                                                                                                                            ;
++--------+--------------+----------------+-------+------------------+-------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; -3.000 ; 1.000        ; 4.000          ; 0.000 ; Port Rate        ; CLK   ; Rise       ; CLK                                                                                                                                                               ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full                                                 ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty                                            ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]                ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]                ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]                ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]                ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]                ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]                ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]                ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]                ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]                                       ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]                                       ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]                                       ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]                                       ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]                                       ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]                                       ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]                                       ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]                                       ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]                                             ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]                                             ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]                                             ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]                                             ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]                                             ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]                                             ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]                                             ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]                                             ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg0 ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_datain_reg0  ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_we_reg       ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg0 ;
+; -0.167 ; -0.021       ; 0.230          ; 0.084 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_address_reg0 ;
+; -0.167 ; -0.021       ; 0.230          ; 0.084 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_we_reg       ;
+; -0.165 ; -0.020       ; 0.230          ; 0.085 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~porta_datain_reg0  ;
+; -0.164 ; -0.013       ; 0.230          ; 0.079 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|dpram_i411:FIFOram|altsyncram_hvj1:altsyncram1|ram_block2a0~portb_address_reg0 ;
+; -0.129 ; -0.034       ; 0.184          ; 0.089 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[3]                                             ;
+; -0.129 ; -0.034       ; 0.184          ; 0.089 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[4]                                             ;
+; -0.129 ; -0.034       ; 0.184          ; 0.089 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[5]                                             ;
+; -0.129 ; -0.034       ; 0.184          ; 0.089 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[6]                                             ;
+; -0.129 ; -0.034       ; 0.184          ; 0.089 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[7]                                             ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full                                                 ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty                                            ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]                ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]                ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]                ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]                ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[4]                ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[5]                ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[6]                ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[7]                ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[0]                                       ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[1]                                       ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[2]                                       ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[3]                                       ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[4]                                       ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[5]                                       ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[6]                                       ;
+; -0.103 ; 0.001        ; 0.184          ; 0.080 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:rd_ptr_count|counter_reg_bit[7]                                       ;
+; -0.102 ; 0.001        ; 0.184          ; 0.081 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[0]                                             ;
+; -0.102 ; 0.001        ; 0.184          ; 0.081 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[1]                                             ;
+; -0.102 ; 0.001        ; 0.184          ; 0.081 ; Low Pulse Width  ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|cntr_qmb:wr_ptr|counter_reg_bit[2]                                             ;
+; 0.051  ; -0.016       ; 0.000          ; 0.067 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[3]|clk                                                                                         ;
+; 0.051  ; -0.016       ; 0.000          ; 0.067 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[4]|clk                                                                                         ;
+; 0.051  ; -0.016       ; 0.000          ; 0.067 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[5]|clk                                                                                         ;
+; 0.051  ; -0.016       ; 0.000          ; 0.067 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[6]|clk                                                                                         ;
+; 0.051  ; -0.016       ; 0.000          ; 0.067 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[7]|clk                                                                                         ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|FIFOram|altsyncram1|ram_block2a0|clk0                                                                                 ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|FIFOram|altsyncram1|ram_block2a0|clk1                                                                                 ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|b_full|clk                                                                                                 ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|b_non_empty|clk                                                                                            ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[0]|clk                                                                         ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[1]|clk                                                                         ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[2]|clk                                                                         ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[3]|clk                                                                         ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[4]|clk                                                                         ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[5]|clk                                                                         ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[6]|clk                                                                         ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|fifo_state|count_usedw|counter_reg_bit[7]|clk                                                                         ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[0]|clk                                                                                   ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[1]|clk                                                                                   ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[2]|clk                                                                                   ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[3]|clk                                                                                   ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[4]|clk                                                                                   ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[5]|clk                                                                                   ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[6]|clk                                                                                   ;
+; 0.077  ; 0.019        ; 0.000          ; 0.058 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|rd_ptr_count|counter_reg_bit[7]|clk                                                                                   ;
+; 0.078  ; 0.019        ; 0.000          ; 0.059 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[0]|clk                                                                                         ;
+; 0.078  ; 0.019        ; 0.000          ; 0.059 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[1]|clk                                                                                         ;
+; 0.078  ; 0.019        ; 0.000          ; 0.059 ; Low Pulse Width  ; CLK   ; Rise       ; inst|scfifo_component|auto_generated|dpfifo|wr_ptr|counter_reg_bit[2]|clk                                                                                         ;
+; 0.086  ; 0.055        ; 0.000          ; 0.031 ; Low Pulse Width  ; CLK   ; Rise       ; CLK~inputclkctrl|inclk[0]                                                                                                                                         ;
+; 0.086  ; 0.055        ; 0.000          ; 0.031 ; Low Pulse Width  ; CLK   ; Rise       ; CLK~inputclkctrl|outclk                                                                                                                                           ;
+; 0.118  ; 0.118        ; 0.000          ; 0.000 ; Low Pulse Width  ; CLK   ; Rise       ; CLK~input|o                                                                                                                                                       ;
+; 0.500  ; 0.500        ; 0.000          ; 0.000 ; High Pulse Width ; CLK   ; Rise       ; CLK~input|i                                                                                                                                                       ;
+; 0.500  ; 0.500        ; 0.000          ; 0.000 ; Low Pulse Width  ; CLK   ; Rise       ; CLK~input|i                                                                                                                                                       ;
+; 0.700  ; 0.836        ; 0.216          ; 0.080 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_full                                                 ;
+; 0.700  ; 0.836        ; 0.216          ; 0.080 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|b_non_empty                                            ;
+; 0.700  ; 0.836        ; 0.216          ; 0.080 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[0]                ;
+; 0.700  ; 0.836        ; 0.216          ; 0.080 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[1]                ;
+; 0.700  ; 0.836        ; 0.216          ; 0.080 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[2]                ;
+; 0.700  ; 0.836        ; 0.216          ; 0.080 ; High Pulse Width ; CLK   ; Rise       ; fifo3:inst|scfifo:scfifo_component|scfifo_r031:auto_generated|a_dpfifo_2731:dpfifo|a_fefifo_08f:fifo_state|cntr_6n7:count_usedw|counter_reg_bit[3]                ;
++--------+--------------+----------------+-------+------------------+-------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; D[*]      ; CLK        ; 0.358 ; 0.997 ; Rise       ; CLK             ;
+;  D[0]     ; CLK        ; 0.358 ; 0.997 ; Rise       ; CLK             ;
+;  D[1]     ; CLK        ; 0.245 ; 0.866 ; Rise       ; CLK             ;
+;  D[2]     ; CLK        ; 0.219 ; 0.853 ; Rise       ; CLK             ;
+;  D[3]     ; CLK        ; 0.355 ; 0.986 ; Rise       ; CLK             ;
+;  D[4]     ; CLK        ; 0.176 ; 0.779 ; Rise       ; CLK             ;
+;  D[5]     ; CLK        ; 0.200 ; 0.815 ; Rise       ; CLK             ;
+;  D[6]     ; CLK        ; 0.213 ; 0.820 ; Rise       ; CLK             ;
+;  D[7]     ; CLK        ; 0.195 ; 0.809 ; Rise       ; CLK             ;
+; WR        ; CLK        ; 1.707 ; 2.465 ; Rise       ; CLK             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; D[*]      ; CLK        ; 0.069  ; -0.526 ; Rise       ; CLK             ;
+;  D[0]     ; CLK        ; -0.106 ; -0.735 ; Rise       ; CLK             ;
+;  D[1]     ; CLK        ; 0.003  ; -0.610 ; Rise       ; CLK             ;
+;  D[2]     ; CLK        ; 0.028  ; -0.597 ; Rise       ; CLK             ;
+;  D[3]     ; CLK        ; -0.103 ; -0.725 ; Rise       ; CLK             ;
+;  D[4]     ; CLK        ; 0.069  ; -0.526 ; Rise       ; CLK             ;
+;  D[5]     ; CLK        ; 0.046  ; -0.561 ; Rise       ; CLK             ;
+;  D[6]     ; CLK        ; 0.034  ; -0.566 ; Rise       ; CLK             ;
+;  D[7]     ; CLK        ; 0.050  ; -0.555 ; Rise       ; CLK             ;
+; WR        ; CLK        ; -0.658 ; -1.333 ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Clock to Output Times                                                 ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; Q[*]      ; CLK        ; 6.930 ; 7.154 ; Rise       ; CLK             ;
+;  Q[0]     ; CLK        ; 6.930 ; 7.154 ; Rise       ; CLK             ;
+;  Q[1]     ; CLK        ; 5.991 ; 6.125 ; Rise       ; CLK             ;
+;  Q[2]     ; CLK        ; 6.671 ; 6.850 ; Rise       ; CLK             ;
+;  Q[3]     ; CLK        ; 5.674 ; 5.751 ; Rise       ; CLK             ;
+;  Q[4]     ; CLK        ; 5.732 ; 5.822 ; Rise       ; CLK             ;
+;  Q[5]     ; CLK        ; 5.732 ; 5.793 ; Rise       ; CLK             ;
+;  Q[6]     ; CLK        ; 6.748 ; 6.949 ; Rise       ; CLK             ;
+;  Q[7]     ; CLK        ; 6.338 ; 6.497 ; Rise       ; CLK             ;
+; U[*]      ; CLK        ; 5.824 ; 6.131 ; Rise       ; CLK             ;
+;  U[0]     ; CLK        ; 3.995 ; 4.048 ; Rise       ; CLK             ;
+;  U[1]     ; CLK        ; 3.968 ; 4.015 ; Rise       ; CLK             ;
+;  U[2]     ; CLK        ; 4.538 ; 4.653 ; Rise       ; CLK             ;
+;  U[3]     ; CLK        ; 4.839 ; 4.972 ; Rise       ; CLK             ;
+;  U[4]     ; CLK        ; 5.824 ; 6.131 ; Rise       ; CLK             ;
+;  U[5]     ; CLK        ; 4.658 ; 4.775 ; Rise       ; CLK             ;
+;  U[6]     ; CLK        ; 4.430 ; 4.541 ; Rise       ; CLK             ;
+;  U[7]     ; CLK        ; 4.972 ; 5.150 ; Rise       ; CLK             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; Q[*]      ; CLK        ; 5.478 ; 5.551 ; Rise       ; CLK             ;
+;  Q[0]     ; CLK        ; 6.722 ; 6.942 ; Rise       ; CLK             ;
+;  Q[1]     ; CLK        ; 5.784 ; 5.914 ; Rise       ; CLK             ;
+;  Q[2]     ; CLK        ; 6.472 ; 6.647 ; Rise       ; CLK             ;
+;  Q[3]     ; CLK        ; 5.478 ; 5.551 ; Rise       ; CLK             ;
+;  Q[4]     ; CLK        ; 5.533 ; 5.618 ; Rise       ; CLK             ;
+;  Q[5]     ; CLK        ; 5.533 ; 5.591 ; Rise       ; CLK             ;
+;  Q[6]     ; CLK        ; 6.545 ; 6.741 ; Rise       ; CLK             ;
+;  Q[7]     ; CLK        ; 6.151 ; 6.307 ; Rise       ; CLK             ;
+; U[*]      ; CLK        ; 3.871 ; 3.916 ; Rise       ; CLK             ;
+;  U[0]     ; CLK        ; 3.897 ; 3.948 ; Rise       ; CLK             ;
+;  U[1]     ; CLK        ; 3.871 ; 3.916 ; Rise       ; CLK             ;
+;  U[2]     ; CLK        ; 4.419 ; 4.529 ; Rise       ; CLK             ;
+;  U[3]     ; CLK        ; 4.707 ; 4.835 ; Rise       ; CLK             ;
+;  U[4]     ; CLK        ; 5.691 ; 5.989 ; Rise       ; CLK             ;
+;  U[5]     ; CLK        ; 4.535 ; 4.646 ; Rise       ; CLK             ;
+;  U[6]     ; CLK        ; 4.316 ; 4.422 ; Rise       ; CLK             ;
+;  U[7]     ; CLK        ; 4.838 ; 5.010 ; Rise       ; CLK             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                           ;
++------------------+---------+-------+----------+---------+---------------------+
+; Clock            ; Setup   ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+---------+-------+----------+---------+---------------------+
+; Worst-case Slack ; -1.955  ; 0.0   ; 0.0      ; 0.0     ; -3.201              ;
+;  CLK             ; -1.955  ; 0.186 ; N/A      ; N/A     ; N/A                 ;
+; Design-wide TNS  ; -36.821 ; 0.0   ; 0.0      ; 0.0     ; N/A                 ;
+;  CLK             ; -36.821 ; 0.000 ; N/A      ; N/A     ; N/A                 ;
++------------------+---------+-------+----------+---------+---------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; D[*]      ; CLK        ; 0.634 ; 0.997 ; Rise       ; CLK             ;
+;  D[0]     ; CLK        ; 0.634 ; 0.997 ; Rise       ; CLK             ;
+;  D[1]     ; CLK        ; 0.331 ; 0.866 ; Rise       ; CLK             ;
+;  D[2]     ; CLK        ; 0.306 ; 0.853 ; Rise       ; CLK             ;
+;  D[3]     ; CLK        ; 0.609 ; 0.986 ; Rise       ; CLK             ;
+;  D[4]     ; CLK        ; 0.207 ; 0.779 ; Rise       ; CLK             ;
+;  D[5]     ; CLK        ; 0.275 ; 0.815 ; Rise       ; CLK             ;
+;  D[6]     ; CLK        ; 0.297 ; 0.820 ; Rise       ; CLK             ;
+;  D[7]     ; CLK        ; 0.250 ; 0.809 ; Rise       ; CLK             ;
+; WR        ; CLK        ; 3.815 ; 4.100 ; Rise       ; CLK             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; D[*]      ; CLK        ; 0.360  ; 0.323  ; Rise       ; CLK             ;
+;  D[0]     ; CLK        ; -0.037 ; -0.029 ; Rise       ; CLK             ;
+;  D[1]     ; CLK        ; 0.252  ; 0.185  ; Rise       ; CLK             ;
+;  D[2]     ; CLK        ; 0.271  ; 0.223  ; Rise       ; CLK             ;
+;  D[3]     ; CLK        ; -0.005 ; -0.040 ; Rise       ; CLK             ;
+;  D[4]     ; CLK        ; 0.360  ; 0.323  ; Rise       ; CLK             ;
+;  D[5]     ; CLK        ; 0.307  ; 0.263  ; Rise       ; CLK             ;
+;  D[6]     ; CLK        ; 0.289  ; 0.255  ; Rise       ; CLK             ;
+;  D[7]     ; CLK        ; 0.338  ; 0.278  ; Rise       ; CLK             ;
+; WR        ; CLK        ; -0.658 ; -1.144 ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Clock to Output Times                                                   ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; Q[*]      ; CLK        ; 15.266 ; 15.005 ; Rise       ; CLK             ;
+;  Q[0]     ; CLK        ; 15.266 ; 15.005 ; Rise       ; CLK             ;
+;  Q[1]     ; CLK        ; 13.755 ; 13.380 ; Rise       ; CLK             ;
+;  Q[2]     ; CLK        ; 14.657 ; 14.441 ; Rise       ; CLK             ;
+;  Q[3]     ; CLK        ; 13.053 ; 12.741 ; Rise       ; CLK             ;
+;  Q[4]     ; CLK        ; 13.272 ; 12.878 ; Rise       ; CLK             ;
+;  Q[5]     ; CLK        ; 13.226 ; 12.821 ; Rise       ; CLK             ;
+;  Q[6]     ; CLK        ; 14.750 ; 14.628 ; Rise       ; CLK             ;
+;  Q[7]     ; CLK        ; 13.914 ; 13.767 ; Rise       ; CLK             ;
+; U[*]      ; CLK        ; 12.073 ; 12.111 ; Rise       ; CLK             ;
+;  U[0]     ; CLK        ; 8.604  ; 8.430  ; Rise       ; CLK             ;
+;  U[1]     ; CLK        ; 8.530  ; 8.369  ; Rise       ; CLK             ;
+;  U[2]     ; CLK        ; 9.893  ; 9.623  ; Rise       ; CLK             ;
+;  U[3]     ; CLK        ; 10.666 ; 10.230 ; Rise       ; CLK             ;
+;  U[4]     ; CLK        ; 12.073 ; 12.111 ; Rise       ; CLK             ;
+;  U[5]     ; CLK        ; 10.216 ; 9.874  ; Rise       ; CLK             ;
+;  U[6]     ; CLK        ; 9.626  ; 9.389  ; Rise       ; CLK             ;
+;  U[7]     ; CLK        ; 10.925 ; 10.512 ; Rise       ; CLK             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; Q[*]      ; CLK        ; 5.478 ; 5.551 ; Rise       ; CLK             ;
+;  Q[0]     ; CLK        ; 6.722 ; 6.942 ; Rise       ; CLK             ;
+;  Q[1]     ; CLK        ; 5.784 ; 5.914 ; Rise       ; CLK             ;
+;  Q[2]     ; CLK        ; 6.472 ; 6.647 ; Rise       ; CLK             ;
+;  Q[3]     ; CLK        ; 5.478 ; 5.551 ; Rise       ; CLK             ;
+;  Q[4]     ; CLK        ; 5.533 ; 5.618 ; Rise       ; CLK             ;
+;  Q[5]     ; CLK        ; 5.533 ; 5.591 ; Rise       ; CLK             ;
+;  Q[6]     ; CLK        ; 6.545 ; 6.741 ; Rise       ; CLK             ;
+;  Q[7]     ; CLK        ; 6.151 ; 6.307 ; Rise       ; CLK             ;
+; U[*]      ; CLK        ; 3.871 ; 3.916 ; Rise       ; CLK             ;
+;  U[0]     ; CLK        ; 3.897 ; 3.948 ; Rise       ; CLK             ;
+;  U[1]     ; CLK        ; 3.871 ; 3.916 ; Rise       ; CLK             ;
+;  U[2]     ; CLK        ; 4.419 ; 4.529 ; Rise       ; CLK             ;
+;  U[3]     ; CLK        ; 4.707 ; 4.835 ; Rise       ; CLK             ;
+;  U[4]     ; CLK        ; 5.691 ; 5.989 ; Rise       ; CLK             ;
+;  U[5]     ; CLK        ; 4.535 ; 4.646 ; Rise       ; CLK             ;
+;  U[6]     ; CLK        ; 4.316 ; 4.422 ; Rise       ; CLK             ;
+;  U[7]     ; CLK        ; 4.838 ; 5.010 ; Rise       ; CLK             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Board Trace Model Assignments                                                                                                                                                                                                                                                                                                                                    ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+
+; Pin           ; I/O Standard ; Near Tline Length ; Near Tline L per Length ; Near Tline C per Length ; Near Series R ; Near Differential R ; Near Pull-up R ; Near Pull-down R ; Near C ; Far Tline Length ; Far Tline L per Length ; Far Tline C per Length ; Far Series R ; Far Pull-up R ; Far Pull-down R ; Far C ; Termination Voltage ; Far Differential R ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+
+; Q[7]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; Q[6]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; Q[5]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; Q[4]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; Q[3]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; Q[2]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; Q[1]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; Q[0]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; U[7]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; U[6]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; U[5]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; U[4]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; U[3]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; U[2]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; U[1]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; U[0]          ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+
+
+
++----------------------------------------------------------------------------+
+; Input Transition Times                                                     ;
++-------------------------+--------------+-----------------+-----------------+
+; Pin                     ; I/O Standard ; 10-90 Rise Time ; 90-10 Fall Time ;
++-------------------------+--------------+-----------------+-----------------+
+; WR                      ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; CLK                     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; D[7]                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; D[6]                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; D[5]                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; D[4]                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; D[3]                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; D[2]                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; D[1]                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; D[0]                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; CLR                     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_ASDO_DATA1~     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_FLASH_nCE_nCSO~ ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_DATA0~          ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
++-------------------------+--------------+-----------------+-----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Corner Signal Integrity Metrics                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Q[7]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.33 V              ; -0.00201 V          ; 0.092 V                              ; 0.05 V                               ; 3.78e-009 s                 ; 3.59e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.33 V             ; -0.00201 V         ; 0.092 V                             ; 0.05 V                              ; 3.78e-009 s                ; 3.59e-009 s                ; Yes                       ; Yes                       ;
+; Q[6]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.33 V              ; -0.00201 V          ; 0.092 V                              ; 0.05 V                               ; 3.78e-009 s                 ; 3.59e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.33 V             ; -0.00201 V         ; 0.092 V                             ; 0.05 V                              ; 3.78e-009 s                ; 3.59e-009 s                ; Yes                       ; Yes                       ;
+; Q[5]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; Q[4]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; Q[3]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; Q[2]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.33 V              ; -0.00201 V          ; 0.092 V                              ; 0.05 V                               ; 3.78e-009 s                 ; 3.59e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.33 V             ; -0.00201 V         ; 0.092 V                             ; 0.05 V                              ; 3.78e-009 s                ; 3.59e-009 s                ; Yes                       ; Yes                       ;
+; Q[1]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00564 V          ; 0.066 V                              ; 0.016 V                              ; 6.89e-010 s                 ; 6.77e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00564 V         ; 0.066 V                             ; 0.016 V                             ; 6.89e-010 s                ; 6.77e-010 s                ; Yes                       ; Yes                       ;
+; Q[0]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.33 V              ; -0.00205 V          ; 0.092 V                              ; 0.051 V                              ; 3.98e-009 s                 ; 3.76e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.33 V             ; -0.00205 V         ; 0.092 V                             ; 0.051 V                             ; 3.98e-009 s                ; 3.76e-009 s                ; Yes                       ; Yes                       ;
+; U[7]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00564 V          ; 0.066 V                              ; 0.016 V                              ; 6.89e-010 s                 ; 6.77e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00564 V         ; 0.066 V                             ; 0.016 V                             ; 6.89e-010 s                ; 6.77e-010 s                ; Yes                       ; Yes                       ;
+; U[6]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; U[5]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; U[4]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.33 V              ; -0.00201 V          ; 0.092 V                              ; 0.05 V                               ; 3.78e-009 s                 ; 3.59e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.33 V             ; -0.00201 V         ; 0.092 V                             ; 0.05 V                              ; 3.78e-009 s                ; 3.59e-009 s                ; Yes                       ; Yes                       ;
+; U[3]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; U[2]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; U[1]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; U[0]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.53e-007 V                  ; 2.34 V              ; -0.00829 V          ; 0.106 V                              ; 0.016 V                              ; 6.53e-010 s                 ; 5.54e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.53e-007 V                 ; 2.34 V             ; -0.00829 V         ; 0.106 V                             ; 0.016 V                             ; 6.53e-010 s                ; 5.54e-010 s                ; Yes                       ; Yes                       ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.51e-007 V                  ; 2.34 V              ; -0.0032 V           ; 0.118 V                              ; 0.017 V                              ; 8.67e-010 s                 ; 1.08e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.51e-007 V                 ; 2.34 V             ; -0.0032 V          ; 0.118 V                             ; 0.017 V                             ; 8.67e-010 s                ; 1.08e-009 s                ; Yes                       ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Corner Signal Integrity Metrics                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Q[7]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.64 V              ; -0.011 V            ; 0.212 V                              ; 0.198 V                              ; 2.38e-009 s                 ; 2.29e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.64 V             ; -0.011 V           ; 0.212 V                             ; 0.198 V                             ; 2.38e-009 s                ; 2.29e-009 s                ; No                        ; Yes                       ;
+; Q[6]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.64 V              ; -0.011 V            ; 0.212 V                              ; 0.198 V                              ; 2.38e-009 s                 ; 2.29e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.64 V             ; -0.011 V           ; 0.212 V                             ; 0.198 V                             ; 2.38e-009 s                ; 2.29e-009 s                ; No                        ; Yes                       ;
+; Q[5]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; Q[4]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; Q[3]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; Q[2]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.64 V              ; -0.011 V            ; 0.212 V                              ; 0.198 V                              ; 2.38e-009 s                 ; 2.29e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.64 V             ; -0.011 V           ; 0.212 V                             ; 0.198 V                             ; 2.38e-009 s                ; 2.29e-009 s                ; No                        ; Yes                       ;
+; Q[1]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.72 V              ; -0.0395 V           ; 0.163 V                              ; 0.079 V                              ; 4.51e-010 s                 ; 4.33e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.72 V             ; -0.0395 V          ; 0.163 V                             ; 0.079 V                             ; 4.51e-010 s                ; 4.33e-010 s                ; No                        ; Yes                       ;
+; Q[0]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.64 V              ; -0.0109 V           ; 0.244 V                              ; 0.16 V                               ; 2.42e-009 s                 ; 2.37e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.64 V             ; -0.0109 V          ; 0.244 V                             ; 0.16 V                              ; 2.42e-009 s                ; 2.37e-009 s                ; No                        ; Yes                       ;
+; U[7]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.72 V              ; -0.0395 V           ; 0.163 V                              ; 0.079 V                              ; 4.51e-010 s                 ; 4.33e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.72 V             ; -0.0395 V          ; 0.163 V                             ; 0.079 V                             ; 4.51e-010 s                ; 4.33e-010 s                ; No                        ; Yes                       ;
+; U[6]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; U[5]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; U[4]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.64 V              ; -0.011 V            ; 0.212 V                              ; 0.198 V                              ; 2.38e-009 s                 ; 2.29e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.64 V             ; -0.011 V           ; 0.212 V                             ; 0.198 V                             ; 2.38e-009 s                ; 2.29e-009 s                ; No                        ; Yes                       ;
+; U[3]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; U[2]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; U[1]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; U[0]          ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.19e-008 V                  ; 2.72 V              ; -0.0746 V           ; 0.28 V                               ; 0.169 V                              ; 3.1e-010 s                  ; 3.01e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.19e-008 V                 ; 2.72 V             ; -0.0746 V          ; 0.28 V                              ; 0.169 V                             ; 3.1e-010 s                 ; 3.01e-010 s                ; No                        ; Yes                       ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.53e-008 V                  ; 2.7 V               ; -0.021 V            ; 0.204 V                              ; 0.048 V                              ; 4.85e-010 s                 ; 6.74e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 3.53e-008 V                 ; 2.7 V              ; -0.021 V           ; 0.204 V                             ; 0.048 V                             ; 4.85e-010 s                ; 6.74e-010 s                ; No                        ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK        ; CLK      ; 213      ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK        ; CLK      ; 213      ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design.
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design.
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 10    ; 10   ;
+; Unconstrained Input Port Paths  ; 62    ; 62   ;
+; Unconstrained Output Ports      ; 16    ; 16   ;
+; Unconstrained Output Port Paths ; 16    ; 16   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II TimeQuest Timing Analyzer
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Mon Nov 20 11:07:13 2017
+Info: Command: quartus_sta FIFO2 -c FIFO2
+Info: qsta_default_script.tcl version: #3
+Info: Parallel compilation is enabled and will use 2 of the 2 processors detected
+Info: Core supply voltage is 1.2V
+Info: Low junction temperature is 0 degrees C
+Info: High junction temperature is 85 degrees C
+Critical Warning: Synopsys Design Constraints File file not found: 'FIFO2.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info: No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info: Deriving Clocks
+    Info: create_clock -period 1.000 -name CLK CLK
+Critical Warning: The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning: From CLK (Rise) to CLK (Rise) (setup and hold)
+Info: Analyzing Slow 1200mV 85C Model
+Critical Warning: Timing requirements not met
+Info: Worst-case setup slack is -1.955
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    -1.955       -36.821 CLK 
+Info: Worst-case hold slack is 0.451
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.451         0.000 CLK 
+Info: No recovery paths to report
+Info: No removal paths to report
+Critical Warning: Found minimum pulse width or period violations. See Report Minimum Pulse Width for details.
+Info: The Metastability Analysis global option is set to OFF.
+Info: No synchronizer chains to report.
+Info: Analyzing Slow 1200mV 0C Model
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Critical Warning: The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning: From CLK (Rise) to CLK (Rise) (setup and hold)
+Critical Warning: Timing requirements not met
+Info: Worst-case setup slack is -1.670
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    -1.670       -31.006 CLK 
+Info: Worst-case hold slack is 0.400
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.400         0.000 CLK 
+Info: No recovery paths to report
+Info: No removal paths to report
+Critical Warning: Found minimum pulse width or period violations. See Report Minimum Pulse Width for details.
+Info: The Metastability Analysis global option is set to OFF.
+Info: No synchronizer chains to report.
+Info: Analyzing Fast 1200mV 0C Model
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Critical Warning: The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning: From CLK (Rise) to CLK (Rise) (setup and hold)
+Critical Warning: Timing requirements not met
+Info: Worst-case setup slack is -0.280
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    -0.280        -1.159 CLK 
+Info: Worst-case hold slack is 0.186
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.186         0.000 CLK 
+Info: No recovery paths to report
+Info: No removal paths to report
+Critical Warning: Found minimum pulse width or period violations. See Report Minimum Pulse Width for details.
+Info: The Metastability Analysis global option is set to OFF.
+Info: No synchronizer chains to report.
+Info: Design is not fully constrained for setup requirements
+Info: Design is not fully constrained for hold requirements
+Info: Quartus II TimeQuest Timing Analyzer was successful. 0 errors, 13 warnings
+    Info: Peak virtual memory: 243 megabytes
+    Info: Processing ended: Mon Nov 20 11:07:17 2017
+    Info: Elapsed time: 00:00:04
+    Info: Total CPU time (on all processors): 00:00:03
+
+

@@ -1,0 +1,86 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tsu
+Slack          : N/A
+Required Time  : None
+Actual Time    : 1.121 ns
+From           : IN[2]
+To             : 74373b:32|14
+From Clock     : --
+To Clock       : A0_B1
+Failed Paths   : 0
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 29.508 ns
+From           : 74373b:31|14
+To             : F[3]
+From Clock     : A0_B1
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case tpd
+Slack          : N/A
+Required Time  : None
+Actual Time    : 24.812 ns
+From           : CN
+To             : F[3]
+From Clock     : --
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case th
+Slack          : N/A
+Required Time  : None
+Actual Time    : 0.240 ns
+From           : IN[3]
+To             : 74373b:31|15
+From Clock     : --
+To Clock       : A0_B1
+Failed Paths   : 0
+
+Type           : Worst-case Minimum tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 10.942 ns
+From           : 74373b:31|17
+To             : A[5]
+From Clock     : A0_B1
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case Minimum tpd
+Slack          : N/A
+Required Time  : None
+Actual Time    : 15.307 ns
+From           : M
+To             : F[6]
+From Clock     : --
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Clock Setup: 'Sclk'
+Slack          : N/A
+Required Time  : None
+Actual Time    : Restricted to 275.03 MHz ( period = 3.636 ns )
+From           : lpm_counter:14|cntr_nlf:auto_generated|safe_q[0]
+To             : lpm_counter:14|cntr_nlf:auto_generated|safe_q[3]
+From Clock     : Sclk
+To Clock       : Sclk
+Failed Paths   : 0
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 0
+
+--------------------------------------------------------------------------------------
+

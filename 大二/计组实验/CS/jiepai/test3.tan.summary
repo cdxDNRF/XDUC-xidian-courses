@@ -1,0 +1,66 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tsu
+Slack          : N/A
+Required Time  : None
+Actual Time    : 2.630 ns
+From           : S0
+To             : 3
+From Clock     : --
+To Clock       : CLK1
+Failed Paths   : 0
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 12.071 ns
+From           : 1
+To             : T2
+From Clock     : S0
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case th
+Slack          : N/A
+Required Time  : None
+Actual Time    : -1.781 ns
+From           : S0
+To             : 3
+From Clock     : --
+To Clock       : S0
+Failed Paths   : 0
+
+Type           : Clock Setup: 'S0'
+Slack          : N/A
+Required Time  : None
+Actual Time    : Restricted to 405.02 MHz ( period = 2.469 ns )
+From           : 5
+To             : 3
+From Clock     : S0
+To Clock       : S0
+Failed Paths   : 0
+
+Type           : Clock Setup: 'CLK1'
+Slack          : N/A
+Required Time  : None
+Actual Time    : Restricted to 405.02 MHz ( period = 2.469 ns )
+From           : 5
+To             : 3
+From Clock     : CLK1
+To Clock       : CLK1
+Failed Paths   : 0
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 0
+
+--------------------------------------------------------------------------------------
+

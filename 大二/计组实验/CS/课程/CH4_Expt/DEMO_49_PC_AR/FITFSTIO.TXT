@@ -1,0 +1,648 @@
+Debug for fit_fastio_pin_reassign program (iteration 1):
+
+I/O delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk 	N/A	19	N/A	44	N/A	N/A
+Clr 	N/A	10	N/A	35	N/A	N/A
+Pre 	N/A	13	N/A	38	N/A	N/A
+Ena 	N/A	N/A	8	N/A	N/A	N/A
+Ald 	N/A	13	N/A	38	N/A	N/A
+OE  	N/A	N/A	N/A	35	N/A	N/A
+Cin 	N/A	N/A	N/A	N/A	N/A	N/A
+Casc	N/A	N/A	N/A	N/A	N/A	N/A
+Pin 	5	N/A	33	N/A	N/A	N/A
+A   	N/A	N/A	8	35	N/A	N/A
+B   	N/A	N/A	N/A	N/A	N/A	N/A
+C   	N/A	N/A	N/A	N/A	N/A	N/A
+D   	N/A	N/A	N/A	N/A	N/A	N/A
+
+Global clock delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk :	N/A	14	18	N/A	18	N/A
+Clr :	N/A	16	N/A	N/A	20	N/A
+Pre :	N/A	16	N/A	N/A	20	N/A
+Ena :	N/A	N/A	N/A	N/A	N/A	N/A
+Ald :	N/A	16	N/A	N/A	20	N/A
+OE  :	N/A	N/A	N/A	N/A	N/A	N/A
+Cin :	9	N/A	1	N/A	1	11
+Casc:	4	N/A	N/A	N/A	N/A	6
+Pin :	N/A	N/A	N/A	N/A	N/A	N/A
+A   :	11	N/A	3	N/A	4	13
+B   :	10	N/A	2	N/A	4	12
+C   :	9	N/A	1	N/A	N/A	11
+D   :	8	N/A	0	N/A	N/A	10
+
+I/O delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk 	N/A	19	N/A	44	N/A	N/A
+Clr 	N/A	10	N/A	35	N/A	N/A
+Pre 	N/A	13	N/A	38	N/A	N/A
+Ena 	N/A	N/A	8	N/A	N/A	N/A
+Ald 	N/A	13	N/A	38	N/A	N/A
+OE  	N/A	N/A	N/A	35	N/A	N/A
+Cin 	N/A	N/A	N/A	N/A	N/A	N/A
+Casc	N/A	N/A	N/A	N/A	N/A	N/A
+Pin 	5	N/A	33	N/A	N/A	N/A
+A   	N/A	N/A	8	35	N/A	N/A
+B   	N/A	N/A	N/A	N/A	N/A	N/A
+C   	N/A	N/A	N/A	N/A	N/A	N/A
+D   	N/A	N/A	N/A	N/A	N/A	N/A
+
+Global clock delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk :	N/A	14	18	N/A	18	N/A
+Clr :	N/A	16	N/A	N/A	20	N/A
+Pre :	N/A	16	N/A	N/A	20	N/A
+Ena :	N/A	N/A	N/A	N/A	N/A	N/A
+Ald :	N/A	16	N/A	N/A	20	N/A
+OE  :	N/A	N/A	N/A	N/A	N/A	N/A
+Cin :	9	N/A	1	N/A	1	11
+Casc:	4	N/A	N/A	N/A	N/A	6
+Pin :	N/A	N/A	N/A	N/A	N/A	N/A
+A   :	11	N/A	3	N/A	4	13
+B   :	10	N/A	2	N/A	4	12
+C   :	9	N/A	1	N/A	N/A	11
+D   :	8	N/A	0	N/A	N/A	10
+
+Threshold are: for Tsu - 6.700000ns and for Tco - 15.900000ns
+Global Tsu=-1(-1.000000), Tco=-1(-1.000000)
+
+
+Input/output cells:
+	B0 -> 17 : IN
+	B1 -> 18 : IN
+	B2 -> 24 : IN
+	B3 -> 25 : IN
+	B4 -> 26 : IN
+	B5 -> 27 : IN
+	B6 -> 28 : IN
+	B7 -> 29 : IN
+	CLR -> 12 : IN
+	LDAR -> 13 : IN
+	LDPC -> 14 : IN
+	LED0 -> 30 : OUT
+	LED1 -> 31 : OUT
+	LED2 -> 36 : OUT
+	LED3 -> 37 : OUT
+	LED4 -> 38 : OUT
+	LED5 -> 39 : OUT
+	LED6 -> 40 : OUT
+	LED7 -> 41 : OUT
+	Q0 -> 133 : OUT
+	Q1 -> 134 : OUT
+	Q2 -> 135 : OUT
+	Q3 -> 136 : OUT
+	Q4 -> 139 : OUT
+	Q5 -> 140 : OUT
+	Q6 -> 141 : OUT
+	Q7 -> 142 : OUT
+	T4 -> 15 : IN
+
+Set clique dont_touch:
+
+Cell: B0, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: B1, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: B2, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: B3, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: B4, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: B5, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: B6, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: B7, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: CLR, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: LDAR, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: LDPC, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: LED0~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: LED0, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: LED1~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: LED1, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: LED2~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: LED2, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: LED3~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: LED3, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: LED4~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: LED4, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: LED5~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: LED5, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: LED6~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: LED6, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: LED7~1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: LED7, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:1, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:2, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:3, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:4, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:5, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:6, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:7, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:8, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:165, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:169, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:173, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:177, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:181, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:185, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:189, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:193, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:253, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:257, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:261, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:265, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:269, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:273, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:277, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:281, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:289, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:291, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: |LPM_COUNTER:14|f8count:p8c0|:295, rdfbits: 50, fast_io bit: 0, periphery: 0,0
+Cell: Q0, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: Q1, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: Q2, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: Q3, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: Q4, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: Q5, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: Q6, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: Q7, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: T4, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: |273:16|74273:2|:12, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |273:16|74273:2|:13, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |273:16|74273:2|:14, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |273:16|74273:2|:15, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |273:16|74273:2|:16, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |273:16|74273:2|:17, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |273:16|74273:2|:18, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+Cell: |273:16|74273:2|:19, rdfbits: 210, fast_io bit: 0, periphery: 0,0
+
+
+Virtual pin individual set-up and clock-to-output times:
+For pin B0 delays are: tsu=-1, tco=-1;
+For pin B1 delays are: tsu=-1, tco=-1;
+For pin B2 delays are: tsu=-1, tco=-1;
+For pin B3 delays are: tsu=-1, tco=-1;
+For pin B4 delays are: tsu=-1, tco=-1;
+For pin B5 delays are: tsu=-1, tco=-1;
+For pin B6 delays are: tsu=-1, tco=-1;
+For pin B7 delays are: tsu=-1, tco=-1;
+For pin CLR delays are: tsu=-1, tco=-1;
+For pin LDAR delays are: tsu=-1, tco=-1;
+For pin LDPC delays are: tsu=-1, tco=-1;
+For pin LED0 delays are: tsu=-1, tco=-1;
+For pin LED1 delays are: tsu=-1, tco=-1;
+For pin LED2 delays are: tsu=-1, tco=-1;
+For pin LED3 delays are: tsu=-1, tco=-1;
+For pin LED4 delays are: tsu=-1, tco=-1;
+For pin LED5 delays are: tsu=-1, tco=-1;
+For pin LED6 delays are: tsu=-1, tco=-1;
+For pin LED7 delays are: tsu=-1, tco=-1;
+For pin Q0 delays are: tsu=-1, tco=-1;
+For pin Q1 delays are: tsu=-1, tco=-1;
+For pin Q2 delays are: tsu=-1, tco=-1;
+For pin Q3 delays are: tsu=-1, tco=-1;
+For pin Q4 delays are: tsu=-1, tco=-1;
+For pin Q5 delays are: tsu=-1, tco=-1;
+For pin Q6 delays are: tsu=-1, tco=-1;
+For pin Q7 delays are: tsu=-1, tco=-1;
+For pin T4 delays are: tsu=-1, tco=-1;
+
+
+Cells driven by pins
+	LED0~1 is driven by B0
+	|LPM_COUNTER:14|f8count:p8c0|:165 is driven by B0
+	|LPM_COUNTER:14|f8count:p8c0|:253 is driven by B0
+	|273:16|74273:2|:19 is driven by B0
+	LED1~1 is driven by B1
+	|LPM_COUNTER:14|f8count:p8c0|:169 is driven by B1
+	|LPM_COUNTER:14|f8count:p8c0|:257 is driven by B1
+	|273:16|74273:2|:18 is driven by B1
+	LED2~1 is driven by B2
+	|LPM_COUNTER:14|f8count:p8c0|:173 is driven by B2
+	|LPM_COUNTER:14|f8count:p8c0|:261 is driven by B2
+	|273:16|74273:2|:17 is driven by B2
+	LED3~1 is driven by B3
+	|LPM_COUNTER:14|f8count:p8c0|:177 is driven by B3
+	|LPM_COUNTER:14|f8count:p8c0|:265 is driven by B3
+	|273:16|74273:2|:16 is driven by B3
+	LED4~1 is driven by B4
+	|LPM_COUNTER:14|f8count:p8c0|:181 is driven by B4
+	|LPM_COUNTER:14|f8count:p8c0|:269 is driven by B4
+	|273:16|74273:2|:15 is driven by B4
+	LED5~1 is driven by B5
+	|LPM_COUNTER:14|f8count:p8c0|:185 is driven by B5
+	|LPM_COUNTER:14|f8count:p8c0|:273 is driven by B5
+	|273:16|74273:2|:14 is driven by B5
+	LED6~1 is driven by B6
+	|LPM_COUNTER:14|f8count:p8c0|:189 is driven by B6
+	|LPM_COUNTER:14|f8count:p8c0|:277 is driven by B6
+	|273:16|74273:2|:13 is driven by B6
+	LED7~1 is driven by B7
+	|LPM_COUNTER:14|f8count:p8c0|:193 is driven by B7
+	|LPM_COUNTER:14|f8count:p8c0|:281 is driven by B7
+	|273:16|74273:2|:12 is driven by B7
+	|LPM_COUNTER:14|f8count:p8c0|:165 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:169 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:173 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:177 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:181 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:185 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:189 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:193 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:253 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:257 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:261 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:265 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:269 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:273 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:277 is driven by CLR
+	|LPM_COUNTER:14|f8count:p8c0|:281 is driven by CLR
+	|273:16|74273:2|:12 is driven by LDAR
+	|273:16|74273:2|:13 is driven by LDAR
+	|273:16|74273:2|:14 is driven by LDAR
+	|273:16|74273:2|:15 is driven by LDAR
+	|273:16|74273:2|:16 is driven by LDAR
+	|273:16|74273:2|:17 is driven by LDAR
+	|273:16|74273:2|:18 is driven by LDAR
+	|273:16|74273:2|:19 is driven by LDAR
+	|LPM_COUNTER:14|f8count:p8c0|:165 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:169 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:173 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:177 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:181 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:185 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:189 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:193 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:253 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:257 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:261 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:265 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:269 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:273 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:277 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:281 is driven by LDPC
+	|LPM_COUNTER:14|f8count:p8c0|:1 is driven by T4
+	|LPM_COUNTER:14|f8count:p8c0|:2 is driven by T4
+	|LPM_COUNTER:14|f8count:p8c0|:3 is driven by T4
+	|LPM_COUNTER:14|f8count:p8c0|:4 is driven by T4
+	|LPM_COUNTER:14|f8count:p8c0|:5 is driven by T4
+	|LPM_COUNTER:14|f8count:p8c0|:6 is driven by T4
+	|LPM_COUNTER:14|f8count:p8c0|:7 is driven by T4
+	|LPM_COUNTER:14|f8count:p8c0|:8 is driven by T4
+	|273:16|74273:2|:12 is driven by T4
+	|273:16|74273:2|:13 is driven by T4
+	|273:16|74273:2|:14 is driven by T4
+	|273:16|74273:2|:15 is driven by T4
+	|273:16|74273:2|:16 is driven by T4
+	|273:16|74273:2|:17 is driven by T4
+	|273:16|74273:2|:18 is driven by T4
+	|273:16|74273:2|:19 is driven by T4
+
+
+Cells driving pins
+	LED0~1 drives LED0
+	LED1~1 drives LED1
+	LED2~1 drives LED2
+	LED3~1 drives LED3
+	LED4~1 drives LED4
+	LED5~1 drives LED5
+	LED6~1 drives LED6
+	LED7~1 drives LED7
+	|273:16|74273:2|:19 drives Q0
+	|273:16|74273:2|:18 drives Q1
+	|273:16|74273:2|:17 drives Q2
+	|273:16|74273:2|:16 drives Q3
+	|273:16|74273:2|:15 drives Q4
+	|273:16|74273:2|:14 drives Q5
+	|273:16|74273:2|:13 drives Q6
+	|273:16|74273:2|:12 drives Q7
+
+
+FAST I/O assignement after cleaning up:
+B0: fast_io=0
+B1: fast_io=0
+B2: fast_io=0
+B3: fast_io=0
+B4: fast_io=0
+B5: fast_io=0
+B6: fast_io=0
+B7: fast_io=0
+CLR: fast_io=0
+LDAR: fast_io=0
+LDPC: fast_io=0
+LED0: fast_io=0
+LED1: fast_io=0
+LED2: fast_io=0
+LED3: fast_io=0
+LED4: fast_io=0
+LED5: fast_io=0
+LED6: fast_io=0
+LED7: fast_io=0
+Q0: fast_io=0
+Q1: fast_io=0
+Q2: fast_io=0
+Q3: fast_io=0
+Q4: fast_io=0
+Q5: fast_io=0
+Q6: fast_io=0
+Q7: fast_io=0
+T4: fast_io=0
+
+
+Layer-by-layer logic: fast_io=0
+
+Layer 0
+	B0, RDF bits: 5, lab#=0
+	B1, RDF bits: 5, lab#=0
+	B2, RDF bits: 5, lab#=0
+	B3, RDF bits: 5, lab#=0
+	B4, RDF bits: 5, lab#=0
+	B5, RDF bits: 5, lab#=0
+	B6, RDF bits: 5, lab#=0
+	B7, RDF bits: 5, lab#=0
+	CLR, RDF bits: 5, lab#=0
+	LDAR, RDF bits: 5, lab#=0
+	LDPC, RDF bits: 5, lab#=0
+	LED0, RDF bits: 3, lab#=0
+	LED1, RDF bits: 3, lab#=0
+	LED2, RDF bits: 3, lab#=0
+	LED3, RDF bits: 3, lab#=0
+	LED4, RDF bits: 3, lab#=0
+	LED5, RDF bits: 3, lab#=0
+	LED6, RDF bits: 3, lab#=0
+	LED7, RDF bits: 3, lab#=0
+	Q0, RDF bits: 3, lab#=0
+	Q1, RDF bits: 3, lab#=0
+	Q2, RDF bits: 3, lab#=0
+	Q3, RDF bits: 3, lab#=0
+	Q4, RDF bits: 3, lab#=0
+	Q5, RDF bits: 3, lab#=0
+	Q6, RDF bits: 3, lab#=0
+	Q7, RDF bits: 3, lab#=0
+	T4, RDF bits: 5, lab#=0
+
+Layer 1
+	LED0~1, RDF bits: 1050, lab#=0
+	LED1~1, RDF bits: 1050, lab#=0
+	LED2~1, RDF bits: 1050, lab#=0
+	LED3~1, RDF bits: 1050, lab#=0
+	LED4~1, RDF bits: 1050, lab#=0
+	LED5~1, RDF bits: 1050, lab#=0
+	LED6~1, RDF bits: 1050, lab#=0
+	LED7~1, RDF bits: 1050, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:1, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:2, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:3, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:4, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:5, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:6, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:7, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:8, RDF bits: 210, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:165, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:169, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:173, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:177, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:181, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:185, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:189, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:193, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:253, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:257, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:261, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:265, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:269, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:273, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:277, RDF bits: 50, lab#=0
+	|LPM_COUNTER:14|f8count:p8c0|:281, RDF bits: 50, lab#=0
+	|273:16|74273:2|:12, RDF bits: 210, lab#=0
+	|273:16|74273:2|:13, RDF bits: 210, lab#=0
+	|273:16|74273:2|:14, RDF bits: 210, lab#=0
+	|273:16|74273:2|:15, RDF bits: 210, lab#=0
+	|273:16|74273:2|:16, RDF bits: 210, lab#=0
+	|273:16|74273:2|:17, RDF bits: 210, lab#=0
+	|273:16|74273:2|:18, RDF bits: 210, lab#=0
+	|273:16|74273:2|:19, RDF bits: 210, lab#=0
+
+
+Physical pins available:
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: -1, col: 0 RDF: 800003c7
+row: -1, col: 1 RDF: 800003c7
+row: -1, col: 2 RDF: 800003c7
+row: -1, col: 3 RDF: 800003c7
+row: -1, col: 4 RDF: 800003c7
+row: -1, col: 5 RDF: 800003c7
+row: -1, col: 6 RDF: 800003c7
+row: -1, col: 7 RDF: 800003c7
+row: -1, col: 8 RDF: 800003c7
+row: -1, col: 12 RDF: 800003c7
+row: -1, col: 13 RDF: 800003c7
+row: -1, col: 14 RDF: 800003c7
+row: -1, col: 15 RDF: 800003c7
+row: -1, col: 17 RDF: 800003c7
+row: -1, col: 18 RDF: 800003c7
+row: -1, col: 20 RDF: 800003c7
+row: -1, col: 22 RDF: 800003c7
+row: -1, col: 23 RDF: 800003c7
+row: -1, col: 24 RDF: 800003c7
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: -1 RDF: 4000d
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: 26 RDF: 800003c7
+row: -1, col: 27 RDF: 800003c7
+row: -1, col: 28 RDF: 800003c7
+row: -1, col: 29 RDF: 800003c7
+row: -1, col: 30 RDF: 800003c7
+row: -1, col: 31 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 33 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+94.	62 (LOCK)	row: -1, col: 35 RDF: 800003c7
+row: -1, col: 39 RDF: 800003c7
+row: -1, col: 39 RDF: 800003c7
+row: -1, col: 41 RDF: 800003c7
+row: -1, col: 42 RDF: 800003c7
+row: -1, col: 44 RDF: 800003c7
+row: -1, col: 47 RDF: 800003c7
+row: -1, col: 50 RDF: 800003c7
+row: -1, col: 51 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+137.	19 (INIT_DONE)	row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+140.	16 (RDYnBUSY)	row: 3, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+146.	10 (CLKUSR)	row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+156.	208 (nCS)	row: -1, col: 51 RDF: 800003c7
+157.	207 (CS)	row: -1, col: 50 RDF: 800003c7
+158.	206 (nWS)	row: -1, col: 49 RDF: 800003c7
+row: -1, col: 49 RDF: 800003c7
+160.	204 (nRS)	row: -1, col: 48 RDF: 800003c7
+row: -1, col: 47 RDF: 800003c7
+row: -1, col: 46 RDF: 800003c7
+row: -1, col: 45 RDF: 800003c7
+row: -1, col: 44 RDF: 800003c7
+row: -1, col: 43 RDF: 800003c7
+row: -1, col: 42 RDF: 800003c7
+row: -1, col: 40 RDF: 800003c7
+row: -1, col: 38 RDF: 800003c7
+row: -1, col: 37 RDF: 800003c7
+row: -1, col: 36 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 29 RDF: 800003c7
+row: -1, col: 27 RDF: 800003c7
+178.	186 (DEV_OE)	row: -1, col: 26 RDF: 800003c7
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: -1 RDF: d
+row: -1, col: -1 RDF: 4601080d
+184.	180 (DEV_CLRn)	row: -1, col: 25 RDF: 800003c7
+row: -1, col: 24 RDF: 800003c7
+row: -1, col: 23 RDF: 800003c7
+row: -1, col: 22 RDF: 800003c7
+row: -1, col: 21 RDF: 800003c7
+row: -1, col: 21 RDF: 800003c7
+row: -1, col: 20 RDF: 800003c7
+row: -1, col: 19 RDF: 800003c7
+row: -1, col: 18 RDF: 800003c7
+row: -1, col: 17 RDF: 800003c7
+row: -1, col: 16 RDF: 800003c7
+row: -1, col: 15 RDF: 800003c7
+198.	166 (DATA7)	row: -1, col: 14 RDF: 800003c7
+200.	164 (DATA6)	row: -1, col: 13 RDF: 800003c7
+row: -1, col: 13 RDF: 800003c7
+202.	162 (DATA5)	row: -1, col: 12 RDF: 800003c7
+203.	161 (DATA4)	row: -1, col: 11 RDF: 800003c7
+row: -1, col: 11 RDF: 800003c7
+205.	159 (DATA3)	row: -1, col: 10 RDF: 800003c7
+206.	158 (DATA2)	row: -1, col: 9 RDF: 800003c7
+207.	157 (DATA1)	row: -1, col: 8 RDF: 800003c7
+
+Sorted pins:
+
+Pin T4: Link strength=1280, fast_io=0, group No.=0
+Pin LDAR: Link strength=1248, fast_io=0, group No.=0
+Pin CLR: Link strength=880, fast_io=0, group No.=0
+Pin LDPC: Link strength=880, fast_io=0, group No.=0
+Pin B0: Link strength=636, fast_io=0, group No.=0
+Pin B1: Link strength=636, fast_io=0, group No.=0
+Pin B2: Link strength=636, fast_io=0, group No.=0
+Pin B3: Link strength=636, fast_io=0, group No.=0
+Pin B4: Link strength=636, fast_io=0, group No.=0
+Pin B5: Link strength=636, fast_io=0, group No.=0
+Pin B6: Link strength=636, fast_io=0, group No.=0
+Pin B7: Link strength=636, fast_io=0, group No.=0
+Pin Q0: Link strength=492, fast_io=0, group No.=0
+Pin Q1: Link strength=492, fast_io=0, group No.=0
+Pin Q2: Link strength=492, fast_io=0, group No.=0
+Pin Q3: Link strength=492, fast_io=0, group No.=0
+Pin Q4: Link strength=492, fast_io=0, group No.=0
+Pin Q5: Link strength=492, fast_io=0, group No.=0
+Pin Q6: Link strength=492, fast_io=0, group No.=0
+Pin Q7: Link strength=492, fast_io=0, group No.=0
+Pin LED0: Link strength=214, fast_io=0, group No.=0
+Pin LED1: Link strength=214, fast_io=0, group No.=0
+Pin LED2: Link strength=214, fast_io=0, group No.=0
+Pin LED3: Link strength=214, fast_io=0, group No.=0
+Pin LED4: Link strength=214, fast_io=0, group No.=0
+Pin LED5: Link strength=214, fast_io=0, group No.=0
+Pin LED6: Link strength=214, fast_io=0, group No.=0
+Pin LED7: Link strength=214, fast_io=0, group No.=0
+
+Output pin initial assignments:
+
+
+All the rest pin assignments:
+
+
+
+Layer-by-layer logic: fast_io=1
+
+Layer 0
+	B0, RDF bits: 5, lab#=0
+	B1, RDF bits: 5, lab#=0
+	B2, RDF bits: 5, lab#=0
+	B3, RDF bits: 5, lab#=0
+	B4, RDF bits: 5, lab#=0
+	B5, RDF bits: 5, lab#=0
+	B6, RDF bits: 5, lab#=0
+	B7, RDF bits: 5, lab#=0
+	CLR, RDF bits: 5, lab#=0
+	LDAR, RDF bits: 5, lab#=0
+	LDPC, RDF bits: 5, lab#=0
+	LED0, RDF bits: 3, lab#=0
+	LED1, RDF bits: 3, lab#=0
+	LED2, RDF bits: 3, lab#=0
+	LED3, RDF bits: 3, lab#=0
+	LED4, RDF bits: 3, lab#=0
+	LED5, RDF bits: 3, lab#=0
+	LED6, RDF bits: 3, lab#=0
+	LED7, RDF bits: 3, lab#=0
+	Q0, RDF bits: 3, lab#=0
+	Q1, RDF bits: 3, lab#=0
+	Q2, RDF bits: 3, lab#=0
+	Q3, RDF bits: 3, lab#=0
+	Q4, RDF bits: 3, lab#=0
+	Q5, RDF bits: 3, lab#=0
+	Q6, RDF bits: 3, lab#=0
+	Q7, RDF bits: 3, lab#=0
+	T4, RDF bits: 5, lab#=0
+
+Layer 1
+
+Logic level 1 allocation.

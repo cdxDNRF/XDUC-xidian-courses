@@ -1,0 +1,77 @@
+-- Copyright (C) 1991-2006 Altera Corporation
+-- Your use of Altera Corporation's design tools, logic functions 
+-- and other software and tools, and its AMPP partner logic 
+-- functions, and any output files any of the foregoing 
+-- (including device programming or simulation files), and any 
+-- associated documentation or information are expressly subject 
+-- to the terms and conditions of the Altera Program License 
+-- Subscription Agreement, Altera MegaCore Function License 
+-- Agreement, or other applicable license agreement, including, 
+-- without limitation, that your use is for the sole purpose of 
+-- programming logic devices manufactured by Altera and sold by 
+-- Altera or its authorized distributors.  Please refer to the 
+-- applicable agreement for further details.
+--3 is 3
+--operation mode is normal
+
+3_lut_out = !5;
+3 = DFFEAS(3_lut_out, CLK1, RST1, , , , , , );
+
+
+--1 is 1
+--operation mode is normal
+
+1_lut_out = !3;
+1 = DFFEAS(1_lut_out, CLK1, RST1, , , , , , );
+
+
+--5 is 5
+--operation mode is normal
+
+5_lut_out = 4;
+5 = DFFEAS(5_lut_out, CLK1, RST1, , , , , , );
+
+
+--4 is 4
+--operation mode is normal
+
+4_lut_out = 1;
+4 = DFFEAS(4_lut_out, CLK1, RST1, , , , , , );
+
+
+--CLK1 is CLK1
+--operation mode is input
+
+CLK1 = INPUT();
+
+
+--RST1 is RST1
+--operation mode is input
+
+RST1 = INPUT();
+
+
+--T1 is T1
+--operation mode is output
+
+T1 = OUTPUT(!3);
+
+
+--T2 is T2
+--operation mode is output
+
+T2 = OUTPUT(1);
+
+
+--T4 is T4
+--operation mode is output
+
+T4 = OUTPUT(5);
+
+
+--T3 is T3
+--operation mode is output
+
+T3 = OUTPUT(4);
+
+

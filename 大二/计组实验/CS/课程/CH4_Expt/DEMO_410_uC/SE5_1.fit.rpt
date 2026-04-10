@@ -1,0 +1,1124 @@
+Fitter report for SE5_1
+Fri Nov 17 12:57:32 2017
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Fitter Summary
+  3. Fitter Settings
+  4. Parallel Compilation
+  5. I/O Assignment Warnings
+  6. Pin-Out File
+  7. Fitter Resource Usage Summary
+  8. Input Pins
+  9. Output Pins
+ 10. Dual Purpose and Dedicated Pins
+ 11. I/O Bank Usage
+ 12. All Package Pins
+ 13. Output Pin Default Load For Reported TCO
+ 14. Fitter Resource Utilization by Entity
+ 15. Delay Chain Summary
+ 16. Pad To Core Delay Chain Fanout
+ 17. Non-Global High Fan-Out Signals
+ 18. Interconnect Usage Summary
+ 19. LAB Logic Elements
+ 20. LAB Signals Sourced
+ 21. LAB Signals Sourced Out
+ 22. LAB Distinct Inputs
+ 23. I/O Rules Summary
+ 24. I/O Rules Details
+ 25. I/O Rules Matrix
+ 26. Fitter Device Options
+ 27. Operating Settings and Conditions
+ 28. Estimated Delay Added for Hold Timing
+ 29. Advanced Data - General
+ 30. Advanced Data - Placement Preparation
+ 31. Advanced Data - Placement
+ 32. Advanced Data - Routing
+ 33. Fitter Messages
+ 34. Fitter Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------------+
+; Fitter Summary                                                                ;
++------------------------------------+------------------------------------------+
+; Fitter Status                      ; Successful - Fri Nov 17 12:57:32 2017    ;
+; Quartus II Version                 ; 9.0 Build 132 02/25/2009 SJ Full Version ;
+; Revision Name                      ; SE5_1                                    ;
+; Top-level Entity Name              ; se5_1                                    ;
+; Family                             ; Cyclone III                              ;
+; Device                             ; EP3C40Q240C8                             ;
+; Timing Models                      ; Final                                    ;
+; Total logic elements               ; 7 / 39,600 ( < 1 % )                     ;
+;     Total combinational functions  ; 7 / 39,600 ( < 1 % )                     ;
+;     Dedicated logic registers      ; 0 / 39,600 ( 0 % )                       ;
+; Total registers                    ; 0                                        ;
+; Total pins                         ; 21 / 129 ( 16 % )                        ;
+; Total virtual pins                 ; 0                                        ;
+; Total memory bits                  ; 0 / 1,161,216 ( 0 % )                    ;
+; Embedded Multiplier 9-bit elements ; 0 / 252 ( 0 % )                          ;
+; Total PLLs                         ; 0 / 4 ( 0 % )                            ;
++------------------------------------+------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------+
+; Fitter Settings                                                                                                                       ;
++--------------------------------------------------------------------+--------------------------+---------------------------------------+
+; Option                                                             ; Setting                  ; Default Value                         ;
++--------------------------------------------------------------------+--------------------------+---------------------------------------+
+; Device                                                             ; EP3C40Q240C8             ;                                       ;
+; Nominal Core Supply Voltage                                        ; 1.2V                     ;                                       ;
+; Minimum Core Junction Temperature                                  ; 0                        ;                                       ;
+; Maximum Core Junction Temperature                                  ; 85                       ;                                       ;
+; Fit Attempts to Skip                                               ; 0                        ; 0.0                                   ;
+; Fitter Effort                                                      ; Standard Fit             ; Auto Fit                              ;
+; Auto Register Duplication                                          ; Off                      ; Auto                                  ;
+; Reserve all unused pins                                            ; As output driving ground ; As input tri-stated with weak pull-up ;
+; Use smart compilation                                              ; Off                      ; Off                                   ;
+; Use TimeQuest Timing Analyzer                                      ; On                       ; On                                    ;
+; Router Timing Optimization Level                                   ; Normal                   ; Normal                                ;
+; Placement Effort Multiplier                                        ; 1.0                      ; 1.0                                   ;
+; Router Effort Multiplier                                           ; 1.0                      ; 1.0                                   ;
+; Optimize Hold Timing                                               ; All Paths                ; All Paths                             ;
+; Optimize Multi-Corner Timing                                       ; Off                      ; Off                                   ;
+; PowerPlay Power Optimization                                       ; Normal compilation       ; Normal compilation                    ;
+; SSN Optimization                                                   ; Off                      ; Off                                   ;
+; Optimize Timing                                                    ; Normal compilation       ; Normal compilation                    ;
+; Optimize Timing for ECOs                                           ; Off                      ; Off                                   ;
+; Regenerate full fit report during ECO compiles                     ; Off                      ; Off                                   ;
+; Optimize IOC Register Placement for Timing                         ; On                       ; On                                    ;
+; Limit to One Fitting Attempt                                       ; Off                      ; Off                                   ;
+; Final Placement Optimizations                                      ; Automatically            ; Automatically                         ;
+; Fitter Aggressive Routability Optimizations                        ; Automatically            ; Automatically                         ;
+; Fitter Initial Placement Seed                                      ; 1                        ; 1                                     ;
+; PCI I/O                                                            ; Off                      ; Off                                   ;
+; Weak Pull-Up Resistor                                              ; Off                      ; Off                                   ;
+; Enable Bus-Hold Circuitry                                          ; Off                      ; Off                                   ;
+; Auto Packed Registers                                              ; Auto                     ; Auto                                  ;
+; Auto Delay Chains                                                  ; On                       ; On                                    ;
+; Allow Single-ended Buffer for Differential-XSTL Input              ; Off                      ; Off                                   ;
+; Treat Bidirectional Pin as Output Pin                              ; Off                      ; Off                                   ;
+; Auto Merge PLLs                                                    ; On                       ; On                                    ;
+; Perform Physical Synthesis for Combinational Logic for Fitting     ; Off                      ; Off                                   ;
+; Perform Physical Synthesis for Combinational Logic for Performance ; Off                      ; Off                                   ;
+; Perform Register Duplication for Performance                       ; Off                      ; Off                                   ;
+; Perform Logic to Memory Mapping for Fitting                        ; Off                      ; Off                                   ;
+; Perform Register Retiming for Performance                          ; Off                      ; Off                                   ;
+; Perform Asynchronous Signal Pipelining                             ; Off                      ; Off                                   ;
+; Physical Synthesis Effort Level                                    ; Normal                   ; Normal                                ;
+; Logic Cell Insertion - Logic Duplication                           ; Auto                     ; Auto                                  ;
+; Auto Global Clock                                                  ; On                       ; On                                    ;
+; Auto Global Register Control Signals                               ; On                       ; On                                    ;
+; Stop After Congestion Map Generation                               ; Off                      ; Off                                   ;
+; Save Intermediate Fitting Results                                  ; Off                      ; Off                                   ;
+; Synchronizer Identification                                        ; Off                      ; Off                                   ;
+; Enable Beneficial Skew Optimization                                ; On                       ; On                                    ;
+; Optimize Design for Metastability                                  ; On                       ; On                                    ;
+; Force Fitter to Avoid Periphery Placement Warnings                 ; Off                      ; Off                                   ;
++--------------------------------------------------------------------+--------------------------+---------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 2           ;
+; Maximum allowed            ; 2           ;
+;                            ;             ;
+; Average used               ; 1.27        ;
+; Maximum used               ; 2           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     1 processor            ; 100.0%      ;
+;     2 processors           ;  15.4%      ;
++----------------------------+-------------+
+
+
++------------------------------------------+
+; I/O Assignment Warnings                  ;
++----------+-------------------------------+
+; Pin Name ; Reason                        ;
++----------+-------------------------------+
+; T4       ; Incomplete set of assignments ;
+; FC       ; Incomplete set of assignments ;
+; FZ       ; Incomplete set of assignments ;
+; P[3]     ; Incomplete set of assignments ;
+; I[7]     ; Incomplete set of assignments ;
+; P[1]     ; Incomplete set of assignments ;
+; I[6]     ; Incomplete set of assignments ;
+; I[5]     ; Incomplete set of assignments ;
+; SWB      ; Incomplete set of assignments ;
+; P[4]     ; Incomplete set of assignments ;
+; I[3]     ; Incomplete set of assignments ;
+; P[2]     ; Incomplete set of assignments ;
+; I[4]     ; Incomplete set of assignments ;
+; SWA      ; Incomplete set of assignments ;
+; I[2]     ; Incomplete set of assignments ;
+; SE[6]    ; Incomplete set of assignments ;
+; SE[5]    ; Incomplete set of assignments ;
+; SE[4]    ; Incomplete set of assignments ;
+; SE[3]    ; Incomplete set of assignments ;
+; SE[2]    ; Incomplete set of assignments ;
+; SE[1]    ; Incomplete set of assignments ;
++----------+-------------------------------+
+
+
++--------------+
+; Pin-Out File ;
++--------------+
+The pin-out file can be found in H:/xian_Electronics_Department/CH4_Expt/CH4_Expt/DEMO_410_uC/SE5_1.pin.
+
+
++---------------------------------------------------------------------+
+; Fitter Resource Usage Summary                                       ;
++---------------------------------------------+-----------------------+
+; Resource                                    ; Usage                 ;
++---------------------------------------------+-----------------------+
+; Total logic elements                        ; 7 / 39,600 ( < 1 % )  ;
+;     -- Combinational with no register       ; 7                     ;
+;     -- Register only                        ; 0                     ;
+;     -- Combinational with a register        ; 0                     ;
+;                                             ;                       ;
+; Logic element usage by number of LUT inputs ;                       ;
+;     -- 4 input functions                    ; 5                     ;
+;     -- 3 input functions                    ; 2                     ;
+;     -- <=2 input functions                  ; 0                     ;
+;     -- Register only                        ; 0                     ;
+;                                             ;                       ;
+; Logic elements by mode                      ;                       ;
+;     -- normal mode                          ; 7                     ;
+;     -- arithmetic mode                      ; 0                     ;
+;                                             ;                       ;
+; Total registers*                            ; 0 / 40,170 ( 0 % )    ;
+;     -- Dedicated logic registers            ; 0 / 39,600 ( 0 % )    ;
+;     -- I/O registers                        ; 0 / 570 ( 0 % )       ;
+;                                             ;                       ;
+; Total LABs:  partially or completely used   ; 1 / 2,475 ( < 1 % )   ;
+; User inserted logic elements                ; 0                     ;
+; Virtual pins                                ; 0                     ;
+; I/O pins                                    ; 21 / 129 ( 16 % )     ;
+;     -- Clock pins                           ; 0 / 8 ( 0 % )         ;
+;     -- Dedicated input pins                 ; 0 / 9 ( 0 % )         ;
+; Global signals                              ; 0                     ;
+; M9Ks                                        ; 0 / 126 ( 0 % )       ;
+; Total block memory bits                     ; 0 / 1,161,216 ( 0 % ) ;
+; Total block memory implementation bits      ; 0 / 1,161,216 ( 0 % ) ;
+; Embedded Multiplier 9-bit elements          ; 0 / 252 ( 0 % )       ;
+; PLLs                                        ; 0 / 4 ( 0 % )         ;
+; Global clocks                               ; 0 / 20 ( 0 % )        ;
+; JTAGs                                       ; 0 / 1 ( 0 % )         ;
+; CRC blocks                                  ; 0 / 1 ( 0 % )         ;
+; ASMI blocks                                 ; 0 / 1 ( 0 % )         ;
+; Impedance control blocks                    ; 0 / 4 ( 0 % )         ;
+; Average interconnect usage (total/H/V)      ; 0% / 0% / 0%          ;
+; Peak interconnect usage (total/H/V)         ; 0% / 0% / 0%          ;
+; Maximum fan-out node                        ; T4~input              ;
+; Maximum fan-out                             ; 5                     ;
+; Highest non-global fan-out signal           ; T4~input              ;
+; Highest non-global fan-out                  ; 5                     ;
+; Total fan-out                               ; 53                    ;
+; Average fan-out                             ; 1.04                  ;
++---------------------------------------------+-----------------------+
+*  Register count does not include registers inside RAM blocks or DSP blocks.
+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Input Pins                                                                                                                                                                                                                                                                ;
++------+-------+----------+--------------+--------------+--------------+-----------------------+--------------------+--------+----------------+---------------+-----------------+----------+--------------+--------------+---------------------------+----------------------+
+; Name ; Pin # ; I/O Bank ; X coordinate ; Y coordinate ; Z coordinate ; Combinational Fan-Out ; Registered Fan-Out ; Global ; Input Register ; Power Up High ; PCI I/O Enabled ; Bus Hold ; Weak Pull Up ; I/O Standard ; Termination Control Block ; Location assigned by ;
++------+-------+----------+--------------+--------------+--------------+-----------------------+--------------------+--------+----------------+---------------+-----------------+----------+--------------+--------------+---------------------------+----------------------+
+; FC   ; 41    ; 2        ; 0            ; 17           ; 14           ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; FZ   ; 43    ; 2        ; 0            ; 16           ; 7            ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; I[2] ; 18    ; 1        ; 0            ; 31           ; 14           ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; I[3] ; 21    ; 1        ; 0            ; 29           ; 14           ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; I[4] ; 22    ; 1        ; 0            ; 28           ; 7            ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; I[5] ; 37    ; 2        ; 0            ; 19           ; 0            ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; I[6] ; 38    ; 2        ; 0            ; 19           ; 7            ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; I[7] ; 39    ; 2        ; 0            ; 18           ; 14           ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; P[1] ; 44    ; 2        ; 0            ; 16           ; 21           ; 4                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; P[2] ; 45    ; 2        ; 0            ; 15           ; 0            ; 2                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; P[3] ; 46    ; 2        ; 0            ; 12           ; 14           ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; P[4] ; 49    ; 2        ; 0            ; 10           ; 7            ; 2                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; SWA  ; 50    ; 2        ; 0            ; 7            ; 0            ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; SWB  ; 51    ; 2        ; 0            ; 5            ; 0            ; 1                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
+; T4   ; 162   ; 6        ; 67           ; 27           ; 21           ; 5                     ; 0                  ; no     ; no             ; no            ; yes             ; no       ; Off          ; 2.5 V        ; --                        ; User                 ;
++------+-------+----------+--------------+--------------+--------------+-----------------------+--------------------+--------+----------------+---------------+-----------------+----------+--------------+--------------+---------------------------+----------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Output Pins                                                                                                                                                                                                                                                                                                                                                                                                      ;
++-------+-------+----------+--------------+--------------+--------------+-----------------+------------------------+---------------+-----------+-----------------+------------+---------------+----------+--------------+--------------+------------------+-----------------------------------+---------------------------+----------------------------+-----------------------------+----------------------+------+
+; Name  ; Pin # ; I/O Bank ; X coordinate ; Y coordinate ; Z coordinate ; Output Register ; Output Enable Register ; Power Up High ; Slew Rate ; PCI I/O Enabled ; Open Drain ; TRI Primitive ; Bus Hold ; Weak Pull Up ; I/O Standard ; Current Strength ; Termination                       ; Termination Control Block ; Output Buffer Pre-emphasis ; Voltage Output Differential ; Location assigned by ; Load ;
++-------+-------+----------+--------------+--------------+--------------+-----------------+------------------------+---------------+-----------+-----------------+------------+---------------+----------+--------------+--------------+------------------+-----------------------------------+---------------------------+----------------------------+-----------------------------+----------------------+------+
+; SE[1] ; 56    ; 2        ; 0            ; 4            ; 21           ; no              ; no                     ; no            ; 2         ; no              ; no         ; no            ; no       ; Off          ; 2.5 V        ; Default          ; Series 50 Ohm without Calibration ; --                        ; no                         ; no                          ; User                 ; 0 pF ;
+; SE[2] ; 57    ; 2        ; 0            ; 3            ; 0            ; no              ; no                     ; no            ; 2         ; no              ; no         ; no            ; no       ; Off          ; 2.5 V        ; Default          ; Series 50 Ohm without Calibration ; --                        ; no                         ; no                          ; User                 ; 0 pF ;
+; SE[3] ; 63    ; 3        ; 3            ; 0            ; 14           ; no              ; no                     ; no            ; 2         ; no              ; no         ; no            ; no       ; Off          ; 2.5 V        ; Default          ; Series 50 Ohm without Calibration ; --                        ; no                         ; no                          ; User                 ; 0 pF ;
+; SE[4] ; 68    ; 3        ; 5            ; 0            ; 14           ; no              ; no                     ; no            ; 2         ; no              ; no         ; no            ; no       ; Off          ; 2.5 V        ; Default          ; Series 50 Ohm without Calibration ; --                        ; no                         ; no                          ; User                 ; 0 pF ;
+; SE[5] ; 69    ; 3        ; 7            ; 0            ; 28           ; no              ; no                     ; no            ; 2         ; no              ; no         ; no            ; no       ; Off          ; 2.5 V        ; Default          ; Series 50 Ohm without Calibration ; --                        ; no                         ; no                          ; User                 ; 0 pF ;
+; SE[6] ; 70    ; 3        ; 7            ; 0            ; 21           ; no              ; no                     ; no            ; 2         ; no              ; no         ; no            ; no       ; Off          ; 2.5 V        ; Default          ; Series 50 Ohm without Calibration ; --                        ; no                         ; no                          ; User                 ; 0 pF ;
++-------+-------+----------+--------------+--------------+--------------+-----------------+------------------------+---------------+-----------+-----------------+------------+---------------+----------+--------------+--------------+------------------+-----------------------------------+---------------------------+----------------------------+-----------------------------+----------------------+------+
+
+
++------------------------------------------------------------------------------------------------------------------------+
+; Dual Purpose and Dedicated Pins                                                                                        ;
++----------+------------------------------+------------------------+-------------------------+---------------------------+
+; Location ; Pin Name                     ; Reserved As            ; User Signal Name        ; Pin Type                  ;
++----------+------------------------------+------------------------+-------------------------+---------------------------+
+; 14       ; DIFFIO_L10p, FLASH_nCE, nCSO ; As input tri-stated    ; ~ALTERA_FLASH_nCE_nCSO~ ; Dual Purpose Pin          ;
+; 17       ; nSTATUS                      ; -                      ; -                       ; Dedicated Programming Pin ;
+; 25       ; nCONFIG                      ; -                      ; -                       ; Dedicated Programming Pin ;
+; 30       ; nCE                          ; -                      ; -                       ; Dedicated Programming Pin ;
+; 153      ; CONF_DONE                    ; -                      ; -                       ; Dedicated Programming Pin ;
+; 155      ; MSEL0                        ; -                      ; -                       ; Dedicated Programming Pin ;
+; 157      ; MSEL1                        ; -                      ; -                       ; Dedicated Programming Pin ;
+; 158      ; MSEL2                        ; -                      ; -                       ; Dedicated Programming Pin ;
+; 158      ; MSEL3                        ; -                      ; -                       ; Dedicated Programming Pin ;
+; 162      ; DIFFIO_R24n, nCEO            ; Use as programming pin ; T4                      ; Dual Purpose Pin          ;
++----------+------------------------------+------------------------+-------------------------+---------------------------+
+
+
++------------------------------------------------------------+
+; I/O Bank Usage                                             ;
++----------+------------------+---------------+--------------+
+; I/O Bank ; Usage            ; VCCIO Voltage ; VREF Voltage ;
++----------+------------------+---------------+--------------+
+; 1        ; 4 / 12 ( 33 % )  ; 2.5V          ; --           ;
+; 2        ; 13 / 17 ( 76 % ) ; 2.5V          ; --           ;
+; 3        ; 4 / 16 ( 25 % )  ; 2.5V          ; --           ;
+; 4        ; 0 / 18 ( 0 % )   ; 2.5V          ; --           ;
+; 5        ; 0 / 17 ( 0 % )   ; 2.5V          ; --           ;
+; 6        ; 1 / 13 ( 8 % )   ; 2.5V          ; --           ;
+; 7        ; 0 / 18 ( 0 % )   ; 2.5V          ; --           ;
+; 8        ; 0 / 18 ( 0 % )   ; 2.5V          ; --           ;
++----------+------------------+---------------+--------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; All Package Pins                                                                                                                                                                        ;
++----------+------------+----------+-----------------------------------------------------------+--------+--------------+---------+------------+-----------------+----------+--------------+
+; Location ; Pad Number ; I/O Bank ; Pin Name/Usage                                            ; Dir.   ; I/O Standard ; Voltage ; I/O Type   ; User Assignment ; Bus Hold ; Weak Pull Up ;
++----------+------------+----------+-----------------------------------------------------------+--------+--------------+---------+------------+-----------------+----------+--------------+
+; 1        ;            ;          ; VCCD_PLL3                                                 ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 2        ;            ;          ; GNDA3                                                     ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 3        ;            ; --       ; VCCA3                                                     ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 4        ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 5        ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 6        ; 5          ; 1        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 7        ;            ; 1        ; VCCIO1                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 8        ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 9        ; 14         ; 1        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 10       ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 11       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 12       ; 17         ; 1        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 13       ; 18         ; 1        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 14       ; 21         ; 1        ; ~ALTERA_FLASH_nCE_nCSO~ / RESERVED_INPUT_WITH_WEAK_PULLUP ; input  ; 2.5 V        ;         ; Row I/O    ; N               ; no       ; On           ;
+; 15       ;            ; 1        ; VCCIO1                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 16       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 17       ; 41         ; 1        ; ^nSTATUS                                                  ;        ;              ;         ; --         ;                 ; --       ; --           ;
+; 18       ; 42         ; 1        ; I[2]                                                      ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 19       ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 20       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 21       ; 50         ; 1        ; I[3]                                                      ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 22       ; 53         ; 1        ; I[4]                                                      ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 23       ; 58         ; 1        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; --       ; Off          ;
+; 24       ; 59         ; 1        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 25       ; 60         ; 1        ; ^nCONFIG                                                  ;        ;              ;         ; --         ;                 ; --       ; --           ;
+; 26       ; 61         ; 1        ; #TDI                                                      ; input  ;              ;         ; --         ;                 ; --       ; --           ;
+; 27       ; 62         ; 1        ; #TCK                                                      ; input  ;              ;         ; --         ;                 ; --       ; --           ;
+; 28       ; 63         ; 1        ; #TMS                                                      ; input  ;              ;         ; --         ;                 ; --       ; --           ;
+; 29       ; 64         ; 1        ; #TDO                                                      ; output ;              ;         ; --         ;                 ; --       ; --           ;
+; 30       ; 65         ; 1        ; ^nCE                                                      ;        ;              ;         ; --         ;                 ; --       ; --           ;
+; 31       ; 66         ; 1        ; GND+                                                      ;        ;              ;         ; Row I/O    ;                 ; --       ; --           ;
+; 32       ; 67         ; 1        ; GND+                                                      ;        ;              ;         ; Row I/O    ;                 ; --       ; --           ;
+; 33       ; 68         ; 2        ; GND+                                                      ;        ;              ;         ; Row I/O    ;                 ; --       ; --           ;
+; 34       ; 69         ; 2        ; GND+                                                      ;        ;              ;         ; Row I/O    ;                 ; --       ; --           ;
+; 35       ;            ; 2        ; VCCIO2                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 36       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 37       ; 74         ; 2        ; I[5]                                                      ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 38       ; 75         ; 2        ; I[6]                                                      ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 39       ; 80         ; 2        ; I[7]                                                      ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 40       ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 41       ; 83         ; 2        ; FC                                                        ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 42       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 43       ; 86         ; 2        ; FZ                                                        ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 44       ; 88         ; 2        ; P[1]                                                      ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 45       ; 89         ; 2        ; P[2]                                                      ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 46       ; 103        ; 2        ; P[3]                                                      ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 47       ;            ; 2        ; VCCIO2                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 48       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 49       ; 110        ; 2        ; P[4]                                                      ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 50       ; 121        ; 2        ; SWA                                                       ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 51       ; 129        ; 2        ; SWB                                                       ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 52       ; 130        ; 2        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 53       ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 54       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 55       ; 134        ; 2        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 56       ; 135        ; 2        ; SE[1]                                                     ; output ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 57       ; 136        ; 2        ; SE[2]                                                     ; output ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 58       ;            ; --       ; VCCA1                                                     ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 59       ;            ;          ; GNDA1                                                     ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 60       ;            ;          ; VCCD_PLL1                                                 ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 61       ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 62       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 63       ; 147        ; 3        ; SE[3]                                                     ; output ; 2.5 V        ;         ; Column I/O ; Y               ; no       ; Off          ;
+; 64       ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 65       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 66       ;            ; 3        ; VCCIO3                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 67       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 68       ; 152        ; 3        ; SE[4]                                                     ; output ; 2.5 V        ;         ; Column I/O ; Y               ; no       ; Off          ;
+; 69       ; 154        ; 3        ; SE[5]                                                     ; output ; 2.5 V        ;         ; Column I/O ; Y               ; no       ; Off          ;
+; 70       ; 155        ; 3        ; SE[6]                                                     ; output ; 2.5 V        ;         ; Column I/O ; Y               ; no       ; Off          ;
+; 71       ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 72       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 73       ; 159        ; 3        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 74       ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 75       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 76       ; 178        ; 3        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 77       ;            ; 3        ; VCCIO3                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 78       ; 179        ; 3        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 79       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 80       ; 182        ; 3        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 81       ; 183        ; 3        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 82       ; 184        ; 3        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 83       ; 190        ; 3        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 84       ; 191        ; 3        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 85       ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 86       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 87       ; 202        ; 3        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 88       ; 203        ; 3        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 89       ; 204        ; 3        ; GND+                                                      ;        ;              ;         ; Column I/O ;                 ; --       ; --           ;
+; 90       ; 205        ; 3        ; GND+                                                      ;        ;              ;         ; Column I/O ;                 ; --       ; --           ;
+; 91       ; 206        ; 4        ; GND+                                                      ;        ;              ;         ; Column I/O ;                 ; --       ; --           ;
+; 92       ; 207        ; 4        ; GND+                                                      ;        ;              ;         ; Column I/O ;                 ; --       ; --           ;
+; 93       ; 208        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 94       ; 209        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 95       ; 213        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 96       ;            ; 4        ; VCCIO4                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 97       ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 98       ; 218        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 99       ; 219        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 100      ; 222        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 101      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 102      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 103      ; 224        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 104      ;            ; 4        ; VCCIO4                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 105      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 106      ; 228        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 107      ; 229        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 108      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 109      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 110      ; 245        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 111      ; 252        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 112      ; 253        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 113      ; 258        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 114      ; 261        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 115      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 116      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 117      ; 266        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 118      ; 267        ; 4        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 119      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 120      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 121      ;            ;          ; VCCD_PLL4                                                 ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 122      ;            ;          ; GNDA4                                                     ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 123      ;            ; --       ; VCCA4                                                     ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 124      ;            ; 5        ; VCCIO5                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 125      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 126      ; 277        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 127      ; 278        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 128      ; 280        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 129      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 130      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 131      ; 283        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 132      ; 284        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 133      ; 285        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 134      ; 288        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 135      ; 289        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 136      ;            ; 5        ; VCCIO5                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 137      ; 299        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 138      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 139      ; 301        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 140      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 141      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 142      ; 317        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 143      ; 330        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 144      ; 331        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 145      ; 332        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 146      ; 337        ; 5        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 147      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 148      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 149      ; 342        ; 5        ; GND+                                                      ;        ;              ;         ; Row I/O    ;                 ; --       ; --           ;
+; 150      ; 343        ; 5        ; GND+                                                      ;        ;              ;         ; Row I/O    ;                 ; --       ; --           ;
+; 151      ; 344        ; 6        ; GND+                                                      ;        ;              ;         ; Row I/O    ;                 ; --       ; --           ;
+; 152      ; 345        ; 6        ; GND+                                                      ;        ;              ;         ; Row I/O    ;                 ; --       ; --           ;
+; 153      ; 346        ; 6        ; ^CONF_DONE                                                ;        ;              ;         ; --         ;                 ; --       ; --           ;
+; 154      ;            ; 6        ; VCCIO6                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 155      ; 347        ; 6        ; ^MSEL0                                                    ;        ;              ;         ; --         ;                 ; --       ; --           ;
+; 156      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 157      ; 348        ; 6        ; ^MSEL1                                                    ;        ;              ;         ; --         ;                 ; --       ; --           ;
+; 158      ; 349        ; 6        ; ^MSEL2                                                    ;        ;              ;         ; --         ;                 ; --       ; --           ;
+; 158      ; 350        ; 6        ; ^MSEL3                                                    ;        ;              ;         ; --         ;                 ; --       ; --           ;
+; 159      ; 353        ; 6        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 160      ; 354        ; 6        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 161      ; 357        ; 6        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 162      ; 360        ; 6        ; T4                                                        ; input  ; 2.5 V        ;         ; Row I/O    ; Y               ; no       ; Off          ;
+; 163      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 164      ; 361        ; 6        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 165      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 166      ; 362        ; 6        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 167      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 168      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 169      ; 374        ; 6        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 170      ;            ; 6        ; VCCIO6                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 171      ; 387        ; 6        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 172      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 173      ; 391        ; 6        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 174      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 175      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 176      ; 405        ; 6        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 177      ; 407        ; 6        ; GND*                                                      ;        ;              ;         ; Row I/O    ;                 ; no       ; Off          ;
+; 178      ;            ; --       ; VCCA2                                                     ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 179      ;            ;          ; GNDA2                                                     ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 180      ;            ;          ; VCCD_PLL2                                                 ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 181      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 182      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 183      ; 423        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 184      ; 426        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 185      ; 430        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 186      ; 431        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 187      ; 434        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 188      ; 435        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 189      ; 439        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 190      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 191      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 192      ;            ; 7        ; VCCIO7                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 193      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 194      ; 447        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 195      ; 450        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 196      ; 453        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 197      ; 454        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 198      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 199      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 200      ; 457        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 201      ; 458        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 202      ; 459        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 203      ; 468        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 204      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 205      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 206      ;            ; 7        ; VCCIO7                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 207      ; 474        ; 7        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 208      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 209      ; 479        ; 7        ; GND+                                                      ;        ;              ;         ; Column I/O ;                 ; --       ; --           ;
+; 210      ; 480        ; 7        ; GND+                                                      ;        ;              ;         ; Column I/O ;                 ; --       ; --           ;
+; 211      ; 481        ; 8        ; GND+                                                      ;        ;              ;         ; Column I/O ;                 ; --       ; --           ;
+; 212      ; 482        ; 8        ; GND+                                                      ;        ;              ;         ; Column I/O ;                 ; --       ; --           ;
+; 213      ;            ; 8        ; VCCIO8                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 214      ; 488        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 215      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 216      ; 491        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 217      ; 492        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 218      ; 497        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 219      ; 498        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 220      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 221      ; 500        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 222      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 223      ; 506        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 224      ; 507        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 225      ;            ; 8        ; VCCIO8                                                    ; power  ;              ; 2.5V    ; --         ;                 ; --       ; --           ;
+; 226      ; 518        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 227      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 228      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 229      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 230      ; 523        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 231      ; 525        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 232      ; 526        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 233      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 234      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 235      ; 536        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 236      ; 539        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 237      ;            ;          ; VCCINT                                                    ; power  ;              ; 1.2V    ; --         ;                 ; --       ; --           ;
+; 238      ;            ;          ; GND                                                       ; gnd    ;              ;         ; --         ;                 ; --       ; --           ;
+; 239      ; 545        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
+; 240      ; 546        ; 8        ; GND*                                                      ;        ;              ;         ; Column I/O ;                 ; no       ; Off          ;
++----------+------------+----------+-----------------------------------------------------------+--------+--------------+---------+------------+-----------------+----------+--------------+
+Note: Pin directions (input, output or bidir) are based on device operating in user mode.
+
+
++-------------------------------------------------------------------------------+
+; Output Pin Default Load For Reported TCO                                      ;
++----------------------------------+-------+------------------------------------+
+; I/O Standard                     ; Load  ; Termination Resistance             ;
++----------------------------------+-------+------------------------------------+
+; 3.0-V LVTTL                      ; 0 pF  ; Not Available                      ;
+; 3.3-V LVTTL                      ; 0 pF  ; Not Available                      ;
+; 3.0-V LVCMOS                     ; 0 pF  ; Not Available                      ;
+; 3.3-V LVCMOS                     ; 0 pF  ; Not Available                      ;
+; 3.0-V PCI                        ; 10 pF ; 25 Ohm (Parallel)                  ;
+; 3.0-V PCI-X                      ; 10 pF ; 25 Ohm (Parallel)                  ;
+; 2.5 V                            ; 0 pF  ; Not Available                      ;
+; 1.8 V                            ; 0 pF  ; Not Available                      ;
+; 1.5 V                            ; 0 pF  ; Not Available                      ;
+; 1.2 V                            ; 0 pF  ; Not Available                      ;
+; SSTL-2 Class I                   ; 0 pF  ; 50 Ohm (Parallel), 25 Ohm (Serial) ;
+; Differential 2.5-V SSTL Class I  ; 0 pF  ; (See SSTL-2)                       ;
+; SSTL-2 Class II                  ; 0 pF  ; 25 Ohm (Parallel), 25 Ohm (Serial) ;
+; Differential 2.5-V SSTL Class II ; 0 pF  ; (See SSTL-2 Class II)              ;
+; SSTL-18 Class I                  ; 0 pF  ; 50 Ohm (Parallel), 25 Ohm (Serial) ;
+; Differential 1.8-V SSTL Class I  ; 0 pF  ; (See 1.8-V SSTL Class I)           ;
+; SSTL-18 Class II                 ; 0 pF  ; 25 Ohm (Parallel), 25 Ohm (Serial) ;
+; Differential 1.8-V SSTL Class II ; 0 pF  ; (See 1.8-V SSTL Class II)          ;
+; 1.8-V HSTL Class I               ; 0 pF  ; 50 Ohm (Parallel)                  ;
+; Differential 1.8-V HSTL Class I  ; 0 pF  ; (See 1.8-V HSTL Class I)           ;
+; 1.8-V HSTL Class II              ; 0 pF  ; 25 Ohm (Parallel)                  ;
+; Differential 1.8-V HSTL Class II ; 0 pF  ; (See 1.8-V HSTL Class II)          ;
+; 1.5-V HSTL Class I               ; 0 pF  ; 50 Ohm (Parallel)                  ;
+; Differential 1.5-V HSTL Class I  ; 0 pF  ; (See 1.5-V HSTL Class I)           ;
+; 1.5-V HSTL Class II              ; 0 pF  ; 25 Ohm (Parallel)                  ;
+; Differential 1.5-V HSTL Class II ; 0 pF  ; (See 1.5-V HSTL Class II)          ;
+; 1.2-V HSTL Class I               ; 0 pF  ; Not Available                      ;
+; Differential 1.2-V HSTL Class I  ; 0 pF  ; Not Available                      ;
+; 1.2-V HSTL Class II              ; 0 pF  ; Not Available                      ;
+; Differential 1.2-V HSTL Class II ; 0 pF  ; Not Available                      ;
+; Differential LVPECL              ; 0 pF  ; 100 Ohm (Differential)             ;
+; LVDS                             ; 0 pF  ; 100 Ohm (Differential)             ;
+; LVDS_E_3R                        ; 0 pF  ; Not Available                      ;
+; RSDS                             ; 0 pF  ; 100 Ohm (Differential)             ;
+; RSDS_E_1R                        ; 0 pF  ; Not Available                      ;
+; RSDS_E_3R                        ; 0 pF  ; Not Available                      ;
+; mini-LVDS                        ; 0 pF  ; 100 Ohm (Differential)             ;
+; mini-LVDS_E_3R                   ; 0 pF  ; Not Available                      ;
+; PPDS                             ; 0 pF  ; Not Available                      ;
+; PPDS_E_3R                        ; 0 pF  ; Not Available                      ;
+; Bus LVDS                         ; 0 pF  ; Not Available                      ;
++----------------------------------+-------+------------------------------------+
+Note: User assignments will override these defaults. The user specified values are listed in the Output Pins and Bidir Pins tables.
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fitter Resource Utilization by Entity                                                                                                                                                                                                                           ;
++----------------------------+-------------+---------------------------+---------------+-------------+------+--------------+---------+-----------+------+--------------+--------------+-------------------+------------------+---------------------+--------------+
+; Compilation Hierarchy Node ; Logic Cells ; Dedicated Logic Registers ; I/O Registers ; Memory Bits ; M9Ks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; LUT-Only LCs ; Register-Only LCs ; LUT/Register LCs ; Full Hierarchy Name ; Library Name ;
++----------------------------+-------------+---------------------------+---------------+-------------+------+--------------+---------+-----------+------+--------------+--------------+-------------------+------------------+---------------------+--------------+
+; |se5_1                     ; 7 (7)       ; 0 (0)                     ; 0 (0)         ; 0           ; 0    ; 0            ; 0       ; 0         ; 21   ; 0            ; 7 (7)        ; 0 (0)             ; 0 (0)            ; |se5_1              ; work         ;
++----------------------------+-------------+---------------------------+---------------+-------------+------+--------------+---------+-----------+------+--------------+--------------+-------------------+------------------+---------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++---------------------------------------------------------------------------------------+
+; Delay Chain Summary                                                                   ;
++-------+----------+---------------+---------------+-----------------------+-----+------+
+; Name  ; Pin Type ; Pad to Core 0 ; Pad to Core 1 ; Pad to Input Register ; TCO ; TCOE ;
++-------+----------+---------------+---------------+-----------------------+-----+------+
+; T4    ; Input    ; --            ; 6             ; --                    ; --  ; --   ;
+; FC    ; Input    ; --            ; 6             ; --                    ; --  ; --   ;
+; FZ    ; Input    ; --            ; 6             ; --                    ; --  ; --   ;
+; P[3]  ; Input    ; --            ; 6             ; --                    ; --  ; --   ;
+; I[7]  ; Input    ; 6             ; --            ; --                    ; --  ; --   ;
+; P[1]  ; Input    ; 6             ; --            ; --                    ; --  ; --   ;
+; I[6]  ; Input    ; 6             ; --            ; --                    ; --  ; --   ;
+; I[5]  ; Input    ; --            ; 6             ; --                    ; --  ; --   ;
+; SWB   ; Input    ; 6             ; --            ; --                    ; --  ; --   ;
+; P[4]  ; Input    ; --            ; 6             ; --                    ; --  ; --   ;
+; I[3]  ; Input    ; 6             ; --            ; --                    ; --  ; --   ;
+; P[2]  ; Input    ; 6             ; --            ; --                    ; --  ; --   ;
+; I[4]  ; Input    ; --            ; 6             ; --                    ; --  ; --   ;
+; SWA   ; Input    ; 6             ; --            ; --                    ; --  ; --   ;
+; I[2]  ; Input    ; --            ; 6             ; --                    ; --  ; --   ;
+; SE[6] ; Output   ; --            ; --            ; --                    ; --  ; --   ;
+; SE[5] ; Output   ; --            ; --            ; --                    ; --  ; --   ;
+; SE[4] ; Output   ; --            ; --            ; --                    ; --  ; --   ;
+; SE[3] ; Output   ; --            ; --            ; --                    ; --  ; --   ;
+; SE[2] ; Output   ; --            ; --            ; --                    ; --  ; --   ;
+; SE[1] ; Output   ; --            ; --            ; --                    ; --  ; --   ;
++-------+----------+---------------+---------------+-----------------------+-----+------+
+
+
++---------------------------------------------------+
+; Pad To Core Delay Chain Fanout                    ;
++---------------------+-------------------+---------+
+; Source Pin / Fanout ; Pad To Core Index ; Setting ;
++---------------------+-------------------+---------+
+; T4                  ;                   ;         ;
+;      - 41~0         ; 1                 ; 6       ;
+;      - 42           ; 1                 ; 6       ;
+;      - 43           ; 1                 ; 6       ;
+;      - 44~1         ; 1                 ; 6       ;
+;      - 45~1         ; 1                 ; 6       ;
+; FC                  ;                   ;         ;
+;      - 41~0         ; 1                 ; 6       ;
+; FZ                  ;                   ;         ;
+;      - 41~0         ; 1                 ; 6       ;
+; P[3]                ;                   ;         ;
+;      - 41~0         ; 1                 ; 6       ;
+; I[7]                ;                   ;         ;
+;      - 42           ; 0                 ; 6       ;
+; P[1]                ;                   ;         ;
+;      - 42           ; 0                 ; 6       ;
+;      - 43           ; 0                 ; 6       ;
+;      - 44~0         ; 0                 ; 6       ;
+;      - 45~0         ; 0                 ; 6       ;
+; I[6]                ;                   ;         ;
+;      - 43           ; 0                 ; 6       ;
+; I[5]                ;                   ;         ;
+;      - 44~0         ; 1                 ; 6       ;
+; SWB                 ;                   ;         ;
+;      - 44~0         ; 0                 ; 6       ;
+; P[4]                ;                   ;         ;
+;      - 44~0         ; 1                 ; 6       ;
+;      - 45~0         ; 1                 ; 6       ;
+; I[3]                ;                   ;         ;
+;      - 44~1         ; 0                 ; 6       ;
+; P[2]                ;                   ;         ;
+;      - 44~1         ; 0                 ; 6       ;
+;      - 45~1         ; 0                 ; 6       ;
+; I[4]                ;                   ;         ;
+;      - 45~0         ; 1                 ; 6       ;
+; SWA                 ;                   ;         ;
+;      - 45~0         ; 0                 ; 6       ;
+; I[2]                ;                   ;         ;
+;      - 45~1         ; 1                 ; 6       ;
++---------------------+-------------------+---------+
+
+
++-----------------------------------+
+; Non-Global High Fan-Out Signals   ;
++-------------------------+---------+
+; Name                    ; Fan-Out ;
++-------------------------+---------+
+; T4~input                ; 5       ;
+; P[1]~input              ; 4       ;
+; P[2]~input              ; 2       ;
+; P[4]~input              ; 2       ;
+; ~ALTERA_FLASH_nCE_nCSO~ ; 1       ;
+; I[2]                    ; 1       ;
+; SWA                     ; 1       ;
+; I[4]                    ; 1       ;
+; P[2]                    ; 1       ;
+; I[3]                    ; 1       ;
+; P[4]                    ; 1       ;
+; SWB                     ; 1       ;
+; I[5]                    ; 1       ;
+; I[6]                    ; 1       ;
+; P[1]                    ; 1       ;
+; I[7]                    ; 1       ;
+; P[3]                    ; 1       ;
+; FZ                      ; 1       ;
+; FC                      ; 1       ;
+; T4                      ; 1       ;
+; 45~1                    ; 1       ;
+; I[2]~input              ; 1       ;
+; 45~0                    ; 1       ;
+; SWA~input               ; 1       ;
+; I[4]~input              ; 1       ;
+; 44~1                    ; 1       ;
+; I[3]~input              ; 1       ;
+; 44~0                    ; 1       ;
+; SWB~input               ; 1       ;
+; I[5]~input              ; 1       ;
+; 43                      ; 1       ;
+; I[6]~input              ; 1       ;
+; 42                      ; 1       ;
+; I[7]~input              ; 1       ;
+; 41~0                    ; 1       ;
+; P[3]~input              ; 1       ;
+; FZ~input                ; 1       ;
+; FC~input                ; 1       ;
+; SE[1]~output            ; 1       ;
+; SE[2]~output            ; 1       ;
+; SE[3]~output            ; 1       ;
+; SE[4]~output            ; 1       ;
+; SE[5]~output            ; 1       ;
+; SE[6]~output            ; 1       ;
++-------------------------+---------+
+
+
++-----------------------------------------------------+
+; Interconnect Usage Summary                          ;
++----------------------------+------------------------+
+; Interconnect Resource Type ; Usage                  ;
++----------------------------+------------------------+
+; Block interconnects        ; 20 / 116,715 ( < 1 % ) ;
+; C16 interconnects          ; 6 / 3,886 ( < 1 % )    ;
+; C4 interconnects           ; 29 / 73,752 ( < 1 % )  ;
+; Direct links               ; 0 / 116,715 ( 0 % )    ;
+; Global clocks              ; 0 / 20 ( 0 % )         ;
+; Local interconnects        ; 2 / 39,600 ( < 1 % )   ;
+; R24 interconnects          ; 4 / 3,777 ( < 1 % )    ;
+; R4 interconnects           ; 7 / 99,858 ( < 1 % )   ;
++----------------------------+------------------------+
+
+
++--------------------------------------------------------------------------+
+; LAB Logic Elements                                                       ;
++--------------------------------------------+-----------------------------+
+; Number of Logic Elements  (Average = 7.00) ; Number of LABs  (Total = 1) ;
++--------------------------------------------+-----------------------------+
+; 1                                          ; 0                           ;
+; 2                                          ; 0                           ;
+; 3                                          ; 0                           ;
+; 4                                          ; 0                           ;
+; 5                                          ; 0                           ;
+; 6                                          ; 0                           ;
+; 7                                          ; 1                           ;
+; 8                                          ; 0                           ;
+; 9                                          ; 0                           ;
+; 10                                         ; 0                           ;
+; 11                                         ; 0                           ;
+; 12                                         ; 0                           ;
+; 13                                         ; 0                           ;
+; 14                                         ; 0                           ;
+; 15                                         ; 0                           ;
+; 16                                         ; 0                           ;
++--------------------------------------------+-----------------------------+
+
+
++---------------------------------------------------------------------------+
+; LAB Signals Sourced                                                       ;
++---------------------------------------------+-----------------------------+
+; Number of Signals Sourced  (Average = 7.00) ; Number of LABs  (Total = 1) ;
++---------------------------------------------+-----------------------------+
+; 0                                           ; 0                           ;
+; 1                                           ; 0                           ;
+; 2                                           ; 0                           ;
+; 3                                           ; 0                           ;
+; 4                                           ; 0                           ;
+; 5                                           ; 0                           ;
+; 6                                           ; 0                           ;
+; 7                                           ; 1                           ;
++---------------------------------------------+-----------------------------+
+
+
++-------------------------------------------------------------------------------+
+; LAB Signals Sourced Out                                                       ;
++-------------------------------------------------+-----------------------------+
+; Number of Signals Sourced Out  (Average = 5.00) ; Number of LABs  (Total = 1) ;
++-------------------------------------------------+-----------------------------+
+; 0                                               ; 0                           ;
+; 1                                               ; 0                           ;
+; 2                                               ; 0                           ;
+; 3                                               ; 0                           ;
+; 4                                               ; 0                           ;
+; 5                                               ; 1                           ;
++-------------------------------------------------+-----------------------------+
+
+
++----------------------------------------------------------------------------+
+; LAB Distinct Inputs                                                        ;
++----------------------------------------------+-----------------------------+
+; Number of Distinct Inputs  (Average = 15.00) ; Number of LABs  (Total = 1) ;
++----------------------------------------------+-----------------------------+
+; 0                                            ; 0                           ;
+; 1                                            ; 0                           ;
+; 2                                            ; 0                           ;
+; 3                                            ; 0                           ;
+; 4                                            ; 0                           ;
+; 5                                            ; 0                           ;
+; 6                                            ; 0                           ;
+; 7                                            ; 0                           ;
+; 8                                            ; 0                           ;
+; 9                                            ; 0                           ;
+; 10                                           ; 0                           ;
+; 11                                           ; 0                           ;
+; 12                                           ; 0                           ;
+; 13                                           ; 0                           ;
+; 14                                           ; 0                           ;
+; 15                                           ; 1                           ;
++----------------------------------------------+-----------------------------+
+
+
++------------------------------------------+
+; I/O Rules Summary                        ;
++----------------------------------+-------+
+; I/O Rules Statistic              ; Total ;
++----------------------------------+-------+
+; Total I/O Rules                  ; 30    ;
+; Number of I/O Rules Passed       ; 12    ;
+; Number of I/O Rules Failed       ; 0     ;
+; Number of I/O Rules Unchecked    ; 0     ;
+; Number of I/O Rules Inapplicable ; 18    ;
++----------------------------------+-------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; I/O Rules Details                                                                                                                                                                                                                                                                                   ;
++--------------+-----------+-----------------------------------+------------------------------------------------------------------------------------------------------+----------+--------------------------------------------------------------------------+---------------------+-------------------+
+; Status       ; ID        ; Category                          ; Rule Description                                                                                     ; Severity ; Information                                                              ; Area                ; Extra Information ;
++--------------+-----------+-----------------------------------+------------------------------------------------------------------------------------------------------+----------+--------------------------------------------------------------------------+---------------------+-------------------+
+; Pass         ; IO_000001 ; Capacity Checks                   ; Number of pins in an I/O bank should not exceed the number of locations available.                   ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Inapplicable ; IO_000002 ; Capacity Checks                   ; Number of clocks in an I/O bank should not exceed the number of clocks available.                    ; Critical ; No Global Signal assignments found.                                      ; I/O                 ;                   ;
+; Pass         ; IO_000003 ; Capacity Checks                   ; Number of pins in a Vrefgroup should not exceed the number of locations available.                   ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Inapplicable ; IO_000004 ; Voltage Compatibility Checks      ; The I/O bank should support the requested VCCIO.                                                     ; Critical ; No IOBANK_VCCIO assignments found.                                       ; I/O                 ;                   ;
+; Inapplicable ; IO_000005 ; Voltage Compatibility Checks      ; The I/O bank should not have competing VREF values.                                                  ; Critical ; No VREF I/O Standard assignments found.                                  ; I/O                 ;                   ;
+; Pass         ; IO_000006 ; Voltage Compatibility Checks      ; The I/O bank should not have competing VCCIO values.                                                 ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Pass         ; IO_000007 ; Valid Location Checks             ; Checks for unavailable locations.                                                                    ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Inapplicable ; IO_000008 ; Valid Location Checks             ; Checks for reserved locations.                                                                       ; Critical ; No reserved LogicLock region found.                                      ; I/O                 ;                   ;
+; Pass         ; IO_000009 ; I/O Properties Checks for One I/O ; The location should support the requested I/O standard.                                              ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Pass         ; IO_000010 ; I/O Properties Checks for One I/O ; The location should support the requested I/O direction.                                             ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Inapplicable ; IO_000011 ; I/O Properties Checks for One I/O ; The location should support the requested Current Strength.                                          ; Critical ; No Current Strength assignments found.                                   ; I/O                 ;                   ;
+; Pass         ; IO_000012 ; I/O Properties Checks for One I/O ; The location should support the requested On Chip Termination value.                                 ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Inapplicable ; IO_000013 ; I/O Properties Checks for One I/O ; The location should support the requested Bus Hold value.                                            ; Critical ; No Enable Bus-Hold Circuitry assignments found.                          ; I/O                 ;                   ;
+; Inapplicable ; IO_000014 ; I/O Properties Checks for One I/O ; The location should support the requested Weak Pull Up value.                                        ; Critical ; No Weak Pull-Up Resistor assignments found.                              ; I/O                 ;                   ;
+; Pass         ; IO_000015 ; I/O Properties Checks for One I/O ; The location should support the requested PCI Clamp Diode.                                           ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Inapplicable ; IO_000018 ; I/O Properties Checks for One I/O ; The I/O standard should support the requested Current Strength.                                      ; Critical ; No Current Strength assignments found.                                   ; I/O                 ;                   ;
+; Pass         ; IO_000019 ; I/O Properties Checks for One I/O ; The I/O standard should support the requested On Chip Termination value.                             ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Pass         ; IO_000020 ; I/O Properties Checks for One I/O ; The I/O standard should support the requested PCI Clamp Diode.                                       ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Inapplicable ; IO_000021 ; I/O Properties Checks for One I/O ; The I/O standard should support the requested Weak Pull Up value.                                    ; Critical ; No Weak Pull-Up Resistor assignments found.                              ; I/O                 ;                   ;
+; Inapplicable ; IO_000022 ; I/O Properties Checks for One I/O ; The I/O standard should support the requested Bus Hold value.                                        ; Critical ; No Enable Bus-Hold Circuitry assignments found.                          ; I/O                 ;                   ;
+; Inapplicable ; IO_000023 ; I/O Properties Checks for One I/O ; The I/O standard should support the Open Drain value.                                                ; Critical ; No open drain assignments found.                                         ; I/O                 ;                   ;
+; Pass         ; IO_000024 ; I/O Properties Checks for One I/O ; The I/O direction should support the On Chip Termination value.                                      ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Inapplicable ; IO_000026 ; I/O Properties Checks for One I/O ; On Chip Termination and Current Strength should not be used at the same time.                        ; Critical ; No Current Strength assignments found.                                   ; I/O                 ;                   ;
+; Inapplicable ; IO_000027 ; I/O Properties Checks for One I/O ; Weak Pull Up and Bus Hold should not be used at the same time.                                       ; Critical ; No Enable Bus-Hold Circuitry or Weak Pull-Up Resistor assignments found. ; I/O                 ;                   ;
+; Inapplicable ; IO_000045 ; I/O Properties Checks for One I/O ; The I/O standard should support the requested Slew Rate value.                                       ; Critical ; No Slew Rate assignments found.                                          ; I/O                 ;                   ;
+; Inapplicable ; IO_000046 ; I/O Properties Checks for One I/O ; The location should support the requested Slew Rate value.                                           ; Critical ; No Slew Rate assignments found.                                          ; I/O                 ;                   ;
+; Inapplicable ; IO_000047 ; I/O Properties Checks for One I/O ; On Chip Termination and Slew Rate should not be used at the same time.                               ; Critical ; No Slew Rate assignments found.                                          ; I/O                 ;                   ;
+; Pass         ; IO_000033 ; Electromigration Checks           ; Current density for consecutive I/Os should not exceed 240mA for row I/Os and 240mA for column I/Os. ; Critical ; 0 such failures found.                                                   ; I/O                 ;                   ;
+; Inapplicable ; IO_000034 ; SI Related Distance Checks        ; Single-ended outputs should be 5 LAB row(s) away from a differential I/O.                            ; High     ; No Differential I/O Standard assignments found.                          ; I/O                 ;                   ;
+; Inapplicable ; IO_000042 ; SI Related SSO Limit Checks       ; No more than 20 outputs are allowed in a VREF group when VREF is being read from.                    ; High     ; No VREF I/O Standard assignments found.                                  ; I/O                 ;                   ;
+; ----         ; ----      ; Disclaimer                        ; OCT rules are checked but not reported.                                                              ; None     ; ----                                                                     ; On Chip Termination ;                   ;
++--------------+-----------+-----------------------------------+------------------------------------------------------------------------------------------------------+----------+--------------------------------------------------------------------------+---------------------+-------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; I/O Rules Matrix                                                                                                                                                                                                                                                                                                                                                                                                                                                ;
++--------------------+-----------+--------------+-----------+--------------+--------------+-----------+-----------+--------------+-----------+-----------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+-----------+--------------+--------------+
+; Pin/Rules          ; IO_000001 ; IO_000002    ; IO_000003 ; IO_000004    ; IO_000005    ; IO_000006 ; IO_000007 ; IO_000008    ; IO_000009 ; IO_000010 ; IO_000011    ; IO_000012    ; IO_000013    ; IO_000014    ; IO_000015    ; IO_000018    ; IO_000019    ; IO_000020    ; IO_000021    ; IO_000022    ; IO_000023    ; IO_000024    ; IO_000026    ; IO_000027    ; IO_000045    ; IO_000046    ; IO_000047    ; IO_000033 ; IO_000034    ; IO_000042    ;
++--------------------+-----------+--------------+-----------+--------------+--------------+-----------+-----------+--------------+-----------+-----------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+-----------+--------------+--------------+
+; Total Pass         ; 21        ; 0            ; 21        ; 0            ; 0            ; 21        ; 21        ; 0            ; 21        ; 21        ; 0            ; 6            ; 0            ; 0            ; 15           ; 0            ; 6            ; 15           ; 0            ; 0            ; 0            ; 6            ; 0            ; 0            ; 0            ; 0            ; 0            ; 21        ; 0            ; 0            ;
+; Total Unchecked    ; 0         ; 0            ; 0         ; 0            ; 0            ; 0         ; 0         ; 0            ; 0         ; 0         ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0         ; 0            ; 0            ;
+; Total Inapplicable ; 0         ; 21           ; 0         ; 21           ; 21           ; 0         ; 0         ; 21           ; 0         ; 0         ; 21           ; 15           ; 21           ; 21           ; 6            ; 21           ; 15           ; 6            ; 21           ; 21           ; 21           ; 15           ; 21           ; 21           ; 21           ; 21           ; 21           ; 0         ; 21           ; 21           ;
+; Total Fail         ; 0         ; 0            ; 0         ; 0            ; 0            ; 0         ; 0         ; 0            ; 0         ; 0         ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0            ; 0         ; 0            ; 0            ;
+; SE[6]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; SE[5]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; SE[4]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; SE[3]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; SE[2]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; SE[1]              ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; T4                 ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; FC                 ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; FZ                 ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; P[3]               ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; I[7]               ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; P[1]               ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; I[6]               ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; I[5]               ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; SWB                ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; P[4]               ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; I[3]               ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; P[2]               ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; I[4]               ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; SWA                ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
+; I[2]               ; Pass      ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Pass      ; Pass      ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Pass         ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Inapplicable ; Pass      ; Inapplicable ; Inapplicable ;
++--------------------+-----------+--------------+-----------+--------------+--------------+-----------+-----------+--------------+-----------+-----------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+-----------+--------------+--------------+
+
+
++--------------------------------------------------------------------+
+; Fitter Device Options                                              ;
++----------------------------------------------+---------------------+
+; Option                                       ; Setting             ;
++----------------------------------------------+---------------------+
+; Enable user-supplied start-up clock (CLKUSR) ; Off                 ;
+; Enable device-wide reset (DEV_CLRn)          ; Off                 ;
+; Enable device-wide output enable (DEV_OE)    ; Off                 ;
+; Enable INIT_DONE output                      ; Off                 ;
+; Configuration scheme                         ; Active Serial       ;
+; Error detection CRC                          ; Off                 ;
+; Enable Open Drain on CRC Error pin           ; Off                 ;
+; Configuration Voltage Level                  ; Auto                ;
+; Force Configuration Voltage Level            ; Off                 ;
+; nCEO                                         ; Unreserved          ;
+; Data[0]                                      ; Unreserved          ;
+; Data[1]/ASDO                                 ; Unreserved          ;
+; Data[7..2]                                   ; Unreserved          ;
+; FLASH_nCE/nCSO                               ; As input tri-stated ;
+; Other Active Parallel pins                   ; Unreserved          ;
+; DCLK                                         ; Unreserved          ;
+; Base pin-out file on sameframe device        ; Off                 ;
++----------------------------------------------+---------------------+
+
+
++------------------------------------+
+; Operating Settings and Conditions  ;
++---------------------------+--------+
+; Setting                   ; Value  ;
++---------------------------+--------+
+; Nominal Core Voltage      ; 1.20 V ;
+; Low Junction Temperature  ; 0 °C   ;
+; High Junction Temperature ; 85 °C  ;
++---------------------------+--------+
+
+
++------------------------------------------------------------+
+; Estimated Delay Added for Hold Timing                      ;
++-----------------+----------------------+-------------------+
+; Source Clock(s) ; Destination Clock(s) ; Delay Added in ns ;
++-----------------+----------------------+-------------------+
+
+
++----------------------------+
+; Advanced Data - General    ;
++--------------------+-------+
+; Name               ; Value ;
++--------------------+-------+
+; Desired User Slack ; 0     ;
+; Fit Attempts       ; 1     ;
++--------------------+-------+
+
+
++-------------------------------------------------------------------------------+
+; Advanced Data - Placement Preparation                                         ;
++------------------------------------------------------------------+------------+
+; Name                                                             ; Value      ;
++------------------------------------------------------------------+------------+
+; Mid Wire Use - Fit Attempt 1                                     ; 0          ;
+; Mid Slack - Fit Attempt 1                                        ; 2147483639 ;
+; Internal Atom Count - Fit Attempt 1                              ; 8          ;
+; LE/ALM Count - Fit Attempt 1                                     ; 8          ;
+; LAB Count - Fit Attempt 1                                        ; 2          ;
+; Outputs per Lab - Fit Attempt 1                                  ; 2.500      ;
+; Inputs per LAB - Fit Attempt 1                                   ; 7.500      ;
+; Global Inputs per LAB - Fit Attempt 1                            ; 0.000      ;
+; LAB Constraint 'non-global clock + sync load' - Fit Attempt 1    ; 0:2        ;
+; LAB Constraint 'non-global controls' - Fit Attempt 1             ; 0:2        ;
+; LAB Constraint 'non-global + aclr' - Fit Attempt 1               ; 0:2        ;
+; LAB Constraint 'global non-clock non-aclr' - Fit Attempt 1       ; 0:2        ;
+; LAB Constraint 'global controls' - Fit Attempt 1                 ; 0:2        ;
+; LAB Constraint 'deterministic LABSMUXA/LABXMUXB' - Fit Attempt 1 ; 0:2        ;
+; LAB Constraint 'deterministic LABSMUXC/LABXMUXD' - Fit Attempt 1 ; 0:2        ;
+; LAB Constraint 'clock / ce pair constraint' - Fit Attempt 1      ; 0:2        ;
+; LAB Constraint 'aclr constraint' - Fit Attempt 1                 ; 0:2        ;
+; LAB Constraint 'true sload_sclear pair' - Fit Attempt 1          ; 0:2        ;
+; LAB Constraint 'constant sload_sclear pair' - Fit Attempt 1      ; 0:2        ;
+; LAB Constraint 'has placement constraint' - Fit Attempt 1        ; 0:2        ;
+; LAB Constraint 'group hierarchy constraint' - Fit Attempt 1      ; 0:1;1:1    ;
+; LEs in Chains - Fit Attempt 1                                    ; 0          ;
+; LEs in Long Chains - Fit Attempt 1                               ; 0          ;
+; LABs with Chains - Fit Attempt 1                                 ; 0          ;
+; LABs with Multiple Chains - Fit Attempt 1                        ; 0          ;
+; Time - Fit Attempt 1                                             ; 0          ;
++------------------------------------------------------------------+------------+
+
+
++--------------------------------------------------+
+; Advanced Data - Placement                        ;
++-------------------------------------+------------+
+; Name                                ; Value      ;
++-------------------------------------+------------+
+; Early Wire Use - Fit Attempt 1      ; 0          ;
+; Early Slack - Fit Attempt 1         ; 2147483639 ;
+; Mid Wire Use - Fit Attempt 1        ; 0          ;
+; Mid Slack - Fit Attempt 1           ; 2147483639 ;
+; Mid Wire Use - Fit Attempt 1        ; 0          ;
+; Mid Slack - Fit Attempt 1           ; 2147483639 ;
+; Late Wire Use - Fit Attempt 1       ; 0          ;
+; Late Slack - Fit Attempt 1          ; 2147483639 ;
+; Peak Regional Wire - Fit Attempt 1  ; 0.000      ;
+; Time - Fit Attempt 1                ; 2          ;
+; Time in tsm_tan.dll - Fit Attempt 1 ; 0.047      ;
++-------------------------------------+------------+
+
+
++---------------------------------------------------+
+; Advanced Data - Routing                           ;
++-------------------------------------+-------------+
+; Name                                ; Value       ;
++-------------------------------------+-------------+
+; Early Slack - Fit Attempt 1         ; 2147483639  ;
+; Early Wire Use - Fit Attempt 1      ; 0           ;
+; Peak Regional Wire - Fit Attempt 1  ; 0           ;
+; Mid Slack - Fit Attempt 1           ; 2147483639  ;
+; Late Slack - Fit Attempt 1          ; -2147483648 ;
+; Late Slack - Fit Attempt 1          ; 2147483639  ;
+; Late Wire Use - Fit Attempt 1       ; 0           ;
+; Time - Fit Attempt 1                ; 0           ;
+; Time in tsm_tan.dll - Fit Attempt 1 ; 0.016       ;
++-------------------------------------+-------------+
+
+
++-----------------+
+; Fitter Messages ;
++-----------------+
+Info: *******************************************************************
+Info: Running Quartus II Fitter
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Fri Nov 17 12:57:20 2017
+Info: Command: quartus_fit --read_settings_files=off --write_settings_files=off SE5_1 -c SE5_1
+Info: Parallel compilation is enabled and will use 2 of the 2 processors detected
+Info: Selected device EP3C40Q240C8 for design "SE5_1"
+Info: Core supply voltage is 1.2V
+Info: Low junction temperature is 0 degrees C
+Info: High junction temperature is 85 degrees C
+Info: Fitter is performing a Standard Fit compilation using maximum Fitter effort to optimize design performance
+Info: Fitter is enabling the hold time optimization setting for all paths
+Info: Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+    Info: Device EP3C16Q240C8 is compatible
+    Info: Device EP3C25Q240C8 is compatible
+Info: Fitter converted 1 user pins into dedicated programming pins
+    Info: Pin ~ALTERA_FLASH_nCE_nCSO~ is reserved at location 14
+Info: DATA[0] dual-purpose pin not reserved
+Warning: Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+Info: Fitter is using the TimeQuest Timing Analyzer
+Critical Warning: Synopsys Design Constraints File file not found: 'SE5_1.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info: No user constrained base clocks found in the design.
+Info: The command derive_clocks did not find any clocks to derive.  No clocks were created or changed.
+Warning: No clocks defined in design.
+Info: Timing requirements not specified -- optimizing circuit to achieve the following default global requirements
+    Info: Assuming a default timing requirement
+Warning: No clocks defined in design.
+Info: Starting register packing
+Info: Finished register packing
+    Extra Info: No registers were packed into other blocks
+Info: Fitter preparation operations ending: elapsed time is 00:00:00
+Info: Fitter placement preparation operations beginning
+Info: Fitter placement preparation operations ending: elapsed time is 00:00:00
+Info: Fitter placement operations beginning
+Info: Fitter placement was successful
+Info: Fitter placement operations ending: elapsed time is 00:00:02
+Info: Report Timing: No setup paths were found
+    Info: -setup
+    Info: -npaths 1
+Info: Fitter routing operations beginning
+Info: Average interconnect usage is 0% of the available device resources
+    Info: Peak interconnect usage is 0% of the available device resources in the region that extends from location X0_Y11 to location X10_Y21
+Info: Fitter routing operations ending: elapsed time is 00:00:00
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Warning: Following 1 pins have nothing, GND, or VCC driving datain port -- changes to this connectivity may change fitting results
+    Info: Pin SE[6] has VCC driving its datain port
+Info: Generated suppressed messages file H:/xian_Electronics_Department/CH4_Expt/CH4_Expt/DEMO_410_uC/SE5_1.fit.smsg
+Info: Quartus II Fitter was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 303 megabytes
+    Info: Processing ended: Fri Nov 17 12:57:32 2017
+    Info: Elapsed time: 00:00:12
+    Info: Total CPU time (on all processors): 00:00:12
+
+
++----------------------------+
+; Fitter Suppressed Messages ;
++----------------------------+
+The suppressed messages can be found in H:/xian_Electronics_Department/CH4_Expt/CH4_Expt/DEMO_410_uC/SE5_1.fit.smsg.
+
+

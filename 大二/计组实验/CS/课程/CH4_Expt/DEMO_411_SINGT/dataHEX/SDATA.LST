@@ -1,0 +1,177 @@
+                                                                                        页     1
+                                                                                        12-02-04
+                                                                                        16:48:14
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+            ORG 0000H
+0000 FFFEFC 
+0003 F9     DB  255 , 254, 252 , 249
+0004 F5EFE9 
+0007 E1     DB  245 , 239 , 233 , 225
+0008 D9CFC5 
+000B BA     DB  217 , 207 , 197 , 186
+000C AEA296 
+000F 89     DB  174 , 162 , 150 , 137
+0010 7C7063 
+0013 57     DB  124 , 112 ,  99 ,  87
+0014 4B4035 
+0017 2B     DB   75 ,  64 ,  53 ,  43
+0018 221A13 
+001B 0D     DB   34 ,  26 ,  19 ,  13
+001C 080401 
+001F 00     DB    8 ,   4 ,   1 ,   0
+0020 000104 
+0023 08     DB    0 ,   1 ,   4 ,   8
+0024 0D131A 
+0027 22     DB   13 ,  19 ,  26 ,  34
+0028 2B3540 
+002B 4B     DB   43 ,  53 ,  64 ,  75
+002C 576370 
+002F 7C     DB   87 ,  99 , 112 , 124
+0030 8996A2 
+0033 AE     DB  137 , 150 , 162 , 174
+0034 BAC5CF 
+0037 D9     DB  186 , 197 , 207 , 217
+0038 E1E9EF 
+003B F5     DB  225 , 233 , 239 , 245
+003C F9FCFE 
+003F FF     DB  249 , 252 , 254 , 255
+            END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+D:\SIN_GNT\DATA\SDATA.ASM                                                           
+ 
+                                                                                        页     2
+                                                                                        12-02-04
+                                                                                        16:48:14
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+
+
+            符号                       值     类型
+
+            AC                       = 00D6H CONST 常量 
+            ACC                      = 00E0H CONST 常量 
+            B                        = 00F0H CONST 常量 
+            CY                       = 00D7H CONST 常量 
+            DPH                      = 0083H CONST 常量 
+            DPL                      = 0082H CONST 常量 
+            EA                       = 00AFH CONST 常量 
+            ES                       = 00ACH CONST 常量 
+            ET0                      = 00A9H CONST 常量 
+            ET1                      = 00ABH CONST 常量 
+            EX0                      = 00A8H CONST 常量 
+            EX1                      = 00AAH CONST 常量 
+            F0                       = 00D5H CONST 常量 
+            IE                       = 00A8H CONST 常量 
+            IE0                      = 0089H CONST 常量 
+            IE1                      = 008BH CONST 常量 
+            INT0                     = 00B2H CONST 常量 
+            INT1                     = 00B3H CONST 常量 
+            IP                       = 00B8H CONST 常量 
+            IT0                      = 0088H CONST 常量 
+            IT1                      = 008AH CONST 常量 
+            OV                       = 00D2H CONST 常量 
+            P                        = 00D0H CONST 常量 
+            P0                       = 0080H CONST 常量 
+            P1                       = 0090H CONST 常量 
+            P2                       = 00A0H CONST 常量 
+            P3                       = 00B0H CONST 常量 
+            PCON                     = 0087H CONST 常量 
+            PS                       = 00BCH CONST 常量 
+            PSW                      = 00D0H CONST 常量 
+            PT0                      = 00B9H CONST 常量 
+            PT1                      = 00BBH CONST 常量 
+            PX0                      = 00B8H CONST 常量 
+            PX1                      = 00BAH CONST 常量 
+            RB8                      = 009AH CONST 常量 
+            RD                       = 00B7H CONST 常量 
+            REN                      = 009CH CONST 常量 
+            RI                       = 0098H CONST 常量 
+            RS0                      = 00D3H CONST 常量 
+            RS1                      = 00D4H CONST 常量 
+            RXD                      = 00B0H CONST 常量 
+            SBUF                     = 0099H CONST 常量 
+            SCON                     = 0098H CONST 常量 
+            SM0                      = 009FH CONST 常量 
+
+
+D:\SIN_GNT\DATA\SDATA.ASM                                                           
+ 
+                                                                                        页     3
+                                                                                        12-02-04
+                                                                                        16:48:14
+伟福汇编器 V5.00                               Copyright (c) 1989, 99 by CHY
+
+地址  机器码 源程序
+
+            SM1                      = 009EH CONST 常量 
+            SM2                      = 009DH CONST 常量 
+            SP                       = 0081H CONST 常量 
+            T0                       = 00B4H CONST 常量 
+            T1                       = 00B5H CONST 常量 
+            TB8                      = 009BH CONST 常量 
+            TCON                     = 0088H CONST 常量 
+            TF0                      = 008DH CONST 常量 
+            TF1                      = 008FH CONST 常量 
+            TH0                      = 008CH CONST 常量 
+            TH1                      = 008DH CONST 常量 
+            TI                       = 0099H CONST 常量 
+            TL0                      = 008AH CONST 常量 
+            TL1                      = 008BH CONST 常量 
+            TMOD                     = 0089H CONST 常量 
+            TR0                      = 008CH CONST 常量 
+            TR1                      = 008EH CONST 常量 
+            TXD                      = 00B1H CONST 常量 
+            WR                       = 00B6H CONST 常量 
+
+
+            公有符号:   63
+            私有符号:    0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+D:\SIN_GNT\DATA\SDATA.ASM                                                           
+ 

@@ -1,0 +1,617 @@
+TimeQuest Timing Analyzer report for T4
+Fri Nov 17 12:07:15 2017
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow 1200mV 85C Model Fmax Summary
+  6. Slow 1200mV 85C Model Setup Summary
+  7. Slow 1200mV 85C Model Hold Summary
+  8. Slow 1200mV 85C Model Recovery Summary
+  9. Slow 1200mV 85C Model Removal Summary
+ 10. Slow 1200mV 85C Model Minimum Pulse Width
+ 11. Clock to Output Times
+ 12. Minimum Clock to Output Times
+ 13. Slow 1200mV 0C Model Fmax Summary
+ 14. Slow 1200mV 0C Model Setup Summary
+ 15. Slow 1200mV 0C Model Hold Summary
+ 16. Slow 1200mV 0C Model Recovery Summary
+ 17. Slow 1200mV 0C Model Removal Summary
+ 18. Slow 1200mV 0C Model Minimum Pulse Width
+ 19. Clock to Output Times
+ 20. Minimum Clock to Output Times
+ 21. Fast 1200mV 0C Model Setup Summary
+ 22. Fast 1200mV 0C Model Hold Summary
+ 23. Fast 1200mV 0C Model Recovery Summary
+ 24. Fast 1200mV 0C Model Removal Summary
+ 25. Fast 1200mV 0C Model Minimum Pulse Width
+ 26. Clock to Output Times
+ 27. Minimum Clock to Output Times
+ 28. Multicorner Timing Analysis Summary
+ 29. Clock to Output Times
+ 30. Minimum Clock to Output Times
+ 31. Board Trace Model Assignments
+ 32. Input Transition Times
+ 33. Slow Corner Signal Integrity Metrics
+ 34. Fast Corner Signal Integrity Metrics
+ 35. Setup Transfers
+ 36. Hold Transfers
+ 37. Report TCCS
+ 38. Report RSKM
+ 39. Unconstrained Paths
+ 40. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-----------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                     ;
++--------------------+--------------------------------------------------+
+; Quartus II Version ; Version 9.0 Build 132 02/25/2009 SJ Full Version ;
+; Revision Name      ; T4                                               ;
+; Device Family      ; Cyclone III                                      ;
+; Device Name        ; EP3C40Q240C8                                     ;
+; Timing Models      ; Final                                            ;
+; Delay Model        ; Combined                                         ;
+; Rise/Fall Delays   ; Enabled                                          ;
++--------------------+--------------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 2           ;
+; Maximum allowed            ; 2           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 2           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     1 processor            ; 100.0%      ;
+;     2 processors           ; < 0.1%      ;
++----------------------------+-------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                           ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+----------+
+; Clock Name ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets  ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+----------+
+; CLK1       ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { CLK1 } ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+----------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Fmax Summary                                                                         ;
++-------------+-----------------+------------+---------------------------------------------------------------+
+; Fmax        ; Restricted Fmax ; Clock Name ; Note                                                          ;
++-------------+-----------------+------------+---------------------------------------------------------------+
+; 1016.26 MHz ; 250.0 MHz       ; CLK1       ; limit due to minimum period restriction (max I/O toggle rate) ;
++-------------+-----------------+------------+---------------------------------------------------------------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++-------------------------------------+
+; Slow 1200mV 85C Model Setup Summary ;
++-------+-------+---------------------+
+; Clock ; Slack ; End Point TNS       ;
++-------+-------+---------------------+
+; CLK1  ; 0.016 ; 0.000               ;
++-------+-------+---------------------+
+
+
++------------------------------------+
+; Slow 1200mV 85C Model Hold Summary ;
++-------+-------+--------------------+
+; Clock ; Slack ; End Point TNS      ;
++-------+-------+--------------------+
+; CLK1  ; 0.510 ; 0.000              ;
++-------+-------+--------------------+
+
+
+------------------------------------------
+; Slow 1200mV 85C Model Recovery Summary ;
+------------------------------------------
+No paths to report.
+
+
+-----------------------------------------
+; Slow 1200mV 85C Model Removal Summary ;
+-----------------------------------------
+No paths to report.
+
+
++---------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Minimum Pulse Width                                                                           ;
++--------+--------------+----------------+-------+------------------+-------+------------+----------------------------+
+; Slack  ; Actual Width ; Required Width ; CCPP  ; Type             ; Clock ; Clock Edge ; Target                     ;
++--------+--------------+----------------+-------+------------------+-------+------------+----------------------------+
+; -3.000 ; 1.000        ; 4.000          ; 0.000 ; Port Rate        ; CLK1  ; Rise       ; CLK1                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 1                          ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 3                          ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 4                          ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 5                          ;
+; 0.249  ; 0.361        ; 0.220          ; 0.108 ; High Pulse Width ; CLK1  ; Rise       ; 1                          ;
+; 0.249  ; 0.361        ; 0.220          ; 0.108 ; High Pulse Width ; CLK1  ; Rise       ; 3                          ;
+; 0.249  ; 0.361        ; 0.220          ; 0.108 ; High Pulse Width ; CLK1  ; Rise       ; 4                          ;
+; 0.249  ; 0.361        ; 0.220          ; 0.108 ; High Pulse Width ; CLK1  ; Rise       ; 5                          ;
+; 0.341  ; 0.421        ; 0.188          ; 0.108 ; Low Pulse Width  ; CLK1  ; Rise       ; 1                          ;
+; 0.341  ; 0.421        ; 0.188          ; 0.108 ; Low Pulse Width  ; CLK1  ; Rise       ; 3                          ;
+; 0.341  ; 0.421        ; 0.188          ; 0.108 ; Low Pulse Width  ; CLK1  ; Rise       ; 4                          ;
+; 0.341  ; 0.421        ; 0.188          ; 0.108 ; Low Pulse Width  ; CLK1  ; Rise       ; 5                          ;
+; 0.462  ; 0.462        ; 0.000          ; 0.000 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~input|o               ;
+; 0.472  ; 0.465        ; 0.000          ; 0.007 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~inputclkctrl|inclk[0] ;
+; 0.472  ; 0.465        ; 0.000          ; 0.007 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~inputclkctrl|outclk   ;
+; 0.481  ; 0.421        ; 0.000          ; 0.060 ; Low Pulse Width  ; CLK1  ; Rise       ; 1|clk                      ;
+; 0.481  ; 0.421        ; 0.000          ; 0.060 ; Low Pulse Width  ; CLK1  ; Rise       ; 3|clk                      ;
+; 0.481  ; 0.421        ; 0.000          ; 0.060 ; Low Pulse Width  ; CLK1  ; Rise       ; 4|clk                      ;
+; 0.481  ; 0.421        ; 0.000          ; 0.060 ; Low Pulse Width  ; CLK1  ; Rise       ; 5|clk                      ;
+; 0.500  ; 0.500        ; 0.000          ; 0.000 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~input|i               ;
+; 0.500  ; 0.500        ; 0.000          ; 0.000 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~input|i               ;
+; 0.518  ; 0.458        ; 0.000          ; 0.060 ; High Pulse Width ; CLK1  ; Rise       ; 1|clk                      ;
+; 0.518  ; 0.458        ; 0.000          ; 0.060 ; High Pulse Width ; CLK1  ; Rise       ; 3|clk                      ;
+; 0.518  ; 0.458        ; 0.000          ; 0.060 ; High Pulse Width ; CLK1  ; Rise       ; 4|clk                      ;
+; 0.518  ; 0.458        ; 0.000          ; 0.060 ; High Pulse Width ; CLK1  ; Rise       ; 5|clk                      ;
+; 0.527  ; 0.520        ; 0.000          ; 0.007 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~inputclkctrl|inclk[0] ;
+; 0.527  ; 0.520        ; 0.000          ; 0.007 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~inputclkctrl|outclk   ;
+; 0.538  ; 0.538        ; 0.000          ; 0.000 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~input|o               ;
++--------+--------------+----------------+-------+------------------+-------+------------+----------------------------+
+
+
++-----------------------------------------------------------------------+
+; Clock to Output Times                                                 ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; T1        ; CLK1       ; 6.847 ; 6.940 ; Rise       ; CLK1            ;
+; T2        ; CLK1       ; 6.914 ; 6.834 ; Rise       ; CLK1            ;
+; T3        ; CLK1       ; 6.658 ; 6.624 ; Rise       ; CLK1            ;
+; T4        ; CLK1       ; 6.662 ; 6.625 ; Rise       ; CLK1            ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; T1        ; CLK1       ; 6.703 ; 6.794 ; Rise       ; CLK1            ;
+; T2        ; CLK1       ; 6.769 ; 6.690 ; Rise       ; CLK1            ;
+; T3        ; CLK1       ; 6.527 ; 6.494 ; Rise       ; CLK1            ;
+; T4        ; CLK1       ; 6.531 ; 6.494 ; Rise       ; CLK1            ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Fmax Summary                                                                          ;
++-------------+-----------------+------------+---------------------------------------------------------------+
+; Fmax        ; Restricted Fmax ; Clock Name ; Note                                                          ;
++-------------+-----------------+------------+---------------------------------------------------------------+
+; 1122.33 MHz ; 250.0 MHz       ; CLK1       ; limit due to minimum period restriction (max I/O toggle rate) ;
++-------------+-----------------+------------+---------------------------------------------------------------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++------------------------------------+
+; Slow 1200mV 0C Model Setup Summary ;
++-------+-------+--------------------+
+; Clock ; Slack ; End Point TNS      ;
++-------+-------+--------------------+
+; CLK1  ; 0.109 ; 0.000              ;
++-------+-------+--------------------+
+
+
++-----------------------------------+
+; Slow 1200mV 0C Model Hold Summary ;
++-------+-------+-------------------+
+; Clock ; Slack ; End Point TNS     ;
++-------+-------+-------------------+
+; CLK1  ; 0.469 ; 0.000             ;
++-------+-------+-------------------+
+
+
+-----------------------------------------
+; Slow 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Slow 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++---------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Minimum Pulse Width                                                                            ;
++--------+--------------+----------------+-------+------------------+-------+------------+----------------------------+
+; Slack  ; Actual Width ; Required Width ; CCPP  ; Type             ; Clock ; Clock Edge ; Target                     ;
++--------+--------------+----------------+-------+------------------+-------+------------+----------------------------+
+; -3.000 ; 1.000        ; 4.000          ; 0.000 ; Port Rate        ; CLK1  ; Rise       ; CLK1                       ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 1                          ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 3                          ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 4                          ;
+; -1.857 ; 1.000        ; 2.857          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 5                          ;
+; 0.261  ; 0.382        ; 0.216          ; 0.095 ; High Pulse Width ; CLK1  ; Rise       ; 1                          ;
+; 0.261  ; 0.382        ; 0.216          ; 0.095 ; High Pulse Width ; CLK1  ; Rise       ; 3                          ;
+; 0.261  ; 0.382        ; 0.216          ; 0.095 ; High Pulse Width ; CLK1  ; Rise       ; 4                          ;
+; 0.261  ; 0.382        ; 0.216          ; 0.095 ; High Pulse Width ; CLK1  ; Rise       ; 5                          ;
+; 0.336  ; 0.425        ; 0.184          ; 0.095 ; Low Pulse Width  ; CLK1  ; Rise       ; 1                          ;
+; 0.336  ; 0.425        ; 0.184          ; 0.095 ; Low Pulse Width  ; CLK1  ; Rise       ; 3                          ;
+; 0.336  ; 0.425        ; 0.184          ; 0.095 ; Low Pulse Width  ; CLK1  ; Rise       ; 4                          ;
+; 0.336  ; 0.425        ; 0.184          ; 0.095 ; Low Pulse Width  ; CLK1  ; Rise       ; 5                          ;
+; 0.462  ; 0.462        ; 0.000          ; 0.000 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~input|o               ;
+; 0.465  ; 0.458        ; 0.000          ; 0.007 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~inputclkctrl|inclk[0] ;
+; 0.465  ; 0.458        ; 0.000          ; 0.007 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~inputclkctrl|outclk   ;
+; 0.469  ; 0.415        ; 0.000          ; 0.054 ; Low Pulse Width  ; CLK1  ; Rise       ; 1|clk                      ;
+; 0.469  ; 0.415        ; 0.000          ; 0.054 ; Low Pulse Width  ; CLK1  ; Rise       ; 3|clk                      ;
+; 0.469  ; 0.415        ; 0.000          ; 0.054 ; Low Pulse Width  ; CLK1  ; Rise       ; 4|clk                      ;
+; 0.469  ; 0.415        ; 0.000          ; 0.054 ; Low Pulse Width  ; CLK1  ; Rise       ; 5|clk                      ;
+; 0.500  ; 0.500        ; 0.000          ; 0.000 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~input|i               ;
+; 0.500  ; 0.500        ; 0.000          ; 0.000 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~input|i               ;
+; 0.531  ; 0.477        ; 0.000          ; 0.054 ; High Pulse Width ; CLK1  ; Rise       ; 1|clk                      ;
+; 0.531  ; 0.477        ; 0.000          ; 0.054 ; High Pulse Width ; CLK1  ; Rise       ; 3|clk                      ;
+; 0.531  ; 0.477        ; 0.000          ; 0.054 ; High Pulse Width ; CLK1  ; Rise       ; 4|clk                      ;
+; 0.531  ; 0.477        ; 0.000          ; 0.054 ; High Pulse Width ; CLK1  ; Rise       ; 5|clk                      ;
+; 0.535  ; 0.528        ; 0.000          ; 0.007 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~inputclkctrl|inclk[0] ;
+; 0.535  ; 0.528        ; 0.000          ; 0.007 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~inputclkctrl|outclk   ;
+; 0.538  ; 0.538        ; 0.000          ; 0.000 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~input|o               ;
++--------+--------------+----------------+-------+------------------+-------+------------+----------------------------+
+
+
++-----------------------------------------------------------------------+
+; Clock to Output Times                                                 ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; T1        ; CLK1       ; 6.506 ; 6.638 ; Rise       ; CLK1            ;
+; T2        ; CLK1       ; 6.615 ; 6.494 ; Rise       ; CLK1            ;
+; T3        ; CLK1       ; 6.373 ; 6.311 ; Rise       ; CLK1            ;
+; T4        ; CLK1       ; 6.375 ; 6.312 ; Rise       ; CLK1            ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; T1        ; CLK1       ; 6.378 ; 6.506 ; Rise       ; CLK1            ;
+; T2        ; CLK1       ; 6.484 ; 6.366 ; Rise       ; CLK1            ;
+; T3        ; CLK1       ; 6.255 ; 6.194 ; Rise       ; CLK1            ;
+; T4        ; CLK1       ; 6.257 ; 6.195 ; Rise       ; CLK1            ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++------------------------------------+
+; Fast 1200mV 0C Model Setup Summary ;
++-------+-------+--------------------+
+; Clock ; Slack ; End Point TNS      ;
++-------+-------+--------------------+
+; CLK1  ; 0.581 ; 0.000              ;
++-------+-------+--------------------+
+
+
++-----------------------------------+
+; Fast 1200mV 0C Model Hold Summary ;
++-------+-------+-------------------+
+; Clock ; Slack ; End Point TNS     ;
++-------+-------+-------------------+
+; CLK1  ; 0.205 ; 0.000             ;
++-------+-------+-------------------+
+
+
+-----------------------------------------
+; Fast 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Fast 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++---------------------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Minimum Pulse Width                                                                            ;
++--------+--------------+----------------+-------+------------------+-------+------------+----------------------------+
+; Slack  ; Actual Width ; Required Width ; CCPP  ; Type             ; Clock ; Clock Edge ; Target                     ;
++--------+--------------+----------------+-------+------------------+-------+------------+----------------------------+
+; -3.000 ; 1.000        ; 4.000          ; 0.000 ; Port Rate        ; CLK1  ; Rise       ; CLK1                       ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 1                          ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 3                          ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 4                          ;
+; -1.000 ; 1.000        ; 2.000          ; 0.000 ; Min Period       ; CLK1  ; Rise       ; 5                          ;
+; -0.054 ; 0.077        ; 0.184          ; 0.053 ; Low Pulse Width  ; CLK1  ; Rise       ; 1                          ;
+; -0.054 ; 0.077        ; 0.184          ; 0.053 ; Low Pulse Width  ; CLK1  ; Rise       ; 3                          ;
+; -0.054 ; 0.077        ; 0.184          ; 0.053 ; Low Pulse Width  ; CLK1  ; Rise       ; 4                          ;
+; -0.054 ; 0.077        ; 0.184          ; 0.053 ; Low Pulse Width  ; CLK1  ; Rise       ; 5                          ;
+; 0.118  ; 0.118        ; 0.000          ; 0.000 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~input|o               ;
+; 0.124  ; 0.095        ; 0.000          ; 0.029 ; Low Pulse Width  ; CLK1  ; Rise       ; 1|clk                      ;
+; 0.124  ; 0.095        ; 0.000          ; 0.029 ; Low Pulse Width  ; CLK1  ; Rise       ; 3|clk                      ;
+; 0.124  ; 0.095        ; 0.000          ; 0.029 ; Low Pulse Width  ; CLK1  ; Rise       ; 4|clk                      ;
+; 0.124  ; 0.095        ; 0.000          ; 0.029 ; Low Pulse Width  ; CLK1  ; Rise       ; 5|clk                      ;
+; 0.132  ; 0.129        ; 0.000          ; 0.003 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~inputclkctrl|inclk[0] ;
+; 0.132  ; 0.129        ; 0.000          ; 0.003 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~inputclkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; 0.000 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~input|i               ;
+; 0.500  ; 0.500        ; 0.000          ; 0.000 ; Low Pulse Width  ; CLK1  ; Rise       ; CLK1~input|i               ;
+; 0.654  ; 0.817        ; 0.216          ; 0.053 ; High Pulse Width ; CLK1  ; Rise       ; 1                          ;
+; 0.654  ; 0.817        ; 0.216          ; 0.053 ; High Pulse Width ; CLK1  ; Rise       ; 3                          ;
+; 0.654  ; 0.817        ; 0.216          ; 0.053 ; High Pulse Width ; CLK1  ; Rise       ; 4                          ;
+; 0.654  ; 0.817        ; 0.216          ; 0.053 ; High Pulse Width ; CLK1  ; Rise       ; 5                          ;
+; 0.867  ; 0.864        ; 0.000          ; 0.003 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~inputclkctrl|inclk[0] ;
+; 0.867  ; 0.864        ; 0.000          ; 0.003 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~inputclkctrl|outclk   ;
+; 0.874  ; 0.845        ; 0.000          ; 0.029 ; High Pulse Width ; CLK1  ; Rise       ; 1|clk                      ;
+; 0.874  ; 0.845        ; 0.000          ; 0.029 ; High Pulse Width ; CLK1  ; Rise       ; 3|clk                      ;
+; 0.874  ; 0.845        ; 0.000          ; 0.029 ; High Pulse Width ; CLK1  ; Rise       ; 4|clk                      ;
+; 0.874  ; 0.845        ; 0.000          ; 0.029 ; High Pulse Width ; CLK1  ; Rise       ; 5|clk                      ;
+; 0.882  ; 0.882        ; 0.000          ; 0.000 ; High Pulse Width ; CLK1  ; Rise       ; CLK1~input|o               ;
++--------+--------------+----------------+-------+------------------+-------+------------+----------------------------+
+
+
++-----------------------------------------------------------------------+
+; Clock to Output Times                                                 ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; T1        ; CLK1       ; 3.424 ; 3.356 ; Rise       ; CLK1            ;
+; T2        ; CLK1       ; 3.344 ; 3.416 ; Rise       ; CLK1            ;
+; T3        ; CLK1       ; 3.288 ; 3.307 ; Rise       ; CLK1            ;
+; T4        ; CLK1       ; 3.289 ; 3.308 ; Rise       ; CLK1            ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; T1        ; CLK1       ; 3.355 ; 3.288 ; Rise       ; CLK1            ;
+; T2        ; CLK1       ; 3.278 ; 3.348 ; Rise       ; CLK1            ;
+; T3        ; CLK1       ; 3.228 ; 3.245 ; Rise       ; CLK1            ;
+; T4        ; CLK1       ; 3.228 ; 3.246 ; Rise       ; CLK1            ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                         ;
++------------------+-------+-------+----------+---------+---------------------+
+; Clock            ; Setup ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+-------+-------+----------+---------+---------------------+
+; Worst-case Slack ; 0.0   ; 0.0   ; 0.0      ; 0.0     ; -3.000              ;
+;  CLK1            ; 0.016 ; 0.205 ; N/A      ; N/A     ; N/A                 ;
+; Design-wide TNS  ; 0.0   ; 0.0   ; 0.0      ; 0.0     ; N/A                 ;
+;  CLK1            ; 0.000 ; 0.000 ; N/A      ; N/A     ; N/A                 ;
++------------------+-------+-------+----------+---------+---------------------+
+
+
++-----------------------------------------------------------------------+
+; Clock to Output Times                                                 ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; T1        ; CLK1       ; 6.847 ; 6.940 ; Rise       ; CLK1            ;
+; T2        ; CLK1       ; 6.914 ; 6.834 ; Rise       ; CLK1            ;
+; T3        ; CLK1       ; 6.658 ; 6.624 ; Rise       ; CLK1            ;
+; T4        ; CLK1       ; 6.662 ; 6.625 ; Rise       ; CLK1            ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; T1        ; CLK1       ; 3.355 ; 3.288 ; Rise       ; CLK1            ;
+; T2        ; CLK1       ; 3.278 ; 3.348 ; Rise       ; CLK1            ;
+; T3        ; CLK1       ; 3.228 ; 3.245 ; Rise       ; CLK1            ;
+; T4        ; CLK1       ; 3.228 ; 3.246 ; Rise       ; CLK1            ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Board Trace Model Assignments                                                                                                                                                                                                                                                                                                                                    ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+
+; Pin           ; I/O Standard ; Near Tline Length ; Near Tline L per Length ; Near Tline C per Length ; Near Series R ; Near Differential R ; Near Pull-up R ; Near Pull-down R ; Near C ; Far Tline Length ; Far Tline L per Length ; Far Tline C per Length ; Far Series R ; Far Pull-up R ; Far Pull-down R ; Far C ; Termination Voltage ; Far Differential R ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+
+; T1            ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; T2            ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; T4            ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; T3            ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+
+
+
++----------------------------------------------------------------------------+
+; Input Transition Times                                                     ;
++-------------------------+--------------+-----------------+-----------------+
+; Pin                     ; I/O Standard ; 10-90 Rise Time ; 90-10 Fall Time ;
++-------------------------+--------------+-----------------+-----------------+
+; CLK1                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; RST1                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_ASDO_DATA1~     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_FLASH_nCE_nCSO~ ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_DATA0~          ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
++-------------------------+--------------+-----------------+-----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Corner Signal Integrity Metrics                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; T1            ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00564 V          ; 0.066 V                              ; 0.016 V                              ; 6.89e-010 s                 ; 6.77e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00564 V         ; 0.066 V                             ; 0.016 V                             ; 6.89e-010 s                ; 6.77e-010 s                ; Yes                       ; Yes                       ;
+; T2            ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00564 V          ; 0.066 V                              ; 0.016 V                              ; 6.89e-010 s                 ; 6.77e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00564 V         ; 0.066 V                             ; 0.016 V                             ; 6.89e-010 s                ; 6.77e-010 s                ; Yes                       ; Yes                       ;
+; T4            ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; T3            ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.53e-007 V                  ; 2.34 V              ; -0.00829 V          ; 0.106 V                              ; 0.016 V                              ; 6.53e-010 s                 ; 5.54e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.53e-007 V                 ; 2.34 V             ; -0.00829 V         ; 0.106 V                             ; 0.016 V                             ; 6.53e-010 s                ; 5.54e-010 s                ; Yes                       ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Corner Signal Integrity Metrics                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; T1            ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.72 V              ; -0.0395 V           ; 0.163 V                              ; 0.079 V                              ; 4.51e-010 s                 ; 4.33e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.72 V             ; -0.0395 V          ; 0.163 V                             ; 0.079 V                             ; 4.51e-010 s                ; 4.33e-010 s                ; No                        ; Yes                       ;
+; T2            ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.72 V              ; -0.0395 V           ; 0.163 V                              ; 0.079 V                              ; 4.51e-010 s                 ; 4.33e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.72 V             ; -0.0395 V          ; 0.163 V                             ; 0.079 V                             ; 4.51e-010 s                ; 4.33e-010 s                ; No                        ; Yes                       ;
+; T4            ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; T3            ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.19e-008 V                  ; 2.72 V              ; -0.0746 V           ; 0.28 V                               ; 0.169 V                              ; 3.1e-010 s                  ; 3.01e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.19e-008 V                 ; 2.72 V             ; -0.0746 V          ; 0.28 V                              ; 0.169 V                             ; 3.1e-010 s                 ; 3.01e-010 s                ; No                        ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK1       ; CLK1     ; 4        ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK1       ; CLK1     ; 4        ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design.
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design.
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 1     ; 1    ;
+; Unconstrained Input Port Paths  ; 4     ; 4    ;
+; Unconstrained Output Ports      ; 4     ; 4    ;
+; Unconstrained Output Port Paths ; 4     ; 4    ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II TimeQuest Timing Analyzer
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Fri Nov 17 12:07:10 2017
+Info: Command: quartus_sta T4 -c T4
+Info: qsta_default_script.tcl version: #3
+Info: Parallel compilation is enabled and will use 2 of the 2 processors detected
+Info: Core supply voltage is 1.2V
+Info: Low junction temperature is 0 degrees C
+Info: High junction temperature is 85 degrees C
+Critical Warning: Synopsys Design Constraints File file not found: 'T4.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info: No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info: Deriving Clocks
+    Info: create_clock -period 1.000 -name CLK1 CLK1
+Critical Warning: The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning: From CLK1 (Rise) to CLK1 (Rise) (setup and hold)
+Info: Analyzing Slow 1200mV 85C Model
+Info: Worst-case setup slack is 0.016
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.016         0.000 CLK1 
+Info: Worst-case hold slack is 0.510
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.510         0.000 CLK1 
+Info: No recovery paths to report
+Info: No removal paths to report
+Critical Warning: Timing requirements not met
+Critical Warning: Found minimum pulse width or period violations. See Report Minimum Pulse Width for details.
+Info: The Metastability Analysis global option is set to OFF.
+Info: No synchronizer chains to report.
+Info: Analyzing Slow 1200mV 0C Model
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Critical Warning: The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning: From CLK1 (Rise) to CLK1 (Rise) (setup and hold)
+Info: Worst-case setup slack is 0.109
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.109         0.000 CLK1 
+Info: Worst-case hold slack is 0.469
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.469         0.000 CLK1 
+Info: No recovery paths to report
+Info: No removal paths to report
+Critical Warning: Timing requirements not met
+Critical Warning: Found minimum pulse width or period violations. See Report Minimum Pulse Width for details.
+Info: The Metastability Analysis global option is set to OFF.
+Info: No synchronizer chains to report.
+Info: Analyzing Fast 1200mV 0C Model
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Critical Warning: The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning: From CLK1 (Rise) to CLK1 (Rise) (setup and hold)
+Info: Worst-case setup slack is 0.581
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.581         0.000 CLK1 
+Info: Worst-case hold slack is 0.205
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.205         0.000 CLK1 
+Info: No recovery paths to report
+Info: No removal paths to report
+Critical Warning: Timing requirements not met
+Critical Warning: Found minimum pulse width or period violations. See Report Minimum Pulse Width for details.
+Info: The Metastability Analysis global option is set to OFF.
+Info: No synchronizer chains to report.
+Info: Design is not fully constrained for setup requirements
+Info: Design is not fully constrained for hold requirements
+Info: Quartus II TimeQuest Timing Analyzer was successful. 0 errors, 13 warnings
+    Info: Peak virtual memory: 242 megabytes
+    Info: Processing ended: Fri Nov 17 12:07:15 2017
+    Info: Elapsed time: 00:00:05
+    Info: Total CPU time (on all processors): 00:00:03
+
+

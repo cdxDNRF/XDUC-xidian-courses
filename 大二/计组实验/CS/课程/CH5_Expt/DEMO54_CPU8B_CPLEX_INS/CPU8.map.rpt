@@ -1,0 +1,1417 @@
+Analysis & Synthesis report for CPU8
+Tue Jan 16 09:17:17 2018
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Analysis & Synthesis Source Files Read
+  5. Analysis & Synthesis Resource Usage Summary
+  6. Analysis & Synthesis Resource Utilization by Entity
+  7. Analysis & Synthesis RAM Summary
+  8. User-Specified and Inferred Latches
+  9. General Register Statistics
+ 10. Inverted Register Statistics
+ 11. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 12. Source assignments for lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1
+ 13. Source assignments for lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr
+ 14. Source assignments for lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|altsyncram_l4c2:altsyncram1
+ 15. Source assignments for lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr
+ 16. Source assignments for counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component
+ 17. Source assignments for dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1
+ 18. Source assignments for dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1
+ 19. Source assignments for sld_hub:sld_hub_inst
+ 20. Source assignments for sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg
+ 21. Parameter Settings for User Entity Instance: lpm_rom0:inst23|altsyncram:altsyncram_component
+ 22. Parameter Settings for User Entity Instance: lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2
+ 23. Parameter Settings for User Entity Instance: lpm_latch0:inst8|lpm_latch:lpm_latch_component
+ 24. Parameter Settings for User Entity Instance: lpm_bustri0:inst14|lpm_bustri:lpm_bustri_component
+ 25. Parameter Settings for User Entity Instance: lpm_ram_dq0:inst9|altsyncram:altsyncram_component
+ 26. Parameter Settings for User Entity Instance: lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2
+ 27. Parameter Settings for User Entity Instance: lpm_latch0:inst15|lpm_latch:lpm_latch_component
+ 28. Parameter Settings for User Entity Instance: lpm_bustri0:inst7|lpm_bustri:lpm_bustri_component
+ 29. Parameter Settings for User Entity Instance: lpm_bustri0:inst37|lpm_bustri:lpm_bustri_component
+ 30. Parameter Settings for User Entity Instance: lpm_bustri0:inst21|lpm_bustri:lpm_bustri_component
+ 31. Parameter Settings for User Entity Instance: lpm_bustri0:inst22|lpm_bustri:lpm_bustri_component
+ 32. Parameter Settings for User Entity Instance: counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component
+ 33. Parameter Settings for User Entity Instance: lpm_bustri0:inst26|lpm_bustri:lpm_bustri_component
+ 34. Parameter Settings for User Entity Instance: lpm_latch0:inst19|lpm_latch:lpm_latch_component
+ 35. Parameter Settings for User Entity Instance: REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component
+ 36. Parameter Settings for User Entity Instance: REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component
+ 37. Parameter Settings for User Entity Instance: REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component
+ 38. Parameter Settings for User Entity Instance: lpm_bustri0:inst30|lpm_bustri:lpm_bustri_component
+ 39. Parameter Settings for User Entity Instance: lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component
+ 40. Parameter Settings for User Entity Instance: lpm_latch0:inst13|lpm_latch:lpm_latch_component
+ 41. Parameter Settings for User Entity Instance: dsplay:inst3|dsp:48|LPM_MUX:131
+ 42. Parameter Settings for User Entity Instance: dsplay:inst3|dsp:48|LPM_MUX:127
+ 43. Parameter Settings for User Entity Instance: dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1
+ 44. Parameter Settings for User Entity Instance: dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1
+ 45. Parameter Settings for User Entity Instance: lpm_latch0:inst20|lpm_latch:lpm_latch_component
+ 46. Parameter Settings for Inferred Entity Instance: sld_hub:sld_hub_inst
+ 47. altsyncram Parameter Settings by Entity Instance
+ 48. In-System Memory Content Editor Settings
+ 49. Analysis & Synthesis Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                  ;
++------------------------------------+------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Tue Jan 16 09:17:17 2018    ;
+; Quartus II Version                 ; 9.0 Build 132 02/25/2009 SJ Full Version ;
+; Revision Name                      ; CPU8                                     ;
+; Top-level Entity Name              ; CPU8                                     ;
+; Family                             ; Cyclone III                              ;
+; Total logic elements               ; 1,003                                    ;
+;     Total combinational functions  ; 980                                      ;
+;     Dedicated logic registers      ; 200                                      ;
+; Total registers                    ; 200                                      ;
+; Total pins                         ; 51                                       ;
+; Total virtual pins                 ; 0                                        ;
+; Total memory bits                  ; 3,584                                    ;
+; Embedded Multiplier 9-bit elements ; 0                                        ;
+; Total PLLs                         ; 0                                        ;
++------------------------------------+------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                            ;
++----------------------------------------------------------------+--------------------+--------------------+
+; Option                                                         ; Setting            ; Default Value      ;
++----------------------------------------------------------------+--------------------+--------------------+
+; Device                                                         ; EP3C40Q240C8       ;                    ;
+; Top-level entity name                                          ; CPU8               ; CPU8               ;
+; Family name                                                    ; Cyclone III        ; Stratix II         ;
+; Use smart compilation                                          ; Off                ; Off                ;
+; Restructure Multiplexers                                       ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                            ; Off                ; Off                ;
+; Preserve fewer node names                                      ; On                 ; On                 ;
+; Disable OpenCore Plus hardware evaluation                      ; Off                ; Off                ;
+; Verilog Version                                                ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                   ; VHDL93             ; VHDL93             ;
+; State Machine Processing                                       ; Auto               ; Auto               ;
+; Safe State Machine                                             ; Off                ; Off                ;
+; Extract Verilog State Machines                                 ; On                 ; On                 ;
+; Extract VHDL State Machines                                    ; On                 ; On                 ;
+; Ignore Verilog initial constructs                              ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                     ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                 ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                        ; On                 ; On                 ;
+; Parallel Synthesis                                             ; Off                ; Off                ;
+; DSP Block Balancing                                            ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                             ; On                 ; On                 ;
+; Power-Up Don't Care                                            ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                   ; Off                ; Off                ;
+; Remove Duplicate Registers                                     ; On                 ; On                 ;
+; Ignore CARRY Buffers                                           ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                         ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                          ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                      ; Off                ; Off                ;
+; Ignore LCELL Buffers                                           ; Off                ; Off                ;
+; Ignore SOFT Buffers                                            ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                 ; Off                ; Off                ;
+; Optimization Technique                                         ; Balanced           ; Balanced           ;
+; Carry Chain Length                                             ; 70                 ; 70                 ;
+; Auto Carry Chains                                              ; On                 ; On                 ;
+; Auto Open-Drain Pins                                           ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                          ; Off                ; Off                ;
+; Auto ROM Replacement                                           ; On                 ; On                 ;
+; Auto RAM Replacement                                           ; On                 ; On                 ;
+; Auto DSP Block Replacement                                     ; On                 ; On                 ;
+; Auto Shift Register Replacement                                ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                  ; On                 ; On                 ;
+; Strict RAM Replacement                                         ; Off                ; Off                ;
+; Allow Synchronous Control Signals                              ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                         ; Off                ; Off                ;
+; Auto RAM Block Balancing                                       ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                              ; Off                ; Off                ;
+; Auto Resource Sharing                                          ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                             ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                             ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                  ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing            ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives              ; Off                ; Off                ;
+; Timing-Driven Synthesis                                        ; Off                ; Off                ;
+; Show Parameter Settings Tables in Synthesis Report             ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                             ; Off                ; Off                ;
+; Synchronization Register Chain Length                          ; 2                  ; 2                  ;
+; PowerPlay Power Optimization                                   ; Normal compilation ; Normal compilation ;
+; HDL message level                                              ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report       ; 100                ; 100                ;
+; Number of Inverted Registers Reported in Synthesis Report      ; 100                ; 100                ;
+; Clock MUX Protection                                           ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                    ; Off                ; Off                ;
+; Block Design Naming                                            ; Auto               ; Auto               ;
+; SDC constraint protection                                      ; Off                ; Off                ;
+; Synthesis Effort                                               ; Auto               ; Auto               ;
+; Allows Asynchronous Clear Usage For Shift Register Replacement ; On                 ; On                 ;
+; Analysis & Synthesis Message Level                             ; Medium             ; Medium             ;
++----------------------------------------------------------------+--------------------+--------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                                                                     ;
++----------------------------------+-----------------+------------------------------------------+----------------------------------------------------------------------------------------------------------------------------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type                                ; File Name with Absolute Path                                                                                               ;
++----------------------------------+-----------------+------------------------------------------+----------------------------------------------------------------------------------------------------------------------------+
+; CPU8.bdf                         ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/CPU8.bdf               ;
+; decoder2_4.bdf                   ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/decoder2_4.bdf         ;
+; 74139M.bdf                       ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/others/maxplus2/74139M.bdf                                                                  ;
+; lpm_rom0.vhd                     ; yes             ; Auto-Found Wizard-Generated File         ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/lpm_rom0.vhd           ;
+; altsyncram.tdf                   ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/altsyncram.tdf                                                                ;
+; stratix_ram_block.inc            ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/stratix_ram_block.inc                                                         ;
+; lpm_mux.inc                      ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/lpm_mux.inc                                                                   ;
+; lpm_decode.inc                   ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/lpm_decode.inc                                                                ;
+; aglobal90.inc                    ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/aglobal90.inc                                                                 ;
+; a_rdenreg.inc                    ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/a_rdenreg.inc                                                                 ;
+; altrom.inc                       ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/altrom.inc                                                                    ;
+; altram.inc                       ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/altram.inc                                                                    ;
+; altdpram.inc                     ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/altdpram.inc                                                                  ;
+; altqpram.inc                     ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/altqpram.inc                                                                  ;
+; db/altsyncram_hu51.tdf           ; yes             ; Auto-Generated Megafunction              ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/db/altsyncram_hu51.tdf ;
+; db/altsyncram_gc72.tdf           ; yes             ; Auto-Generated Megafunction              ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/db/altsyncram_gc72.tdf ;
+; sld_mod_ram_rom.vhd              ; yes             ; Encrypted Megafunction                   ; d:/altera/90/quartus/libraries/megafunctions/sld_mod_ram_rom.vhd                                                           ;
+; sld_rom_sr.vhd                   ; yes             ; Encrypted Megafunction                   ; d:/altera/90/quartus/libraries/megafunctions/sld_rom_sr.vhd                                                                ;
+; step3.bdf                        ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/step3.bdf              ;
+; uA_reg.bdf                       ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/uA_reg.bdf             ;
+; uI_C.bdf                         ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/uI_C.bdf               ;
+; fc_z.bdf                         ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/fc_z.bdf               ;
+; SHIFT_1.bdf                      ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/SHIFT_1.bdf            ;
+; 21mux.bdf                        ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/others/maxplus2/21mux.bdf                                                                   ;
+; SHEFT.vhd                        ; yes             ; Auto-Found VHDL File                     ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/SHEFT.vhd              ;
+; ALU181.vhd                       ; yes             ; Auto-Found VHDL File                     ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/ALU181.vhd             ;
+; lpm_latch0.vhd                   ; yes             ; Auto-Found Wizard-Generated File         ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/lpm_latch0.vhd         ;
+; lpm_latch.tdf                    ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/lpm_latch.tdf                                                                 ;
+; lpm_constant.inc                 ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/lpm_constant.inc                                                              ;
+; decoder_A.bdf                    ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/decoder_A.bdf          ;
+; 74138.bdf                        ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/others/maxplus2/74138.bdf                                                                   ;
+; lpm_bustri0.vhd                  ; yes             ; Auto-Found Wizard-Generated File         ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/lpm_bustri0.vhd        ;
+; lpm_bustri.tdf                   ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/lpm_bustri.tdf                                                                ;
+; lpm_ram_dq0.vhd                  ; yes             ; Auto-Found Wizard-Generated File         ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/lpm_ram_dq0.vhd        ;
+; db/altsyncram_aog1.tdf           ; yes             ; Auto-Generated Megafunction              ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/db/altsyncram_aog1.tdf ;
+; db/altsyncram_l4c2.tdf           ; yes             ; Auto-Generated Megafunction              ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/db/altsyncram_l4c2.tdf ;
+; decoder_B.bdf                    ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/decoder_B.bdf          ;
+; counter.bdf                      ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/counter.bdf            ;
+; lpm_counter1.vhd                 ; yes             ; Auto-Found Wizard-Generated File         ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/lpm_counter1.vhd       ;
+; lpm_counter.tdf                  ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/lpm_counter.tdf                                                               ;
+; lpm_add_sub.inc                  ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/lpm_add_sub.inc                                                               ;
+; cmpconst.inc                     ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/cmpconst.inc                                                                  ;
+; lpm_compare.inc                  ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/lpm_compare.inc                                                               ;
+; lpm_counter.inc                  ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/lpm_counter.inc                                                               ;
+; dffeea.inc                       ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/dffeea.inc                                                                    ;
+; alt_synch_counter.inc            ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/alt_synch_counter.inc                                                         ;
+; alt_synch_counter_f.inc          ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/alt_synch_counter_f.inc                                                       ;
+; alt_counter_f10ke.inc            ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/alt_counter_f10ke.inc                                                         ;
+; alt_counter_stratix.inc          ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/alt_counter_stratix.inc                                                       ;
+; db/cntr_k5j.tdf                  ; yes             ; Auto-Generated Megafunction              ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/db/cntr_k5j.tdf        ;
+; decoder_C.bdf                    ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/decoder_C.bdf          ;
+; LDR0_2.bdf                       ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/LDR0_2.bdf             ;
+; REG0_2.bdf                       ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/REG0_2.bdf             ;
+; dsplay.bdf                       ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/dsplay.bdf             ;
+; dsp.bdf                          ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/dsp.bdf                ;
+; LPM_MUX.tdf                      ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/LPM_MUX.tdf                                                                   ;
+; muxlut.inc                       ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/muxlut.inc                                                                    ;
+; bypassff.inc                     ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/bypassff.inc                                                                  ;
+; altshift.inc                     ; yes             ; Megafunction                             ; d:/altera/90/quartus/libraries/megafunctions/altshift.inc                                                                  ;
+; db/mux_6qc.tdf                   ; yes             ; Auto-Generated Megafunction              ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/db/mux_6qc.tdf         ;
+; db/mux_vrc.tdf                   ; yes             ; Auto-Generated Megafunction              ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/db/mux_vrc.tdf         ;
+; cnt4.bdf                         ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/cnt4.bdf               ;
+; db/cntr_46i.tdf                  ; yes             ; Auto-Generated Megafunction              ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/db/cntr_46i.tdf        ;
+; cnt3.bdf                         ; yes             ; Auto-Found Block Diagram/Schematic File  ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/cnt3.bdf               ;
+; db/cntr_26i.tdf                  ; yes             ; Auto-Generated Megafunction              ; E:/xian_Electronics_Department/xian_Electronics_Department/CH5_Expt/CH5_Expt/DEMO54_CPU8B_CPLEX_INS/db/cntr_26i.tdf        ;
+; sld_hub.vhd                      ; yes             ; Encrypted Megafunction                   ; d:/altera/90/quartus/libraries/megafunctions/sld_hub.vhd                                                                   ;
++----------------------------------+-----------------+------------------------------------------+----------------------------------------------------------------------------------------------------------------------------+
+
+
++------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary                            ;
++---------------------------------------------+--------------------------+
+; Resource                                    ; Usage                    ;
++---------------------------------------------+--------------------------+
+; Estimated Total logic elements              ; 1,003                    ;
+;                                             ;                          ;
+; Total combinational functions               ; 980                      ;
+; Logic element usage by number of LUT inputs ;                          ;
+;     -- 4 input functions                    ; 481                      ;
+;     -- 3 input functions                    ; 302                      ;
+;     -- <=2 input functions                  ; 197                      ;
+;                                             ;                          ;
+; Logic elements by mode                      ;                          ;
+;     -- normal mode                          ; 816                      ;
+;     -- arithmetic mode                      ; 164                      ;
+;                                             ;                          ;
+; Total registers                             ; 200                      ;
+;     -- Dedicated logic registers            ; 200                      ;
+;     -- I/O registers                        ; 0                        ;
+;                                             ;                          ;
+; I/O pins                                    ; 51                       ;
+; Total memory bits                           ; 3584                     ;
+; Maximum fan-out node                        ; altera_internal_jtag~TDO ;
+; Maximum fan-out                             ; 220                      ;
+; Total fan-out                               ; 4526                     ;
+; Average fan-out                             ; 3.42                     ;
++---------------------------------------------+--------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                                                                                                                  ;
++---------------------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------+
+; Compilation Hierarchy Node                                          ; LC Combinationals ; LC Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                                                                                 ; Library Name ;
++---------------------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------+
+; |CPU8                                                               ; 980 (7)           ; 200 (0)      ; 3584        ; 0            ; 0       ; 0         ; 51   ; 0            ; |CPU8                                                                                                                                                               ; work         ;
+;    |ALU181:inst1|                                                   ; 352 (352)         ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|ALU181:inst1                                                                                                                                                  ; work         ;
+;    |LDR0_2:inst|                                                    ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|LDR0_2:inst                                                                                                                                                   ; work         ;
+;    |REG0_2:inst10|                                                  ; 29 (5)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|REG0_2:inst10                                                                                                                                                 ; work         ;
+;       |lpm_latch0:inst10|                                           ; 8 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|REG0_2:inst10|lpm_latch0:inst10                                                                                                                               ; work         ;
+;          |lpm_latch:lpm_latch_component|                            ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component                                                                                                 ; work         ;
+;       |lpm_latch0:inst11|                                           ; 8 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|REG0_2:inst10|lpm_latch0:inst11                                                                                                                               ; work         ;
+;          |lpm_latch:lpm_latch_component|                            ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component                                                                                                 ; work         ;
+;       |lpm_latch0:inst9|                                            ; 8 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|REG0_2:inst10|lpm_latch0:inst9                                                                                                                                ; work         ;
+;          |lpm_latch:lpm_latch_component|                            ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component                                                                                                  ; work         ;
+;    |SHIFT_1:inst38|                                                 ; 24 (1)            ; 10 (1)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|SHIFT_1:inst38                                                                                                                                                ; work         ;
+;       |21mux:268|                                                   ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|SHIFT_1:inst38|21mux:268                                                                                                                                      ; work         ;
+;       |SHEFT:inst|                                                  ; 22 (22)           ; 9 (9)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|SHIFT_1:inst38|SHEFT:inst                                                                                                                                     ; work         ;
+;    |counter:inst2|                                                  ; 8 (0)             ; 8 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|counter:inst2                                                                                                                                                 ; work         ;
+;       |lpm_counter1:inst|                                           ; 8 (0)             ; 8 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|counter:inst2|lpm_counter1:inst                                                                                                                               ; work         ;
+;          |lpm_counter:lpm_counter_component|                        ; 8 (0)             ; 8 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component                                                                                             ; work         ;
+;             |cntr_k5j:auto_generated|                               ; 8 (8)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component|cntr_k5j:auto_generated                                                                     ; work         ;
+;    |decoder2_4:inst24|                                              ; 3 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|decoder2_4:inst24                                                                                                                                             ; work         ;
+;       |74139M:inst|                                                 ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|decoder2_4:inst24|74139M:inst                                                                                                                                 ; work         ;
+;    |decoder_A:inst4|                                                ; 1 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|decoder_A:inst4                                                                                                                                               ; work         ;
+;       |74138:inst|                                                  ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|decoder_A:inst4|74138:inst                                                                                                                                    ; work         ;
+;    |decoder_B:inst5|                                                ; 3 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|decoder_B:inst5                                                                                                                                               ; work         ;
+;       |74138:inst|                                                  ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|decoder_B:inst5|74138:inst                                                                                                                                    ; work         ;
+;    |dsplay:inst3|                                                   ; 143 (0)           ; 8 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3                                                                                                                                                  ; work         ;
+;       |dsp:48|                                                      ; 143 (1)           ; 8 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48                                                                                                                                           ; work         ;
+;          |cnt3:216|                                                 ; 3 (0)             ; 3 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48|cnt3:216                                                                                                                                  ; work         ;
+;             |lpm_counter:1|                                         ; 3 (0)             ; 3 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1                                                                                                                    ; work         ;
+;                |cntr_26i:auto_generated|                            ; 3 (3)             ; 3 (3)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1|cntr_26i:auto_generated                                                                                            ; work         ;
+;          |cnt4:212|                                                 ; 5 (0)             ; 5 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48|cnt4:212                                                                                                                                  ; work         ;
+;             |lpm_counter:1|                                         ; 5 (0)             ; 5 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1                                                                                                                    ; work         ;
+;                |cntr_46i:auto_generated|                            ; 5 (5)             ; 5 (5)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1|cntr_46i:auto_generated                                                                                            ; work         ;
+;          |lpm_mux:127|                                              ; 124 (0)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48|lpm_mux:127                                                                                                                               ; work         ;
+;             |mux_vrc:auto_generated|                                ; 124 (124)         ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48|lpm_mux:127|mux_vrc:auto_generated                                                                                                        ; work         ;
+;          |lpm_mux:131|                                              ; 10 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48|lpm_mux:131                                                                                                                               ; work         ;
+;             |mux_6qc:auto_generated|                                ; 10 (10)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|dsplay:inst3|dsp:48|lpm_mux:131|mux_6qc:auto_generated                                                                                                        ; work         ;
+;    |fc_z:inst43|                                                    ; 6 (6)             ; 2 (2)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|fc_z:inst43                                                                                                                                                   ; work         ;
+;    |lpm_bustri0:inst22|                                             ; 4 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_bustri0:inst22                                                                                                                                            ; work         ;
+;       |lpm_bustri:lpm_bustri_component|                             ; 4 (4)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_bustri0:inst22|lpm_bustri:lpm_bustri_component                                                                                                            ; work         ;
+;    |lpm_bustri0:inst27|                                             ; 58 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_bustri0:inst27                                                                                                                                            ; work         ;
+;       |lpm_bustri:lpm_bustri_component|                             ; 58 (58)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component                                                                                                            ; work         ;
+;    |lpm_bustri0:inst37|                                             ; 4 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_bustri0:inst37                                                                                                                                            ; work         ;
+;       |lpm_bustri:lpm_bustri_component|                             ; 4 (4)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_bustri0:inst37|lpm_bustri:lpm_bustri_component                                                                                                            ; work         ;
+;    |lpm_bustri0:inst7|                                              ; 5 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_bustri0:inst7                                                                                                                                             ; work         ;
+;       |lpm_bustri:lpm_bustri_component|                             ; 5 (5)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_bustri0:inst7|lpm_bustri:lpm_bustri_component                                                                                                             ; work         ;
+;    |lpm_latch0:inst13|                                              ; 8 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_latch0:inst13                                                                                                                                             ; work         ;
+;       |lpm_latch:lpm_latch_component|                               ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_latch0:inst13|lpm_latch:lpm_latch_component                                                                                                               ; work         ;
+;    |lpm_latch0:inst15|                                              ; 8 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_latch0:inst15                                                                                                                                             ; work         ;
+;       |lpm_latch:lpm_latch_component|                               ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_latch0:inst15|lpm_latch:lpm_latch_component                                                                                                               ; work         ;
+;    |lpm_latch0:inst19|                                              ; 8 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_latch0:inst19                                                                                                                                             ; work         ;
+;       |lpm_latch:lpm_latch_component|                               ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_latch0:inst19|lpm_latch:lpm_latch_component                                                                                                               ; work         ;
+;    |lpm_latch0:inst20|                                              ; 8 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_latch0:inst20                                                                                                                                             ; work         ;
+;       |lpm_latch:lpm_latch_component|                               ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_latch0:inst20|lpm_latch:lpm_latch_component                                                                                                               ; work         ;
+;    |lpm_latch0:inst8|                                               ; 8 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_latch0:inst8                                                                                                                                              ; work         ;
+;       |lpm_latch:lpm_latch_component|                               ; 8 (8)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_latch0:inst8|lpm_latch:lpm_latch_component                                                                                                                ; work         ;
+;    |lpm_ram_dq0:inst9|                                              ; 60 (0)            ; 35 (0)       ; 2048        ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_ram_dq0:inst9                                                                                                                                             ; work         ;
+;       |altsyncram:altsyncram_component|                             ; 60 (0)            ; 35 (0)       ; 2048        ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_ram_dq0:inst9|altsyncram:altsyncram_component                                                                                                             ; work         ;
+;          |altsyncram_aog1:auto_generated|                           ; 60 (0)            ; 35 (0)       ; 2048        ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated                                                                              ; work         ;
+;             |altsyncram_l4c2:altsyncram1|                           ; 0 (0)             ; 0 (0)        ; 2048        ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|altsyncram_l4c2:altsyncram1                                                  ; work         ;
+;             |sld_mod_ram_rom:mgl_prim2|                             ; 60 (36)           ; 35 (26)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2                                                    ; work         ;
+;                |sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr| ; 24 (24)           ; 9 (9)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr ; work         ;
+;    |lpm_rom0:inst23|                                                ; 76 (0)            ; 50 (0)       ; 1536        ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_rom0:inst23                                                                                                                                               ; work         ;
+;       |altsyncram:altsyncram_component|                             ; 76 (0)            ; 50 (0)       ; 1536        ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_rom0:inst23|altsyncram:altsyncram_component                                                                                                               ; work         ;
+;          |altsyncram_hu51:auto_generated|                           ; 76 (0)            ; 50 (0)       ; 1536        ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated                                                                                ; work         ;
+;             |altsyncram_gc72:altsyncram1|                           ; 0 (0)             ; 0 (0)        ; 1536        ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1                                                    ; work         ;
+;             |sld_mod_ram_rom:mgl_prim2|                             ; 76 (51)           ; 50 (41)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2                                                      ; work         ;
+;                |sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr| ; 25 (25)           ; 9 (9)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr   ; work         ;
+;    |sld_hub:sld_hub_inst|                                           ; 116 (79)          ; 76 (48)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|sld_hub:sld_hub_inst                                                                                                                                          ; work         ;
+;       |sld_rom_sr:hub_info_reg|                                     ; 20 (20)           ; 9 (9)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg                                                                                                                  ; work         ;
+;       |sld_shadow_jsm:shadow_jsm|                                   ; 17 (17)           ; 19 (19)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm                                                                                                                ; work         ;
+;    |step3:inst11|                                                   ; 3 (3)             ; 5 (5)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|step3:inst11                                                                                                                                                  ; work         ;
+;    |uA_reg:inst18|                                                  ; 20 (20)           ; 6 (6)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|uA_reg:inst18                                                                                                                                                 ; work         ;
+;    |uI_C:inst12|                                                    ; 10 (10)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |CPU8|uI_C:inst12                                                                                                                                                   ; work         ;
++---------------------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis RAM Summary                                                                                                                                                                                               ;
++-------------------------------------------------------------------------------------------------------------------------+------+----------------+--------------+--------------+--------------+--------------+------+-----------+
+; Name                                                                                                                    ; Type ; Mode           ; Port A Depth ; Port A Width ; Port B Depth ; Port B Width ; Size ; MIF       ;
++-------------------------------------------------------------------------------------------------------------------------+------+----------------+--------------+--------------+--------------+--------------+------+-----------+
+; lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|altsyncram_l4c2:altsyncram1|ALTSYNCRAM ; AUTO ; True Dual Port ; 256          ; 8            ; 256          ; 8            ; 2048 ; ram_8.mif ;
+; lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1|ALTSYNCRAM   ; AUTO ; True Dual Port ; 64           ; 24           ; 64           ; 24           ; 1536 ; rom_8.mif ;
++-------------------------------------------------------------------------------------------------------------------------+------+----------------+--------------+--------------+--------------+--------------+------+-----------+
+
+
++-------------------------------------------------------------------------------------------------------------------------+
+; User-Specified and Inferred Latches                                                                                     ;
++--------------------------------------------------------------------------+---------------------+------------------------+
+; Latch Name                                                               ; Latch Enable Signal ; Free of Timing Hazards ;
++--------------------------------------------------------------------------+---------------------+------------------------+
+; lpm_latch0:inst8|lpm_latch:lpm_latch_component|latches[7]                ; inst33              ; yes                    ;
+; lpm_latch0:inst13|lpm_latch:lpm_latch_component|latches[7]               ; inst32              ; yes                    ;
+; lpm_latch0:inst8|lpm_latch:lpm_latch_component|latches[6]                ; inst33              ; yes                    ;
+; lpm_latch0:inst13|lpm_latch:lpm_latch_component|latches[6]               ; inst32              ; yes                    ;
+; lpm_latch0:inst8|lpm_latch:lpm_latch_component|latches[5]                ; inst33              ; yes                    ;
+; lpm_latch0:inst13|lpm_latch:lpm_latch_component|latches[5]               ; inst32              ; yes                    ;
+; lpm_latch0:inst13|lpm_latch:lpm_latch_component|latches[4]               ; inst32              ; yes                    ;
+; lpm_latch0:inst8|lpm_latch:lpm_latch_component|latches[4]                ; inst33              ; yes                    ;
+; lpm_latch0:inst8|lpm_latch:lpm_latch_component|latches[3]                ; inst33              ; yes                    ;
+; lpm_latch0:inst13|lpm_latch:lpm_latch_component|latches[3]               ; inst32              ; yes                    ;
+; lpm_latch0:inst8|lpm_latch:lpm_latch_component|latches[2]                ; inst33              ; yes                    ;
+; lpm_latch0:inst13|lpm_latch:lpm_latch_component|latches[2]               ; inst32              ; yes                    ;
+; lpm_latch0:inst13|lpm_latch:lpm_latch_component|latches[1]               ; inst32              ; yes                    ;
+; lpm_latch0:inst8|lpm_latch:lpm_latch_component|latches[1]                ; inst33              ; yes                    ;
+; lpm_latch0:inst8|lpm_latch:lpm_latch_component|latches[0]                ; inst33              ; yes                    ;
+; lpm_latch0:inst13|lpm_latch:lpm_latch_component|latches[0]               ; inst32              ; yes                    ;
+; lpm_latch0:inst15|lpm_latch:lpm_latch_component|latches[6]               ; inst28              ; yes                    ;
+; lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[6]               ; inst31              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[6]  ; REG0_2:inst10|inst3 ; yes                    ;
+; lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[6]               ; inst34              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[6] ; REG0_2:inst10|inst4 ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[6] ; REG0_2:inst10|inst5 ; yes                    ;
+; lpm_latch0:inst15|lpm_latch:lpm_latch_component|latches[4]               ; inst28              ; yes                    ;
+; lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[4]               ; inst31              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[4]  ; REG0_2:inst10|inst3 ; yes                    ;
+; lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[4]               ; inst34              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[4] ; REG0_2:inst10|inst4 ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[4] ; REG0_2:inst10|inst5 ; yes                    ;
+; lpm_latch0:inst15|lpm_latch:lpm_latch_component|latches[3]               ; inst28              ; yes                    ;
+; lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[3]               ; inst31              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[3]  ; REG0_2:inst10|inst3 ; yes                    ;
+; lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[3]               ; inst34              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[3] ; REG0_2:inst10|inst4 ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[3] ; REG0_2:inst10|inst5 ; yes                    ;
+; lpm_latch0:inst15|lpm_latch:lpm_latch_component|latches[1]               ; inst28              ; yes                    ;
+; lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]               ; inst31              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[1]  ; REG0_2:inst10|inst3 ; yes                    ;
+; lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[1]               ; inst34              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[1] ; REG0_2:inst10|inst4 ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[1] ; REG0_2:inst10|inst5 ; yes                    ;
+; lpm_latch0:inst15|lpm_latch:lpm_latch_component|latches[2]               ; inst28              ; yes                    ;
+; lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[2]               ; inst31              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[2]  ; REG0_2:inst10|inst3 ; yes                    ;
+; lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[2]               ; inst34              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[2] ; REG0_2:inst10|inst4 ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[2] ; REG0_2:inst10|inst5 ; yes                    ;
+; lpm_latch0:inst15|lpm_latch:lpm_latch_component|latches[0]               ; inst28              ; yes                    ;
+; lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[0]               ; inst31              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[0]  ; REG0_2:inst10|inst3 ; yes                    ;
+; lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[0]               ; inst34              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[0] ; REG0_2:inst10|inst4 ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[0] ; REG0_2:inst10|inst5 ; yes                    ;
+; lpm_latch0:inst15|lpm_latch:lpm_latch_component|latches[7]               ; inst28              ; yes                    ;
+; lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[7]               ; inst31              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[7]  ; REG0_2:inst10|inst3 ; yes                    ;
+; lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[7]               ; inst34              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[7] ; REG0_2:inst10|inst4 ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[7] ; REG0_2:inst10|inst5 ; yes                    ;
+; lpm_latch0:inst15|lpm_latch:lpm_latch_component|latches[5]               ; inst28              ; yes                    ;
+; lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[5]               ; inst31              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[5]  ; REG0_2:inst10|inst3 ; yes                    ;
+; lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[5]               ; inst34              ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[5] ; REG0_2:inst10|inst4 ; yes                    ;
+; REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[5] ; REG0_2:inst10|inst5 ; yes                    ;
+; Number of user-specified and inferred latches = 64                       ;                     ;                        ;
++--------------------------------------------------------------------------+---------------------+------------------------+
+Note: All latches listed above may not be present at the end of synthesis due to various synthesis optimizations.
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 200   ;
+; Number of registers using Synchronous Clear  ; 31    ;
+; Number of registers using Synchronous Load   ; 26    ;
+; Number of registers using Asynchronous Clear ; 108   ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 105   ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++--------------------------------------------------+
+; Inverted Register Statistics                     ;
++----------------------------------------+---------+
+; Inverted Register                      ; Fan out ;
++----------------------------------------+---------+
+; sld_hub:sld_hub_inst|tdo               ; 2       ;
+; Total number of inverted registers = 1 ;         ;
++----------------------------------------+---------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                                                                                                                                                    ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                                                                                                                          ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; 3:1                ; 24 bits   ; 48 LEs        ; 24 LEs               ; 24 LEs                 ; Yes        ; |CPU8|lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[2]                                                  ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |CPU8|lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[5]                                                ;
+; 5:1                ; 5 bits    ; 15 LEs        ; 5 LEs                ; 10 LEs                 ; Yes        ; |CPU8|lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[2]   ;
+; 5:1                ; 5 bits    ; 15 LEs        ; 5 LEs                ; 10 LEs                 ; Yes        ; |CPU8|lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[0] ;
+; 24:1               ; 4 bits    ; 64 LEs        ; 52 LEs               ; 12 LEs                 ; Yes        ; |CPU8|lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[0]        ;
+; 24:1               ; 4 bits    ; 64 LEs        ; 52 LEs               ; 12 LEs                 ; Yes        ; |CPU8|lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[1]      ;
+; 4:1                ; 6 bits    ; 12 LEs        ; 12 LEs               ; 0 LEs                  ; Yes        ; |CPU8|SHIFT_1:inst38|SHEFT:inst|REG[6]                                                                                                                                              ;
+; 31:1               ; 8 bits    ; 160 LEs       ; 160 LEs              ; 0 LEs                  ; No         ; |CPU8|ALU181:inst1|Mux3                                                                                                                                                             ;
+; 6:1                ; 5 bits    ; 20 LEs        ; 5 LEs                ; 15 LEs                 ; Yes        ; |CPU8|sld_hub:sld_hub_inst|irf_reg[2][4]                                                                                                                                            ;
+; 6:1                ; 5 bits    ; 20 LEs        ; 5 LEs                ; 15 LEs                 ; Yes        ; |CPU8|sld_hub:sld_hub_inst|irf_reg[1][0]                                                                                                                                            ;
+; 5:1                ; 5 bits    ; 15 LEs        ; 5 LEs                ; 10 LEs                 ; Yes        ; |CPU8|sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg|word_counter[2]                                                                                                                  ;
+; 6:1                ; 5 bits    ; 20 LEs        ; 5 LEs                ; 15 LEs                 ; Yes        ; |CPU8|sld_hub:sld_hub_inst|shadow_irf_reg[2][3]                                                                                                                                     ;
+; 6:1                ; 5 bits    ; 20 LEs        ; 5 LEs                ; 15 LEs                 ; Yes        ; |CPU8|sld_hub:sld_hub_inst|shadow_irf_reg[1][2]                                                                                                                                     ;
+; 8:1                ; 5 bits    ; 25 LEs        ; 10 LEs               ; 15 LEs                 ; Yes        ; |CPU8|sld_hub:sld_hub_inst|irsr_reg[2]                                                                                                                                              ;
+; 28:1               ; 4 bits    ; 72 LEs        ; 36 LEs               ; 36 LEs                 ; Yes        ; |CPU8|sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg|WORD_SR[1]                                                                                                                       ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------+
+; Source assignments for lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1 ;
++---------------------------------+--------------------+------+---------------------------------------------------------------------+
+; Assignment                      ; Value              ; From ; To                                                                  ;
++---------------------------------+--------------------+------+---------------------------------------------------------------------+
+; OPTIMIZE_POWER_DURING_SYNTHESIS ; NORMAL_COMPILATION ; -    ; -                                                                   ;
++---------------------------------+--------------------+------+---------------------------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Source assignments for lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr ;
++----------------------+-------+------+----------------------------------------------------------------------------------------------------------------------------------------------+
+; Assignment           ; Value ; From ; To                                                                                                                                           ;
++----------------------+-------+------+----------------------------------------------------------------------------------------------------------------------------------------------+
+; AUTO_ROM_RECOGNITION ; OFF   ; -    ; -                                                                                                                                            ;
++----------------------+-------+------+----------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------+
+; Source assignments for lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|altsyncram_l4c2:altsyncram1 ;
++---------------------------------+--------------------+------+-----------------------------------------------------------------------+
+; Assignment                      ; Value              ; From ; To                                                                    ;
++---------------------------------+--------------------+------+-----------------------------------------------------------------------+
+; OPTIMIZE_POWER_DURING_SYNTHESIS ; NORMAL_COMPILATION ; -    ; -                                                                     ;
++---------------------------------+--------------------+------+-----------------------------------------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Source assignments for lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr ;
++----------------------+-------+------+------------------------------------------------------------------------------------------------------------------------------------------------+
+; Assignment           ; Value ; From ; To                                                                                                                                             ;
++----------------------+-------+------+------------------------------------------------------------------------------------------------------------------------------------------------+
+; AUTO_ROM_RECOGNITION ; OFF   ; -    ; -                                                                                                                                              ;
++----------------------+-------+------+------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------+
+; Source assignments for counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component ;
++---------------------------+-------+------+-----------------------------------------------+
+; Assignment                ; Value ; From ; To                                            ;
++---------------------------+-------+------+-----------------------------------------------+
+; SUPPRESS_DA_RULE_INTERNAL ; a101  ; -    ; -                                             ;
+; SUPPRESS_DA_RULE_INTERNAL ; s102  ; -    ; -                                             ;
+; SUPPRESS_DA_RULE_INTERNAL ; s103  ; -    ; -                                             ;
++---------------------------+-------+------+-----------------------------------------------+
+
+
++-------------------------------------------------------------------+
+; Source assignments for dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1 ;
++---------------------------+-------+------+------------------------+
+; Assignment                ; Value ; From ; To                     ;
++---------------------------+-------+------+------------------------+
+; SUPPRESS_DA_RULE_INTERNAL ; a101  ; -    ; -                      ;
+; SUPPRESS_DA_RULE_INTERNAL ; s102  ; -    ; -                      ;
+; SUPPRESS_DA_RULE_INTERNAL ; s103  ; -    ; -                      ;
++---------------------------+-------+------+------------------------+
+
+
++-------------------------------------------------------------------+
+; Source assignments for dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1 ;
++---------------------------+-------+------+------------------------+
+; Assignment                ; Value ; From ; To                     ;
++---------------------------+-------+------+------------------------+
+; SUPPRESS_DA_RULE_INTERNAL ; a101  ; -    ; -                      ;
+; SUPPRESS_DA_RULE_INTERNAL ; s102  ; -    ; -                      ;
+; SUPPRESS_DA_RULE_INTERNAL ; s103  ; -    ; -                      ;
++---------------------------+-------+------+------------------------+
+
+
++-------------------------------------------------------+
+; Source assignments for sld_hub:sld_hub_inst           ;
++------------------------------+-------+------+---------+
+; Assignment                   ; Value ; From ; To      ;
++------------------------------+-------+------+---------+
+; IGNORE_LCELL_BUFFERS         ; OFF   ; -    ; -       ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; OFF   ; -    ; -       ;
+; NOT_GATE_PUSH_BACK           ; OFF   ; -    ; clr_reg ;
+; POWER_UP_LEVEL               ; LOW   ; -    ; clr_reg ;
++------------------------------+-------+------+---------+
+
+
++---------------------------------------------------------------------+
+; Source assignments for sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg ;
++----------------------+-------+------+-------------------------------+
+; Assignment           ; Value ; From ; To                            ;
++----------------------+-------+------+-------------------------------+
+; AUTO_ROM_RECOGNITION ; OFF   ; -    ; -                             ;
++----------------------+-------+------+-------------------------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_rom0:inst23|altsyncram:altsyncram_component ;
++------------------------------------+----------------------+----------------------------------+
+; Parameter Name                     ; Value                ; Type                             ;
++------------------------------------+----------------------+----------------------------------+
+; BYTE_SIZE_BLOCK                    ; 8                    ; Untyped                          ;
+; AUTO_CARRY_CHAINS                  ; ON                   ; AUTO_CARRY                       ;
+; IGNORE_CARRY_BUFFERS               ; OFF                  ; IGNORE_CARRY                     ;
+; AUTO_CASCADE_CHAINS                ; ON                   ; AUTO_CASCADE                     ;
+; IGNORE_CASCADE_BUFFERS             ; OFF                  ; IGNORE_CASCADE                   ;
+; WIDTH_BYTEENA                      ; 1                    ; Untyped                          ;
+; OPERATION_MODE                     ; ROM                  ; Untyped                          ;
+; WIDTH_A                            ; 24                   ; Signed Integer                   ;
+; WIDTHAD_A                          ; 6                    ; Signed Integer                   ;
+; NUMWORDS_A                         ; 64                   ; Signed Integer                   ;
+; OUTDATA_REG_A                      ; UNREGISTERED         ; Untyped                          ;
+; ADDRESS_ACLR_A                     ; NONE                 ; Untyped                          ;
+; OUTDATA_ACLR_A                     ; NONE                 ; Untyped                          ;
+; WRCONTROL_ACLR_A                   ; NONE                 ; Untyped                          ;
+; INDATA_ACLR_A                      ; NONE                 ; Untyped                          ;
+; BYTEENA_ACLR_A                     ; NONE                 ; Untyped                          ;
+; WIDTH_B                            ; 1                    ; Untyped                          ;
+; WIDTHAD_B                          ; 1                    ; Untyped                          ;
+; NUMWORDS_B                         ; 1                    ; Untyped                          ;
+; INDATA_REG_B                       ; CLOCK1               ; Untyped                          ;
+; WRCONTROL_WRADDRESS_REG_B          ; CLOCK1               ; Untyped                          ;
+; RDCONTROL_REG_B                    ; CLOCK1               ; Untyped                          ;
+; ADDRESS_REG_B                      ; CLOCK1               ; Untyped                          ;
+; OUTDATA_REG_B                      ; UNREGISTERED         ; Untyped                          ;
+; BYTEENA_REG_B                      ; CLOCK1               ; Untyped                          ;
+; INDATA_ACLR_B                      ; NONE                 ; Untyped                          ;
+; WRCONTROL_ACLR_B                   ; NONE                 ; Untyped                          ;
+; ADDRESS_ACLR_B                     ; NONE                 ; Untyped                          ;
+; OUTDATA_ACLR_B                     ; NONE                 ; Untyped                          ;
+; RDCONTROL_ACLR_B                   ; NONE                 ; Untyped                          ;
+; BYTEENA_ACLR_B                     ; NONE                 ; Untyped                          ;
+; WIDTH_BYTEENA_A                    ; 1                    ; Signed Integer                   ;
+; WIDTH_BYTEENA_B                    ; 1                    ; Untyped                          ;
+; RAM_BLOCK_TYPE                     ; AUTO                 ; Untyped                          ;
+; BYTE_SIZE                          ; 8                    ; Untyped                          ;
+; READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE            ; Untyped                          ;
+; READ_DURING_WRITE_MODE_PORT_A      ; NEW_DATA_NO_NBE_READ ; Untyped                          ;
+; READ_DURING_WRITE_MODE_PORT_B      ; NEW_DATA_NO_NBE_READ ; Untyped                          ;
+; INIT_FILE                          ; rom_8.mif            ; Untyped                          ;
+; INIT_FILE_LAYOUT                   ; PORT_A               ; Untyped                          ;
+; MAXIMUM_DEPTH                      ; 0                    ; Untyped                          ;
+; CLOCK_ENABLE_INPUT_A               ; NORMAL               ; Untyped                          ;
+; CLOCK_ENABLE_INPUT_B               ; NORMAL               ; Untyped                          ;
+; CLOCK_ENABLE_OUTPUT_A              ; NORMAL               ; Untyped                          ;
+; CLOCK_ENABLE_OUTPUT_B              ; NORMAL               ; Untyped                          ;
+; CLOCK_ENABLE_CORE_A                ; USE_INPUT_CLKEN      ; Untyped                          ;
+; CLOCK_ENABLE_CORE_B                ; USE_INPUT_CLKEN      ; Untyped                          ;
+; ENABLE_ECC                         ; FALSE                ; Untyped                          ;
+; DEVICE_FAMILY                      ; Cyclone III          ; Untyped                          ;
+; CBXI_PARAMETER                     ; altsyncram_hu51      ; Untyped                          ;
++------------------------------------+----------------------+----------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2 ;
++-------------------------+--------------------------+--------------------------------------------------------------------------------------------------+
+; Parameter Name          ; Value                    ; Type                                                                                             ;
++-------------------------+--------------------------+--------------------------------------------------------------------------------------------------+
+; SLD_NODE_INFO           ; 135818752                ; Signed Integer                                                                                   ;
+; SLD_AUTO_INSTANCE_INDEX ; yes                      ; String                                                                                           ;
+; SLD_IP_VERSION          ; 1                        ; Signed Integer                                                                                   ;
+; SLD_IP_MINOR_VERSION    ; 3                        ; Signed Integer                                                                                   ;
+; SLD_COMMON_IP_VERSION   ; 0                        ; Signed Integer                                                                                   ;
+; width_word              ; 24                       ; Untyped                                                                                          ;
+; numwords                ; 64                       ; Untyped                                                                                          ;
+; widthad                 ; 6                        ; Untyped                                                                                          ;
+; shift_count_bits        ; 5                        ; Untyped                                                                                          ;
+; cvalue                  ; 000000000000000000000000 ; Untyped                                                                                          ;
+; is_data_in_ram          ; 1                        ; Untyped                                                                                          ;
+; is_readable             ; 1                        ; Untyped                                                                                          ;
+; node_name               ; 1919905080               ; Untyped                                                                                          ;
++-------------------------+--------------------------+--------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_latch0:inst8|lpm_latch:lpm_latch_component ;
++----------------+--------+-------------------------------------------------------------------+
+; Parameter Name ; Value  ; Type                                                              ;
++----------------+--------+-------------------------------------------------------------------+
+; LPM_WIDTH      ; 8      ; Signed Integer                                                    ;
+; LPM_AVALUE     ; UNUSED ; Untyped                                                           ;
++----------------+--------+-------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_bustri0:inst14|lpm_bustri:lpm_bustri_component ;
++----------------+-------+------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                   ;
++----------------+-------+------------------------------------------------------------------------+
+; LPM_WIDTH      ; 8     ; Signed Integer                                                         ;
++----------------+-------+------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_ram_dq0:inst9|altsyncram:altsyncram_component ;
++------------------------------------+----------------------+------------------------------------+
+; Parameter Name                     ; Value                ; Type                               ;
++------------------------------------+----------------------+------------------------------------+
+; BYTE_SIZE_BLOCK                    ; 8                    ; Untyped                            ;
+; AUTO_CARRY_CHAINS                  ; ON                   ; AUTO_CARRY                         ;
+; IGNORE_CARRY_BUFFERS               ; OFF                  ; IGNORE_CARRY                       ;
+; AUTO_CASCADE_CHAINS                ; ON                   ; AUTO_CASCADE                       ;
+; IGNORE_CASCADE_BUFFERS             ; OFF                  ; IGNORE_CASCADE                     ;
+; WIDTH_BYTEENA                      ; 1                    ; Untyped                            ;
+; OPERATION_MODE                     ; SINGLE_PORT          ; Untyped                            ;
+; WIDTH_A                            ; 8                    ; Signed Integer                     ;
+; WIDTHAD_A                          ; 8                    ; Signed Integer                     ;
+; NUMWORDS_A                         ; 256                  ; Signed Integer                     ;
+; OUTDATA_REG_A                      ; UNREGISTERED         ; Untyped                            ;
+; ADDRESS_ACLR_A                     ; NONE                 ; Untyped                            ;
+; OUTDATA_ACLR_A                     ; NONE                 ; Untyped                            ;
+; WRCONTROL_ACLR_A                   ; NONE                 ; Untyped                            ;
+; INDATA_ACLR_A                      ; NONE                 ; Untyped                            ;
+; BYTEENA_ACLR_A                     ; NONE                 ; Untyped                            ;
+; WIDTH_B                            ; 1                    ; Untyped                            ;
+; WIDTHAD_B                          ; 1                    ; Untyped                            ;
+; NUMWORDS_B                         ; 1                    ; Untyped                            ;
+; INDATA_REG_B                       ; CLOCK1               ; Untyped                            ;
+; WRCONTROL_WRADDRESS_REG_B          ; CLOCK1               ; Untyped                            ;
+; RDCONTROL_REG_B                    ; CLOCK1               ; Untyped                            ;
+; ADDRESS_REG_B                      ; CLOCK1               ; Untyped                            ;
+; OUTDATA_REG_B                      ; UNREGISTERED         ; Untyped                            ;
+; BYTEENA_REG_B                      ; CLOCK1               ; Untyped                            ;
+; INDATA_ACLR_B                      ; NONE                 ; Untyped                            ;
+; WRCONTROL_ACLR_B                   ; NONE                 ; Untyped                            ;
+; ADDRESS_ACLR_B                     ; NONE                 ; Untyped                            ;
+; OUTDATA_ACLR_B                     ; NONE                 ; Untyped                            ;
+; RDCONTROL_ACLR_B                   ; NONE                 ; Untyped                            ;
+; BYTEENA_ACLR_B                     ; NONE                 ; Untyped                            ;
+; WIDTH_BYTEENA_A                    ; 1                    ; Signed Integer                     ;
+; WIDTH_BYTEENA_B                    ; 1                    ; Untyped                            ;
+; RAM_BLOCK_TYPE                     ; AUTO                 ; Untyped                            ;
+; BYTE_SIZE                          ; 8                    ; Untyped                            ;
+; READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE            ; Untyped                            ;
+; READ_DURING_WRITE_MODE_PORT_A      ; NEW_DATA_NO_NBE_READ ; Untyped                            ;
+; READ_DURING_WRITE_MODE_PORT_B      ; NEW_DATA_NO_NBE_READ ; Untyped                            ;
+; INIT_FILE                          ; ram_8.mif            ; Untyped                            ;
+; INIT_FILE_LAYOUT                   ; PORT_A               ; Untyped                            ;
+; MAXIMUM_DEPTH                      ; 256                  ; Signed Integer                     ;
+; CLOCK_ENABLE_INPUT_A               ; NORMAL               ; Untyped                            ;
+; CLOCK_ENABLE_INPUT_B               ; NORMAL               ; Untyped                            ;
+; CLOCK_ENABLE_OUTPUT_A              ; NORMAL               ; Untyped                            ;
+; CLOCK_ENABLE_OUTPUT_B              ; NORMAL               ; Untyped                            ;
+; CLOCK_ENABLE_CORE_A                ; USE_INPUT_CLKEN      ; Untyped                            ;
+; CLOCK_ENABLE_CORE_B                ; USE_INPUT_CLKEN      ; Untyped                            ;
+; ENABLE_ECC                         ; FALSE                ; Untyped                            ;
+; DEVICE_FAMILY                      ; Cyclone III          ; Untyped                            ;
+; CBXI_PARAMETER                     ; altsyncram_aog1      ; Untyped                            ;
++------------------------------------+----------------------+------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2 ;
++-------------------------+------------+------------------------------------------------------------------------------------------------------------------+
+; Parameter Name          ; Value      ; Type                                                                                                             ;
++-------------------------+------------+------------------------------------------------------------------------------------------------------------------+
+; SLD_NODE_INFO           ; 135818752  ; Signed Integer                                                                                                   ;
+; SLD_AUTO_INSTANCE_INDEX ; yes        ; String                                                                                                           ;
+; SLD_IP_VERSION          ; 1          ; Signed Integer                                                                                                   ;
+; SLD_IP_MINOR_VERSION    ; 3          ; Signed Integer                                                                                                   ;
+; SLD_COMMON_IP_VERSION   ; 0          ; Signed Integer                                                                                                   ;
+; width_word              ; 8          ; Untyped                                                                                                          ;
+; numwords                ; 256        ; Untyped                                                                                                          ;
+; widthad                 ; 8          ; Untyped                                                                                                          ;
+; shift_count_bits        ; 4          ; Untyped                                                                                                          ;
+; cvalue                  ; 00000000   ; Untyped                                                                                                          ;
+; is_data_in_ram          ; 1          ; Untyped                                                                                                          ;
+; is_readable             ; 1          ; Untyped                                                                                                          ;
+; node_name               ; 1918987576 ; Untyped                                                                                                          ;
++-------------------------+------------+------------------------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_latch0:inst15|lpm_latch:lpm_latch_component ;
++----------------+--------+--------------------------------------------------------------------+
+; Parameter Name ; Value  ; Type                                                               ;
++----------------+--------+--------------------------------------------------------------------+
+; LPM_WIDTH      ; 8      ; Signed Integer                                                     ;
+; LPM_AVALUE     ; UNUSED ; Untyped                                                            ;
++----------------+--------+--------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_bustri0:inst7|lpm_bustri:lpm_bustri_component ;
++----------------+-------+-----------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                  ;
++----------------+-------+-----------------------------------------------------------------------+
+; LPM_WIDTH      ; 8     ; Signed Integer                                                        ;
++----------------+-------+-----------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_bustri0:inst37|lpm_bustri:lpm_bustri_component ;
++----------------+-------+------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                   ;
++----------------+-------+------------------------------------------------------------------------+
+; LPM_WIDTH      ; 8     ; Signed Integer                                                         ;
++----------------+-------+------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_bustri0:inst21|lpm_bustri:lpm_bustri_component ;
++----------------+-------+------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                   ;
++----------------+-------+------------------------------------------------------------------------+
+; LPM_WIDTH      ; 8     ; Signed Integer                                                         ;
++----------------+-------+------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_bustri0:inst22|lpm_bustri:lpm_bustri_component ;
++----------------+-------+------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                   ;
++----------------+-------+------------------------------------------------------------------------+
+; LPM_WIDTH      ; 8     ; Signed Integer                                                         ;
++----------------+-------+------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component ;
++------------------------+-------------------+-------------------------------------------------------------------+
+; Parameter Name         ; Value             ; Type                                                              ;
++------------------------+-------------------+-------------------------------------------------------------------+
+; AUTO_CARRY_CHAINS      ; ON                ; AUTO_CARRY                                                        ;
+; IGNORE_CARRY_BUFFERS   ; OFF               ; IGNORE_CARRY                                                      ;
+; AUTO_CASCADE_CHAINS    ; ON                ; AUTO_CASCADE                                                      ;
+; IGNORE_CASCADE_BUFFERS ; OFF               ; IGNORE_CASCADE                                                    ;
+; LPM_WIDTH              ; 8                 ; Signed Integer                                                    ;
+; LPM_DIRECTION          ; UP                ; Untyped                                                           ;
+; LPM_MODULUS            ; 0                 ; Untyped                                                           ;
+; LPM_AVALUE             ; UNUSED            ; Untyped                                                           ;
+; LPM_SVALUE             ; UNUSED            ; Untyped                                                           ;
+; LPM_PORT_UPDOWN        ; PORT_CONNECTIVITY ; Untyped                                                           ;
+; DEVICE_FAMILY          ; Cyclone III       ; Untyped                                                           ;
+; CARRY_CHAIN            ; MANUAL            ; Untyped                                                           ;
+; CARRY_CHAIN_LENGTH     ; 48                ; CARRY_CHAIN_LENGTH                                                ;
+; NOT_GATE_PUSH_BACK     ; ON                ; NOT_GATE_PUSH_BACK                                                ;
+; CARRY_CNT_EN           ; SMART             ; Untyped                                                           ;
+; LABWIDE_SCLR           ; ON                ; Untyped                                                           ;
+; USE_NEW_VERSION        ; TRUE              ; Untyped                                                           ;
+; CBXI_PARAMETER         ; cntr_k5j          ; Untyped                                                           ;
++------------------------+-------------------+-------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_bustri0:inst26|lpm_bustri:lpm_bustri_component ;
++----------------+-------+------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                   ;
++----------------+-------+------------------------------------------------------------------------+
+; LPM_WIDTH      ; 8     ; Signed Integer                                                         ;
++----------------+-------+------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_latch0:inst19|lpm_latch:lpm_latch_component ;
++----------------+--------+--------------------------------------------------------------------+
+; Parameter Name ; Value  ; Type                                                               ;
++----------------+--------+--------------------------------------------------------------------+
+; LPM_WIDTH      ; 8      ; Signed Integer                                                     ;
+; LPM_AVALUE     ; UNUSED ; Untyped                                                            ;
++----------------+--------+--------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component ;
++----------------+--------+---------------------------------------------------------------------------------+
+; Parameter Name ; Value  ; Type                                                                            ;
++----------------+--------+---------------------------------------------------------------------------------+
+; LPM_WIDTH      ; 8      ; Signed Integer                                                                  ;
+; LPM_AVALUE     ; UNUSED ; Untyped                                                                         ;
++----------------+--------+---------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component ;
++----------------+--------+----------------------------------------------------------------------------------+
+; Parameter Name ; Value  ; Type                                                                             ;
++----------------+--------+----------------------------------------------------------------------------------+
+; LPM_WIDTH      ; 8      ; Signed Integer                                                                   ;
+; LPM_AVALUE     ; UNUSED ; Untyped                                                                          ;
++----------------+--------+----------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component ;
++----------------+--------+----------------------------------------------------------------------------------+
+; Parameter Name ; Value  ; Type                                                                             ;
++----------------+--------+----------------------------------------------------------------------------------+
+; LPM_WIDTH      ; 8      ; Signed Integer                                                                   ;
+; LPM_AVALUE     ; UNUSED ; Untyped                                                                          ;
++----------------+--------+----------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_bustri0:inst30|lpm_bustri:lpm_bustri_component ;
++----------------+-------+------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                   ;
++----------------+-------+------------------------------------------------------------------------+
+; LPM_WIDTH      ; 8     ; Signed Integer                                                         ;
++----------------+-------+------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component ;
++----------------+-------+------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                   ;
++----------------+-------+------------------------------------------------------------------------+
+; LPM_WIDTH      ; 8     ; Signed Integer                                                         ;
++----------------+-------+------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_latch0:inst13|lpm_latch:lpm_latch_component ;
++----------------+--------+--------------------------------------------------------------------+
+; Parameter Name ; Value  ; Type                                                               ;
++----------------+--------+--------------------------------------------------------------------+
+; LPM_WIDTH      ; 8      ; Signed Integer                                                     ;
+; LPM_AVALUE     ; UNUSED ; Untyped                                                            ;
++----------------+--------+--------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: dsplay:inst3|dsp:48|LPM_MUX:131 ;
++------------------------+-------------+---------------------------------------+
+; Parameter Name         ; Value       ; Type                                  ;
++------------------------+-------------+---------------------------------------+
+; AUTO_CARRY_CHAINS      ; ON          ; AUTO_CARRY                            ;
+; IGNORE_CARRY_BUFFERS   ; OFF         ; IGNORE_CARRY                          ;
+; AUTO_CASCADE_CHAINS    ; ON          ; AUTO_CASCADE                          ;
+; IGNORE_CASCADE_BUFFERS ; OFF         ; IGNORE_CASCADE                        ;
+; LPM_WIDTH              ; 1           ; Untyped                               ;
+; LPM_SIZE               ; 8           ; Untyped                               ;
+; LPM_WIDTHS             ; 3           ; Untyped                               ;
+; LPM_PIPELINE           ; 0           ; Untyped                               ;
+; CBXI_PARAMETER         ; mux_6qc     ; Untyped                               ;
+; DEVICE_FAMILY          ; Cyclone III ; Untyped                               ;
++------------------------+-------------+---------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: dsplay:inst3|dsp:48|LPM_MUX:127 ;
++------------------------+-------------+---------------------------------------+
+; Parameter Name         ; Value       ; Type                                  ;
++------------------------+-------------+---------------------------------------+
+; AUTO_CARRY_CHAINS      ; ON          ; AUTO_CARRY                            ;
+; IGNORE_CARRY_BUFFERS   ; OFF         ; IGNORE_CARRY                          ;
+; AUTO_CASCADE_CHAINS    ; ON          ; AUTO_CASCADE                          ;
+; IGNORE_CASCADE_BUFFERS ; OFF         ; IGNORE_CASCADE                        ;
+; LPM_WIDTH              ; 8           ; Untyped                               ;
+; LPM_SIZE               ; 17          ; Untyped                               ;
+; LPM_WIDTHS             ; 5           ; Untyped                               ;
+; LPM_PIPELINE           ; 0           ; Untyped                               ;
+; CBXI_PARAMETER         ; mux_vrc     ; Untyped                               ;
+; DEVICE_FAMILY          ; Cyclone III ; Untyped                               ;
++------------------------+-------------+---------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1 ;
++------------------------+-------------------+--------------------------------------------+
+; Parameter Name         ; Value             ; Type                                       ;
++------------------------+-------------------+--------------------------------------------+
+; AUTO_CARRY_CHAINS      ; ON                ; AUTO_CARRY                                 ;
+; IGNORE_CARRY_BUFFERS   ; OFF               ; IGNORE_CARRY                               ;
+; AUTO_CASCADE_CHAINS    ; ON                ; AUTO_CASCADE                               ;
+; IGNORE_CASCADE_BUFFERS ; OFF               ; IGNORE_CASCADE                             ;
+; LPM_WIDTH              ; 5                 ; Untyped                                    ;
+; LPM_DIRECTION          ; UP                ; Untyped                                    ;
+; LPM_MODULUS            ; 0                 ; Untyped                                    ;
+; LPM_AVALUE             ; UNUSED            ; Untyped                                    ;
+; LPM_SVALUE             ; UNUSED            ; Untyped                                    ;
+; LPM_PORT_UPDOWN        ; PORT_CONNECTIVITY ; Untyped                                    ;
+; DEVICE_FAMILY          ; Cyclone III       ; Untyped                                    ;
+; CARRY_CHAIN            ; MANUAL            ; Untyped                                    ;
+; CARRY_CHAIN_LENGTH     ; 48                ; CARRY_CHAIN_LENGTH                         ;
+; NOT_GATE_PUSH_BACK     ; ON                ; NOT_GATE_PUSH_BACK                         ;
+; CARRY_CNT_EN           ; SMART             ; Untyped                                    ;
+; LABWIDE_SCLR           ; ON                ; Untyped                                    ;
+; USE_NEW_VERSION        ; TRUE              ; Untyped                                    ;
+; CBXI_PARAMETER         ; cntr_46i          ; Untyped                                    ;
++------------------------+-------------------+--------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1 ;
++------------------------+-------------------+--------------------------------------------+
+; Parameter Name         ; Value             ; Type                                       ;
++------------------------+-------------------+--------------------------------------------+
+; AUTO_CARRY_CHAINS      ; ON                ; AUTO_CARRY                                 ;
+; IGNORE_CARRY_BUFFERS   ; OFF               ; IGNORE_CARRY                               ;
+; AUTO_CASCADE_CHAINS    ; ON                ; AUTO_CASCADE                               ;
+; IGNORE_CASCADE_BUFFERS ; OFF               ; IGNORE_CASCADE                             ;
+; LPM_WIDTH              ; 3                 ; Untyped                                    ;
+; LPM_DIRECTION          ; UP                ; Untyped                                    ;
+; LPM_MODULUS            ; 0                 ; Untyped                                    ;
+; LPM_AVALUE             ; UNUSED            ; Untyped                                    ;
+; LPM_SVALUE             ; UNUSED            ; Untyped                                    ;
+; LPM_PORT_UPDOWN        ; PORT_CONNECTIVITY ; Untyped                                    ;
+; DEVICE_FAMILY          ; Cyclone III       ; Untyped                                    ;
+; CARRY_CHAIN            ; MANUAL            ; Untyped                                    ;
+; CARRY_CHAIN_LENGTH     ; 48                ; CARRY_CHAIN_LENGTH                         ;
+; NOT_GATE_PUSH_BACK     ; ON                ; NOT_GATE_PUSH_BACK                         ;
+; CARRY_CNT_EN           ; SMART             ; Untyped                                    ;
+; LABWIDE_SCLR           ; ON                ; Untyped                                    ;
+; USE_NEW_VERSION        ; TRUE              ; Untyped                                    ;
+; CBXI_PARAMETER         ; cntr_26i          ; Untyped                                    ;
++------------------------+-------------------+--------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lpm_latch0:inst20|lpm_latch:lpm_latch_component ;
++----------------+--------+--------------------------------------------------------------------+
+; Parameter Name ; Value  ; Type                                                               ;
++----------------+--------+--------------------------------------------------------------------+
+; LPM_WIDTH      ; 8      ; Signed Integer                                                     ;
+; LPM_AVALUE     ; UNUSED ; Untyped                                                            ;
++----------------+--------+--------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: sld_hub:sld_hub_inst                                         ;
++--------------------------+------------------------------------------------------------------+-----------------+
+; Parameter Name           ; Value                                                            ; Type            ;
++--------------------------+------------------------------------------------------------------+-----------------+
+; sld_hub_ip_version       ; 1                                                                ; Untyped         ;
+; sld_hub_ip_minor_version ; 4                                                                ; Untyped         ;
+; sld_common_ip_version    ; 0                                                                ; Untyped         ;
+; device_family            ; Cyclone III                                                      ; Untyped         ;
+; n_nodes                  ; 2                                                                ; Untyped         ;
+; n_sel_bits               ; 2                                                                ; Untyped         ;
+; n_node_ir_bits           ; 5                                                                ; Untyped         ;
+; node_info                ; 0000100000011000011011100000000100001000000110000110111000000000 ; Unsigned Binary ;
+; compilation_mode         ; 1                                                                ; Untyped         ;
+; BROADCAST_FEATURE        ; 1                                                                ; Signed Integer  ;
+; FORCE_IR_CAPTURE_FEATURE ; 1                                                                ; Signed Integer  ;
++--------------------------+------------------------------------------------------------------+-----------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings Tables in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------------+
+; altsyncram Parameter Settings by Entity Instance                                              ;
++-------------------------------------------+---------------------------------------------------+
+; Name                                      ; Value                                             ;
++-------------------------------------------+---------------------------------------------------+
+; Number of entity instances                ; 2                                                 ;
+; Entity Instance                           ; lpm_rom0:inst23|altsyncram:altsyncram_component   ;
+;     -- OPERATION_MODE                     ; ROM                                               ;
+;     -- WIDTH_A                            ; 24                                                ;
+;     -- NUMWORDS_A                         ; 64                                                ;
+;     -- OUTDATA_REG_A                      ; UNREGISTERED                                      ;
+;     -- WIDTH_B                            ; 1                                                 ;
+;     -- NUMWORDS_B                         ; 1                                                 ;
+;     -- ADDRESS_REG_B                      ; CLOCK1                                            ;
+;     -- OUTDATA_REG_B                      ; UNREGISTERED                                      ;
+;     -- RAM_BLOCK_TYPE                     ; AUTO                                              ;
+;     -- READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE                                         ;
+; Entity Instance                           ; lpm_ram_dq0:inst9|altsyncram:altsyncram_component ;
+;     -- OPERATION_MODE                     ; SINGLE_PORT                                       ;
+;     -- WIDTH_A                            ; 8                                                 ;
+;     -- NUMWORDS_A                         ; 256                                               ;
+;     -- OUTDATA_REG_A                      ; UNREGISTERED                                      ;
+;     -- WIDTH_B                            ; 1                                                 ;
+;     -- NUMWORDS_B                         ; 1                                                 ;
+;     -- ADDRESS_REG_B                      ; CLOCK1                                            ;
+;     -- OUTDATA_REG_B                      ; UNREGISTERED                                      ;
+;     -- RAM_BLOCK_TYPE                     ; AUTO                                              ;
+;     -- READ_DURING_WRITE_MODE_MIXED_PORTS ; DONT_CARE                                         ;
++-------------------------------------------+---------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------+
+; In-System Memory Content Editor Settings                                                                                                     ;
++----------------+-------------+-------+-------+------------+----------------------------------------------------------------------------------+
+; Instance Index ; Instance ID ; Width ; Depth ; Mode       ; Hierarchy Location                                                               ;
++----------------+-------------+-------+-------+------------+----------------------------------------------------------------------------------+
+; 0              ; rom8        ; 24    ; 64    ; Read/Write ; lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated   ;
+; 1              ; ram8        ; 8     ; 256   ; Read/Write ; lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated ;
++----------------+-------------+-------+-------+------------+----------------------------------------------------------------------------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Analysis & Synthesis
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Tue Jan 16 09:17:08 2018
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off CPU8 -c CPU8
+Warning: Can't analyze file -- file E:/CMPUT_EXPMT/CH7/EX3_CPU8/CPU8.bdf is missing
+Warning: Using design file CPU8.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: CPU8
+Info: Elaborating entity "CPU8" for the top level hierarchy
+Warning: Block or symbol "lpm_latch0" of instance "inst20" overlaps another block or symbol
+Warning: Found inconsistent dimensions for element "AR"
+Warning: Found inconsistent dimensions for element "AR"
+Warning: Converted elements in bus name "AR" using legacy naming rules. Make any assignments on the new names, not on the original names.
+    Warning: Converted element name(s) from "AR[7..0]" to "AR7..0"
+    Warning: Converted element name(s) from "AR[7..0]" to "AR7..0"
+Warning: Using design file decoder2_4.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: decoder2_4
+Info: Elaborating entity "decoder2_4" for hierarchy "decoder2_4:inst24"
+Info: Elaborating entity "74139M" for hierarchy "decoder2_4:inst24|74139M:inst"
+Info: Elaborated megafunction instantiation "decoder2_4:inst24|74139M:inst"
+Warning: Using design file lpm_rom0.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info: Found design unit 1: lpm_rom0-SYN
+    Info: Found entity 1: lpm_rom0
+Info: Elaborating entity "lpm_rom0" for hierarchy "lpm_rom0:inst23"
+Info: Elaborating entity "altsyncram" for hierarchy "lpm_rom0:inst23|altsyncram:altsyncram_component"
+Info: Elaborated megafunction instantiation "lpm_rom0:inst23|altsyncram:altsyncram_component"
+Info: Instantiated megafunction "lpm_rom0:inst23|altsyncram:altsyncram_component" with the following parameter:
+    Info: Parameter "address_aclr_a" = "NONE"
+    Info: Parameter "init_file" = "rom_8.mif"
+    Info: Parameter "intended_device_family" = "Cyclone"
+    Info: Parameter "lpm_hint" = "ENABLE_RUNTIME_MOD=YES, INSTANCE_NAME=rom8"
+    Info: Parameter "lpm_type" = "altsyncram"
+    Info: Parameter "numwords_a" = "64"
+    Info: Parameter "operation_mode" = "ROM"
+    Info: Parameter "outdata_aclr_a" = "NONE"
+    Info: Parameter "outdata_reg_a" = "UNREGISTERED"
+    Info: Parameter "widthad_a" = "6"
+    Info: Parameter "width_a" = "24"
+    Info: Parameter "width_byteena_a" = "1"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_hu51.tdf
+    Info: Found entity 1: altsyncram_hu51
+Info: Elaborating entity "altsyncram_hu51" for hierarchy "lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_gc72.tdf
+    Info: Found entity 1: altsyncram_gc72
+Info: Elaborating entity "altsyncram_gc72" for hierarchy "lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1"
+Info: Elaborating entity "sld_mod_ram_rom" for hierarchy "lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2"
+Info: Elaborated megafunction instantiation "lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2"
+Info: Instantiated megafunction "lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2" with the following parameter:
+    Info: Parameter "CVALUE" = "000000000000000000000000"
+    Info: Parameter "IS_DATA_IN_RAM" = "1"
+    Info: Parameter "IS_READABLE" = "1"
+    Info: Parameter "NODE_NAME" = "1919905080"
+    Info: Parameter "NUMWORDS" = "64"
+    Info: Parameter "SHIFT_COUNT_BITS" = "5"
+    Info: Parameter "WIDTH_WORD" = "24"
+    Info: Parameter "WIDTHAD" = "6"
+Info: Elaborating entity "sld_rom_sr" for hierarchy "lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr"
+Warning: Using design file step3.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: step3
+Info: Elaborating entity "step3" for hierarchy "step3:inst11"
+Warning: Using design file uA_reg.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: uA_reg
+Info: Elaborating entity "uA_reg" for hierarchy "uA_reg:inst18"
+Warning: Using design file uI_C.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: uI_C
+Info: Elaborating entity "uI_C" for hierarchy "uI_C:inst12"
+Warning: Using design file fc_z.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: fc_z
+Info: Elaborating entity "fc_z" for hierarchy "fc_z:inst43"
+Warning: Using design file SHIFT_1.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: SHIFT_1
+Info: Elaborating entity "SHIFT_1" for hierarchy "SHIFT_1:inst38"
+Info: Elaborating entity "21mux" for hierarchy "SHIFT_1:inst38|21mux:268"
+Info: Elaborated megafunction instantiation "SHIFT_1:inst38|21mux:268"
+Warning: Using design file SHEFT.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info: Found design unit 1: SHEFT-BEHAV
+    Info: Found entity 1: SHEFT
+Info: Elaborating entity "SHEFT" for hierarchy "SHIFT_1:inst38|SHEFT:inst"
+Warning: Using design file ALU181.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info: Found design unit 1: ALU181-behav
+    Info: Found entity 1: ALU181
+Info: Elaborating entity "ALU181" for hierarchy "ALU181:inst1"
+Warning (10492): VHDL Process Statement warning at ALU181.vhd(26): signal "S" is read inside the Process Statement but isn't in the Process Statement's sensitivity list
+Warning (10631): VHDL Process Statement warning at ALU181.vhd(24): inferring latch(es) for signal or variable "FZ", which holds its previous value in one or more paths through the process
+Info (10041): Inferred latch for "FZ" at ALU181.vhd(24)
+Warning: Using design file lpm_latch0.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info: Found design unit 1: lpm_latch0-SYN
+    Info: Found entity 1: lpm_latch0
+Info: Elaborating entity "lpm_latch0" for hierarchy "lpm_latch0:inst8"
+Info: Elaborating entity "lpm_latch" for hierarchy "lpm_latch0:inst8|lpm_latch:lpm_latch_component"
+Info: Elaborated megafunction instantiation "lpm_latch0:inst8|lpm_latch:lpm_latch_component"
+Info: Instantiated megafunction "lpm_latch0:inst8|lpm_latch:lpm_latch_component" with the following parameter:
+    Info: Parameter "lpm_type" = "LPM_LATCH"
+    Info: Parameter "lpm_width" = "8"
+Warning: Using design file decoder_A.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: decoder_A
+Info: Elaborating entity "decoder_A" for hierarchy "decoder_A:inst4"
+Info: Elaborating entity "74138" for hierarchy "decoder_A:inst4|74138:inst"
+Info: Elaborated megafunction instantiation "decoder_A:inst4|74138:inst"
+Warning: Using design file lpm_bustri0.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info: Found design unit 1: lpm_bustri0-SYN
+    Info: Found entity 1: lpm_bustri0
+Info: Elaborating entity "lpm_bustri0" for hierarchy "lpm_bustri0:inst14"
+Info: Elaborating entity "lpm_bustri" for hierarchy "lpm_bustri0:inst14|lpm_bustri:lpm_bustri_component"
+Info: Elaborated megafunction instantiation "lpm_bustri0:inst14|lpm_bustri:lpm_bustri_component"
+Info: Instantiated megafunction "lpm_bustri0:inst14|lpm_bustri:lpm_bustri_component" with the following parameter:
+    Info: Parameter "lpm_width" = "8"
+    Info: Parameter "lpm_type" = "LPM_BUSTRI"
+Warning: Using design file lpm_ram_dq0.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info: Found design unit 1: lpm_ram_dq0-SYN
+    Info: Found entity 1: lpm_ram_dq0
+Info: Elaborating entity "lpm_ram_dq0" for hierarchy "lpm_ram_dq0:inst9"
+Info: Elaborating entity "altsyncram" for hierarchy "lpm_ram_dq0:inst9|altsyncram:altsyncram_component"
+Info: Elaborated megafunction instantiation "lpm_ram_dq0:inst9|altsyncram:altsyncram_component"
+Info: Instantiated megafunction "lpm_ram_dq0:inst9|altsyncram:altsyncram_component" with the following parameter:
+    Info: Parameter "address_aclr_a" = "NONE"
+    Info: Parameter "indata_aclr_a" = "NONE"
+    Info: Parameter "init_file" = "ram_8.mif"
+    Info: Parameter "intended_device_family" = "Cyclone"
+    Info: Parameter "lpm_hint" = "ENABLE_RUNTIME_MOD=YES, INSTANCE_NAME=ram8"
+    Info: Parameter "lpm_type" = "altsyncram"
+    Info: Parameter "maximum_depth" = "256"
+    Info: Parameter "numwords_a" = "256"
+    Info: Parameter "operation_mode" = "SINGLE_PORT"
+    Info: Parameter "outdata_aclr_a" = "NONE"
+    Info: Parameter "outdata_reg_a" = "UNREGISTERED"
+    Info: Parameter "power_up_uninitialized" = "FALSE"
+    Info: Parameter "widthad_a" = "8"
+    Info: Parameter "width_a" = "8"
+    Info: Parameter "width_byteena_a" = "1"
+    Info: Parameter "wrcontrol_aclr_a" = "NONE"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_aog1.tdf
+    Info: Found entity 1: altsyncram_aog1
+Info: Elaborating entity "altsyncram_aog1" for hierarchy "lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_l4c2.tdf
+    Info: Found entity 1: altsyncram_l4c2
+Info: Elaborating entity "altsyncram_l4c2" for hierarchy "lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|altsyncram_l4c2:altsyncram1"
+Info: Elaborating entity "sld_mod_ram_rom" for hierarchy "lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2"
+Info: Elaborated megafunction instantiation "lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2"
+Info: Instantiated megafunction "lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2" with the following parameter:
+    Info: Parameter "CVALUE" = "00000000"
+    Info: Parameter "IS_DATA_IN_RAM" = "1"
+    Info: Parameter "IS_READABLE" = "1"
+    Info: Parameter "NODE_NAME" = "1918987576"
+    Info: Parameter "NUMWORDS" = "256"
+    Info: Parameter "SHIFT_COUNT_BITS" = "4"
+    Info: Parameter "WIDTH_WORD" = "8"
+    Info: Parameter "WIDTHAD" = "8"
+Info: Elaborating entity "sld_rom_sr" for hierarchy "lpm_ram_dq0:inst9|altsyncram:altsyncram_component|altsyncram_aog1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr"
+Warning: Using design file decoder_B.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: decoder_B
+Info: Elaborating entity "decoder_B" for hierarchy "decoder_B:inst5"
+Warning: Block or symbol "NOT" of instance "inst2" overlaps another block or symbol
+Warning: Using design file counter.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: counter
+Info: Elaborating entity "counter" for hierarchy "counter:inst2"
+Warning: Using design file lpm_counter1.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info: Found design unit 1: lpm_counter1-SYN
+    Info: Found entity 1: lpm_counter1
+Info: Elaborating entity "lpm_counter1" for hierarchy "counter:inst2|lpm_counter1:inst"
+Info: Elaborating entity "lpm_counter" for hierarchy "counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component"
+Info: Elaborated megafunction instantiation "counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component"
+Info: Instantiated megafunction "counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component" with the following parameter:
+    Info: Parameter "lpm_width" = "8"
+    Info: Parameter "lpm_type" = "LPM_COUNTER"
+    Info: Parameter "lpm_direction" = "UP"
+Info: Found 1 design units, including 1 entities, in source file db/cntr_k5j.tdf
+    Info: Found entity 1: cntr_k5j
+Info: Elaborating entity "cntr_k5j" for hierarchy "counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component|cntr_k5j:auto_generated"
+Warning: Using design file decoder_C.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: decoder_C
+Info: Elaborating entity "decoder_C" for hierarchy "decoder_C:inst6"
+Warning: Using design file LDR0_2.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: LDR0_2
+Info: Elaborating entity "LDR0_2" for hierarchy "LDR0_2:inst"
+Warning: Using design file REG0_2.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: REG0_2
+Info: Elaborating entity "REG0_2" for hierarchy "REG0_2:inst10"
+Warning: Using design file dsplay.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: dsplay
+Info: Elaborating entity "dsplay" for hierarchy "dsplay:inst3"
+Warning: Using design file dsp.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: dsp
+Info: Elaborating entity "dsp" for hierarchy "dsplay:inst3|dsp:48"
+Info: Elaborating entity "LPM_MUX" for hierarchy "dsplay:inst3|dsp:48|LPM_MUX:131"
+Info: Elaborated megafunction instantiation "dsplay:inst3|dsp:48|LPM_MUX:131"
+Info: Instantiated megafunction "dsplay:inst3|dsp:48|LPM_MUX:131" with the following parameter:
+    Info: Parameter "LPM_SIZE" = "8"
+    Info: Parameter "LPM_WIDTH" = "1"
+    Info: Parameter "LPM_WIDTHS" = "3"
+Info: Found 1 design units, including 1 entities, in source file db/mux_6qc.tdf
+    Info: Found entity 1: mux_6qc
+Info: Elaborating entity "mux_6qc" for hierarchy "dsplay:inst3|dsp:48|LPM_MUX:131|mux_6qc:auto_generated"
+Info: Elaborating entity "LPM_MUX" for hierarchy "dsplay:inst3|dsp:48|LPM_MUX:127"
+Info: Elaborated megafunction instantiation "dsplay:inst3|dsp:48|LPM_MUX:127"
+Info: Instantiated megafunction "dsplay:inst3|dsp:48|LPM_MUX:127" with the following parameter:
+    Info: Parameter "LPM_SIZE" = "17"
+    Info: Parameter "LPM_WIDTH" = "8"
+    Info: Parameter "LPM_WIDTHS" = "5"
+Info: Found 1 design units, including 1 entities, in source file db/mux_vrc.tdf
+    Info: Found entity 1: mux_vrc
+Info: Elaborating entity "mux_vrc" for hierarchy "dsplay:inst3|dsp:48|LPM_MUX:127|mux_vrc:auto_generated"
+Warning: Using design file cnt4.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: cnt4
+Info: Elaborating entity "cnt4" for hierarchy "dsplay:inst3|dsp:48|cnt4:212"
+Info: Elaborating entity "lpm_counter" for hierarchy "dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1"
+Info: Elaborated megafunction instantiation "dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1"
+Info: Instantiated megafunction "dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1" with the following parameter:
+    Info: Parameter "LPM_DIRECTION" = "UP"
+    Info: Parameter "LPM_WIDTH" = "5"
+Info: Found 1 design units, including 1 entities, in source file db/cntr_46i.tdf
+    Info: Found entity 1: cntr_46i
+Info: Elaborating entity "cntr_46i" for hierarchy "dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1|cntr_46i:auto_generated"
+Warning: Using design file cnt3.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: cnt3
+Info: Elaborating entity "cnt3" for hierarchy "dsplay:inst3|dsp:48|cnt3:216"
+Info: Elaborating entity "lpm_counter" for hierarchy "dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1"
+Info: Elaborated megafunction instantiation "dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1"
+Info: Instantiated megafunction "dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1" with the following parameter:
+    Info: Parameter "LPM_DIRECTION" = "UP"
+    Info: Parameter "LPM_WIDTH" = "3"
+Info: Found 1 design units, including 1 entities, in source file db/cntr_26i.tdf
+    Info: Found entity 1: cntr_26i
+Info: Elaborating entity "cntr_26i" for hierarchy "dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1|cntr_26i:auto_generated"
+Warning: Tri-state node(s) do not directly drive top-level pin(s)
+    Warning: Converted the fan-out from the tri-state buffer "lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component|dout[7]" to the node "lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[7]" into an OR gate
+    Warning: Converted the fan-out from the tri-state buffer "lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component|dout[6]" to the node "lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[6]" into an OR gate
+    Warning: Converted the fan-out from the tri-state buffer "lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component|dout[5]" to the node "lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[5]" into an OR gate
+    Warning: Converted the fan-out from the tri-state buffer "lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component|dout[4]" to the node "lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[4]" into an OR gate
+    Warning: Converted the fan-out from the tri-state buffer "lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component|dout[3]" to the node "lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[3]" into an OR gate
+    Warning: Converted the fan-out from the tri-state buffer "lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component|dout[2]" to the node "lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[2]" into an OR gate
+    Warning: Converted the fan-out from the tri-state buffer "lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component|dout[1]" to the node "lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[1]" into an OR gate
+    Warning: Converted the fan-out from the tri-state buffer "lpm_bustri0:inst27|lpm_bustri:lpm_bustri_component|dout[0]" to the node "lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[0]" into an OR gate
+Warning: Latch REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[6] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[6] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1|q_a[15]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[6] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[6] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[4] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[4] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1|q_a[15]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[4] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[4] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[3] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[3] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1|q_a[15]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[3] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[3] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[1] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[1] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1|q_a[15]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[1] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[1] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[2] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[2] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1|q_a[15]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[2] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[2] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[0] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[0] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1|q_a[15]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[0] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[0] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[7] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[7] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1|q_a[15]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[7] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[7] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst9|lpm_latch:lpm_latch_component|latches[5] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch lpm_latch0:inst20|lpm_latch:lpm_latch_component|latches[5] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_rom0:inst23|altsyncram:altsyncram_component|altsyncram_hu51:auto_generated|altsyncram_gc72:altsyncram1|q_a[15]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst10|lpm_latch:lpm_latch_component|latches[5] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Latch REG0_2:inst10|lpm_latch0:inst11|lpm_latch:lpm_latch_component|latches[5] has unsafe behavior
+    Warning: Ports D and ENA on the latch are fed by the same signal lpm_latch0:inst19|lpm_latch:lpm_latch_component|latches[1]
+Warning: Presettable and clearable registers converted to equivalent circuits with latches. Registers power-up to an undefined state, and DEVCLRn places the registers in an undefined state.
+    Warning (13310): Register "uA_reg:inst18|inst5" is converted into an equivalent circuit using register "uA_reg:inst18|inst5~_emulated" and latch "uA_reg:inst18|inst5~latch"
+    Warning (13310): Register "uA_reg:inst18|inst4" is converted into an equivalent circuit using register "uA_reg:inst18|inst4~_emulated" and latch "uA_reg:inst18|inst4~latch"
+    Warning (13310): Register "uA_reg:inst18|inst7" is converted into an equivalent circuit using register "uA_reg:inst18|inst7~_emulated" and latch "uA_reg:inst18|inst7~latch"
+    Warning (13310): Register "uA_reg:inst18|inst8" is converted into an equivalent circuit using register "uA_reg:inst18|inst8~_emulated" and latch "uA_reg:inst18|inst8~latch"
+    Warning (13310): Register "uA_reg:inst18|inst2" is converted into an equivalent circuit using register "uA_reg:inst18|inst2~_emulated" and latch "uA_reg:inst18|inst2~latch"
+Warning: Output pins are stuck at VCC or GND
+    Warning (13410): Pin "PA32" is stuck at VCC
+    Warning (13410): Pin "PA33" is stuck at GND
+    Warning (13410): Pin "PA34" is stuck at GND
+    Warning (13410): Pin "sE[6]" is stuck at VCC
+Info: Registers with preset signals will power-up high
+Info: DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
+Info: Implemented 1095 device resources after synthesis - the final resource count might be different
+    Info: Implemented 18 input pins
+    Info: Implemented 37 output pins
+    Info: Implemented 1007 logic cells
+    Info: Implemented 32 RAM segments
+Info: Quartus II Analysis & Synthesis was successful. 0 errors, 118 warnings
+    Info: Peak virtual memory: 243 megabytes
+    Info: Processing ended: Tue Jan 16 09:17:17 2018
+    Info: Elapsed time: 00:00:09
+    Info: Total CPU time (on all processors): 00:00:09
+
+

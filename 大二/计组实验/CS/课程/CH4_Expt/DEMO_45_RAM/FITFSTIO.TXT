@@ -1,0 +1,575 @@
+Debug for fit_fastio_pin_reassign program (iteration 2):
+
+I/O delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk 	N/A	19	N/A	44	N/A	N/A
+Clr 	N/A	10	N/A	35	N/A	N/A
+Pre 	N/A	13	N/A	38	N/A	N/A
+Ena 	N/A	N/A	8	N/A	N/A	N/A
+Ald 	N/A	13	N/A	38	N/A	N/A
+OE  	N/A	N/A	N/A	35	N/A	N/A
+Cin 	N/A	N/A	N/A	N/A	N/A	N/A
+Casc	N/A	N/A	N/A	N/A	N/A	N/A
+Pin 	5	N/A	33	N/A	N/A	N/A
+A   	N/A	N/A	8	35	N/A	N/A
+B   	N/A	N/A	N/A	N/A	N/A	N/A
+C   	N/A	N/A	N/A	N/A	N/A	N/A
+D   	N/A	N/A	N/A	N/A	N/A	N/A
+
+Global clock delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk :	N/A	14	18	N/A	18	N/A
+Clr :	N/A	16	N/A	N/A	20	N/A
+Pre :	N/A	16	N/A	N/A	20	N/A
+Ena :	N/A	N/A	N/A	N/A	N/A	N/A
+Ald :	N/A	16	N/A	N/A	20	N/A
+OE  :	N/A	N/A	N/A	N/A	N/A	N/A
+Cin :	9	N/A	1	N/A	1	11
+Casc:	4	N/A	N/A	N/A	N/A	6
+Pin :	N/A	N/A	N/A	N/A	N/A	N/A
+A   :	11	N/A	3	N/A	4	13
+B   :	10	N/A	2	N/A	4	12
+C   :	9	N/A	1	N/A	N/A	11
+D   :	8	N/A	0	N/A	N/A	10
+
+I/O delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk 	N/A	19	N/A	44	N/A	N/A
+Clr 	N/A	10	N/A	35	N/A	N/A
+Pre 	N/A	13	N/A	38	N/A	N/A
+Ena 	N/A	N/A	8	N/A	N/A	N/A
+Ald 	N/A	13	N/A	38	N/A	N/A
+OE  	N/A	N/A	N/A	35	N/A	N/A
+Cin 	N/A	N/A	N/A	N/A	N/A	N/A
+Casc	N/A	N/A	N/A	N/A	N/A	N/A
+Pin 	5	N/A	33	N/A	N/A	N/A
+A   	N/A	N/A	8	35	N/A	N/A
+B   	N/A	N/A	N/A	N/A	N/A	N/A
+C   	N/A	N/A	N/A	N/A	N/A	N/A
+D   	N/A	N/A	N/A	N/A	N/A	N/A
+
+Global clock delay matrix:-
+
+	Comb	Reg 	SU  	Pin 	Cout	Casc
+Clk :	N/A	14	18	N/A	18	N/A
+Clr :	N/A	16	N/A	N/A	20	N/A
+Pre :	N/A	16	N/A	N/A	20	N/A
+Ena :	N/A	N/A	N/A	N/A	N/A	N/A
+Ald :	N/A	16	N/A	N/A	20	N/A
+OE  :	N/A	N/A	N/A	N/A	N/A	N/A
+Cin :	9	N/A	1	N/A	1	11
+Casc:	4	N/A	N/A	N/A	N/A	6
+Pin :	N/A	N/A	N/A	N/A	N/A	N/A
+A   :	11	N/A	3	N/A	4	13
+B   :	10	N/A	2	N/A	4	12
+C   :	9	N/A	1	N/A	N/A	11
+D   :	8	N/A	0	N/A	N/A	10
+
+Threshold are: for Tsu - 6.700000ns and for Tco - 15.900000ns
+Global Tsu=-1(-1.000000), Tco=-1(-1.000000)
+
+
+Input/output cells:
+	a0 -> 17 : IN
+	a1 -> 18 : IN
+	a2 -> 24 : IN
+	a3 -> 25 : IN
+	a4 -> 26 : IN
+	a5 -> 27 : IN
+	a6 -> 28 : IN
+	a7 -> 29 : IN
+	CLK0 -> 143 : IN
+	d0 -> 7 : IN
+	d1 -> 8 : IN
+	d2 -> 9 : IN
+	d3 -> 11 : IN
+	d4 -> 12 : IN
+	d5 -> 13 : IN
+	d6 -> 14 : IN
+	d7 -> 15 : IN
+	q0 -> 44 : OUT
+	q1 -> 45 : OUT
+	q2 -> 113 : OUT
+	q3 -> 114 : OUT
+	q4 -> 115 : OUT
+	q5 -> 116 : OUT
+	q6 -> 119 : OUT
+	q7 -> 120 : OUT
+	r/w -> 144 : IN
+
+Set clique dont_touch:
+
+Cell: a0, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: a1, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: a2, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: a3, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: a4, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: a5, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: a6, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: a7, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: CLK0, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: d0, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: d1, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: d2, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: d3, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: d4, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: d5, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: d6, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: d7, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+Cell: q0~fit~in1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: q0, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: q1~fit~in1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: q1, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: q2~fit~in1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: q2, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: q3~fit~in1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: q3, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: q4~fit~in1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: q4, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: q5~fit~in1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: q5, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: q6~fit~in1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: q6, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: q7~fit~in1, rdfbits: 1050, fast_io bit: 0, periphery: 0,0
+Cell: q7, rdfbits: 3, fast_io bit: 0, periphery: 0,0
+Cell: |ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0, rdfbits: 8000, fast_io bit: 0, periphery: 0,0
+Cell: |ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1, rdfbits: 8000, fast_io bit: 0, periphery: 0,0
+Cell: |ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2, rdfbits: 8000, fast_io bit: 0, periphery: 0,0
+Cell: |ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3, rdfbits: 8000, fast_io bit: 0, periphery: 0,0
+Cell: |ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4, rdfbits: 8000, fast_io bit: 0, periphery: 0,0
+Cell: |ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5, rdfbits: 8000, fast_io bit: 0, periphery: 0,0
+Cell: |ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6, rdfbits: 8000, fast_io bit: 0, periphery: 0,0
+Cell: |ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7, rdfbits: 8000, fast_io bit: 0, periphery: 0,0
+Cell: r/w, rdfbits: 5, fast_io bit: 0, periphery: 0,0
+
+
+Virtual pin individual set-up and clock-to-output times:
+For pin a0 delays are: tsu=-1, tco=-1;
+For pin a1 delays are: tsu=-1, tco=-1;
+For pin a2 delays are: tsu=-1, tco=-1;
+For pin a3 delays are: tsu=-1, tco=-1;
+For pin a4 delays are: tsu=-1, tco=-1;
+For pin a5 delays are: tsu=-1, tco=-1;
+For pin a6 delays are: tsu=-1, tco=-1;
+For pin a7 delays are: tsu=-1, tco=-1;
+For pin CLK0 delays are: tsu=-1, tco=-1;
+For pin d0 delays are: tsu=-1, tco=-1;
+For pin d1 delays are: tsu=-1, tco=-1;
+For pin d2 delays are: tsu=-1, tco=-1;
+For pin d3 delays are: tsu=-1, tco=-1;
+For pin d4 delays are: tsu=-1, tco=-1;
+For pin d5 delays are: tsu=-1, tco=-1;
+For pin d6 delays are: tsu=-1, tco=-1;
+For pin d7 delays are: tsu=-1, tco=-1;
+For pin q0 delays are: tsu=-1, tco=-1;
+For pin q1 delays are: tsu=-1, tco=-1;
+For pin q2 delays are: tsu=-1, tco=-1;
+For pin q3 delays are: tsu=-1, tco=-1;
+For pin q4 delays are: tsu=-1, tco=-1;
+For pin q5 delays are: tsu=-1, tco=-1;
+For pin q6 delays are: tsu=-1, tco=-1;
+For pin q7 delays are: tsu=-1, tco=-1;
+For pin r/w delays are: tsu=-1, tco=-1;
+
+
+Cells driven by pins
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by a0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by a0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by a0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by a0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by a0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by a0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by a0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by a0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by a1
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by a1
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by a1
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by a1
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by a1
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by a1
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by a1
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by a1
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by a2
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by a2
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by a2
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by a2
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by a2
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by a2
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by a2
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by a2
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by a3
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by a3
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by a3
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by a3
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by a3
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by a3
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by a3
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by a3
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by a4
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by a4
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by a4
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by a4
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by a4
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by a4
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by a4
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by a4
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by a5
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by a5
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by a5
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by a5
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by a5
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by a5
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by a5
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by a5
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by a6
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by a6
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by a6
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by a6
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by a6
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by a6
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by a6
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by a6
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by a7
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by a7
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by a7
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by a7
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by a7
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by a7
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by a7
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by a7
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by CLK0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by CLK0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by CLK0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by CLK0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by CLK0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by CLK0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by CLK0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by CLK0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by d0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by d1
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by d2
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by d3
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by d4
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by d5
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by d6
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by d7
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0 is driven by r/w
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1 is driven by r/w
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2 is driven by r/w
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3 is driven by r/w
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4 is driven by r/w
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5 is driven by r/w
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6 is driven by r/w
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7 is driven by r/w
+
+
+Cells driving pins
+	q0~fit~in1 drives q0
+	q1~fit~in1 drives q1
+	q2~fit~in1 drives q2
+	q3~fit~in1 drives q3
+	q4~fit~in1 drives q4
+	q5~fit~in1 drives q5
+	q6~fit~in1 drives q6
+	q7~fit~in1 drives q7
+
+
+FAST I/O assignement after cleaning up:
+a0: fast_io=0
+a1: fast_io=0
+a2: fast_io=0
+a3: fast_io=0
+a4: fast_io=0
+a5: fast_io=0
+a6: fast_io=0
+a7: fast_io=0
+CLK0: fast_io=0
+d0: fast_io=0
+d1: fast_io=0
+d2: fast_io=0
+d3: fast_io=0
+d4: fast_io=0
+d5: fast_io=0
+d6: fast_io=0
+d7: fast_io=0
+q0: fast_io=0
+q1: fast_io=0
+q2: fast_io=0
+q3: fast_io=0
+q4: fast_io=0
+q5: fast_io=0
+q6: fast_io=0
+q7: fast_io=0
+r/w: fast_io=0
+
+
+Layer-by-layer logic: fast_io=0
+
+Layer 0
+	a0, RDF bits: 5, lab#=0
+	a1, RDF bits: 5, lab#=0
+	a2, RDF bits: 5, lab#=0
+	a3, RDF bits: 5, lab#=0
+	a4, RDF bits: 5, lab#=0
+	a5, RDF bits: 5, lab#=0
+	a6, RDF bits: 5, lab#=0
+	a7, RDF bits: 5, lab#=0
+	CLK0, RDF bits: 5, lab#=0
+	d0, RDF bits: 5, lab#=0
+	d1, RDF bits: 5, lab#=0
+	d2, RDF bits: 5, lab#=0
+	d3, RDF bits: 5, lab#=0
+	d4, RDF bits: 5, lab#=0
+	d5, RDF bits: 5, lab#=0
+	d6, RDF bits: 5, lab#=0
+	d7, RDF bits: 5, lab#=0
+	q0, RDF bits: 3, lab#=0
+	q1, RDF bits: 3, lab#=0
+	q2, RDF bits: 3, lab#=0
+	q3, RDF bits: 3, lab#=0
+	q4, RDF bits: 3, lab#=0
+	q5, RDF bits: 3, lab#=0
+	q6, RDF bits: 3, lab#=0
+	q7, RDF bits: 3, lab#=0
+	r/w, RDF bits: 5, lab#=0
+
+Layer 1
+	q0~fit~in1, RDF bits: 1050, lab#=0
+	q1~fit~in1, RDF bits: 1050, lab#=0
+	q2~fit~in1, RDF bits: 1050, lab#=0
+	q3~fit~in1, RDF bits: 1050, lab#=0
+	q4~fit~in1, RDF bits: 1050, lab#=0
+	q5~fit~in1, RDF bits: 1050, lab#=0
+	q6~fit~in1, RDF bits: 1050, lab#=0
+	q7~fit~in1, RDF bits: 1050, lab#=0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_0, RDF bits: 8000, lab#=0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_1, RDF bits: 8000, lab#=0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_2, RDF bits: 8000, lab#=0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_3, RDF bits: 8000, lab#=0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_4, RDF bits: 8000, lab#=0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_5, RDF bits: 8000, lab#=0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_6, RDF bits: 8000, lab#=0
+	|ram_dp:19|LPM_RAM_DP:1|altdpram:sram|segment0_7, RDF bits: 8000, lab#=0
+
+
+Physical pins available:
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: -1, col: 0 RDF: 800003c7
+row: -1, col: 1 RDF: 800003c7
+row: -1, col: 2 RDF: 800003c7
+row: -1, col: 3 RDF: 800003c7
+row: -1, col: 4 RDF: 800003c7
+row: -1, col: 5 RDF: 800003c7
+row: -1, col: 6 RDF: 800003c7
+row: -1, col: 7 RDF: 800003c7
+row: -1, col: 8 RDF: 800003c7
+row: -1, col: 12 RDF: 800003c7
+row: -1, col: 13 RDF: 800003c7
+row: -1, col: 14 RDF: 800003c7
+row: -1, col: 15 RDF: 800003c7
+row: -1, col: 17 RDF: 800003c7
+row: -1, col: 18 RDF: 800003c7
+row: -1, col: 20 RDF: 800003c7
+row: -1, col: 22 RDF: 800003c7
+row: -1, col: 23 RDF: 800003c7
+row: -1, col: 24 RDF: 800003c7
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: -1 RDF: 4000d
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: 26 RDF: 800003c7
+row: -1, col: 27 RDF: 800003c7
+row: -1, col: 28 RDF: 800003c7
+row: -1, col: 29 RDF: 800003c7
+row: -1, col: 30 RDF: 800003c7
+row: -1, col: 31 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 33 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+94.	62 (LOCK)	row: -1, col: 35 RDF: 800003c7
+row: -1, col: 39 RDF: 800003c7
+row: -1, col: 39 RDF: 800003c7
+row: -1, col: 41 RDF: 800003c7
+row: -1, col: 42 RDF: 800003c7
+row: -1, col: 44 RDF: 800003c7
+row: -1, col: 47 RDF: 800003c7
+row: -1, col: 50 RDF: 800003c7
+row: -1, col: 51 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 11, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 10, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 9, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 8, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 7, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 6, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 5, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+row: 4, col: -1 RDF: 800003c7
+137.	19 (INIT_DONE)	row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+row: 3, col: -1 RDF: 800003c7
+140.	16 (RDYnBUSY)	row: 3, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 2, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+row: 1, col: -1 RDF: 800003c7
+146.	10 (CLKUSR)	row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+row: 0, col: -1 RDF: 800003c7
+156.	208 (nCS)	row: -1, col: 51 RDF: 800003c7
+157.	207 (CS)	row: -1, col: 50 RDF: 800003c7
+158.	206 (nWS)	row: -1, col: 49 RDF: 800003c7
+row: -1, col: 49 RDF: 800003c7
+160.	204 (nRS)	row: -1, col: 48 RDF: 800003c7
+row: -1, col: 47 RDF: 800003c7
+row: -1, col: 46 RDF: 800003c7
+row: -1, col: 45 RDF: 800003c7
+row: -1, col: 44 RDF: 800003c7
+row: -1, col: 43 RDF: 800003c7
+row: -1, col: 42 RDF: 800003c7
+row: -1, col: 40 RDF: 800003c7
+row: -1, col: 38 RDF: 800003c7
+row: -1, col: 37 RDF: 800003c7
+row: -1, col: 36 RDF: 800003c7
+row: -1, col: 34 RDF: 800003c7
+row: -1, col: 32 RDF: 800003c7
+row: -1, col: 29 RDF: 800003c7
+row: -1, col: 27 RDF: 800003c7
+178.	186 (DEV_OE)	row: -1, col: 26 RDF: 800003c7
+row: -1, col: -1 RDF: 4601080d
+row: -1, col: -1 RDF: d
+row: -1, col: -1 RDF: 4601080d
+184.	180 (DEV_CLRn)	row: -1, col: 25 RDF: 800003c7
+row: -1, col: 24 RDF: 800003c7
+row: -1, col: 23 RDF: 800003c7
+row: -1, col: 22 RDF: 800003c7
+row: -1, col: 21 RDF: 800003c7
+row: -1, col: 21 RDF: 800003c7
+row: -1, col: 20 RDF: 800003c7
+row: -1, col: 19 RDF: 800003c7
+row: -1, col: 18 RDF: 800003c7
+row: -1, col: 17 RDF: 800003c7
+row: -1, col: 16 RDF: 800003c7
+row: -1, col: 15 RDF: 800003c7
+198.	166 (DATA7)	row: -1, col: 14 RDF: 800003c7
+200.	164 (DATA6)	row: -1, col: 13 RDF: 800003c7
+row: -1, col: 13 RDF: 800003c7
+202.	162 (DATA5)	row: -1, col: 12 RDF: 800003c7
+203.	161 (DATA4)	row: -1, col: 11 RDF: 800003c7
+row: -1, col: 11 RDF: 800003c7
+205.	159 (DATA3)	row: -1, col: 10 RDF: 800003c7
+206.	158 (DATA2)	row: -1, col: 9 RDF: 800003c7
+207.	157 (DATA1)	row: -1, col: 8 RDF: 800003c7
+
+Sorted pins:
+
+Pin a0: Link strength=1344, fast_io=0, group No.=0
+Pin a1: Link strength=1344, fast_io=0, group No.=0
+Pin a2: Link strength=1344, fast_io=0, group No.=0
+Pin a3: Link strength=1344, fast_io=0, group No.=0
+Pin a4: Link strength=1344, fast_io=0, group No.=0
+Pin a5: Link strength=1344, fast_io=0, group No.=0
+Pin a6: Link strength=1344, fast_io=0, group No.=0
+Pin a7: Link strength=1344, fast_io=0, group No.=0
+Pin CLK0: Link strength=1344, fast_io=0, group No.=0
+Pin r/w: Link strength=1344, fast_io=0, group No.=0
+Pin d0: Link strength=840, fast_io=0, group No.=0
+Pin d1: Link strength=840, fast_io=0, group No.=0
+Pin d2: Link strength=840, fast_io=0, group No.=0
+Pin d3: Link strength=840, fast_io=0, group No.=0
+Pin d4: Link strength=840, fast_io=0, group No.=0
+Pin d5: Link strength=840, fast_io=0, group No.=0
+Pin d6: Link strength=840, fast_io=0, group No.=0
+Pin d7: Link strength=840, fast_io=0, group No.=0
+Pin q0: Link strength=436, fast_io=0, group No.=0
+Pin q1: Link strength=436, fast_io=0, group No.=0
+Pin q2: Link strength=436, fast_io=0, group No.=0
+Pin q3: Link strength=436, fast_io=0, group No.=0
+Pin q4: Link strength=436, fast_io=0, group No.=0
+Pin q5: Link strength=436, fast_io=0, group No.=0
+Pin q6: Link strength=436, fast_io=0, group No.=0
+Pin q7: Link strength=436, fast_io=0, group No.=0
+
+Output pin initial assignments:
+
+
+All the rest pin assignments:
+
+
+
+Layer-by-layer logic: fast_io=1
+
+Layer 0
+	a0, RDF bits: 5, lab#=0
+	a1, RDF bits: 5, lab#=0
+	a2, RDF bits: 5, lab#=0
+	a3, RDF bits: 5, lab#=0
+	a4, RDF bits: 5, lab#=0
+	a5, RDF bits: 5, lab#=0
+	a6, RDF bits: 5, lab#=0
+	a7, RDF bits: 5, lab#=0
+	CLK0, RDF bits: 5, lab#=0
+	d0, RDF bits: 5, lab#=0
+	d1, RDF bits: 5, lab#=0
+	d2, RDF bits: 5, lab#=0
+	d3, RDF bits: 5, lab#=0
+	d4, RDF bits: 5, lab#=0
+	d5, RDF bits: 5, lab#=0
+	d6, RDF bits: 5, lab#=0
+	d7, RDF bits: 5, lab#=0
+	q0, RDF bits: 3, lab#=0
+	q1, RDF bits: 3, lab#=0
+	q2, RDF bits: 3, lab#=0
+	q3, RDF bits: 3, lab#=0
+	q4, RDF bits: 3, lab#=0
+	q5, RDF bits: 3, lab#=0
+	q6, RDF bits: 3, lab#=0
+	q7, RDF bits: 3, lab#=0
+	r/w, RDF bits: 5, lab#=0
+
+Layer 1
+
+Logic level 1 allocation.

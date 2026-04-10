@@ -1,0 +1,1062 @@
+TimeQuest Timing Analyzer report for MCU8951
+Mon Nov 20 09:59:29 2017
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow 1200mV 85C Model Fmax Summary
+  6. Slow 1200mV 85C Model Setup Summary
+  7. Slow 1200mV 85C Model Hold Summary
+  8. Slow 1200mV 85C Model Recovery Summary
+  9. Slow 1200mV 85C Model Removal Summary
+ 10. Slow 1200mV 85C Model Minimum Pulse Width
+ 11. Setup Times
+ 12. Hold Times
+ 13. Clock to Output Times
+ 14. Minimum Clock to Output Times
+ 15. Slow 1200mV 0C Model Fmax Summary
+ 16. Slow 1200mV 0C Model Setup Summary
+ 17. Slow 1200mV 0C Model Hold Summary
+ 18. Slow 1200mV 0C Model Recovery Summary
+ 19. Slow 1200mV 0C Model Removal Summary
+ 20. Slow 1200mV 0C Model Minimum Pulse Width
+ 21. Setup Times
+ 22. Hold Times
+ 23. Clock to Output Times
+ 24. Minimum Clock to Output Times
+ 25. Fast 1200mV 0C Model Setup Summary
+ 26. Fast 1200mV 0C Model Hold Summary
+ 27. Fast 1200mV 0C Model Recovery Summary
+ 28. Fast 1200mV 0C Model Removal Summary
+ 29. Fast 1200mV 0C Model Minimum Pulse Width
+ 30. Setup Times
+ 31. Hold Times
+ 32. Clock to Output Times
+ 33. Minimum Clock to Output Times
+ 34. Multicorner Timing Analysis Summary
+ 35. Setup Times
+ 36. Hold Times
+ 37. Clock to Output Times
+ 38. Minimum Clock to Output Times
+ 39. Board Trace Model Assignments
+ 40. Input Transition Times
+ 41. Slow Corner Signal Integrity Metrics
+ 42. Fast Corner Signal Integrity Metrics
+ 43. Setup Transfers
+ 44. Hold Transfers
+ 45. Recovery Transfers
+ 46. Removal Transfers
+ 47. Report TCCS
+ 48. Report RSKM
+ 49. Unconstrained Paths
+ 50. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-----------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                     ;
++--------------------+--------------------------------------------------+
+; Quartus II Version ; Version 9.0 Build 132 02/25/2009 SJ Full Version ;
+; Revision Name      ; MCU8951                                          ;
+; Device Family      ; Cyclone III                                      ;
+; Device Name        ; EP3C40Q240C8                                     ;
+; Timing Models      ; Final                                            ;
+; Delay Model        ; Combined                                         ;
+; Rise/Fall Delays   ; Enabled                                          ;
++--------------------+--------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 2      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                                                    ;
++---------------------+------+---------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-------------------------+
+; Clock Name          ; Type ; Period  ; Frequency ; Rise  ; Fall   ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets                 ;
++---------------------+------+---------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-------------------------+
+; altera_reserved_tck ; Base ; 100.000 ; 10.0 MHz  ; 0.000 ; 50.000 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { altera_reserved_tck } ;
++---------------------+------+---------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-------------------------+
+
+
++-----------------------------------------------------------+
+; Slow 1200mV 85C Model Fmax Summary                        ;
++------------+-----------------+---------------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name          ; Note ;
++------------+-----------------+---------------------+------+
+; 149.52 MHz ; 149.52 MHz      ; altera_reserved_tck ;      ;
++------------+-----------------+---------------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++----------------------------------------------+
+; Slow 1200mV 85C Model Setup Summary          ;
++---------------------+--------+---------------+
+; Clock               ; Slack  ; End Point TNS ;
++---------------------+--------+---------------+
+; altera_reserved_tck ; 46.656 ; 0.000         ;
++---------------------+--------+---------------+
+
+
++---------------------------------------------+
+; Slow 1200mV 85C Model Hold Summary          ;
++---------------------+-------+---------------+
+; Clock               ; Slack ; End Point TNS ;
++---------------------+-------+---------------+
+; altera_reserved_tck ; 0.432 ; 0.000         ;
++---------------------+-------+---------------+
+
+
++----------------------------------------------+
+; Slow 1200mV 85C Model Recovery Summary       ;
++---------------------+--------+---------------+
+; Clock               ; Slack  ; End Point TNS ;
++---------------------+--------+---------------+
+; altera_reserved_tck ; 48.037 ; 0.000         ;
++---------------------+--------+---------------+
+
+
++---------------------------------------------+
+; Slow 1200mV 85C Model Removal Summary       ;
++---------------------+-------+---------------+
+; Clock               ; Slack ; End Point TNS ;
++---------------------+-------+---------------+
+; altera_reserved_tck ; 0.947 ; 0.000         ;
++---------------------+-------+---------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Minimum Pulse Width                                                                                                                                                                                                                                       ;
++--------+--------------+----------------+-------+------------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slack  ; Actual Width ; Required Width ; CCPP  ; Type             ; Clock               ; Clock Edge ; Target                                                                                                                                                                   ;
++--------+--------------+----------------+-------+------------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; 49.485 ; 49.555       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a1~portb_address_reg0                                    ;
+; 49.485 ; 49.555       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a1~portb_we_reg                                          ;
+; 49.485 ; 49.555       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a6~portb_address_reg0                                    ;
+; 49.485 ; 49.555       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a6~portb_we_reg                                          ;
+; 49.488 ; 49.558       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a1~portb_datain_reg0                                     ;
+; 49.488 ; 49.558       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a6~portb_datain_reg0                                     ;
+; 49.490 ; 49.560       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a0~portb_address_reg0                                    ;
+; 49.490 ; 49.560       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a0~portb_we_reg                                          ;
+; 49.491 ; 49.561       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|altsyncram_kk82:altsyncram1|ram_block3a0~portb_address_reg0                                  ;
+; 49.491 ; 49.561       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|altsyncram_kk82:altsyncram1|ram_block3a0~portb_we_reg                                        ;
+; 49.492 ; 49.563       ; 0.235          ; 0.164 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a3~portb_address_reg0                                    ;
+; 49.492 ; 49.563       ; 0.235          ; 0.164 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a3~portb_we_reg                                          ;
+; 49.493 ; 49.563       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a0~portb_datain_reg0                                     ;
+; 49.494 ; 49.564       ; 0.235          ; 0.165 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|altsyncram_kk82:altsyncram1|ram_block3a0~portb_datain_reg0                                   ;
+; 49.495 ; 49.566       ; 0.235          ; 0.164 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a3~portb_datain_reg0                                     ;
+; 49.551 ; 49.601       ; 0.220          ; 0.170 ; High Pulse Width ; altera_reserved_tck ; Fall       ; sld_hub:sld_hub_inst|tdo                                                                                                                                                 ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|bypass_reg_out                                                       ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[0]                                             ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[1]                                             ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[2]                                             ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[3]                                             ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|is_in_use_reg                                                        ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[6]                                                  ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[7]                                                  ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|bypass_reg_out                                                     ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[0]                                           ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[1]                                           ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[2]                                           ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[3]                                           ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[0]                                                ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[1]                                                ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[2]                                                ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[3]                                                ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[4]                                                ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[5]                                                ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[6]                                                ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[7]                                                ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[0] ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[1] ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[2] ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[3] ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[4] ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[0]                                                                                                                                      ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[1]                                                                                                                                      ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[2]                                                                                                                                      ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[3]                                                                                                                                      ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[4]                                                                                                                                      ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[5]                                                                                                                                      ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[6]                                                                                                                                      ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[7]                                                                                                                                      ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[8]                                                                                                                                      ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[9]                                                                                                                                      ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[11]                                                                                                                 ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[12]                                                                                                                 ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[13]                                                                                                                 ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[14]                                                                                                                 ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|tms_cnt[0]                                                                                                                ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|tms_cnt[1]                                                                                                                ;
+; 49.609 ; 49.627       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|tms_cnt[2]                                                                                                                ;
+; 49.609 ; 49.628       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|tdo_bypass_reg                                                                                                                                      ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[0]                                       ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[1]                                       ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[2]                                       ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[3]                                       ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|clr_reg                                                                                                                                             ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|hub_mode_reg[1]                                                                                                                                     ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][0]                                                                                                                                ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][1]                                                                                                                                ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][2]                                                                                                                                ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][3]                                                                                                                                ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][4]                                                                                                                                ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[0]                                                                                                                  ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[10]                                                                                                                 ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[15]                                                                                                                 ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[1]                                                                                                                  ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[2]                                                                                                                  ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[3]                                                                                                                  ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[4]                                                                                                                  ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[5]                                                                                                                  ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[6]                                                                                                                  ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[7]                                                                                                                  ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[8]                                                                                                                  ;
+; 49.610 ; 49.629       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[9]                                                                                                                  ;
+; 49.611 ; 49.630       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|is_in_use_reg                                                      ;
+; 49.611 ; 49.630       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|hub_mode_reg[0]                                                                                                                                     ;
+; 49.611 ; 49.629       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][0]                                                                                                                                       ;
+; 49.611 ; 49.629       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][1]                                                                                                                                       ;
+; 49.611 ; 49.629       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][2]                                                                                                                                       ;
+; 49.611 ; 49.629       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][4]                                                                                                                                       ;
+; 49.611 ; 49.630       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[0]                                                                                                                                         ;
+; 49.611 ; 49.630       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[1]                                                                                                                                         ;
+; 49.611 ; 49.630       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[2]                                                                                                                                         ;
+; 49.611 ; 49.630       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[3]                                                                                                                                         ;
+; 49.611 ; 49.630       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[4]                                                                                                                                         ;
+; 49.611 ; 49.630       ; 0.188          ; 0.169 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[5]                                                                                                                                         ;
+; 49.611 ; 49.629       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg|WORD_SR[0]                                                                                                                  ;
+; 49.611 ; 49.629       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg|WORD_SR[1]                                                                                                                  ;
+; 49.611 ; 49.629       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg|WORD_SR[2]                                                                                                                  ;
+; 49.611 ; 49.629       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg|WORD_SR[3]                                                                                                                  ;
+; 49.611 ; 49.629       ; 0.188          ; 0.170 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|virtual_dr_scan_reg                                                                                                                                 ;
++--------+--------------+----------------+-------+------------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Setup Times                                                                                  ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise  ; Fall  ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; altera_reserved_tdi ; altera_reserved_tck ; 2.335 ; 2.826 ; Rise       ; altera_reserved_tck ;
+; altera_reserved_tms ; altera_reserved_tck ; 7.634 ; 7.619 ; Rise       ; altera_reserved_tck ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------+
+; Hold Times                                                                                     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise   ; Fall   ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; altera_reserved_tdi ; altera_reserved_tck ; 1.263  ; 1.051  ; Rise       ; altera_reserved_tck ;
+; altera_reserved_tms ; altera_reserved_tck ; -0.845 ; -1.041 ; Rise       ; altera_reserved_tck ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------+
+; Clock to Output Times                                                                          ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise   ; Fall   ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; altera_reserved_tdo ; altera_reserved_tck ; 12.862 ; 14.356 ; Fall       ; altera_reserved_tck ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                                                  ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise   ; Fall   ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; altera_reserved_tdo ; altera_reserved_tck ; 10.620 ; 12.109 ; Fall       ; altera_reserved_tck ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+
+
++-----------------------------------------------------------+
+; Slow 1200mV 0C Model Fmax Summary                         ;
++------------+-----------------+---------------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name          ; Note ;
++------------+-----------------+---------------------+------+
+; 168.58 MHz ; 168.58 MHz      ; altera_reserved_tck ;      ;
++------------+-----------------+---------------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++----------------------------------------------+
+; Slow 1200mV 0C Model Setup Summary           ;
++---------------------+--------+---------------+
+; Clock               ; Slack  ; End Point TNS ;
++---------------------+--------+---------------+
+; altera_reserved_tck ; 47.034 ; 0.000         ;
++---------------------+--------+---------------+
+
+
++---------------------------------------------+
+; Slow 1200mV 0C Model Hold Summary           ;
++---------------------+-------+---------------+
+; Clock               ; Slack ; End Point TNS ;
++---------------------+-------+---------------+
+; altera_reserved_tck ; 0.382 ; 0.000         ;
++---------------------+-------+---------------+
+
+
++----------------------------------------------+
+; Slow 1200mV 0C Model Recovery Summary        ;
++---------------------+--------+---------------+
+; Clock               ; Slack  ; End Point TNS ;
++---------------------+--------+---------------+
+; altera_reserved_tck ; 48.324 ; 0.000         ;
++---------------------+--------+---------------+
+
+
++---------------------------------------------+
+; Slow 1200mV 0C Model Removal Summary        ;
++---------------------+-------+---------------+
+; Clock               ; Slack ; End Point TNS ;
++---------------------+-------+---------------+
+; altera_reserved_tck ; 0.833 ; 0.000         ;
++---------------------+-------+---------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Minimum Pulse Width                                                                                                                                                                                                                                        ;
++--------+--------------+----------------+-------+------------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slack  ; Actual Width ; Required Width ; CCPP  ; Type             ; Clock               ; Clock Edge ; Target                                                                                                                                                                   ;
++--------+--------------+----------------+-------+------------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; 49.336 ; 49.424       ; 0.230          ; 0.142 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a1~portb_address_reg0                                    ;
+; 49.336 ; 49.424       ; 0.230          ; 0.142 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a1~portb_we_reg                                          ;
+; 49.336 ; 49.423       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a6~portb_address_reg0                                    ;
+; 49.336 ; 49.423       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a6~portb_we_reg                                          ;
+; 49.339 ; 49.427       ; 0.230          ; 0.142 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a1~portb_datain_reg0                                     ;
+; 49.339 ; 49.426       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a6~portb_datain_reg0                                     ;
+; 49.342 ; 49.429       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a0~portb_address_reg0                                    ;
+; 49.342 ; 49.429       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a0~portb_we_reg                                          ;
+; 49.342 ; 49.429       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a3~portb_address_reg0                                    ;
+; 49.342 ; 49.429       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a3~portb_we_reg                                          ;
+; 49.343 ; 49.430       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|altsyncram_kk82:altsyncram1|ram_block3a0~portb_address_reg0                                  ;
+; 49.343 ; 49.430       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|altsyncram_kk82:altsyncram1|ram_block3a0~portb_we_reg                                        ;
+; 49.345 ; 49.432       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a0~portb_datain_reg0                                     ;
+; 49.345 ; 49.432       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a3~portb_datain_reg0                                     ;
+; 49.346 ; 49.433       ; 0.230          ; 0.143 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|altsyncram_kk82:altsyncram1|ram_block3a0~portb_datain_reg0                                   ;
+; 49.427 ; 49.491       ; 0.216          ; 0.152 ; High Pulse Width ; altera_reserved_tck ; Fall       ; sld_hub:sld_hub_inst|tdo                                                                                                                                                 ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[0]                                             ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[1]                                             ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[2]                                             ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[3]                                             ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[0]                                       ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[1]                                       ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[2]                                       ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[3]                                       ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[0]                                           ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[1]                                           ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[2]                                           ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[3]                                           ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|is_in_use_reg                                                      ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[0] ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[1] ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[2] ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[3] ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[4] ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|clr_reg                                                                                                                                             ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|hub_mode_reg[0]                                                                                                                                     ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|hub_mode_reg[1]                                                                                                                                     ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][0]                                                                                                                                       ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][1]                                                                                                                                       ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][2]                                                                                                                                       ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][4]                                                                                                                                       ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[0]                                                                                                                                         ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[1]                                                                                                                                         ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[2]                                                                                                                                         ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[3]                                                                                                                                         ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[4]                                                                                                                                         ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[5]                                                                                                                                         ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][0]                                                                                                                                ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][1]                                                                                                                                ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][2]                                                                                                                                ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][3]                                                                                                                                ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][4]                                                                                                                                ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg|WORD_SR[0]                                                                                                                  ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg|WORD_SR[1]                                                                                                                  ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg|WORD_SR[2]                                                                                                                  ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_rom_sr:hub_info_reg|WORD_SR[3]                                                                                                                  ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[0]                                                                                                                  ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[10]                                                                                                                 ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[15]                                                                                                                 ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[1]                                                                                                                  ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[2]                                                                                                                  ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[3]                                                                                                                  ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[4]                                                                                                                  ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[5]                                                                                                                  ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[6]                                                                                                                  ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[7]                                                                                                                  ;
+; 49.473 ; 49.507       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[8]                                                                                                                  ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[9]                                                                                                                  ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|virtual_dr_scan_reg                                                                                                                                 ;
+; 49.473 ; 49.506       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|virtual_ir_scan_reg                                                                                                                                 ;
+; 49.474 ; 49.507       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|bypass_reg_out                                                       ;
+; 49.474 ; 49.507       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|is_in_use_reg                                                        ;
+; 49.474 ; 49.507       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[6]                                                  ;
+; 49.474 ; 49.507       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[7]                                                  ;
+; 49.474 ; 49.507       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|bypass_reg_out                                                     ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[0]                                                ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[1]                                                ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[2]                                                ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[3]                                                ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[4]                                                ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[5]                                                ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[6]                                                ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[7]                                                ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[0]                                                                                                                                      ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[1]                                                                                                                                      ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[2]                                                                                                                                      ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[3]                                                                                                                                      ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[4]                                                                                                                                      ;
+; 49.474 ; 49.508       ; 0.184          ; 0.150 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[5]                                                                                                                                      ;
+; 49.474 ; 49.507       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|tms_cnt[0]                                                                                                                ;
+; 49.474 ; 49.507       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|tms_cnt[1]                                                                                                                ;
+; 49.474 ; 49.507       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|tms_cnt[2]                                                                                                                ;
+; 49.474 ; 49.507       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|tdo_bypass_reg                                                                                                                                      ;
+; 49.475 ; 49.508       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[6]                                                                                                                                      ;
+; 49.475 ; 49.508       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[7]                                                                                                                                      ;
+; 49.475 ; 49.508       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[8]                                                                                                                                      ;
+; 49.475 ; 49.508       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[9]                                                                                                                                      ;
+; 49.475 ; 49.508       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[11]                                                                                                                 ;
+; 49.475 ; 49.508       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[12]                                                                                                                 ;
+; 49.475 ; 49.508       ; 0.184          ; 0.151 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[13]                                                                                                                 ;
++--------+--------------+----------------+-------+------------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Setup Times                                                                                  ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise  ; Fall  ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; altera_reserved_tdi ; altera_reserved_tck ; 2.269 ; 3.030 ; Rise       ; altera_reserved_tck ;
+; altera_reserved_tms ; altera_reserved_tck ; 7.550 ; 7.489 ; Rise       ; altera_reserved_tck ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------+
+; Hold Times                                                                                     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise   ; Fall   ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; altera_reserved_tdi ; altera_reserved_tck ; 1.055  ; 0.710  ; Rise       ; altera_reserved_tck ;
+; altera_reserved_tms ; altera_reserved_tck ; -1.021 ; -1.326 ; Rise       ; altera_reserved_tck ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------+
+; Clock to Output Times                                                                          ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise   ; Fall   ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; altera_reserved_tdo ; altera_reserved_tck ; 12.359 ; 13.976 ; Fall       ; altera_reserved_tck ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                                                  ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise   ; Fall   ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; altera_reserved_tdo ; altera_reserved_tck ; 10.176 ; 11.784 ; Fall       ; altera_reserved_tck ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+
+
++----------------------------------------------+
+; Fast 1200mV 0C Model Setup Summary           ;
++---------------------+--------+---------------+
+; Clock               ; Slack  ; End Point TNS ;
++---------------------+--------+---------------+
+; altera_reserved_tck ; 48.773 ; 0.000         ;
++---------------------+--------+---------------+
+
+
++---------------------------------------------+
+; Fast 1200mV 0C Model Hold Summary           ;
++---------------------+-------+---------------+
+; Clock               ; Slack ; End Point TNS ;
++---------------------+-------+---------------+
+; altera_reserved_tck ; 0.169 ; 0.000         ;
++---------------------+-------+---------------+
+
+
++----------------------------------------------+
+; Fast 1200mV 0C Model Recovery Summary        ;
++---------------------+--------+---------------+
+; Clock               ; Slack  ; End Point TNS ;
++---------------------+--------+---------------+
+; altera_reserved_tck ; 49.304 ; 0.000         ;
++---------------------+--------+---------------+
+
+
++---------------------------------------------+
+; Fast 1200mV 0C Model Removal Summary        ;
++---------------------+-------+---------------+
+; Clock               ; Slack ; End Point TNS ;
++---------------------+-------+---------------+
+; altera_reserved_tck ; 0.395 ; 0.000         ;
++---------------------+-------+---------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Minimum Pulse Width                                                                                                                                                                                                                                        ;
++--------+--------------+----------------+-------+------------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slack  ; Actual Width ; Required Width ; CCPP  ; Type             ; Clock               ; Clock Edge ; Target                                                                                                                                                                   ;
++--------+--------------+----------------+-------+------------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; 49.459 ; 49.609       ; 0.230          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a1~portb_address_reg0                                    ;
+; 49.459 ; 49.609       ; 0.230          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a1~portb_we_reg                                          ;
+; 49.459 ; 49.609       ; 0.230          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a6~portb_address_reg0                                    ;
+; 49.459 ; 49.609       ; 0.230          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a6~portb_we_reg                                          ;
+; 49.461 ; 49.611       ; 0.230          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a1~portb_datain_reg0                                     ;
+; 49.461 ; 49.611       ; 0.230          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a6~portb_datain_reg0                                     ;
+; 49.462 ; 49.611       ; 0.230          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a0~portb_address_reg0                                    ;
+; 49.462 ; 49.611       ; 0.230          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a0~portb_we_reg                                          ;
+; 49.462 ; 49.612       ; 0.230          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a3~portb_address_reg0                                    ;
+; 49.462 ; 49.612       ; 0.230          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a3~portb_we_reg                                          ;
+; 49.463 ; 49.612       ; 0.230          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|altsyncram_kk82:altsyncram1|ram_block3a0~portb_address_reg0                                  ;
+; 49.463 ; 49.612       ; 0.230          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|altsyncram_kk82:altsyncram1|ram_block3a0~portb_we_reg                                        ;
+; 49.464 ; 49.613       ; 0.230          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a0~portb_datain_reg0                                     ;
+; 49.464 ; 49.614       ; 0.230          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|altsyncram_3682:altsyncram1|ram_block3a3~portb_datain_reg0                                     ;
+; 49.465 ; 49.614       ; 0.230          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|altsyncram_kk82:altsyncram1|ram_block3a0~portb_datain_reg0                                   ;
+; 49.476 ; 49.611       ; 0.216          ; 0.081 ; High Pulse Width ; altera_reserved_tck ; Fall       ; sld_hub:sld_hub_inst|tdo                                                                                                                                                 ;
+; 49.492 ; 49.586       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[1]                                                  ;
+; 49.492 ; 49.586       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[2]                                                  ;
+; 49.492 ; 49.587       ; 0.184          ; 0.089 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|hub_mode_reg[2]                                                                                                                                     ;
+; 49.492 ; 49.587       ; 0.184          ; 0.089 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|reset_ena_reg                                                                                                                                       ;
+; 49.495 ; 49.591       ; 0.184          ; 0.088 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[3]                                                  ;
+; 49.495 ; 49.591       ; 0.184          ; 0.088 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[5]                                                  ;
+; 49.500 ; 49.594       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[0]      ;
+; 49.500 ; 49.594       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[1]      ;
+; 49.500 ; 49.594       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[2]      ;
+; 49.500 ; 49.594       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|WORD_SR[3]      ;
+; 49.501 ; 49.595       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[1]                                                ;
+; 49.501 ; 49.595       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[2]                                                ;
+; 49.501 ; 49.595       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[3]                                                ;
+; 49.501 ; 49.595       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[4]                                                ;
+; 49.501 ; 49.595       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[5]                                                ;
+; 49.501 ; 49.595       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[6]                                                ;
+; 49.501 ; 49.595       ; 0.184          ; 0.090 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[7]                                                ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|bypass_reg_out                                                       ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[0]                                             ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[1]                                             ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[2]                                             ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[3]                                             ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|is_in_use_reg                                                        ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[6]                                                  ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_reg[7]                                                  ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|bypass_reg_out                                                     ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[0]                                           ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[1]                                           ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[2]                                           ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ir_loaded_address_reg[3]                                           ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[0] ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[1] ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[2] ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[3] ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|sld_rom_sr:\ram_rom_logic_gen:name_gen:info_rom_sr|word_counter[4] ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[0]                                                                                                                                      ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[1]                                                                                                                                      ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[2]                                                                                                                                      ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[3]                                                                                                                                      ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[4]                                                                                                                                      ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[5]                                                                                                                                      ;
+; 49.519 ; 49.623       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[6]                                                                                                                                      ;
+; 49.519 ; 49.623       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[7]                                                                                                                                      ;
+; 49.519 ; 49.623       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[8]                                                                                                                                      ;
+; 49.519 ; 49.623       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|jtag_ir_reg[9]                                                                                                                                      ;
+; 49.519 ; 49.623       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[11]                                                                                                                 ;
+; 49.519 ; 49.623       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[12]                                                                                                                 ;
+; 49.519 ; 49.623       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[13]                                                                                                                 ;
+; 49.519 ; 49.623       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|state[14]                                                                                                                 ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|tms_cnt[0]                                                                                                                ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|tms_cnt[1]                                                                                                                ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|sld_shadow_jsm:shadow_jsm|tms_cnt[2]                                                                                                                ;
+; 49.519 ; 49.622       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|tdo_bypass_reg                                                                                                                                      ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[0]                                       ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[1]                                       ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[2]                                       ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ROM1:inst1|altsyncram:altsyncram_component|altsyncram_6h61:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_data_shift_cntr_reg[3]                                       ;
+; 49.520 ; 49.624       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|is_in_use_reg                                                      ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[0]                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[1]                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[2]                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[3]                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[4]                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[5]                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[6]                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; ram256:inst6|altsyncram:altsyncram_component|altsyncram_d8a1:auto_generated|sld_mod_ram_rom:mgl_prim2|ram_rom_addr_reg[7]                                                ;
+; 49.520 ; 49.624       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|clr_reg                                                                                                                                             ;
+; 49.520 ; 49.624       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|hub_mode_reg[0]                                                                                                                                     ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|hub_mode_reg[1]                                                                                                                                     ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][0]                                                                                                                                       ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][1]                                                                                                                                       ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][2]                                                                                                                                       ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irf_reg[2][4]                                                                                                                                       ;
+; 49.520 ; 49.624       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[0]                                                                                                                                         ;
+; 49.520 ; 49.624       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[1]                                                                                                                                         ;
+; 49.520 ; 49.624       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[2]                                                                                                                                         ;
+; 49.520 ; 49.624       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[3]                                                                                                                                         ;
+; 49.520 ; 49.624       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[4]                                                                                                                                         ;
+; 49.520 ; 49.624       ; 0.184          ; 0.080 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|irsr_reg[5]                                                                                                                                         ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][0]                                                                                                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][1]                                                                                                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][2]                                                                                                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][3]                                                                                                                                ;
+; 49.520 ; 49.623       ; 0.184          ; 0.081 ; Low Pulse Width  ; altera_reserved_tck ; Rise       ; sld_hub:sld_hub_inst|shadow_irf_reg[2][4]                                                                                                                                ;
++--------+--------------+----------------+-------+------------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Setup Times                                                                                  ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise  ; Fall  ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; altera_reserved_tdi ; altera_reserved_tck ; 0.980 ; 1.142 ; Rise       ; altera_reserved_tck ;
+; altera_reserved_tms ; altera_reserved_tck ; 2.865 ; 3.225 ; Rise       ; altera_reserved_tck ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------+
+; Hold Times                                                                                     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise   ; Fall   ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; altera_reserved_tdi ; altera_reserved_tck ; 0.790  ; 0.512  ; Rise       ; altera_reserved_tck ;
+; altera_reserved_tms ; altera_reserved_tck ; -0.098 ; -0.370 ; Rise       ; altera_reserved_tck ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Clock to Output Times                                                                        ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise  ; Fall  ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; altera_reserved_tdo ; altera_reserved_tck ; 6.457 ; 7.251 ; Fall       ; altera_reserved_tck ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                                                ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise  ; Fall  ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; altera_reserved_tdo ; altera_reserved_tck ; 5.320 ; 6.118 ; Fall       ; altera_reserved_tck ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+
+
++----------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                              ;
++----------------------+--------+-------+----------+---------+---------------------+
+; Clock                ; Setup  ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++----------------------+--------+-------+----------+---------+---------------------+
+; Worst-case Slack     ; 0.0    ; 0.0   ; 0.0      ; 0.0     ; 0.0                 ;
+;  altera_reserved_tck ; 46.656 ; 0.169 ; 48.037   ; 0.395   ; N/A                 ;
+; Design-wide TNS      ; 0.0    ; 0.0   ; 0.0      ; 0.0     ; N/A                 ;
+;  altera_reserved_tck ; 0.000  ; 0.000 ; 0.000    ; 0.000   ; N/A                 ;
++----------------------+--------+-------+----------+---------+---------------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Setup Times                                                                                  ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise  ; Fall  ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; altera_reserved_tdi ; altera_reserved_tck ; 2.335 ; 3.030 ; Rise       ; altera_reserved_tck ;
+; altera_reserved_tms ; altera_reserved_tck ; 7.634 ; 7.619 ; Rise       ; altera_reserved_tck ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------+
+; Hold Times                                                                                     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise   ; Fall   ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; altera_reserved_tdi ; altera_reserved_tck ; 1.263  ; 1.051  ; Rise       ; altera_reserved_tck ;
+; altera_reserved_tms ; altera_reserved_tck ; -0.098 ; -0.370 ; Rise       ; altera_reserved_tck ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------+
+; Clock to Output Times                                                                          ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise   ; Fall   ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+; altera_reserved_tdo ; altera_reserved_tck ; 12.862 ; 14.356 ; Fall       ; altera_reserved_tck ;
++---------------------+---------------------+--------+--------+------------+---------------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                                                ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; Data Port           ; Clock Port          ; Rise  ; Fall  ; Clock Edge ; Clock Reference     ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+; altera_reserved_tdo ; altera_reserved_tck ; 5.320 ; 6.118 ; Fall       ; altera_reserved_tck ;
++---------------------+---------------------+-------+-------+------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Board Trace Model Assignments                                                                                                                                                                                                                                                                                                                                          ;
++---------------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+
+; Pin                 ; I/O Standard ; Near Tline Length ; Near Tline L per Length ; Near Tline C per Length ; Near Series R ; Near Differential R ; Near Pull-up R ; Near Pull-down R ; Near C ; Far Tline Length ; Far Tline L per Length ; Far Tline C per Length ; Far Series R ; Far Pull-up R ; Far Pull-down R ; Far C ; Termination Voltage ; Far Differential R ;
++---------------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+
+; P0O[7]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0O[6]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0O[5]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0O[4]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0O[3]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0O[2]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0O[1]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0O[0]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P1O[2]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P1O[1]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P1O[0]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; POE[7]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; POE[6]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; POE[5]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; POE[4]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; POE[3]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; POE[2]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; POE[1]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; POE[0]              ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; altera_reserved_tdo ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0[7]               ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0[6]               ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0[5]               ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0[4]               ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0[3]               ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0[2]               ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0[1]               ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; P0[0]               ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
+; ~ALTERA_DCLK~       ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ;
++---------------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+
+
+
++----------------------------------------------------------------------------+
+; Input Transition Times                                                     ;
++-------------------------+--------------+-----------------+-----------------+
+; Pin                     ; I/O Standard ; 10-90 Rise Time ; 90-10 Fall Time ;
++-------------------------+--------------+-----------------+-----------------+
+; RST                     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; altera_reserved_tms     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; altera_reserved_tck     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; altera_reserved_tdi     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; CLK                     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; MT                      ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; NO                      ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; P0[7]                   ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; P0[6]                   ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; P0[5]                   ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; P0[4]                   ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; P0[3]                   ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; P0[2]                   ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; P0[1]                   ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; P0[0]                   ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_ASDO_DATA1~     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_FLASH_nCE_nCSO~ ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_DATA0~          ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
++-------------------------+--------------+-----------------+-----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Corner Signal Integrity Metrics                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ;
++---------------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin                 ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; P0O[7]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P0O[6]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.33 V              ; -0.00205 V          ; 0.092 V                              ; 0.051 V                              ; 3.98e-009 s                 ; 3.76e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.33 V             ; -0.00205 V         ; 0.092 V                             ; 0.051 V                             ; 3.98e-009 s                ; 3.76e-009 s                ; Yes                       ; Yes                       ;
+; P0O[5]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P0O[4]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.33 V              ; -0.00205 V          ; 0.092 V                              ; 0.051 V                              ; 3.98e-009 s                 ; 3.76e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.33 V             ; -0.00205 V         ; 0.092 V                             ; 0.051 V                             ; 3.98e-009 s                ; 3.76e-009 s                ; Yes                       ; Yes                       ;
+; P0O[3]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P0O[2]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.33 V              ; -0.00205 V          ; 0.092 V                              ; 0.051 V                              ; 3.98e-009 s                 ; 3.76e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.33 V             ; -0.00205 V         ; 0.092 V                             ; 0.051 V                             ; 3.98e-009 s                ; 3.76e-009 s                ; Yes                       ; Yes                       ;
+; P0O[1]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P0O[0]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P1O[2]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P1O[1]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P1O[0]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.33 V              ; -0.00205 V          ; 0.092 V                              ; 0.051 V                              ; 3.98e-009 s                 ; 3.76e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.33 V             ; -0.00205 V         ; 0.092 V                             ; 0.051 V                             ; 3.98e-009 s                ; 3.76e-009 s                ; Yes                       ; Yes                       ;
+; POE[7]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; POE[6]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00564 V          ; 0.066 V                              ; 0.016 V                              ; 6.89e-010 s                 ; 6.77e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00564 V         ; 0.066 V                             ; 0.016 V                             ; 6.89e-010 s                ; 6.77e-010 s                ; Yes                       ; Yes                       ;
+; POE[5]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; POE[4]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; POE[3]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; POE[2]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; POE[1]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.35 V              ; -0.00108 V          ; 0.061 V                              ; 0.002 V                              ; 4.84e-010 s                 ; 4.97e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.35 V             ; -0.00108 V         ; 0.061 V                             ; 0.002 V                             ; 4.84e-010 s                ; 4.97e-010 s                ; Yes                       ; Yes                       ;
+; POE[0]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.9e-007 V                   ; 2.33 V              ; -0.00201 V          ; 0.092 V                              ; 0.05 V                               ; 3.78e-009 s                 ; 3.59e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 2.9e-007 V                  ; 2.33 V             ; -0.00201 V         ; 0.092 V                             ; 0.05 V                              ; 3.78e-009 s                ; 3.59e-009 s                ; Yes                       ; Yes                       ;
+; altera_reserved_tdo ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.49e-006 V                  ; 2.33 V              ; 1.49e-006 V         ; 0.027 V                              ; 0.207 V                              ; 1.68e-009 s                 ; 4.49e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.49e-006 V                 ; 2.33 V             ; 1.49e-006 V        ; 0.027 V                             ; 0.207 V                             ; 1.68e-009 s                ; 4.49e-009 s                ; Yes                       ; Yes                       ;
+; P0[7]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P0[6]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P0[5]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P0[4]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.33 V              ; -0.00205 V          ; 0.092 V                              ; 0.051 V                              ; 3.98e-009 s                 ; 3.76e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.33 V             ; -0.00205 V         ; 0.092 V                             ; 0.051 V                             ; 3.98e-009 s                ; 3.76e-009 s                ; Yes                       ; Yes                       ;
+; P0[3]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P0[2]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.33 V              ; -0.00205 V          ; 0.092 V                              ; 0.051 V                              ; 3.98e-009 s                 ; 3.76e-009 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.33 V             ; -0.00205 V         ; 0.092 V                             ; 0.051 V                             ; 3.98e-009 s                ; 3.76e-009 s                ; Yes                       ; Yes                       ;
+; P0[1]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; P0[0]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.95e-007 V                  ; 2.34 V              ; -0.00548 V          ; 0.078 V                              ; 0.022 V                              ; 9.09e-010 s                 ; 8.84e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.95e-007 V                 ; 2.34 V             ; -0.00548 V         ; 0.078 V                             ; 0.022 V                             ; 9.09e-010 s                ; 8.84e-010 s                ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.53e-007 V                  ; 2.34 V              ; -0.00829 V          ; 0.106 V                              ; 0.016 V                              ; 6.53e-010 s                 ; 5.54e-010 s                 ; Yes                        ; Yes                        ; 2.32 V                      ; 1.53e-007 V                 ; 2.34 V             ; -0.00829 V         ; 0.106 V                             ; 0.016 V                             ; 6.53e-010 s                ; 5.54e-010 s                ; Yes                       ; Yes                       ;
++---------------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Corner Signal Integrity Metrics                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ;
++---------------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin                 ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; P0O[7]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P0O[6]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.64 V              ; -0.0109 V           ; 0.244 V                              ; 0.16 V                               ; 2.42e-009 s                 ; 2.37e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.64 V             ; -0.0109 V          ; 0.244 V                             ; 0.16 V                              ; 2.42e-009 s                ; 2.37e-009 s                ; No                        ; Yes                       ;
+; P0O[5]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P0O[4]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.64 V              ; -0.0109 V           ; 0.244 V                              ; 0.16 V                               ; 2.42e-009 s                 ; 2.37e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.64 V             ; -0.0109 V          ; 0.244 V                             ; 0.16 V                              ; 2.42e-009 s                ; 2.37e-009 s                ; No                        ; Yes                       ;
+; P0O[3]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P0O[2]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.64 V              ; -0.0109 V           ; 0.244 V                              ; 0.16 V                               ; 2.42e-009 s                 ; 2.37e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.64 V             ; -0.0109 V          ; 0.244 V                             ; 0.16 V                              ; 2.42e-009 s                ; 2.37e-009 s                ; No                        ; Yes                       ;
+; P0O[1]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P0O[0]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P1O[2]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P1O[1]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P1O[0]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.64 V              ; -0.0109 V           ; 0.244 V                              ; 0.16 V                               ; 2.42e-009 s                 ; 2.37e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.64 V             ; -0.0109 V          ; 0.244 V                             ; 0.16 V                              ; 2.42e-009 s                ; 2.37e-009 s                ; No                        ; Yes                       ;
+; POE[7]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; POE[6]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.72 V              ; -0.0395 V           ; 0.163 V                              ; 0.079 V                              ; 4.51e-010 s                 ; 4.33e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.72 V             ; -0.0395 V          ; 0.163 V                             ; 0.079 V                             ; 4.51e-010 s                ; 4.33e-010 s                ; No                        ; Yes                       ;
+; POE[5]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; POE[4]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; POE[3]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; POE[2]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; POE[1]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.73 V              ; -0.0567 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-010 s                 ; 2.76e-010 s                 ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.73 V             ; -0.0567 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-010 s                ; 2.76e-010 s                ; Yes                       ; Yes                       ;
+; POE[0]              ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-008 V                  ; 2.64 V              ; -0.011 V            ; 0.212 V                              ; 0.198 V                              ; 2.38e-009 s                 ; 2.29e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 4.11e-008 V                 ; 2.64 V             ; -0.011 V           ; 0.212 V                             ; 0.198 V                             ; 2.38e-009 s                ; 2.29e-009 s                ; No                        ; Yes                       ;
+; altera_reserved_tdo ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.05e-007 V                  ; 2.65 V              ; 2.05e-007 V         ; 0.264 V                              ; 0.196 V                              ; 9.54e-010 s                 ; 2.67e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.05e-007 V                 ; 2.65 V             ; 2.05e-007 V        ; 0.264 V                             ; 0.196 V                             ; 9.54e-010 s                ; 2.67e-009 s                ; No                        ; Yes                       ;
+; P0[7]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P0[6]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P0[5]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P0[4]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.64 V              ; -0.0109 V           ; 0.244 V                              ; 0.16 V                               ; 2.42e-009 s                 ; 2.37e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.64 V             ; -0.0109 V          ; 0.244 V                             ; 0.16 V                              ; 2.42e-009 s                ; 2.37e-009 s                ; No                        ; Yes                       ;
+; P0[3]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P0[2]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.64 V              ; -0.0109 V           ; 0.244 V                              ; 0.16 V                               ; 2.42e-009 s                 ; 2.37e-009 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.64 V             ; -0.0109 V          ; 0.244 V                             ; 0.16 V                              ; 2.42e-009 s                ; 2.37e-009 s                ; No                        ; Yes                       ;
+; P0[1]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; P0[0]               ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-008 V                  ; 2.71 V              ; -0.0352 V           ; 0.253 V                              ; 0.068 V                              ; 4.96e-010 s                 ; 5.19e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-008 V                 ; 2.71 V             ; -0.0352 V          ; 0.253 V                             ; 0.068 V                             ; 4.96e-010 s                ; 5.19e-010 s                ; No                        ; Yes                       ;
+; ~ALTERA_DCLK~       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.19e-008 V                  ; 2.72 V              ; -0.0746 V           ; 0.28 V                               ; 0.169 V                              ; 3.1e-010 s                  ; 3.01e-010 s                 ; No                         ; Yes                        ; 2.62 V                      ; 2.19e-008 V                 ; 2.72 V             ; -0.0746 V          ; 0.28 V                              ; 0.169 V                             ; 3.1e-010 s                 ; 3.01e-010 s                ; No                        ; Yes                       ;
++---------------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++---------------------------------------------------------------------------------------+
+; Setup Transfers                                                                       ;
++---------------------+---------------------+----------+----------+----------+----------+
+; From Clock          ; To Clock            ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++---------------------+---------------------+----------+----------+----------+----------+
+; altera_reserved_tck ; altera_reserved_tck ; 1898     ; 0        ; 43       ; 1        ;
++---------------------+---------------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++---------------------------------------------------------------------------------------+
+; Hold Transfers                                                                        ;
++---------------------+---------------------+----------+----------+----------+----------+
+; From Clock          ; To Clock            ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++---------------------+---------------------+----------+----------+----------+----------+
+; altera_reserved_tck ; altera_reserved_tck ; 1898     ; 0        ; 43       ; 1        ;
++---------------------+---------------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++---------------------------------------------------------------------------------------+
+; Recovery Transfers                                                                    ;
++---------------------+---------------------+----------+----------+----------+----------+
+; From Clock          ; To Clock            ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++---------------------+---------------------+----------+----------+----------+----------+
+; altera_reserved_tck ; altera_reserved_tck ; 92       ; 0        ; 1        ; 0        ;
++---------------------+---------------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++---------------------------------------------------------------------------------------+
+; Removal Transfers                                                                     ;
++---------------------+---------------------+----------+----------+----------+----------+
+; From Clock          ; To Clock            ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++---------------------+---------------------+----------+----------+----------+----------+
+; altera_reserved_tck ; altera_reserved_tck ; 92       ; 0        ; 1        ; 0        ;
++---------------------+---------------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design.
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design.
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 8     ; 8    ;
+; Unconstrained Input Ports       ; 12    ; 12   ;
+; Unconstrained Input Port Paths  ; 278   ; 278  ;
+; Unconstrained Output Ports      ; 24    ; 24   ;
+; Unconstrained Output Port Paths ; 301   ; 301  ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II TimeQuest Timing Analyzer
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Mon Nov 20 09:59:22 2017
+Info: Command: quartus_sta MCU8951 -c MCU8951
+Info: qsta_default_script.tcl version: #3
+Info: Core supply voltage is 1.2V
+Info: Low junction temperature is 0 degrees C
+Info: High junction temperature is 85 degrees C
+Warning: Timing Analysis is analyzing one or more combinational loops as latches
+    Warning: Node "inst2|inst|inst1|inst14|Q~I|combout" is a latch
+Info: Evaluating HDL-embedded SDC commands
+    Info: Entity sld_hub
+        Info: create_clock -period 10MHz -name altera_reserved_tck [get_ports {altera_reserved_tck}]
+Critical Warning: Synopsys Design Constraints File file not found: 'MCU8951.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Warning: Node: CLK was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: MT was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|CNT6CA:inst32|CQI[0] was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|CNT32:inst6|CQI[1] was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|inst10 was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|inst9 was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|inst19 was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|inst5 was determined to be a clock but was found without an associated clock assignment.
+Info: PLL cross checking found inconsistent PLL clock settings:
+    Info: Node: inst8|altpll_component|auto_generated|pll1|clk[0] was found missing 1 generated clock that corresponds to a base clock with a period of: 50.000
+Critical Warning: The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning: From altera_reserved_tck (Rise) to altera_reserved_tck (Rise) (setup and hold)
+    Critical Warning: From altera_reserved_tck (Rise) to altera_reserved_tck (Fall) (setup and hold)
+    Critical Warning: From altera_reserved_tck (Fall) to altera_reserved_tck (Fall) (setup and hold)
+Info: Analyzing Slow 1200mV 85C Model
+Info: Worst-case setup slack is 46.656
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    46.656         0.000 altera_reserved_tck 
+Info: Worst-case hold slack is 0.432
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.432         0.000 altera_reserved_tck 
+Info: Worst-case recovery slack is 48.037
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    48.037         0.000 altera_reserved_tck 
+Info: Worst-case removal slack is 0.947
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.947         0.000 altera_reserved_tck 
+Info: The Metastability Analysis global option is set to OFF.
+Info: No synchronizer chains to report.
+Info: Analyzing Slow 1200mV 0C Model
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Warning: Node: CLK was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: MT was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|CNT6CA:inst32|CQI[0] was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|CNT32:inst6|CQI[1] was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|inst10 was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|inst9 was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|inst19 was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|inst5 was determined to be a clock but was found without an associated clock assignment.
+Info: PLL cross checking found inconsistent PLL clock settings:
+    Info: Node: inst8|altpll_component|auto_generated|pll1|clk[0] was found missing 1 generated clock that corresponds to a base clock with a period of: 50.000
+Critical Warning: The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning: From altera_reserved_tck (Rise) to altera_reserved_tck (Rise) (setup and hold)
+    Critical Warning: From altera_reserved_tck (Rise) to altera_reserved_tck (Fall) (setup and hold)
+    Critical Warning: From altera_reserved_tck (Fall) to altera_reserved_tck (Fall) (setup and hold)
+Info: Worst-case setup slack is 47.034
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    47.034         0.000 altera_reserved_tck 
+Info: Worst-case hold slack is 0.382
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.382         0.000 altera_reserved_tck 
+Info: Worst-case recovery slack is 48.324
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    48.324         0.000 altera_reserved_tck 
+Info: Worst-case removal slack is 0.833
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.833         0.000 altera_reserved_tck 
+Info: The Metastability Analysis global option is set to OFF.
+Info: No synchronizer chains to report.
+Info: Analyzing Fast 1200mV 0C Model
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Warning: Node: CLK was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: MT was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|CNT6CA:inst32|CQI[0] was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|CNT32:inst6|CQI[1] was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|inst10 was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|inst9 was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|inst19 was determined to be a clock but was found without an associated clock assignment.
+Warning: Node: CPU8051V1:inst2|JM_S1:inst|FPGA_1:inst1|inst5 was determined to be a clock but was found without an associated clock assignment.
+Info: PLL cross checking found inconsistent PLL clock settings:
+    Info: Node: inst8|altpll_component|auto_generated|pll1|clk[0] was found missing 1 generated clock that corresponds to a base clock with a period of: 50.000
+Critical Warning: The following clock transfers have no clock uncertainty assignment. For more accurate results, apply clock uncertainty assignments or use the derive_clock_uncertainty command.
+    Critical Warning: From altera_reserved_tck (Rise) to altera_reserved_tck (Rise) (setup and hold)
+    Critical Warning: From altera_reserved_tck (Rise) to altera_reserved_tck (Fall) (setup and hold)
+    Critical Warning: From altera_reserved_tck (Fall) to altera_reserved_tck (Fall) (setup and hold)
+Info: Worst-case setup slack is 48.773
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    48.773         0.000 altera_reserved_tck 
+Info: Worst-case hold slack is 0.169
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.169         0.000 altera_reserved_tck 
+Info: Worst-case recovery slack is 49.304
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    49.304         0.000 altera_reserved_tck 
+Info: Worst-case removal slack is 0.395
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.395         0.000 altera_reserved_tck 
+Info: The Metastability Analysis global option is set to OFF.
+Info: No synchronizer chains to report.
+Info: Design is not fully constrained for setup requirements
+Info: Design is not fully constrained for hold requirements
+Info: Quartus II TimeQuest Timing Analyzer was successful. 0 errors, 39 warnings
+    Info: Peak virtual memory: 250 megabytes
+    Info: Processing ended: Mon Nov 20 09:59:29 2017
+    Info: Elapsed time: 00:00:07
+    Info: Total CPU time (on all processors): 00:00:06
+
+

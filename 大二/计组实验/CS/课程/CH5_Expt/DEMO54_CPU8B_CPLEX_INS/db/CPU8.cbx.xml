@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="CPU8">
+		<CBX_INST_ENTRY INSTANCE_NAME="|CPU8|dsplay:inst3|dsp:48|LPM_MUX:131" CBX_FILE_NAME="mux_6qc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|CPU8|dsplay:inst3|dsp:48|cnt4:212|lpm_counter:1" CBX_FILE_NAME="cntr_46i.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|CPU8|counter:inst2|lpm_counter1:inst|lpm_counter:lpm_counter_component" CBX_FILE_NAME="cntr_k5j.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|CPU8|dsplay:inst3|dsp:48|LPM_MUX:127" CBX_FILE_NAME="mux_vrc.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|CPU8|dsplay:inst3|dsp:48|cnt3:216|lpm_counter:1" CBX_FILE_NAME="cntr_26i.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|CPU8|lpm_ram_dq0:inst9|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_aog1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|CPU8|lpm_rom0:inst23|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_hu51.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

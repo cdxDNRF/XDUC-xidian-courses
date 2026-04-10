@@ -1,0 +1,10 @@
+$VAR1 = {
+          'SFT8.vhd' => {
+                          'SFT8_B.v' => 1,
+                          '-path' => 'c:/EDA_FOR_PC_BOOK/CH5_MD_CPU8B_SHIFTER/'
+                        },
+          'ALU181.vhd' => {
+                            '-path' => 'c:/EDA_FOR_PC_BOOK/CPU8B_PACK/',
+                            'ALU181_b.v' => 1
+                          }
+        };
