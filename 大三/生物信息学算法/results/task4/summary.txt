@@ -1,0 +1,4 @@
+Cancer to T edge count: 20
+T to Cancer edge count: 7
+Total intercellular edge count: 27
+Intercellular product range: 0.22780000000000003 to 45.6506
