@@ -1,26 +1,77 @@
-# 系统文件
+# === 操作系统 ===
 .DS_Store
 Thumbs.db
-# 临时文件
+
+# === IDE / 编辑器 ===
+.vscode/
+.idea/
+*.iml
+
+# === Visual Studio ===
+.vs/
+Debug/
+Release/
+x64/
+Win32/
+*.suo
+*.user
+*.vsidx
+
+# === C/C++ 编译产物 ===
+*.exe
+*.obj
+*.o
+*.out
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.dll
+*.sbr
+*.bsc
+*.idb
+*.ilk
+*.pch
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*.whl
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === Java ===
+*.class
+*.jar
+
+# === 临时文件 ===
 *.tmp
 *.swp
-# 办公软件临时文件
+*.swo
+*~
+
+# === Office 临时文件 ===
 ~$*.doc
 ~$*.docx
 ~$*.xls
 ~$*.xlsx
-# 压缩包
+~$*.ppt
+~$*.pptx
+
+# === 日志 ===
+*.log
+
+# === 压缩文件 ===
 *.zip
 *.rar
 *.7z
-# 日志文件
-*.log
-# VSCode 配置
-.vscode/
-# IDE 配置
-.idea/
-*.iml
-# 大数据文件
+*.tar
+*.tar.gz
+*.tar.xz
+
+# === 数据文件 ===
 *.rds
-# 敏感文件（如果有个人信息，把文件名加在这里）
-# 个人信息.xlsx

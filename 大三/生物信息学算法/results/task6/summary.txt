@@ -1,5 +1,0 @@
-Top intercellular edge count: 10
-MST intercellular edge count: 2
-Best pair: HLA-A -> APLP2
-CancerCell -> TCell count: 5
-TCell -> CancerCell count: 5

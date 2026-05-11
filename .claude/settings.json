@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"d:/桌面/XDUCS-courses/\" ls-files --others --ignored --exclude-standard)",
+      "Bash(git -C \"d:/桌面/XDUCS-courses/\" ls-files)",
+      "Bash(grep -E '\\\\.\\(exe|obj|o|pyc|ilk|pdb|suo|vsidx\\)$')",
+      "Bash(git -C \"d:/桌面/XDUCS-courses/\" ls-files --others --exclude-standard)"
+    ]
+  }
+}

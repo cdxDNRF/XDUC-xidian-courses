@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分布式日志监控仪表盘</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: #0f1923;
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 24px;
+            font-size: 1.6em;
+            color: #64b5f6;
+            letter-spacing: 2px;
+        }
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+            gap: 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .card {
+            background: #1a2733;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid #2a3a48;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+        .card-header h2 {
+            font-size: 1.15em;
+            color: #81d4fa;
+        }
+        .alert-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .alert-normal { background: #1b5e20; color: #69f0ae; }
+        .alert-active { background: #b71c1c; color: #ff8a80; animation: blink 1s ease-in-out infinite; }
+        @keyframes blink {
+            50% { opacity: 0.5; }
+        }
+        .stats-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .stat-item { }
+        .stat-label {
+            font-size: 0.78em;
+            color: #90a4ae;
+            margin-bottom: 4px;
+        }
+        .stat-value {
+            font-size: 1.4em;
+            font-weight: bold;
+            font-variant-numeric: tabular-nums;
+        }
+        .stat-value.error { color: #ff5252; }
+        .stat-value.warn { color: #ffab40; }
+        .bar-bg {
+            height: 6px;
+            background: #263238;
+            border-radius: 3px;
+            margin-top: 4px;
+            overflow: hidden;
+        }
+        .bar-fill {
+            height: 100%;
+            border-radius: 3px;
+            transition: width 0.5s ease;
+        }
+        .bar-fill.error { background: #ff5252; }
+        .bar-fill.warn { background: #ffab40; }
+        .last-error {
+            font-size: 0.82em;
+            color: #b0bec5;
+            margin-bottom: 16px;
+            min-height: 1.2em;
+        }
+        .last-error span { color: #ff5252; }
+        .chart-wrap {
+            position: relative;
+            height: 180px;
+        }
+        .status-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8em;
+            color: #78909c;
+            margin-top: 8px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 24px;
+            color: #546e7a;
+            font-size: 0.78em;
+        }
+    </style>
+</head>
+<body>
+    <h1>分布式日志实时监控仪表盘</h1>
+    <div class="dashboard" id="dashboard">
+        {% for did in device_ids %}
+        <div class="card" id="card-{{ did }}">
+            <div class="card-header">
+                <h2>{{ did }}</h2>
+                <span class="alert-badge alert-normal" id="alert-{{ did }}">正常</span>
+            </div>
+            <div class="stats-row">
+                <div class="stat-item">
+                    <div class="stat-label">ERROR 占比</div>
+                    <div class="stat-value error" id="error-ratio-{{ did }}">0%</div>
+                    <div class="bar-bg"><div class="bar-fill error" id="error-bar-{{ did }}" style="width:0%"></div></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">WARN 占比</div>
+                    <div class="stat-value warn" id="warn-ratio-{{ did }}">0%</div>
+                    <div class="bar-bg"><div class="bar-fill warn" id="warn-bar-{{ did }}" style="width:0%"></div></div>
+                </div>
+            </div>
+            <div class="last-error">最近 ERROR: <span id="last-error-{{ did }}">暂无</span></div>
+            <div class="chart-wrap">
+                <canvas id="chart-{{ did }}"></canvas>
+            </div>
+            <div class="status-bar">
+                <span>累计告警次数: <strong id="alert-count-{{ did }}">0</strong></span>
+                <span id="update-time-{{ did }}">等待数据...</span>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    <div class="footer">分布式日志采集分析系统 — 西安电子科技大学</div>
+
+    <script>
+        const DEVICE_IDS = {{ device_ids | tojson }};
+        const HISTORY_MAX = 60;
+
+        // 为每个设备初始化 Chart.js 折线图 + 历史数据缓存
+        const charts = {};
+        const histories = {};
+
+        DEVICE_IDS.forEach(did => {
+            const ctx = document.getElementById('chart-' + did).getContext('2d');
+            charts[did] = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: [],
+                    datasets: [
+                        {
+                            label: 'ERROR',
+                            borderColor: '#ff5252',
+                            backgroundColor: 'rgba(255,82,82,0.1)',
+                            borderWidth: 2,
+                            pointRadius: 0,
+                            tension: 0.3,
+                            data: [],
+                        },
+                        {
+                            label: 'WARN',
+                            borderColor: '#ffab40',
+                            backgroundColor: 'rgba(255,171,64,0.1)',
+                            borderWidth: 2,
+                            pointRadius: 0,
+                            tension: 0.3,
+                            data: [],
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    animation: { duration: 300 },
+                    scales: {
+                        x: {
+                            display: true,
+                            ticks: { color: '#546e7a', font: { size: 10 }, maxTicksLimit: 6 },
+                            grid: { color: '#1e2d3a' }
+                        },
+                        y: {
+                            beginAtZero: true,
+                            max: 1,
+                            ticks: {
+                                color: '#546e7a', font: { size: 10 },
+                                callback: v => (v * 100).toFixed(0) + '%'
+                            },
+                            grid: { color: '#1e2d3a' }
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            labels: { color: '#90a4ae', font: { size: 11 }, boxWidth: 12 }
+                        }
+                    }
+                }
+            });
+            histories[did] = [];
+        });
+
+        // SSE 连接
+        const es = new EventSource('/stream');
+        es.onmessage = function(e) {
+            if (!e.data) return;
+            try {
+                const msg = JSON.parse(e.data);
+                const did = msg.device_id;
+                if (!charts[did]) return;
+
+                const now = new Date();
+                const timeStr = now.getHours().toString().padStart(2,'0') + ':' +
+                                now.getMinutes().toString().padStart(2,'0') + ':' +
+                                now.getSeconds().toString().padStart(2,'0');
+
+                if (msg.type === 'result') {
+                    // 更新占比
+                    document.getElementById('error-ratio-' + did).textContent = (msg.error_ratio * 100).toFixed(1) + '%';
+                    document.getElementById('warn-ratio-' + did).textContent = (msg.warn_ratio * 100).toFixed(1) + '%';
+                    document.getElementById('error-bar-' + did).style.width = (msg.error_ratio * 100).toFixed(1) + '%';
+                    document.getElementById('warn-bar-' + did).style.width = (msg.warn_ratio * 100).toFixed(1) + '%';
+
+                    // 告警状态
+                    const alertBadge = document.getElementById('alert-' + did);
+                    if (msg.alert_active) {
+                        alertBadge.textContent = '告警!';
+                        alertBadge.className = 'alert-badge alert-active';
+                    } else {
+                        alertBadge.textContent = '正常';
+                        alertBadge.className = 'alert-badge alert-normal';
+                    }
+                    document.getElementById('alert-count-' + did).textContent = msg.alert_count;
+
+                    // 最近 ERROR
+                    const leEl = document.getElementById('last-error-' + did);
+                    leEl.innerHTML = msg.last_error_time ? '最近 ERROR: <span>' + msg.last_error_time + '</span>' : '最近 ERROR: 暂无';
+
+                    // 更新时间
+                    document.getElementById('update-time-' + did).textContent = '更新 ' + timeStr;
+
+                    // 折线图数据
+                    histories[did].push({ time: timeStr, error: msg.error_ratio, warn: msg.warn_ratio });
+                    if (histories[did].length > HISTORY_MAX) histories[did].shift();
+
+                    const chart = charts[did];
+                    chart.data.labels = histories[did].map(h => h.time);
+                    chart.data.datasets[0].data = histories[did].map(h => h.error);
+                    chart.data.datasets[1].data = histories[did].map(h => h.warn);
+                    chart.update('none');  // 静默更新，减少闪烁
+                } else if (msg.type === 'alert') {
+                    // 告警消息：确保状态同步
+                    document.getElementById('alert-' + did).textContent = '告警!';
+                    document.getElementById('alert-' + did).className = 'alert-badge alert-active';
+                    document.getElementById('alert-count-' + did).textContent = msg.alert_count;
+                }
+            } catch (err) {
+                console.error('解析消息失败:', err);
+            }
+        };
+
+        es.onerror = function() {
+            console.warn('SSE 连接断开，浏览器将自动重连...');
+        };
+    </script>
+</body>
+</html>

@@ -1,6 +1,0 @@
-Node count: 2000
-Edge count: 999027
-Component count: 1
-MSF edge count: 1999
-MSF intercellular edge count: 2
-Graph intercellular edge count: 27

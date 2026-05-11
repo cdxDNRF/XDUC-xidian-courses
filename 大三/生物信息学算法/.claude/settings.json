@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(awk '{print $1}' \"d:/code_program/VScode/生物信息学算法/LigandReceptor_Human.txt\")",
+      "Bash(awk '{print $2}' \"d:/code_program/VScode/生物信息学算法/LigandReceptor_Human.txt\")",
+      "Bash(awk -F',' '{print NF}')",
+      "Bash(awk '{print NF}')",
+      "Bash(pip install *)",
+      "Bash(python step1_gene_selection.py)",
+      "Bash(python step2_intercellular_edges.py)",
+      "Bash(python step3_intracellular_weights.py)",
+      "Bash(python step4_intercellular_weights.py)",
+      "Bash(python step5_mst.py)",
+      "Bash(python step6_visualization.py)",
+      "Bash(python step7_degree_venn.py)",
+      "Bash(python step8_betweenness_venn.py)",
+      "Bash(rm -rf \"d:/code_program/VScode/生物信息学算法/output/cache/\"*.parquet \"d:/code_program/VScode/生物信息学算法/output/cache/\"*.csv \"d:/code_program/VScode/生物信息学算法/output/cache/\"*.txt \"d:/code_program/VScode/生物信息学算法/output/cache/\"*.graphml \"d:/code_program/VScode/生物信息学算法/output/figures/\"*.png \"d:/code_program/VScode/生物信息学算法/output/results/\"*.csv && echo \"旧文件已删除\")",
+      "Bash(python -c ' *)",
+      "Bash(python generate_report.py)",
+      "WebSearch",
+      "Bash(python generate_paper.py)"
+    ],
+    "additionalDirectories": [
+      "d:\\code_program\\VScode\\生物信息学算法\\output\\cache"
+    ]
+  }
+}

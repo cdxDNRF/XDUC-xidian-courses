@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/DFWJ/**)",
+      "Read(//c/Users/DFWJ/AppData/Roaming/**)",
+      "Read(//c/Users/DFWJ/.config/opencode/**)",
+      "Bash(python -c \"import pika; print\\('pika:', pika.__version__\\)\")",
+      "Bash(python -c \"import flask; print\\('flask:', flask.__version__\\)\")",
+      "Bash(erl -eval '{ok, Version} = file:read_file\\(filename:join\\([code:root_dir\\(\\), \"releases\", erlang:system_info\\(otp_release\\), \"OTP_VERSION\"]\\)\\), io:fwrite\\(\"Erlang: ~s\", [binary_to_list\\(Version\\)]\\), halt\\(\\).' -noshell)",
+      "Bash(erl -version)",
+      "Bash(rabbitmqctl status *)",
+      "Bash(erl -eval 'erlang:display\\(erlang:system_info\\(otp_release\\)\\), halt\\(\\).' -noshell)",
+      "Bash(ls -d \"/d/RabbitMQ\"*)",
+      "Bash(ls -d \"/d/rabbitmq\"*)",
+      "Bash(ls -d \"/d/RabbitMQ Server\"*)",
+      "Read(//d//**)",
+      "Read(//d/RabbitMQ Server//**)",
+      "Bash(\"/d/RabbitMQ Server/rabbitmq_server-4.3.0/sbin/rabbitmqctl.bat\" status)",
+      "Bash(\"/d/RabbitMQ Server/rabbitmq_server-4.3.0/sbin/rabbitmq-service.bat\" start)",
+      "Read(//c/Windows/System32/config/systemprofile/**)",
+      "Bash(cmd //c \"echo|set /p=LEUQZAGNBTKJJDGYZZQJ > %USERPROFILE%\\\\.erlang.cookie\")",
+      "Bash(python -c \"import pika; import flask; print\\('pika=', pika.__version__\\); print\\('flask=', flask.__version__\\)\")",
+      "Bash(python logger_node.py)",
+      "Bash(python anomaly_detector.py)",
+      "Bash(python visualizer.py)",
+      "Bash(\"/d/RabbitMQ Server/rabbitmq_server-4.3.0/sbin/rabbitmqctl.bat\" list_connections)",
+      "Bash(\"/d/RabbitMQ Server/rabbitmq_server-4.3.0/sbin/rabbitmqctl.bat\" list_exchanges)",
+      "Bash(grep -v \"^direct$\")",
+      "Bash(tasklist)",
+      "Bash(PYTHONUNBUFFERED=1 python -u anomaly_detector.py)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\DFWJ\\.claude",
+      "C:\\Users\\DFWJ\\.config\\opencode",
+      "C:\\Users\\DFWJ"
+    ]
+  }
+}

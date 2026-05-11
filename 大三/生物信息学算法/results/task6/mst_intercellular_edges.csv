@@ -1,3 +1,0 @@
-source,target,weight,edge_type,cell_type,ligand,receptor,source_cell_type,target_cell_type
-SPP1/CancerCell,CD44/TCell,0.1975439647049499,intercellular,,SPP1,CD44,CancerCell,TCell
-APLP2/CancerCell,HLA-A/TCell,0.0,intercellular,,HLA-A,APLP2,TCell,CancerCell

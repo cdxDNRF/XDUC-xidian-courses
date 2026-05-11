@@ -1,6 +1,0 @@
-Dataset: LungTumor
-Cancer matrix shape: 42113 x 300
-TCell matrix shape: 42113 x 100
-Ligand-receptor pairs: 1942
-Cancer HVG count: 1000
-TCell HVG count: 1000
